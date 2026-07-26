@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u1",
+  "unitName": "परमाणु संरचना और रासायनिक बंधन",
+  "topic": "quantum_numbers_orbitals",
+  "topicName": "क्वांटम संख्याएं और Orbitals",
+  "questions": [
+    {
+      "id": "chem_quantum_numbers_orbitals_q1",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q2",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q3",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q4",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q5",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q6",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q7",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q8",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q9",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q10",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q11",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q12",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q13",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q14",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q15",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q16",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q17",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q18",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q19",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q20",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q21",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q22",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q23",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q24",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q25",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q26",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q27",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q28",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q29",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q30",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q31",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q32",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q33",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q34",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q35",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q36",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q37",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q38",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q39",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q40",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q41",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q42",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q43",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q44",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q45",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q46",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q47",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q48",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q49",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q50",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q51",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q52",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q53",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q54",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q55",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q56",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q57",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q58",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q59",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q60",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q61",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q62",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q63",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q64",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q65",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q66",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q67",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q68",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q69",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q70",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q71",
+      "question": "Principal quantum number (n) क्या represent करता है?",
+      "options": [
+        "Electron की energy और nucleus से distance",
+        "Orbital की shape",
+        "Electron की spin direction",
+        "Orbital का orientation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal quantum number (n) electron shell को indicate करता है और electron की energy तथा nucleus से average distance को determine करता है। N का value 1, 2, 3... हो सकता है। जैसे n बढ़ता है, electron nucleus से दूर होता है और energy बढ़ती है। L shape को determine करता है (Option B), ms spin को (Option C), और ml orientation को (Option D)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q72",
+      "question": "Angular momentum quantum number (l) के लिए possible values क्या हैं जब n=3?",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "2, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum quantum number (l) के लिए possible values 0 से (n-1) तक होती हैं। जब n=3, तो l के values हैं: 0 (s orbital), 1 (p orbital), 2 (d orbital)। L=3 possible नहीं है क्योंकि l maximum (n-1) हो सकता है, जो 3-1=2 है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q73",
+      "question": "3p orbital के लिए magnetic quantum number (ml) के कितने values possible हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3p orbital में n=3, l=1। Magnetic quantum number (ml) के possible values (-l) से (+l) तक होती हैं, तो: -1, 0, +1। कुल 3 values। इसलिए 3p subshell में 3 different orbitals होती हैं (3px, 3py, 3pz)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q74",
+      "question": "Spin quantum number (ms) के कितने values हो सकते हैं?",
+      "options": [
+        "2 (+1/2 और -1/2)",
+        "1",
+        "4",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) का केवल दो possible values होता है: +1/2 (spin up) और -1/2 (spin down)। यह electron के intrinsic angular momentum को represent करता है। हर orbital में maximum 2 electrons fit हो सकते हैं जिनके spins opposite होते हैं।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q75",
+      "question": "Quantum numbers का complete set किस electron configuration को represent करता है: n=2, l=1, ml=0, ms=+1/2?",
+      "options": [
+        "2p orbital में एक electron (spin up)",
+        "2s orbital में एक electron",
+        "3p orbital में एक electron",
+        "1p orbital में एक electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिए गए quantum numbers में: n=2 (दूसरा shell), l=1 (p orbital), ml=0 (pz orbital), ms=+1/2 (spin up)। ये सब मिलकर 2pz orbital में एक spin-up electron को represent करते हैं। Option B गलत है क्योंकि s orbital के लिए l=0 होता है, Option C गलत है क्योंकि n=3 होता और Option D गलत है क्योंकि l minimum 0 हो सकता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q76",
+      "question": "4d orbital के लिए quantum numbers n और l की values क्या होंगी?",
+      "options": [
+        "n=4, l=2",
+        "n=4, l=1",
+        "n=3, l=2",
+        "n=5, l=2"
+      ],
+      "correctIndex": 0,
+      "explanation": "4d orbital में '4' principal quantum number (n=4) है और 'd' का मतलब l=2। इसलिए n=4, l=2 सही answer है। 4d subshell में 5 different orbitals होती हैं (ml के 5 values के लिए: -2, -1, 0, +1, +2)।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q77",
+      "question": "जब l=2 हो तो n का minimum value क्या होगा?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "L का maximum value (n-1) हो सकता है। अगर l=2, तो (n-1) minimum 2 होना चाहिए, जिसका मतलब n minimum 3 होगा। इसलिए 3d सबसे पहली d orbital है, 2d नहीं हो सकता।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q78",
+      "question": "किस orbital में exactly 7 electrons fit हो सकते हैं?",
+      "options": [
+        "f orbital (जहाँ maximum 14 electrons हों)",
+        "d orbital",
+        "p orbital",
+        "s orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "F orbital में l=3, इसलिए ml के 7 possible values होते हैं (-3, -2, -1, 0, +1, +2, +3), यानी 7 different orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ), तो f orbital में 7×2=14 electrons fit हो सकते हैं। लेकिन half-filled f orbital (f⁷) भी possible है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q79",
+      "question": "Electron configuration में '2p3' का क्या मतलब है?",
+      "options": [
+        "N=2 के shell में p orbital में 3 electrons",
+        "3 electrons का total अलग-अलग orbitals में",
+        "P orbital में 2 electrons और अन्य में 1",
+        "दूसरी और तीसरी shell में प्रत्येक electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "2p3 का मतलब है कि n=2 (दूसरी shell) के p subshell में 3 electrons हैं। यह nitrogen atom (N) का configuration का एक हिस्सा है: 1s² 2s² 2p3। '2' principal quantum number, 'p' subshell type (l=1), और '3' उस subshell में electrons की संख्या को represent करता है।"
+    },
+    {
+      "id": "chem_quantum_numbers_orbitals_q80",
+      "question": "अगर एक atom का valence shell configuration 3d5 4s2 हो, तो यह atom किस element का है?",
+      "options": [
+        "Manganese (Mn)",
+        "Iron (Fe)",
+        "Chromium (Cr)",
+        "Cobalt (Co)"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d5 4s2 configuration का मतलब है कि 3d में 5 electrons हैं और 4s में 2 electrons हैं। यह Manganese (Mn, atomic number 25) का configuration है। Chromium का 3d5 4s1, Iron का 3d6 4s2, Cobalt का 3d7 4s2 होता है।"
+    }
+  ]
+}

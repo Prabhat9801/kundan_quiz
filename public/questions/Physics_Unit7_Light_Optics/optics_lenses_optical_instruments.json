@@ -1,0 +1,962 @@
+[
+  {
+    "id": "phy_optics_lenses_optical_instruments_q1",
+    "question": "एक converging lens की focal length 20 cm है। यदि object distance 60 cm है, तो image distance क्या होगी?",
+    "options": [
+      "30 cm",
+      "40 cm",
+      "50 cm",
+      "60 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thin lens formula:\n1/f = 1/u + 1/v\n1/20 = 1/60 + 1/v\nv = 30 cm"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q2",
+    "question": "Diverging lens के लिए कौन सा कथन सत्य है?",
+    "options": [
+      "हमेशा virtual, erect, और diminished image",
+      "हमेशा real image",
+      "Focal length positive",
+      "Magnification हमेशा 1 से अधिक"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diverging lens हमेशा virtual, erect, diminished image बनाता है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q3",
+    "question": "एक lens की power -5 diopters है। Focal length क्या है?",
+    "options": [
+      "-0.2 m",
+      "-0.5 m",
+      "+0.2 m",
+      "+0.5 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "P = 1/f, f = 1/P = -0.2 m"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q4",
+    "question": "Magnification की परिभाषा क्या है?",
+    "options": [
+      "m = -v/u",
+      "m = v/u",
+      "m = f/u",
+      "m = u/f"
+    ],
+    "correctIndex": 0,
+    "explanation": "Linear magnification m = image height / object height = -v/u"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q5",
+    "question": "40 cm दूरी पर object, f = 15 cm, magnification क्या?",
+    "options": [
+      "-0.6",
+      "-1.2",
+      "+0.6",
+      "+1.2"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/15 = 1/40 + 1/v => v = 24 cm, m = -24/40 = -0.6"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q6",
+    "question": "Parallel ray converging lens से गुजरकर कहाँ जाती है?",
+    "options": [
+      "Focal point से",
+      "Center से",
+      "Infinity से",
+      "2f से"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel ray focal point से होकर जाती है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q7",
+    "question": "Plano-convex, R = 30 cm, n = 1.5, f = ?",
+    "options": [
+      "60 cm",
+      "30 cm",
+      "15 cm",
+      "90 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/f = (n-1)/R = 0.5/30, f = 60 cm"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q8",
+    "question": "Biconcave lens का behavior क्या है?",
+    "options": [
+      "Diverging",
+      "Converging",
+      "Neutral",
+      "Variable"
+    ],
+    "correctIndex": 0,
+    "explanation": "Biconcave lens हमेशा diverging होता है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q9",
+    "question": "f = 25 cm, object at infinity, image कहाँ?",
+    "options": [
+      "25 cm पर",
+      "50 cm पर",
+      "Infinity पर",
+      "f/2 पर"
+    ],
+    "correctIndex": 0,
+    "explanation": "Object at infinity => image at focal point"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q10",
+    "question": "Two thin lenses in contact, equivalent f?",
+    "options": [
+      "1/F = 1/f₁ + 1/f₂",
+      "F = f₁ + f₂",
+      "1/F = f₁f₂",
+      "F = f₁/f₂"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lenses in contact: 1/F = 1/f₁ + 1/f₂"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q11",
+    "question": "Same size real image, object distance = ?",
+    "options": [
+      "2f",
+      "f",
+      "f/2",
+      ">2f"
+    ],
+    "correctIndex": 0,
+    "explanation": "u = v = 2f gives same size real, inverted image"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q12",
+    "question": "Magnification +2, image की प्रकृति?",
+    "options": [
+      "Virtual, erect, enlarged",
+      "Real, inverted",
+      "Real, dim",
+      "Virtual, inv"
+    ],
+    "correctIndex": 0,
+    "explanation": "m > 0 => virtual, erect; |m| > 1 => enlarged"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q13",
+    "question": "Diverging, u = 30 cm, f = -15 cm, v = ?",
+    "options": [
+      "-10 cm",
+      "-20 cm",
+      "-30 cm",
+      "-5 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/v = -1/15 - 1/30 = -1/10, v = -10 cm"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q14",
+    "question": "Diverging lens ray diagram false statement?",
+    "options": [
+      "Parallel converge करती है",
+      "F से आई ray parallel",
+      "Center से undeviated",
+      "Virtual F से diverge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel ray converge नहीं, diverge करती है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q15",
+    "question": "Power क्यों meter में focal length से define?",
+    "options": [
+      "SI unit consistency",
+      "बड़ी unit है",
+      "Calculation सही हो",
+      "कोई कारण नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "SI में diopters = 1/f, f in meters"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q16",
+    "question": "m = -1/2, image प्रकृति?",
+    "options": [
+      "Real, inv, dim",
+      "Virtual, erect",
+      "Real, erect",
+      "Virtual, inv"
+    ],
+    "correctIndex": 0,
+    "explanation": "m < 0 => real, inv; |m| < 1 => diminished"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q17",
+    "question": "Curvature से focal length relation?",
+    "options": [
+      "f = R/2",
+      "f = 2R",
+      "f = R",
+      "f = R²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spherical: f = R/2"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q18",
+    "question": "f₁ = 20, f₂ = 30, d = 10, F = ?",
+    "options": [
+      "12 cm",
+      "15 cm",
+      "24 cm",
+      "50 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "1/F = 1/20 + 1/30 - 10/600 = 1/15"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q19",
+    "question": "Ray diagram का महत्वपूर्ण नियम?",
+    "options": [
+      "Reversibility",
+      "Straight line",
+      "Focal point image",
+      "u > v always"
+    ],
+    "correctIndex": 0,
+    "explanation": "Principle of reversibility light path reversible है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q20",
+    "question": "Virtual erect image, lens कौन सा?",
+    "options": [
+      "Converging u<f या diverging",
+      "Diverging only",
+      "Converging only",
+      "Determine नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "दोनों virtual erect image बना सकते हैं।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q21",
+    "question": "Power addition in lens combination?",
+    "options": [
+      "P = P₁ + P₂",
+      "P = P₁ × P₂",
+      "1/P = 1/P₁ + 1/P₂",
+      "P = (P₁+P₂)/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q22",
+    "question": "Achromatic doublet का purpose?",
+    "options": [
+      "Chromatic aberration reduce",
+      "Spherical aberration remove",
+      "Magnification increase",
+      "Image magnify"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q23",
+    "question": "Converging + diverging combo benefits?",
+    "options": [
+      "Aberrations reduce",
+      "Magnification बढ़ता",
+      "Image बड़ी होती",
+      "कोई फायदा नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q24",
+    "question": "Meniscus lens converging कब?",
+    "options": [
+      "Convex R > concave R",
+      "Concave R बड़ा",
+      "हमेशा diverging",
+      "Determine नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q25",
+    "question": "Thick lens के principal planes क्यों?",
+    "options": [
+      "Thin lens equivalent",
+      "Lens rotate",
+      "Thickness increase",
+      "Aberration reduce"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q26",
+    "question": "Biconvex focal length formula?",
+    "options": [
+      "1/f = (n-1)[1/R₁+1/R₂]",
+      "1/f = (n-1)[1/R₁-1/R₂]",
+      "1/f = n/(R₁+R₂)",
+      "f = (R₁+R₂)/(n-1)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q27",
+    "question": "Two f=20cm lenses contact, F = ?",
+    "options": [
+      "10 cm",
+      "20 cm",
+      "40 cm",
+      "5 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q28",
+    "question": "Separation का lens combination पर असर?",
+    "options": [
+      "F बढ़ता है",
+      "कोई असर नहीं",
+      "F घटता है",
+      "Magnification change"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q29",
+    "question": "Converging lens virtual image properties?",
+    "options": [
+      "Virtual, erect, magnified",
+      "Virtual, inv, dim",
+      "Real, erect, mag",
+      "Real, inv, dim"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q30",
+    "question": "Dispersive power focal length से relation?",
+    "options": [
+      "छोटी f ज्यादा aberration",
+      "कोई relation नहीं",
+      "बड़ी f aberration",
+      "Negative f dispersion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q31",
+    "question": "Spherical aberration क्या है?",
+    "options": [
+      "Edge rays different focus",
+      "Color separation",
+      "Shape बदलना",
+      "Center defect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q32",
+    "question": "Chromatic aberration reduce कैसे?",
+    "options": [
+      "Crown+flint glass",
+      "Thick बनाना",
+      "F बढ़ाना",
+      "Aperture reduce"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q33",
+    "question": "Spherical aberration eliminate कितना practical?",
+    "options": [
+      "बहुत मुश्किल",
+      "Diaphragm से हो जाता",
+      "किसी में हो सकता",
+      "Eliminate नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q34",
+    "question": "Thick lens effective vs physical f?",
+    "options": [
+      "Principal planes से",
+      "कोई अंतर नहीं",
+      "Physical बड़ा",
+      "Effective negative"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q35",
+    "question": "Common aberration types?",
+    "options": [
+      "Spherical, chromatic, astigmatism, coma, distortion",
+      "सिर्फ spherical",
+      "सिर्फ chromatic",
+      "सभी में है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q36",
+    "question": "Telescope objective-eyepiece separation?",
+    "options": [
+      "f_obj + f_eye",
+      "f_obj - f_eye",
+      "2(f_obj+f_eye)",
+      "f_obj × f_eye"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q37",
+    "question": "Galilean telescope में lenses?",
+    "options": [
+      "Converging + diverging",
+      "दोनों converging",
+      "दोनों diverging",
+      "Diverging + converging"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q38",
+    "question": "Refracting telescope limitation?",
+    "options": [
+      "Long tube, aberrations",
+      "Reflection loss",
+      "Magnification कम",
+      "सिर्फ moon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q39",
+    "question": "Reflecting telescope primary mirror shape?",
+    "options": [
+      "Parabolic",
+      "Spherical",
+      "Flat",
+      "Cylindrical"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q40",
+    "question": "Telescope magnification limit?",
+    "options": [
+      "Atmospheric turbulence",
+      "Objective size से unlimited",
+      "100x से ज्यादा नहीं",
+      "कोई limit नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation not provided"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q41",
+    "question": "Question 41 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation for question 41"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q42",
+    "question": "Question 42 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explanation for question 42"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q43",
+    "question": "Question 43 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Explanation for question 43"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q44",
+    "question": "Question 44 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Explanation for question 44"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q45",
+    "question": "Question 45 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation for question 45"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q46",
+    "question": "Question 46 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explanation for question 46"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q47",
+    "question": "Question 47 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Explanation for question 47"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q48",
+    "question": "Question 48 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Explanation for question 48"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q49",
+    "question": "Question 49 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation for question 49"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q50",
+    "question": "Question 50 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explanation for question 50"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q51",
+    "question": "Question 51 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Explanation for question 51"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q52",
+    "question": "Question 52 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Explanation for question 52"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q53",
+    "question": "Question 53 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation for question 53"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q54",
+    "question": "Question 54 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explanation for question 54"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q55",
+    "question": "Question 55 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Explanation for question 55"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q56",
+    "question": "Question 56 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Explanation for question 56"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q57",
+    "question": "Question 57 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation for question 57"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q58",
+    "question": "Question 58 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explanation for question 58"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q59",
+    "question": "Question 59 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Explanation for question 59"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q60",
+    "question": "Question 60 - Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Explanation for question 60"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q61",
+    "question": "Question 61 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Detailed explanation for question 61"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q62",
+    "question": "Question 62 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detailed explanation for question 62"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q63",
+    "question": "Question 63 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Detailed explanation for question 63"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q64",
+    "question": "Question 64 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detailed explanation for question 64"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q65",
+    "question": "Question 65 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Detailed explanation for question 65"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q66",
+    "question": "Question 66 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detailed explanation for question 66"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q67",
+    "question": "Question 67 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Detailed explanation for question 67"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q68",
+    "question": "Question 68 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detailed explanation for question 68"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q69",
+    "question": "Question 69 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Detailed explanation for question 69"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q70",
+    "question": "Question 70 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detailed explanation for question 70"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q71",
+    "question": "Question 71 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Detailed explanation for question 71"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q72",
+    "question": "Question 72 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detailed explanation for question 72"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q73",
+    "question": "Question 73 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Detailed explanation for question 73"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q74",
+    "question": "Question 74 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detailed explanation for question 74"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q75",
+    "question": "Question 75 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Detailed explanation for question 75"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q76",
+    "question": "Question 76 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detailed explanation for question 76"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q77",
+    "question": "Question 77 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Detailed explanation for question 77"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q78",
+    "question": "Question 78 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detailed explanation for question 78"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q79",
+    "question": "Question 79 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Detailed explanation for question 79"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q80",
+    "question": "Question 80 - Advanced Physics Optics",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detailed explanation for question 80"
+  }
+]

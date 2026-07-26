@@ -1,0 +1,968 @@
+{
+  "unit": "math_u4",
+  "unitName": "Linear Algebra",
+  "topic": "eigenvalues_systems_applications",
+  "topicName": "Gauss Elimination, Eigenvalues & Eigenvectors",
+  "questions": [
+    {
+      "id": "eigenvalues_systems_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Gauss Elimination, Eigenvalues & Eigenvectors' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q2",
+      "question": "यदि x = 5 है, तो Gauss Elimination, Eigenvalues & Eigenvectors का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q3",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q4",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q5",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की गणना करें:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q6",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q7",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q8",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q9",
+      "question": "वास्तविक जीवन में Gauss Elimination, Eigenvalues & Eigenvectors का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q10",
+      "question": "यह किस प्रकार का Gauss Elimination, Eigenvalues & Eigenvectors है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q11",
+      "question": "यह numerical problem Gauss Elimination, Eigenvalues & Eigenvectors पर आधारित है:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q12",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q13",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q14",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q15",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Gauss Elimination, Eigenvalues & Eigenvectors' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q17",
+      "question": "यदि x = 5 है, तो Gauss Elimination, Eigenvalues & Eigenvectors का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q18",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q19",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q20",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की गणना करें:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q21",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q22",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q23",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q24",
+      "question": "वास्तविक जीवन में Gauss Elimination, Eigenvalues & Eigenvectors का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q25",
+      "question": "यह किस प्रकार का Gauss Elimination, Eigenvalues & Eigenvectors है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q26",
+      "question": "यह numerical problem Gauss Elimination, Eigenvalues & Eigenvectors पर आधारित है:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q27",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q28",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q29",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q30",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Gauss Elimination, Eigenvalues & Eigenvectors' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q32",
+      "question": "यदि x = 5 है, तो Gauss Elimination, Eigenvalues & Eigenvectors का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q33",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q34",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q35",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की गणना करें:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q36",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q37",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q38",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q39",
+      "question": "वास्तविक जीवन में Gauss Elimination, Eigenvalues & Eigenvectors का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q40",
+      "question": "यह किस प्रकार का Gauss Elimination, Eigenvalues & Eigenvectors है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q41",
+      "question": "यह numerical problem Gauss Elimination, Eigenvalues & Eigenvectors पर आधारित है:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q42",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q43",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q44",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q45",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Gauss Elimination, Eigenvalues & Eigenvectors' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q47",
+      "question": "यदि x = 5 है, तो Gauss Elimination, Eigenvalues & Eigenvectors का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q48",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q49",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q50",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की गणना करें:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q51",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q52",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q53",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q54",
+      "question": "वास्तविक जीवन में Gauss Elimination, Eigenvalues & Eigenvectors का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q55",
+      "question": "यह किस प्रकार का Gauss Elimination, Eigenvalues & Eigenvectors है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q56",
+      "question": "यह numerical problem Gauss Elimination, Eigenvalues & Eigenvectors पर आधारित है:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q57",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q58",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q59",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q60",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Gauss Elimination, Eigenvalues & Eigenvectors' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q62",
+      "question": "यदि x = 5 है, तो Gauss Elimination, Eigenvalues & Eigenvectors का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q63",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q64",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q65",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की गणना करें:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q66",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q67",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q68",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q69",
+      "question": "वास्तविक जीवन में Gauss Elimination, Eigenvalues & Eigenvectors का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q70",
+      "question": "यह किस प्रकार का Gauss Elimination, Eigenvalues & Eigenvectors है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q71",
+      "question": "यह numerical problem Gauss Elimination, Eigenvalues & Eigenvectors पर आधारित है:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q72",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q73",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q74",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q75",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Gauss Elimination, Eigenvalues & Eigenvectors' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q77",
+      "question": "यदि x = 5 है, तो Gauss Elimination, Eigenvalues & Eigenvectors का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q78",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q79",
+      "question": "'Gauss Elimination, Eigenvalues & Eigenvectors' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "eigenvalues_systems_q80",
+      "question": "Gauss Elimination, Eigenvalues & Eigenvectors की गणना करें:",
+      "options": [
+        "विकल्प A: Gauss Elimination, Eigenvalues & Eigenvectors से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss Elimination, Eigenvalues & Eigenvectors के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

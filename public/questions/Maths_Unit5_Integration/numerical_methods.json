@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "math_numerical_methods_q1",
+    "question": "Bisection method का उपयोग करके f(x) = x³ - 2x - 5 का root ज्ञात करें। यदि a = 2, b = 3 है, तो पहले iteration के बाद मध्य बिंदु c = ?",
+    "options": [
+      "2.5",
+      "2.4",
+      "2.6",
+      "2.7"
+    ],
+    "correctIndex": 0,
+    "explanation": "c = (a + b)/2 = 2.5",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q2",
+    "question": "Lagrange interpolation: (1,2) (3,4) x=2 पर = ?",
+    "options": [
+      "3",
+      "3.5",
+      "2.5",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "L(2) = 3",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q3",
+    "question": "Forward difference f(x)=x²+3x x=1 h=0.1: f'(1)≈?",
+    "options": [
+      "5.1",
+      "4.9",
+      "5.0",
+      "5.2"
+    ],
+    "correctIndex": 0,
+    "explanation": "f'(1) ≈ 5.1",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q4",
+    "question": "Trapezoidal: ∫₀¹ x² dx (1 interval) = ?",
+    "options": [
+      "0.5",
+      "0.333",
+      "0.667",
+      "0.25"
+    ],
+    "correctIndex": 0,
+    "explanation": "= 0.5",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q5",
+    "question": "Newton-Raphson: f(x)=x²-4, x₀=2 तो x₁=?",
+    "options": [
+      "2",
+      "1.5",
+      "2.5",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "x₁ = 2",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q6",
+    "question": "Simpson 1/3: ∫₀² x³ dx (2 intervals) = ?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "= 4",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q7",
+    "question": "Fixed-point: g(x)=(x+2)/3, x₀=1 तो x₁=?",
+    "options": [
+      "1",
+      "0.5",
+      "1.5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "x₁ = 1",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q8",
+    "question": "Central difference f(x)=x²+2x x=1 h=0.1: f'(1)≈?",
+    "options": [
+      "4",
+      "4.1",
+      "3.9",
+      "4.2"
+    ],
+    "correctIndex": 0,
+    "explanation": "f'(1) ≈ 4",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q9",
+    "question": "Bisection: f(x)=x-cos(x) [0,1] 1st iter = ?",
+    "options": [
+      "[0.5,1]",
+      "[0,0.5]",
+      "[0.25,1]",
+      "[0,0.25]"
+    ],
+    "correctIndex": 0,
+    "explanation": "[0.5,1]",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q10",
+    "question": "Forward diff (0,1),(1,2),(2,4): Δf₀=?",
+    "options": [
+      "1",
+      "0.5",
+      "2",
+      "1.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Δf₀ = 1",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q11",
+    "question": "Euler: dy/dx=x+y, y(0)=1, h=0.1: y(0.1)≈?",
+    "options": [
+      "1.1",
+      "1.2",
+      "1.05",
+      "1.15"
+    ],
+    "correctIndex": 0,
+    "explanation": "y(0.1) ≈ 1.1",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q12",
+    "question": "2nd derivative central diff formula=?",
+    "options": [
+      "[f(x+h)-2f(x)+f(x-h)]/h²",
+      "[f(x+h)-f(x-h)]/(2h)",
+      "अन्य",
+      "अन्य2"
+    ],
+    "correctIndex": 0,
+    "explanation": "f''(x)≈[f(x+h)-2f(x)+f(x-h)]/h²",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q13",
+    "question": "Secant: x₀=1, x₁=1.5, f(x₀)=-1, f(x₁)=0.5 तो x₂≈?",
+    "options": [
+      "1.3",
+      "1.2",
+      "1.4",
+      "1.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "x₂ ≈ 1.3",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q14",
+    "question": "Linear interp: (1,3) (5,7) x=3: y=?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "4.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "y = 5",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q15",
+    "question": "RK2: k₂ = ?",
+    "options": [
+      "h×f(x+h,y+k₁)",
+      "h×f(x+h/2,y+k₁/2)",
+      "h×f(x,y+k₁)",
+      "अन्य"
+    ],
+    "correctIndex": 0,
+    "explanation": "k₂ = h×f(x+h,y+k₁)",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q16",
+    "question": "Relative error = ?",
+    "options": [
+      "Absolute/True",
+      "Absolute×True",
+      "समान",
+      "अन्य"
+    ],
+    "correctIndex": 0,
+    "explanation": "Relative = Absolute/True",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q17",
+    "question": "Bisection convergence = ?",
+    "options": [
+      "Linear (1)",
+      "Quadratic (2)",
+      "Cubic (3)",
+      "Exponential"
+    ],
+    "correctIndex": 0,
+    "explanation": "Linear",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q18",
+    "question": "Newton-Raphson convergence = ?",
+    "options": [
+      "Quadratic (2)",
+      "Linear (1)",
+      "Cubic (3)",
+      "Constant"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quadratic",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q19",
+    "question": "Simpson 1/3 truncation error = ?",
+    "options": [
+      "O(h⁵)",
+      "O(h³)",
+      "O(h⁴)",
+      "O(h²)"
+    ],
+    "correctIndex": 0,
+    "explanation": "O(h⁵)",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q20",
+    "question": "Backward difference Δ = ?",
+    "options": [
+      "पिछले से वर्तमान",
+      "वर्तमान से अगले",
+      "केंद्रीय",
+      "दूसरा"
+    ],
+    "correctIndex": 0,
+    "explanation": "पिछले से वर्तमान",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q21",
+    "question": "f(x)=x³-x-1 Newton x₀=1.5: x₁=?",
+    "options": [
+      "1.35",
+      "1.325",
+      "1.375",
+      "1.4"
+    ],
+    "correctIndex": 1,
+    "explanation": "x₁≈1.325",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q22",
+    "question": "Trapezoidal ∫₀¹ eˣ dx (2 int) ≈?",
+    "options": [
+      "1.632",
+      "1.718",
+      "1.565",
+      "1.755"
+    ],
+    "correctIndex": 1,
+    "explanation": "≈1.729",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q23",
+    "question": "Divided diff f[x₀,x₁]=5 f[x₁,x₂]=7 x₀=0 x₂=3: f[x₀,x₁,x₂]=?",
+    "options": [
+      "1",
+      "2",
+      "0.5",
+      "1.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "2/3≈0.667",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q24",
+    "question": "RK4 k₁=0.1 k₂=0.15 k₃=0.16 k₄=0.2: Δy=?",
+    "options": [
+      "0.158",
+      "0.162",
+      "0.155",
+      "0.165"
+    ],
+    "correctIndex": 1,
+    "explanation": "≈0.153",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q25",
+    "question": "Bisection f(x)=2x-e^(-x) 2 iter: interval=?",
+    "options": [
+      "[0.5,1]",
+      "[0.25,0.5]",
+      "[0,0.25]",
+      "[0.5,0.75]"
+    ],
+    "correctIndex": 1,
+    "explanation": "[0.25,0.5]",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q26",
+    "question": "n+1 points interp error order=?",
+    "options": [
+      "O(h^(n+1))",
+      "O(h^n)",
+      "O(h^(n-1))",
+      "O(h^(2n))"
+    ],
+    "correctIndex": 1,
+    "explanation": "O(h^(n+1))",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q27",
+    "question": "Gaussian pivoting किसलिए?",
+    "options": [
+      "Round-off कम करना",
+      "तेजी से compute",
+      "Memory कम करना",
+      "सरल"
+    ],
+    "correctIndex": 1,
+    "explanation": "Round-off और stability",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q28",
+    "question": "Fixed-point g(x)=(1+x-2x²)^(1/4): convergence=?",
+    "options": [
+      "नहीं |g'|>1",
+      "हाँ continuous",
+      "हाँ polynomial",
+      "नहीं negative"
+    ],
+    "correctIndex": 1,
+    "explanation": "|g'(x)|<1 पर depend",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q29",
+    "question": "Forward diff error (h=0.1 order n)=?",
+    "options": [
+      "O(h)=0.1",
+      "O(h²)=0.01",
+      "O(h³)=0.001",
+      "O(1)"
+    ],
+    "correctIndex": 1,
+    "explanation": "O(h)",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q30",
+    "question": "Simpson 3/8 formula (3 int)=?",
+    "options": [
+      "(3h/8)[f₀+3f₁+3f₂+f₃]",
+      "(h/3)[...]",
+      "(h/8)[...]",
+      "(3h/3)[...]"
+    ],
+    "correctIndex": 1,
+    "explanation": "(3h/8)[f₀+3f₁+3f₂+f₃]",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q31",
+    "question": "Newton forward f₀=1 Δf₀=2 Δ²f₀=0.5 h=1 p=0.5: f=?",
+    "options": [
+      "2.125",
+      "2.5",
+      "2.375",
+      "2.75"
+    ],
+    "correctIndex": 2,
+    "explanation": "2.375",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q32",
+    "question": "RK2 weights=?",
+    "options": [
+      "1/2 1/2",
+      "1/3 2/3",
+      "2/3 1/3",
+      "3/4 1/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/2 1/2",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q33",
+    "question": "h→h/2 truncation error (order n)?",
+    "options": [
+      "1/2^n कम",
+      "2^n बढ़",
+      "unchanged",
+      "2n कम"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/2^n से",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q34",
+    "question": "Linear conv eₙ=C·eₙ₋₁: rate=?",
+    "options": [
+      "Linear C",
+      "Quadratic C",
+      "Logarithmic",
+      "Exponential"
+    ],
+    "correctIndex": 2,
+    "explanation": "Linear",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q35",
+    "question": "Chebyshev nodes लाभ=?",
+    "options": [
+      "Runge minimize",
+      "तेजी से compute",
+      "Memory कम",
+      "Simplify"
+    ],
+    "correctIndex": 2,
+    "explanation": "Runge minimize",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q36",
+    "question": "Jacobi diagonal dominance=?",
+    "options": [
+      "Convergence",
+      "तेजी से",
+      "कम error",
+      "Invert"
+    ],
+    "correctIndex": 2,
+    "explanation": "Convergence",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q37",
+    "question": "LU decomp L U=?",
+    "options": [
+      "Lower Upper",
+      "Left Undefined",
+      "Linear Unitary",
+      "दोनों Upper"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lower Upper",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q38",
+    "question": "Adams-Bashforth=?",
+    "options": [
+      "Multi-step explicit ODE",
+      "Single-step implicit",
+      "Interpolation",
+      "Root"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multi-step explicit",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q39",
+    "question": "Stiff ODE चुनौती=?",
+    "options": [
+      "विभिन्न scales explicit unstable",
+      "लंबे eq",
+      "Complex coeff",
+      "Non-linear"
+    ],
+    "correctIndex": 2,
+    "explanation": "विभिन्न scales",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q40",
+    "question": "Gauss-Seidel vs Jacobi=?",
+    "options": [
+      "तुरंत updated use",
+      "GS slower",
+      "GS single",
+      "कोई नहीं"
+    ],
+    "correctIndex": 2,
+    "explanation": "तुरंत updated",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q41",
+    "question": "f(x)=x²-3 Newton x₀=2 2 iter: x₂≈?",
+    "options": [
+      "1.732",
+      "1.7",
+      "1.75",
+      "1.8"
+    ],
+    "correctIndex": 2,
+    "explanation": "1.732",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q42",
+    "question": "Simpson ∫₀π sin(x) (2 int) ≈?",
+    "options": [
+      "2.096",
+      "1.96",
+      "2.0",
+      "2.2"
+    ],
+    "correctIndex": 2,
+    "explanation": "2.094",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q43",
+    "question": "Euler backward yₙ₊₁=yₙ+h·f(xₙ₊₁,yₙ₊₁)=?",
+    "options": [
+      "Implicit",
+      "Explicit",
+      "Semi-implicit",
+      "Multi-step"
+    ],
+    "correctIndex": 2,
+    "explanation": "Implicit",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q44",
+    "question": "Runge phenomenon=?",
+    "options": [
+      "High-poly oscillate equally",
+      "Round-off error",
+      "Slow integration",
+      "Root diverge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Oscillations equally spaced",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q45",
+    "question": "Condition number=?",
+    "options": [
+      "Numerical stability",
+      "Rank",
+      "Determinant",
+      "Eigensum"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stability",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q46",
+    "question": "Composite Trapezoidal (n int) error order=?",
+    "options": [
+      "O(1/n²)",
+      "O(1/n)",
+      "O(1/n³)",
+      "O(1/n⁴)"
+    ],
+    "correctIndex": 2,
+    "explanation": "O(1/n²)",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q47",
+    "question": "Backward diff n degree nodes=?",
+    "options": [
+      "n+1",
+      "n",
+      "n-1",
+      "2n"
+    ],
+    "correctIndex": 2,
+    "explanation": "n+1",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q48",
+    "question": "Milne predictor=?",
+    "options": [
+      "yₙ₊₁=yₙ₋₃+(4h/3)[...]",
+      "yₙ₊₁=yₙ+h·f",
+      "अन्य",
+      "अन्य2"
+    ],
+    "correctIndex": 2,
+    "explanation": "yₙ₊₁=yₙ₋₃+(4h/3)[...]",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q49",
+    "question": "Spline vs poly=?",
+    "options": [
+      "कम oscillation",
+      "तेजी से",
+      "कम memory",
+      "सरल"
+    ],
+    "correctIndex": 2,
+    "explanation": "कम oscillation",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q50",
+    "question": "QR decomp Q=?",
+    "options": [
+      "Orthogonal Q^TQ=I",
+      "Triangular",
+      "Symmetric",
+      "Diagonal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Orthogonal",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q51",
+    "question": "dy/dx=2y y(0)=1 Euler h=0.1 x=0.2: y≈?",
+    "options": [
+      "1.2321",
+      "1.21",
+      "1.31",
+      "1.44"
+    ],
+    "correctIndex": 3,
+    "explanation": "1.44",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q52",
+    "question": "Newton divided diff (4 pts) terms=?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "4",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q53",
+    "question": "बहुत छोटा h समस्या=?",
+    "options": [
+      "Round-off बढ़",
+      "Time कम",
+      "Accuracy improve",
+      "Memory कम"
+    ],
+    "correctIndex": 3,
+    "explanation": "Round-off बढ़",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q54",
+    "question": "Direct method Ax=b=?",
+    "options": [
+      "Gaussian LU",
+      "Jacobi GS",
+      "Newton",
+      "Bisection"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gaussian LU",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q55",
+    "question": "%relative error=?",
+    "options": [
+      "|(T-A)/T|×100%",
+      "(T-A)×100%",
+      "|A|×100%",
+      "|(T-A)|+100%"
+    ],
+    "correctIndex": 3,
+    "explanation": "|error|/|T|×100%",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q56",
+    "question": "Padé लाभ=?",
+    "options": [
+      "Poles represent",
+      "तेजी से",
+      "सरल",
+      "कम memory"
+    ],
+    "correctIndex": 3,
+    "explanation": "Poles represent",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q57",
+    "question": "Shooting method=?",
+    "options": [
+      "BVPs",
+      "IVPs",
+      "PDEs",
+      "Algebraic"
+    ],
+    "correctIndex": 3,
+    "explanation": "BVPs",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q58",
+    "question": "Monte Carlo integration=?",
+    "options": [
+      "Random sample",
+      "Poly basis",
+      "Derivatives",
+      "Root"
+    ],
+    "correctIndex": 3,
+    "explanation": "Random sample",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q59",
+    "question": "Adaptive quadrature=?",
+    "options": [
+      "Auto step adjust",
+      "Same step",
+      "Memory save",
+      "Simple"
+    ],
+    "correctIndex": 3,
+    "explanation": "Auto step adjust",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q60",
+    "question": "Conjugate gradient=?",
+    "options": [
+      "Large sparse sym pos-def",
+      "Non-linear",
+      "PDEs",
+      "Poly"
+    ],
+    "correctIndex": 3,
+    "explanation": "Large sparse linear",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q61",
+    "question": "f(x)=e^x-3x [0,1] bisection 3 iter: int=?",
+    "options": [
+      "[0.375,0.5]",
+      "[0.25,0.375]",
+      "[0.5,0.75]",
+      "[0.125,0.25]"
+    ],
+    "correctIndex": 3,
+    "explanation": "[0.5,0.75]",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q62",
+    "question": "3rd derivative FD error order=?",
+    "options": [
+      "O(h²)",
+      "O(h)",
+      "O(h³)",
+      "O(h⁴)"
+    ],
+    "correctIndex": 3,
+    "explanation": "O(h²)",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q63",
+    "question": "Multistep previous steps=?",
+    "options": [
+      "2-4+",
+      "Preceding",
+      "सभी",
+      "कोई नहीं"
+    ],
+    "correctIndex": 3,
+    "explanation": "2-4+",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q64",
+    "question": "False position vs bisection=?",
+    "options": [
+      "Linear interp",
+      "Faster guaranteed",
+      "सिर्फ outer",
+      "कोई नहीं"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linear interp",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q65",
+    "question": "dy/dx=-2xy y(0)=1 RK2 h=0.1: y(0.1)≈?",
+    "options": [
+      "0.99",
+      "0.95",
+      "0.98",
+      "0.96"
+    ],
+    "correctIndex": 3,
+    "explanation": "0.99",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q66",
+    "question": "Newton forward p=?",
+    "options": [
+      "(x-x₀)/h",
+      "x-x₀",
+      "h/x",
+      "x+x₀"
+    ],
+    "correctIndex": 3,
+    "explanation": "(x-x₀)/h",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q67",
+    "question": "Least squares minimize=?",
+    "options": [
+      "Σ(yᵢ-ŷᵢ)²",
+      "Σ|yᵢ-ŷᵢ|",
+      "Max dev",
+      "Mean res"
+    ],
+    "correctIndex": 3,
+    "explanation": "Σ(yᵢ-ŷᵢ)²",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q68",
+    "question": "Forward/Backward/Central सबसे accurate=?",
+    "options": [
+      "Central O(h²)",
+      "Forward O(h)",
+      "Backward O(h)",
+      "सभी"
+    ],
+    "correctIndex": 3,
+    "explanation": "Central",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q69",
+    "question": "Singular A Ax=b=?",
+    "options": [
+      "कोई या infinite",
+      "Unique",
+      "Zero",
+      "कोई नहीं"
+    ],
+    "correctIndex": 3,
+    "explanation": "कोई या infinite",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q70",
+    "question": "Cubic spline conditions=?",
+    "options": [
+      "4 per segment",
+      "2",
+      "1",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "4",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q71",
+    "question": "Implicit बेहतर कब=?",
+    "options": [
+      "Stiff eqs",
+      "Smooth",
+      "छोटे h",
+      "हमेशा"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stiff",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q72",
+    "question": "Secant तेज कैसे=?",
+    "options": [
+      "Linear interp super-linear",
+      "Binary",
+      "Random",
+      "कोई deriv"
+    ],
+    "correctIndex": 3,
+    "explanation": "Super-linear 1.618",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q73",
+    "question": "∫₀² (x²+1)dx Simpson (2 int)=?",
+    "options": [
+      "7.333",
+      "7.667",
+      "8.0",
+      "7.0"
+    ],
+    "correctIndex": 3,
+    "explanation": "≈4.667",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q74",
+    "question": "Ill-conditioned=?",
+    "options": [
+      "Input small change output बड़ा",
+      "Singular",
+      "कम rank",
+      "Invert नहीं"
+    ],
+    "correctIndex": 3,
+    "explanation": "Input output amplify",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q75",
+    "question": "Orthogonal poly लाभ=?",
+    "options": [
+      "Gauss optimal",
+      "तेजी से",
+      "Memory",
+      "Simple coeff"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gauss optimal",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q76",
+    "question": "Matrix norm use=?",
+    "options": [
+      "Magnitude measure",
+      "Determinant",
+      "Rank",
+      "Eigensum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Magnitude",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q77",
+    "question": "RK4 evaluations per step=?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "4",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q78",
+    "question": "FD method for PDEs=?",
+    "options": [
+      "Grid discrete convert",
+      "Closed-form",
+      "Fourier",
+      "Transform"
+    ],
+    "correctIndex": 3,
+    "explanation": "Grid discrete",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q79",
+    "question": "Simpson composite (4 int) eval=?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "5",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  },
+  {
+    "id": "math_numerical_methods_q80",
+    "question": "Absolute stability=?",
+    "options": [
+      "Round-off না propagate bounded",
+      "हमेशा converge",
+      "हमेशा accurate",
+      "कोई comp"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bounded रहता है",
+    "subject": "Mathematics",
+    "unitId": "math_unit_5",
+    "unitName": "Integration",
+    "topicId": "math_numerical_methods",
+    "topicName": "Numerical Methods & Approximations"
+  }
+]

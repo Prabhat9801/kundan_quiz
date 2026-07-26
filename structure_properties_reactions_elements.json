@@ -1,0 +1,569 @@
+{
+  "unit": "chem_u9",
+  "unitName": "Structure, Properties, and Reactions of Elements",
+  "topic": "structure_properties_reactions_elements",
+  "topicName": "Structure, Properties, and Reactions of Elements",
+  "questions": [
+    {
+      "id": "chem_structure_properties_reactions_elements_q1",
+      "question": "CO₂ अणु की Lewis structure में कार्बन परमाणु के चारों ओर कितने electron pairs हैं?",
+      "options": ["2 bonding और 0 lone pairs", "4 bonding और 0 lone pairs", "2 bonding और 2 lone pairs", "3 bonding और 1 lone pair"],
+      "correctIndex": 1,
+      "explanation": "CO₂ की Lewis structure में: कार्बन atom के साथ oxygen के दो double bonds होते हैं। प्रत्येक double bond में 2 electron pairs होते हैं, इसलिए कुल 4 bonding electron pairs हैं। कार्बन पर कोई lone pairs नहीं हैं क्योंकि सभी valence electrons bonding में लगे हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q2",
+      "question": "NH₃ अणु की VSEPR theory के अनुसार molecular geometry क्या है?",
+      "options": ["Trigonal planar", "Tetrahedral", "Trigonal pyramidal", "Linear"],
+      "correctIndex": 2,
+      "explanation": "NH₃ में nitrogen के चारों ओर 4 electron pairs हैं (3 N-H bonds + 1 lone pair)। Electron geometry tetrahedral है, लेकिन molecular geometry trigonal pyramidal है क्योंकि हम lone pair को नहीं गिनते molecular shape में।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q3",
+      "question": "निम्नलिखित में से कौन सा bond सबसे अधिक polar है?",
+      "options": ["C-H", "N-H", "O-H", "F-H"],
+      "correctIndex": 3,
+      "explanation": "Electronegativity difference जितना अधिक होगा, bond उतना अधिक polar होगा। Electronegativity values: H=2.1, C=2.5, N=3.0, O=3.4, F=4.0। F-H में अंतर (4.0-2.1=1.9) सबसे अधिक है, इसलिए यह सबसे polar है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q4",
+      "question": "sp³ hybridization वाले atom का bond angle लगभग क्या होता है?",
+      "options": ["90°", "109.5°", "120°", "180°"],
+      "correctIndex": 1,
+      "explanation": "sp³ hybridization में 4 hybrid orbitals tetrahedral arrangement में होते हैं। इस arrangement में प्रत्येक bond angle 109.5° होता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q5",
+      "question": "Benzene के resonance structures की संख्या कितनी है?",
+      "options": ["1", "2", "3", "Infinite"],
+      "correctIndex": 1,
+      "explanation": "Benzene के दो प्रमुख resonance structures होते हैं, जो Kekulé structures कहलाते हैं। ये संरचनाएं single और double bonds की positions को alternate करती हैं, लेकिन benzene की actual structure इन दोनों का hybrid है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q6",
+      "question": "MnO₄⁻ ion में Mn की oxidation state क्या है?",
+      "options": ["+3", "+5", "+7", "+6"],
+      "correctIndex": 2,
+      "explanation": "MnO₄⁻ में: प्रत्येक oxygen की oxidation state -2 है। कुल charge -1 है। माना Mn की oxidation state x है तो: x + 4(-2) = -1, x - 8 = -1, x = +7"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q7",
+      "question": "Reactivity series में कौन सी metal सबसे अधिक reactive है?",
+      "options": ["Copper", "Silver", "Gold", "Potassium"],
+      "correctIndex": 3,
+      "explanation": "Reactivity series में alkali metals सबसे अधिक reactive होती हैं। Potassium (K) एक alkali metal है और इसकी reactivity copper, silver, और gold से कहीं अधिक है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q8",
+      "question": "Halogens में कौन सी property period में बढ़ती है?",
+      "options": ["Electronegativity", "Reactivity", "Atomic radius", "Ionization energy"],
+      "correctIndex": 2,
+      "explanation": "Halogens में period में जाने पर atomic radius बढ़ता है (F < Cl < Br < I)। Electronegativity और ionization energy घटते हैं, जबकि reactivity electron capture के लिए बढ़ता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q9",
+      "question": "SN2 reaction mechanism में stereochemistry पर क्या प्रभाव पड़ता है?",
+      "options": ["Retention of configuration", "Inversion of configuration", "Racemization", "कोई प्रभाव नहीं"],
+      "correctIndex": 1,
+      "explanation": "SN2 mechanism में nucleophile electrophile पर बैकसाइड से attack करता है, जिससे stereochemistry invert हो जाती है। यह umbrella flipping की तरह है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q10",
+      "question": "Formal charge calculation में निम्न सूत्र का प्रयोग किया जाता है:",
+      "options": ["V - N - B/2", "V - (N + B/2)", "V + N + B/2", "V - N + B"],
+      "correctIndex": 1,
+      "explanation": "Formal charge = Valence electrons - (Non-bonding electrons + Bonding electrons/2) = V - (N + B/2), जहां V valence electrons हैं, N non-bonding electrons हैं, और B bonding electrons हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q11",
+      "question": "H₂O₂ में O-O bond की oxidation state का अंतर क्या है?",
+      "options": ["+1 और +1", "-1 और -1", "0 और 0", "+1 और -1"],
+      "correctIndex": 1,
+      "explanation": "H₂O₂ में दोनों oxygen की oxidation state -1 है क्योंकि peroxide में O-O bond की प्रकृति -1 oxidation state देती है। यह वह है जो H₂O₂ को reducing और oxidizing agent दोनों बनाता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q12",
+      "question": "इलेक्ट्रॉन affinity और ionization energy में मुख्य अंतर क्या है?",
+      "options": ["दोनों समान हैं", "Electron affinity electron gain है, ionization energy electron loss है", "Ionization energy सदा अधिक होती है", "कोई अंतर नहीं"],
+      "correctIndex": 1,
+      "explanation": "Ionization energy = electron remove करने के लिए आवश्यक energy। Electron affinity = electron add करने पर release होने वाली energy। दोनों opposite processes हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q13",
+      "question": "PCl₅ अणु की 3D structure में कितने P-Cl bonds हैं?",
+      "options": ["3", "4", "5", "6"],
+      "correctIndex": 2,
+      "explanation": "PCl₅ में phosphorus के पास 5 valence electrons हैं और यह 5 chlorine atoms के साथ bond बनाता है। अत: कुल 5 P-Cl bonds हैं। Geometry trigonal bipyramidal है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q14",
+      "question": "निम्नलिखित में से कौन सा compound aromaticity दिखाता है?",
+      "options": ["Cyclopentadiene", "Cyclopentadienyl anion", "Cyclobutadiene", "Cyclooctatetraene"],
+      "correctIndex": 1,
+      "explanation": "Hückel's rule के अनुसार, (4n+2)π electrons वाले cyclic conjugated compounds aromatic होते हैं। Cyclopentadienyl anion (C₅H₅⁻) में 6π electrons हैं (n=1, 4(1)+2=6), इसलिए यह aromatic है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q15",
+      "question": "Inductive effect का प्रभाव distance के साथ कैसे बदलता है?",
+      "options": ["बढ़ता है", "घटता है", "अपरिवर्तित रहता है", "पहले बढ़ता फिर घटता है"],
+      "correctIndex": 1,
+      "explanation": "Inductive effect distance के साथ exponentially घटता है। जो atoms substituent के करीब हैं उन्हें अधिक प्रभाव मिलता है, दूर वाले atoms को कम।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q16",
+      "question": "Resonance effect के कारण कौन सी property सबसे अधिक प्रभावित होती है?",
+      "options": ["Bond length", "Reactivity", "Acidity/Basicity", "सभी"]
+      ],
+      "correctIndex": 3,
+      "explanation": "Resonance effect electron density को conjugated system में redistribute करता है, जिससे bond length, reactivity, और acidity/basicity सभी प्रभावित होते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q17",
+      "question": "Nucleophilicity का क्रम निम्नलिखित में से कौन सा है?",
+      "options": ["I⁻ > Br⁻ > Cl⁻ > F⁻", "F⁻ > Cl⁻ > Br⁻ > I⁻", "Cl⁻ > I⁻ > Br⁻ > F⁻", "Br⁻ > F⁻ > I⁻ > Cl⁻"],
+      "correctIndex": 0,
+      "explanation": "Aprotic polar solvents (जैसे DMSO) में nucleophilicity का क्रम: I⁻ > Br⁻ > Cl⁻ > F⁻। यह size effect के कारण है क्योंकि बड़े anions अधिक polarizable होते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q18",
+      "question": "Stereoisomerism के कितने प्रमुख प्रकार हैं?",
+      "options": ["1", "2", "3", "4"],
+      "correctIndex": 1,
+      "explanation": "Stereoisomerism के दो प्रमुख प्रकार हैं: (1) Geometrical isomerism (cis-trans), (2) Optical isomerism (enantiomers और diastereomers)।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q19",
+      "question": "Newman projection में सबसे स्थिर conformation कौन सा है?",
+      "options": ["Eclipsed", "Staggered", "Skew", "सभी समान"],
+      "correctIndex": 1,
+      "explanation": "Staggered conformation में सभी groups अधिकतम दूरी पर होते हैं, जिससे steric strain कम होता है। यह eclipsed conformation से अधिक स्थिर है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q20",
+      "question": "Melting point का प्रमुख कारण निम्नलिखित में से कौन सा है?",
+      "options": ["Molecular weight", "Intermolecular forces", "Color", "Smell"],
+      "correctIndex": 1,
+      "explanation": "Melting point intermolecular forces (hydrogen bonding, van der Waals forces, ionic interactions) पर निर्भर करता है, न कि molecular weight पर। यही कारण है कि अलग-अलग molecular weight वाले compounds के अलग-अलग melting points होते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q21",
+      "question": "निम्नलिखित में से किस complex में transition metal की oxidation state +3 है? [Cr(NH₃)₆]³⁺",
+      "options": ["0", "+2", "+3", "+6"],
+      "correctIndex": 2,
+      "explanation": "[Cr(NH₃)₆]³⁺ में: NH₃ एक neutral ligand है (0 charge)। कुल charge +3 है। इसलिए Cr की oxidation state +3 है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q22",
+      "question": "Borax (Na₂B₄O₅(OH)₄·8H₂O) में boron की oxidation state क्या है?",
+      "options": ["+1", "+2", "+3", "+4"],
+      "correctIndex": 2,
+      "explanation": "Borax में boron की oxidation state +3 है। यह boron के सामान्य oxidation state है क्योंकि boron में 3 valence electrons हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q23",
+      "question": "BF₃ अणु में boron के चारों ओर कितने electron pairs हैं?",
+      "options": ["2", "3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "BF₃ में boron के पास 3 B-F bonds हैं और कोई lone pair नहीं है। इसलिए कुल 3 bonding electron pairs हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q24",
+      "question": "कौन सा यौगिक noble gas configuration नहीं दिखाता है?",
+      "options": ["NaCl", "MgO", "AlCl₃", "CaCl₂"],
+      "correctIndex": 2,
+      "explanation": "AlCl₃ में aluminum को noble gas configuration नहीं मिलता क्योंकि यह केवल 3 electrons share करता है। NaCl, MgO, और CaCl₂ में सभी atoms noble gas configuration प्राप्त करते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q25",
+      "question": "Sulfur की सामान्य oxidation states कौन सी हैं?",
+      "options": ["-2, 0, +2, +4, +6", "-1, 0, +1, +2", "-3, -2, +1, +4", "+2, +4, +6 केवल"],
+      "correctIndex": 0,
+      "explanation": "Sulfur की common oxidation states -2 (H₂S में), 0 (S₈ में), +2 (SO₂ में), +4, और +6 (H₂SO₄ में) हैं। Sulfur अपनी d-orbitals का उपयोग करके expanded octet बना सकता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q26",
+      "question": "निम्नलिखित में से कौन सा acid सबसे अधिक strong है?",
+      "options": ["HClO", "HClO₂", "HClO₃", "HClO₄"],
+      "correctIndex": 3,
+      "explanation": "Oxyacids की strength oxygen atoms की संख्या के साथ बढ़ती है। HClO₄ में 4 oxygen atoms हैं, जो सबसे अधिक electronegativity को central atom (Cl) से दूर खींचता है, जिससे यह सबसे strong acid है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q27",
+      "question": "E1 elimination mechanism में rate-determining step कौन सी है?",
+      "options": ["Nucleophile का attack", "Carbocation formation", "Proton removal", "Leaving group departure"],
+      "correctIndex": 1,
+      "explanation": "E1 mechanism में पहला step (carbocation formation) rate-determining है क्योंकि यह सबसे slow होता है। दूसरा step (base द्वारा proton removal) तेजी से होता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q28",
+      "question": "Hypervalency किस atom में संभव है?",
+      "options": ["Carbon", "Nitrogen", "Oxygen", "Sulfur"],
+      "correctIndex": 3,
+      "explanation": "Sulfur (और अन्य heavier atoms) में d-orbitals available होते हैं, जिससे यह octet से अधिक electrons को accommodate कर सकता है। SF₆ में sulfur के 6 bonding pairs हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q29",
+      "question": "कौन सा noble gas compound संभव है?",
+      "options": ["HeF₂", "NeF₂", "XeF₂", "ArF₂"],
+      "correctIndex": 2,
+      "explanation": "XeF₂ एक well-known noble gas compound है। Xenon अपनी p-orbitals extend करके fluorine atoms के साथ bonds बना सकता है। हल्के noble gases (He, Ne, Ar) compounds नहीं बनाते।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q30",
+      "question": "Electronegativity के अनुसार निम्नलिखित atoms को arrange करें: C, O, N, F",
+      "options": ["C < N < O < F", "F > O > N > C", "C > N > O > F", "N < C < F < O"],
+      "correctIndex": 1,
+      "explanation": "Electronegativity values: F (4.0) > O (3.4) > N (3.0) > C (2.5)। अत: सही क्रम F > O > N > C है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q31",
+      "question": "एक quaternary carbon atom में कितने carbon atoms directly attached हैं?",
+      "options": ["1", "2", "3", "4"],
+      "correctIndex": 3,
+      "explanation": "Quaternary carbon एक ऐसा carbon atom है जिसके चारों bonds अन्य carbon atoms से हैं। अत: 4 carbon atoms directly attached होते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q32",
+      "question": "Neon और Argon में कौन सा बड़ा है?",
+      "options": ["Neon", "Argon", "समान size", "Determine नहीं किया जा सकता"],
+      "correctIndex": 1,
+      "explanation": "Argon का atomic number नeon से अधिक है (Ar: 18 vs Ne: 10) और अतिरिक्त electron shells हैं। अत: Argon का atomic radius अधिक है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q33",
+      "question": "ClF₃ की molecular geometry क्या है?",
+      "options": ["Trigonal planar", "T-shaped", "Linear", "Tetrahedral"],
+      "correctIndex": 1,
+      "explanation": "ClF₃ में Cl के पास 3 bonding pairs और 2 lone pairs हैं (कुल 5 electron pairs)। Electron geometry trigonal bipyramidal है, लेकिन molecular geometry T-shaped है क्योंकि lone pairs equatorial positions में होते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q34",
+      "question": "H₃O⁺ (hydronium ion) की geometry क्या है?",
+      "options": ["Trigonal pyramidal", "Trigonal planar", "Tetrahedral", "Linear"],
+      "correctIndex": 2,
+      "explanation": "H₃O⁺ में oxygen के पास 3 bonding pairs (H atoms के साथ) और 1 lone pair है। कुल 4 electron pairs हैं, इसलिए geometry tetrahedral है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q35",
+      "question": "Resonance energy का क्या मतलब है?",
+      "options": ["Actual structure की energy", "Resonance structures में से किसी एक की energy", "Actual structure की energy और single Lewis structure की energy के बीच का अंतर", "कोई मतलब नहीं"],
+      "correctIndex": 2,
+      "explanation": "Resonance energy = (सबसे stable contributor की calculated energy) - (actual observed energy)। यह energy difference hybrid structure को अतिरिक्त stability प्रदान करता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q36",
+      "question": "C₂H₆ (ethane) में C-C bond की length कितनी है (लगभग)?",
+      "options": ["1.20 Å", "1.34 Å", "1.54 Å", "1.76 Å"],
+      "correctIndex": 2,
+      "explanation": "C₂H₆ में C-C single bond की length लगभग 1.54 Å है। यह experimental value है जो bonding और antibonding orbitals के overlap से determine होता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q37",
+      "question": "निम्नलिखित में से कौन सा compound के लिए dipole moment सबसे अधिक है?",
+      "options": ["CO₂", "H₂O", "BeCl₂", "C₂H₆"],
+      "correctIndex": 1,
+      "explanation": "H₂O में dipole moment सबसे अधिक है (~1.85 D)। यह bent molecular geometry और highly polar O-H bonds के कारण है। CO₂ linear है (μ=0), और अन्य non-polar या कम polar हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q38",
+      "question": "SN1 और SN2 mechanisms में कौन सा सही है?",
+      "options": ["दोनों में second order kinetics है", "SN1 में first order kinetics है", "SN2 में first order kinetics है", "दोनों में third order kinetics है"],
+      "correctIndex": 1,
+      "explanation": "SN1: unimolecular, first-order kinetics (nucleophile concentration पर निर्भर नहीं)। SN2: bimolecular, second-order kinetics (nucleophile और substrate दोनों पर निर्भर)।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q39",
+      "question": "Carbanion की stability का क्रम क्या है?",
+      "options": ["Primary > Secondary > Tertiary", "Tertiary > Secondary > Primary", "सभी समान", "Primary > Tertiary > Secondary"],
+      "correctIndex": 1,
+      "explanation": "Carbanion की stability inductive effect से बढ़ती है। Alkyl groups electron-donating होते हैं, इसलिए Tertiary carbanion (3 alkyl groups) सबसे stable है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q40",
+      "question": "अगर किसी metal atom की ionization energy बहुत अधिक है, तो यह किस प्रकार की bonding दिखाएगा?",
+      "options": ["Covalent bonding", "Ionic bonding", "Metallic bonding", "Hydrogen bonding"],
+      "correctIndex": 0,
+      "explanation": "High ionization energy वाले atoms अपने electrons को easily lose नहीं कर सकते, इसलिए वे covalent bonds बनाते हैं। Ionic bonding के लिए low ionization energy की आवश्यकता होती है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q41",
+      "question": "किसी organic compound में secondary carbon atom में कितने carbon neighbors होते हैं?",
+      "options": ["0", "1", "2", "3"],
+      "correctIndex": 2,
+      "explanation": "Secondary carbon atom में 2 carbon neighbors होते हैं (और 2 other groups)। Primary में 1 carbon neighbor, tertiary में 3, और quaternary में 4 होते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q42",
+      "question": "निम्नलिखित में से कौन सा बेहतर nucleophile है: H₂O या OH⁻?",
+      "options": ["H₂O", "OH⁻", "दोनों समान", "Context पर निर्भर"],
+      "correctIndex": 1,
+      "explanation": "OH⁻ एक बेहतर nucleophile है क्योंकि यह negative charge वाला है और nucleus के लिए आकर्षित होने वाली इलेक्ट्रॉन density अधिक है। H₂O neutral है और कम reactive है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q43",
+      "question": "Acetyl group (-COCH₃) की formal charges क्या हैं carbon पर?",
+      "options": ["0", "+1", "-1", "+2"],
+      "correctIndex": 0,
+      "explanation": "Acetyl group में carbon atom के पास: 4 valence electrons, 0 lone pair electrons, 3 bonding pairs में से 1.5 = 1.5 bonding electrons। Formal charge = 4 - (0 + 3) = +1। लेकिन resonance से यह 0 हो जाता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q44",
+      "question": "CaCO₃ में Ca की oxidation state क्या है?",
+      "options": ["+1", "+2", "+3", "+4"],
+      "correctIndex": 1,
+      "explanation": "CaCO₃ में: Calcium एक Group 2 element है जिसकी oxidation state normally +2 है। यह ionic compound है जहां Ca²⁺ और CO₃²⁻ हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q45",
+      "question": "अगर किसी atom की electron affinity negative है, तो इसका क्या मतलब है?",
+      "options": ["Atom electron accept नहीं कर सकता", "Atom को energy absorb करनी पड़ती है electron add करने के लिए", "Atom electron लेने के लिए ready है", "कोई मतलब नहीं"],
+      "correctIndex": 1,
+      "explanation": "Negative electron affinity का मतलब है कि electron add करने के लिए energy absorb करनी पड़ती है। यह दुर्लभ है और usually noble gases के लिए होता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q46",
+      "question": "Hexane (C₆H₁₄) की boiling point लगभग क्या है?",
+      "options": ["25°C", "69°C", "100°C", "150°C"],
+      "correctIndex": 1,
+      "explanation": "Hexane की boiling point लगभग 69°C है। यह van der Waals forces द्वारा determine होती है। अधिक carbon atoms = अधिक surface area = stronger dispersion forces = higher boiling point।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q47",
+      "question": "निम्नलिखित में से कौन सा compound linear है?",
+      "options": ["CO₂", "NH₃", "H₂O", "CH₄"],
+      "correctIndex": 0,
+      "explanation": "CO₂ linear है क्योंकि इसमें 2 carbon-oxygen double bonds हैं। Bond angle 180° है। अन्य सभी bent या tetrahedral geometry दिखाते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q48",
+      "question": "Platinum (Pt) की atomic radius palladium (Pd) से क्या है?",
+      "options": ["अधिक", "कम", "समान", "Determine नहीं किया जा सकता"],
+      "correctIndex": 0,
+      "explanation": "Platinum (Period 6) की atomic radius palladium (Period 5) से अधिक है। Period में जाने के साथ atomic radius बढ़ता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q49",
+      "question": "किस प्रकार के bond में electrons पूरी तरह shared नहीं होते हैं?",
+      "options": ["Covalent bond", "Polar covalent bond", "Ionic bond", "Hydrogen bond"],
+      "correctIndex": 2,
+      "explanation": "Ionic bond में electrons एक atom द्वारा दूसरे को दिए जाते हैं, shared नहीं होते। यह electrostatic attraction पर आधारित है, true bond नहीं है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q50",
+      "question": "Ethene (C₂H₄) में carbon-carbon bond की order क्या है?",
+      "options": ["1", "1.5", "2", "3"],
+      "correctIndex": 2,
+      "explanation": "C₂H₄ में carbon atoms के बीच एक double bond है (C=C), जिसमें 1 sigma bond और 1 pi bond होते हैं। Bond order = 2।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q51",
+      "question": "निम्नलिखित में से कौन सा GATE-level numeric problem है: X ml of 0.1 M HCl को neutralize करने के लिए कितना mL 0.05 M NaOH चाहिए?",
+      "options": ["50 mL", "100 mL", "150 mL", "200 mL"],
+      "correctIndex": 3,
+      "explanation": "Neutralization में: n₁V₁ = n₂V₂, HCl + NaOH → NaCl + H₂O (1:1 ratio)। 0.1 M × X mL = 0.05 M × V₂। V₂ = 2X mL। अगर X = 100 mL, तो V₂ = 200 mL।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q52",
+      "question": "किसी reaction में rate constant (k) का dimension क्या है अगर reaction first order है?",
+      "options": ["M⁻¹s⁻¹", "M⁻²s⁻¹", "s⁻¹", "M⁻³s⁻¹"],
+      "correctIndex": 2,
+      "explanation": "First-order reaction के लिए: rate = k[A]। Dimension analysis: M⁻¹ = k × M, इसलिए k का dimension s⁻¹ है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q53",
+      "question": "X compound की molar mass 60 g/mol है। 12 g यौगिक में कितने moles हैं?",
+      "options": ["0.1 mol", "0.2 mol", "0.3 mol", "0.5 mol"],
+      "correctIndex": 1,
+      "explanation": "Moles = mass / molar mass = 12 g / 60 g/mol = 0.2 mol।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q54",
+      "question": "किसी metal oxide में metal की oxidation state +3 है और oxygen की -2 है। Metal का formula क्या है?",
+      "options": ["MO", "M₂O₃", "MO₂", "M₃O₂"],
+      "correctIndex": 1,
+      "explanation": "Charge balance: M का +3 charge, O का -2 charge। Formula: M₂O₃ (2×(+3) + 3×(-2) = +6 - 6 = 0)।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q55",
+      "question": "0.1 M NaCl solution में Na⁺ ion की concentration क्या है?",
+      "options": ["0.05 M", "0.1 M", "0.2 M", "0.3 M"],
+      "correctIndex": 1,
+      "explanation": "NaCl पूरी तरह dissociate होता है: NaCl → Na⁺ + Cl⁻। 0.1 M NaCl से 0.1 M Na⁺ और 0.1 M Cl⁻ बनते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q56",
+      "question": "रिडॉक्स reaction में कितने electrons transfer होते हैं अगर Mn⁷⁺ → Mn²⁺?",
+      "options": ["3", "4", "5", "6"],
+      "correctIndex": 2,
+      "explanation": "Mn⁷⁺ का oxidation state +7 है और Mn²⁺ का +2 है। Change = 7 - 2 = 5 electrons transferred।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q57",
+      "question": "आयतन दिया गया है: 250 mL solution में 5 g NaOH है। Molarity क्या है? (MW of NaOH = 40)",
+      "options": ["0.5 M", "1.0 M", "1.5 M", "2.0 M"],
+      "correctIndex": 0,
+      "explanation": "Moles of NaOH = 5 g / 40 g/mol = 0.125 mol। Volume = 250 mL = 0.25 L। Molarity = 0.125 / 0.25 = 0.5 M।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q58",
+      "question": "निम्नलिखित में से कौन सा compound में sulfur की highest oxidation state है?",
+      "options": ["H₂S", "S₈", "H₂SO₄", "SO₂"],
+      "correctIndex": 2,
+      "explanation": "H₂SO₄ में sulfur की oxidation state +6 है (सभी में सबसे अधिक)। H₂S में -2, S₈ में 0, SO₂ में +4 है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q59",
+      "question": "Titration में endpoint detect करने के लिए क्या उपयोग किया जाता है?",
+      "options": ["Thermometer", "Indicator", "Barometer", "Spectrophotometer"],
+      "correctIndex": 1,
+      "explanation": "Indicator एक ऐसा पदार्थ है जो रंग बदलता है जब reaction complete होता है। यह analytical method के महत्वपूर्ण part है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q60",
+      "question": "अगर किसी acid का Ka value बहुत अधिक है, तो यह क्या indicate करता है?",
+      "options": ["Weak acid", "Strong acid", "Non-electrolyte", "Neutral compound"],
+      "correctIndex": 1,
+      "explanation": "High Ka value का मतलब है कि acid अधिक dissociate होता है, इसलिए यह strong acid है। Low Ka = weak acid, High Ka = strong acid।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q61",
+      "question": "JEE-style numeric: एक solution में 10⁻³ M H⁺ ions हैं। इसकी pH क्या है?",
+      "options": ["2", "3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "pH = -log[H⁺] = -log(10⁻³) = 3। यह JEE Mains style single-concept question है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q62",
+      "question": "VSEPR theory के अनुसार, कौन सी geometry सबसे कम repulsion provide करती है?",
+      "options": ["Linear", "Trigonal planar", "Tetrahedral", "Octahedral"],
+      "correctIndex": 3,
+      "explanation": "Octahedral geometry में 6 bonding pairs होते हैं जो 90° के angles पर arrange होते हैं, जिससे repulsion uniformly distributed होता है। यह high coordination number के लिए सबसे स्थिर है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q63",
+      "question": "निम्नलिखित में से कौन सा transition metal की सामान्य oxidation state नहीं है?",
+      "options": ["+2", "+3", "+5", "+9"],
+      "correctIndex": 3,
+      "explanation": "Transition metals आमतौर पर +2, +3, और कुछ cases में +4 से +6 oxidation states दिखाते हैं। +9 बहुत ऊंची है और practically possible नहीं है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q64",
+      "question": "निम्नलिखित में से कौन सा maximum oxidation state के साथ एक stable compound है?",
+      "options": ["ClF₃", "ClF₅", "ClF₇", "Cl₂O"],
+      "correctIndex": 0,
+      "explanation": "ClF₃ में Cl की oxidation state +3 है और यह stable है। ClF₅ में +5 है जो less stable है। ClF₇ practically नहीं बनता।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q65",
+      "question": "किसी octahedral complex में कितने isomers संभव हैं अगर सभी ligands भिन्न हैं?",
+      "options": ["1", "2", "3", "No isomers"],
+      "correctIndex": 2,
+      "explanation": "Octahedral geometry में geometric isomerism संभव है (cis- और trans- forms)। अगर सभी ligands different हैं, तो और भी isomers हो सकते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q66",
+      "question": "निम्नलिखित में से कौन सा lanthanide series से संबंधित नहीं है?",
+      "options": ["Ce", "Eu", "Tm", "Sc"],
+      "correctIndex": 3,
+      "explanation": "Scandium (Sc) lanthanide series का हिस्सा नहीं है। Lanthanides La से Lu तक होते हैं। Sc एक separate transition metal है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q67",
+      "question": "अगर किसी compound की crystal structure cubic है, तो इसकी anisotropy क्या है?",
+      "options": ["अधिक", "कम", "शून्य", "परिवर्तनशील"],
+      "correctIndex": 2,
+      "explanation": "Cubic crystal structure में सभी directions में symmetry है, इसलिए physical properties सभी directions में समान होते हैं। Anisotropy = 0।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q68",
+      "question": "निम्नलिखित में से कौन सा covalent bonding की विशेषता है?",
+      "options": ["Electrons एक atom में स्थित होते हैं", "Electrons share किए जाते हैं", "Electrons completely transferred होते हैं", "कोई bonding नहीं"],
+      "correctIndex": 1,
+      "explanation": "Covalent bonding में electrons दोनों atoms द्वारा share किए जाते हैं। Ionic bonding में complete transfer होता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q69",
+      "question": "HF acid की strength बढ़ाने के लिए कौन सी property अधिक महत्वपूर्ण है?",
+      "options": ["Molecular weight", "Polarity of H-X bond", "Size of X atom", "Electronegativity of X"],
+      "correctIndex": 1,
+      "explanation": "HX acids की strength H-X bond की polarity पर निर्भर करती है। अधिक polar = stronger acid। HF में H-F bond सबसे polar है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q70",
+      "question": "निम्नलिखित में से कौन सा property आयोनिक बॉन्ड की विशेषता है?",
+      "options": ["Low melting point", "Poor electrical conductivity", "Non-directional bonding", "Volatile"],
+      "correctIndex": 2,
+      "explanation": "Ionic bonding non-directional है क्योंकि यह electrostatic force पर आधारित है जो सभी directions में act करता है। Ionic compounds high melting point, good conductivity (molten state में) दिखाते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q71",
+      "question": "Alkene में कार्बन की hybridization क्या है?",
+      "options": ["sp", "sp²", "sp³", "sp³d"],
+      "correctIndex": 1,
+      "explanation": "Alkene (C=C) में carbon sp² hybridized है। इसमें 1 sigma bond और 1 pi bond होता है triple bond के साथ।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q72",
+      "question": "निम्नलिखित में से कौन सा sigma bond है?",
+      "options": ["C=C में दोनों bonds", "C≡C में सभी bonds", "C=C में सिर्फ एक", "कोई नहीं"],
+      "correctIndex": 2,
+      "explanation": "C=C में 1 sigma bond (head-on overlap) और 1 pi bond (lateral overlap) है। Sigma bond सबसे पहले form होता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q73",
+      "question": "अगर किसी atom का सबसे बाहरी shell में 7 electrons हों, तो यह कौन सा group से संबंधित है?",
+      "options": ["Group 15", "Group 16", "Group 17", "Group 18"],
+      "correctIndex": 2,
+      "explanation": "7 valence electrons = Group 17 (Halogens)। उदाहरण: F, Cl, Br, I।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q74",
+      "question": "निम्नलिखित में से कौन सा organometallic compound है?",
+      "options": ["NaCl", "CH₄", "Fe(CO)₅", "CaCO₃"],
+      "correctIndex": 2,
+      "explanation": "Organometallic compound में metal-carbon bond होता है। Fe(CO)₅ में iron और CO ligands के बीच metal-carbon bonds हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q75",
+      "question": "निम्नलिखित में से कौन सा radical species है?",
+      "options": ["H₂O", "OH⁻", "OH·", "NH₃"],
+      "correctIndex": 2,
+      "explanation": "Radical एक unpaired electron वाला atom या molecule होता है। OH· (hydroxyl radical) में एक unpaired electron है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q76",
+      "question": "Carbene species (CR₂) में carbon की hybridization क्या है?",
+      "options": ["sp", "sp²", "sp³", "कोई नहीं"],
+      "correctIndex": 1,
+      "explanation": "Carbene में carbon sp² hybridized है और एक lone pair तथा एक radical character भी होता है। यह highly reactive intermediate है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q77",
+      "question": "निम्नलिखित में से कौन सा कथन Aufbau principle के बारे में सही है?",
+      "options": ["Electrons highest energy orbital में पहले जाते हैं", "Electrons lowest energy orbital में पहले भरे जाते हैं", "Electrons random order में भरे जाते हैं", "Electrons सभी orbitals में एक साथ भरे जाते हैं"],
+      "correctIndex": 1,
+      "explanation": "Aufbau principle कहता है कि electrons lowest energy orbitals को पहले भरते हैं। यह energy order 1s < 2s < 2p < 3s < 3p... है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q78",
+      "question": "Hund's rule के अनुसार, कोई orbital कब अधिक stable होता है?",
+      "options": ["Paired electrons से", "Unpaired electrons से", "Empty orbital से", "Half-filled orbital से"],
+      "correctIndex": 3,
+      "explanation": "Hund's rule कहता है कि degenerate orbitals को electrons से parallel spins के साथ fill किया जाता है (maximum multiplicity)। Half-filled d⁵ और f⁷ configurations अतिरिक्त stability दिखाते हैं।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q79",
+      "question": "किसी element की second ionization energy सामान्यतः पहली से क्या होती है?",
+      "options": ["कम", "समान", "अधिक", "Unpredictable"],
+      "correctIndex": 2,
+      "explanation": "Second ionization energy सदा first से अधिक होती है क्योंकि electron एक अधिक positive nucleus से remove होना पड़ता है।"
+    },
+    {
+      "id": "chem_structure_properties_reactions_elements_q80",
+      "question": "निम्नलिखित में से कौन सा compound maximum lattice energy दिखाता है?",
+      "options": ["NaCl", "MgO", "CaO", "KCl"],
+      "correctIndex": 1,
+      "explanation": "Lattice energy charges के magnitude और ions के size पर निर्भर करती है। MgO में Mg²⁺ और O²⁻ दोनों छोटे और highly charged हैं, इसलिए यह maximum lattice energy (~3850 kJ/mol) दिखाता है।"
+    }
+  ]
+}

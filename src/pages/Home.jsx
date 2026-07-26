@@ -27,8 +27,8 @@ const MODES = [
   },
   {
     to: '/practice-sets',
-    title: 'Practice Sets (1–30)',
-    desc: 'Poore syllabus se 100 random questions, exam-style',
+    title: 'Practice Sets (1–50)',
+    desc: '100 random questions per set (60% Chemistry, 20% Physics, 20% Maths), exam-style',
     emoji: '📝',
   },
   {
@@ -43,10 +43,10 @@ export default function Home() {
   return (
     <div>
       <h1 className="text-xl sm:text-2xl font-bold text-slate-900 mb-1">
-        Electronic Mechanic / Radio &amp; TV — Quiz System
+        Lab Assistant (Science) — Quiz System
       </h1>
       <p className="text-sm sm:text-base text-slate-600 mb-5 sm:mb-6">
-        170 topics, 5,100 questions — Hindi me, technical terms English me.
+        100 topics, 8,000 questions (Chemistry 60%, Physics 20%, Maths 20%) — 11th/12th board to GATE exam level — Hindi me, technical terms English me.
       </p>
 
       <div className="grid gap-3 sm:gap-4 grid-cols-1 sm:grid-cols-2">

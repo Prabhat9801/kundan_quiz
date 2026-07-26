@@ -1,0 +1,968 @@
+{
+    "questions":  [
+                      {
+                          "explanation":  "Al की reduction potential बहुत ज्यादा negative है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q1",
+                          "question":  "Al2O3 को सीधे कार्बन द्वारा अपचयित नहीं किया जा सकता है क्योंकि?",
+                          "options":  [
+                                          "Al3+ ion की reduction potential कार्बन के लिए बहुत ज्यादा negative है",
+                                          "Al2O3 बहुत ज्यादा volatile है",
+                                          "कार्बन Al से अधिक electronegative है",
+                                          "यह reaction प्राकृतिक रूप से spontaneous है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cryolite melting point 950°C तक कम करता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q2",
+                          "question":  "Hall-Heroult process में cryolite (Na3AlF6) का मुख्य उद्देश्य क्या है?",
+                          "options":  [
+                                          "Al2O3 का melting point कम करना और conductivity बढ़ाना",
+                                          "Al को oxidation से बचाना",
+                                          "Anode को गलने से रोकना",
+                                          "Oxygen की generation को रोकना"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Graphite high temperature पर non-reactive है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q3",
+                          "question":  "Hall-Heroult process में किस धातु का anode बनाया जाता है?",
+                          "options":  [
+                                          "Graphite",
+                                          "Copper",
+                                          "Iron",
+                                          "Aluminum"
+                                      ]
+                      },
+                      {
+                          "explanation":  "CO ही मुख्य reducing agent है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q4",
+                          "question":  "Blast furnace में iron ore के अपचयन के लिए मुख्य गैस कौन सी है?",
+                          "options":  [
+                                          "Carbon monoxide (CO)",
+                                          "Carbon dioxide (CO2)",
+                                          "Oxygen (O2)",
+                                          "Nitrogen (N2)"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Flux gangue के साथ fusible slag बनाता है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q5",
+                          "question":  "Blast furnace में slag का निर्माण क्यों किया जाता है?",
+                          "options":  [
+                                          "Gangue को flux के साथ combine करके impurities हटाने के लिए",
+                                          "Fe को impurities से अलग करने के लिए",
+                                          "Temperature बढ़ाने के लिए",
+                                          "Carbon monoxide generate करने के लिए"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu2O एक oxidizing agent की तरह काम करता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q6",
+                          "question":  "Copper के extraction में self-reduction reaction कौन सा है?",
+                          "options":  [
+                                          "Cu2S + 2Cu2O → 6Cu + SO2",
+                                          "Cu2O + C → 2Cu + CO",
+                                          "CuFeS2 + O2 → Cu + Fe + SO2",
+                                          "Cu2S + O2 → 2Cu + SO2"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Roasting में CuFeS2 को air में heat करने से SO2 निकलता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q7",
+                          "question":  "Roasting process में copper sulfide ore से कौन सी गैस निकलती है?",
+                          "options":  [
+                                          "Sulfur dioxide (SO2)",
+                                          "Sulfur trioxide (SO3)",
+                                          "Hydrogen sulfide (H2S)",
+                                          "Carbon dioxide (CO2)"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Impure copper को anode के रूप में रखा जाता है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q8",
+                          "question":  "Electrolytic refining में impure copper का कौन सा electrode बनाया जाता है?",
+                          "options":  [
+                                          "Anode",
+                                          "Cathode",
+                                          "Both anode and cathode",
+                                          "Neither"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Anode mud में precious metals होती हैं।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q9",
+                          "question":  "Electrolytic refining में anode के नीचे जमा होने वाली material को क्या कहते हैं?",
+                          "options":  [
+                                          "Anode mud",
+                                          "Cathode mud",
+                                          "Slime",
+                                          "Dross"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cathode पर Al3+ + 3e− → Al होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q10",
+                          "question":  "Hall-Heroult process के दौरान cathode पर क्या होता है?",
+                          "options":  [
+                                          "Al3+ का reduction होकर Al metal प्राप्त होता है",
+                                          "Al का oxidation होता है",
+                                          "Na3AlF6 का decomposition होता है",
+                                          "Oxygen का evolution होता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Charge = 7.2×10^6 C. Al = 24.84 mol।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q11",
+                          "question":  "अगर 1000 A current 2 घंटे के लिए Hall-Heroult में pass हो तो कितने mol Al बनेगा? (F=96500)",
+                          "options":  [
+                                          "24.84 mol",
+                                          "37.26 mol",
+                                          "49.68 mol",
+                                          "74.52 mol"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Anode पर oxide ions oxidize होकर oxygen gas निकलता है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q12",
+                          "question":  "Hall-Heroult process में anode reaction कौन सा है?",
+                          "options":  [
+                                          "2O2− → O2 + 4e−",
+                                          "O2 → 2O2− + 4e−",
+                                          "4Al3+ + 12e− → 4Al",
+                                          "4Al → 4Al3+ + 12e−"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Precious metals Ag और Au anode mud में settle होती हैं।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q13",
+                          "question":  "Copper refining में कौन सी metals anode mud में जमा होती हैं?",
+                          "options":  [
+                                          "Silver (Ag) और Gold (Au)",
+                                          "Lead (Pb) और Tin (Sn)",
+                                          "Zinc (Zn) और Iron (Fe)",
+                                          "Nickel (Ni) और Cobalt (Co)"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Al2O3 molar mass = 102। Mass of Al = 0.529 kg।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q14",
+                          "question":  "अगर 1 kg Al2O3 को Hall-Heroult से reduce किया जाए तो maximum कितना Al मिलेगा? (Al=27, O=16)",
+                          "options":  [
+                                          "0.529 kg",
+                                          "0.635 kg",
+                                          "0.742 kg",
+                                          "0.847 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Upper zone में Fe2O3 को पहले Fe3O4 में reduce किया जाता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q15",
+                          "question":  "Blast furnace में Fe2O3 को सबसे पहले किसमें reduce किया जाता है?",
+                          "options":  [
+                                          "Fe3O4",
+                                          "FeO",
+                                          "Fe",
+                                          "Fe2O"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Roasting एक pyrometallurgical process है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q16",
+                          "question":  "Roasting process में क्या होता है?",
+                          "options":  [
+                                          "Ore को air में heat करके oxidize किया जाता है",
+                                          "Ore को carbon के साथ heat करके reduce किया जाता है",
+                                          "Ore को water में dissolve किया जाता है",
+                                          "Ore को उसके carbonate में convert किया जाता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Smelting में roasted ore को molten slag के साथ heat किया जाता है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q17",
+                          "question":  "Smelting में molten slag के साथ heat करने का उद्देश्य क्या है?",
+                          "options":  [
+                                          "Impurities को slag में dissolve करके metal को reduce करना",
+                                          "Ore को और concentrate करना",
+                                          "Metal की purity बढ़ाना",
+                                          "Slag को crystallize करना"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Reaction: 4CuFeS2 + 11O2 → 2Cu2S + 2FeO + 8SO2।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q18",
+                          "question":  "Chalcopyrite (CuFeS2) की roasting से कौन से compounds बनते हैं?",
+                          "options":  [
+                                          "Cu2S और FeO का mixture",
+                                          "CuO और Fe2O3 का mixture",
+                                          "Cu2O और Fe3O4 का mixture",
+                                          "CuS और Fe2S3 का mixture"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Stoichiometry से 240 g O2 की जरूरत होती है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q19",
+                          "question":  "अगर 480 g Cu2S (molar mass 160) को पूर्ण combustion के लिए कितने g O2 की जरूरत है?",
+                          "options":  [
+                                          "240 g",
+                                          "160 g",
+                                          "320 g",
+                                          "120 g"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Flux gangue के साथ slag बनाता है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q20",
+                          "question":  "Metallurgy में flux का मुख्य कार्य क्या है?",
+                          "options":  [
+                                          "Gangue के साथ fusible slag बनाकर impurities हटाना",
+                                          "Ore को oxidize करना",
+                                          "Ore को reduce करना",
+                                          "Temperature बढ़ाना"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Fe2O3 molar mass = 160। Fe = 490 kg।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q21",
+                          "question":  "अगर 1000 kg Fe2O3 ore से 70% conversion हो तो कितना Fe मिलेगा? (Fe=56, O=16)",
+                          "options":  [
+                                          "392 kg",
+                                          "490 kg",
+                                          "619 kg",
+                                          "750 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Al2O3 का melting point 2072°C है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q22",
+                          "question":  "Cryolite के बजाय अन्य solvent use करने में क्या समस्या होगी?",
+                          "options":  [
+                                          "Melting point ज्यादा होगा और energy consumption बढ़ेगा",
+                                          "Al की reactivity बढ़ जाएगी",
+                                          "Carbon का oxidation रोका नहीं जा सकेगा",
+                                          "Electrolysis incomplete होगी"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Blister copper (98-99% pure) में SO2 gas के bubbles होते हैं।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q23",
+                          "question":  "Blister copper किसे कहते हैं?",
+                          "options":  [
+                                          "Smelting से प्राप्त impure copper जिसमें gas bubbles होते हैं",
+                                          "Electrolytic refining से प्राप्त pure copper",
+                                          "Roasting के बाद copper compound",
+                                          "Cathode पर deposit होने वाला copper"
+                                      ]
+                      },
+                      {
+                          "explanation":  "F− ions [AlF6]3− complexes बनाते हैं।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q24",
+                          "question":  "GATE: Hall-Heroult में fluoride ions का role क्या है?",
+                          "options":  [
+                                          "Al3+ के साथ complex बनाकर conductivity बढ़ाना",
+                                          "Anode पर O2 release को catalyze करना",
+                                          "Cathode पर Al deposition को accelerate करना",
+                                          "Electrolyte में viscosity कम करना"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu2O + Cu2S → 3Cu + SO2 exothermic है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q25",
+                          "question":  "GATE: Copper के self-reduction को thermodynamic perspective से समझाइए?",
+                          "options":  [
+                                          "Cu2O oxidizing agent है जो Cu2S को reduce करते हुए exothermic spontaneous reaction देता है",
+                                          "Cu2S spontaneously Cu2O में convert होता है",
+                                          "Heat से Cu2S decompose होता है",
+                                          "O2 में Cu2S directly Cu में convert होता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Aqueous environment में H+ preferentially reduce होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q26",
+                          "question":  "GATE: अगर Hall-Heroult में water use करें तो क्या problem होगी?",
+                          "options":  [
+                                          "OH− ions से Al(OH)3 precipitate होगा और cathode पर H2 evolve होगा",
+                                          "Al2O3 water में dissolve नहीं होगा",
+                                          "Water oxidize होगा लेकिन Al reduce नहीं होगा",
+                                          "Temperature इतना high होगा कि apparatus melt होगा"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Blast furnace में ~1200-1500°C का temperature होता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q27",
+                          "question":  "Iron का blast furnace में reduction किस temperature पर होता है?",
+                          "options":  [
+                                          "1200-1500°C",
+                                          "600-800°C",
+                                          "500-600°C",
+                                          "2000-2500°C"
+                                      ]
+                      },
+                      {
+                          "explanation":  "H+ ions cathode पर H2 evolve को रोकते हैं।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q28",
+                          "question":  "Copper electrolytic refining में acidified CuSO4 क्यों use किया जाता है?",
+                          "options":  [
+                                          "CuSO4 good conductor है और H+ ions cathode potential को control करते हैं",
+                                          "Faster copper deposition के लिए",
+                                          "Impurities आसानी से remove के लिए",
+                                          "Anode पर copper को easily dissolve करने के लिए"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Al3+ + 3e− → Al। 5/3 = 1.67 mol।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q29",
+                          "question":  "अगर 100 min में 5 mol electrons pass हों तो कितने mol Al बनेगा?",
+                          "options":  [
+                                          "1.67 mol",
+                                          "2.50 mol",
+                                          "3.33 mol",
+                                          "5.00 mol"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Controlled oxidation के लिए O2 flow और temperature को control किया जाता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q30",
+                          "question":  "Copper roasting में SO2 production rate control कैसे होता है?",
+                          "options":  [
+                                          "O2 flow rate और temperature को regulate करके",
+                                          "SO2 को mixture में mix करके",
+                                          "Catalyst use करके",
+                                          "Pressure reduce करके"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Limestone decompose होकर CaO बनाता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q31",
+                          "question":  "Blast furnace में SiO2 slag बनाने के लिए कौन सा reaction होता है?",
+                          "options":  [
+                                          "SiO2 + CaO → CaSiO3",
+                                          "SiO2 + C → SiO + CO",
+                                          "SiO2 को ignore किया जाता है",
+                                          "SiO2 directly Fe में dissolve होता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Gangue naturally mixed impurities हैं।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q32",
+                          "question":  "Gangue और flux में क्या difference है?",
+                          "options":  [
+                                          "Gangue natural impurity है, flux deliberately added substance है",
+                                          "Gangue ore का useful mineral है",
+                                          "Flux gangue में solid compound बनाता है",
+                                          "दोनों एक ही हैं"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu2O में Cu+1, products में Cu = 0।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q33",
+                          "question":  "Copper के self-reduction में Cu का कौन सा oxidation state change होता है?",
+                          "options":  [
+                                          "Cu+1 से Cu0 में reduction",
+                                          "Cu+2 से Cu+1 में reduction",
+                                          "Cu0 से Cu+1 में oxidation",
+                                          "कोई change नहीं"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Yield = (180/208.3)×100 = 90%।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q34",
+                          "question":  "अगर 250 g CuS को roast करके 180 g CuO मिले तो yield % क्या है? (CuS=96, CuO=80)",
+                          "options":  [
+                                          "90%",
+                                          "75%",
+                                          "60%",
+                                          "45%"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Al = 1/3 mol।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q35",
+                          "question":  "JEE: अगर 96500 C charge pass हो तो कितने mol Al बनेगा?",
+                          "options":  [
+                                          "1/3 mol",
+                                          "1 mol",
+                                          "3 mol",
+                                          "9 mol"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Pre-heated air से combustion efficient होती है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q36",
+                          "question":  "Blast furnace में hot blast का क्या महत्व है?",
+                          "options":  [
+                                          "Coke की combustion efficiency बढ़ता है और furnace temperature बना रहता है",
+                                          "यह केवल equipment warming के लिए है",
+                                          "Slag को liquid रखने के लिए",
+                                          "Iron को oxidation से बचाने के लिए"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Electrolytic refining ही standard method है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q37",
+                          "question":  "Blister copper से pure copper बनाने के लिए कौन सी process use होती है?",
+                          "options":  [
+                                          "Electrolytic refining",
+                                          "Further roasting",
+                                          "Carbon से reduction",
+                                          "Dissolution और precipitation"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu2+ + 2e− → Cu। Oxidation state = +2।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q38",
+                          "question":  "अगर 96500 C charge से 0.5 mol Cu produce हो तो Cu का oxidation state क्या था?",
+                          "options":  [
+                                          "+2",
+                                          "+1",
+                                          "+3",
+                                          "0"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Upper zone (~600-700°C) में शुरू होता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q39",
+                          "question":  "Blast furnace के किस zone में सबसे पहले reduction शुरू होता है?",
+                          "options":  [
+                                          "Upper zone में Fe2O3 → Fe3O4",
+                                          "Middle zone में पूरी reduction होती है",
+                                          "Lower zone में ही शुरू होता है",
+                                          "सभी zones में एक साथ"
+                                      ]
+                      },
+                      {
+                          "explanation":  "C + O2 → CO2 से graphite consume होता है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q40",
+                          "question":  "Graphite anode क्यों gradually consume होता है?",
+                          "options":  [
+                                          "O2− oxidize होकर O2 बनता है जो carbon के साथ react करके CO/CO2 बनाता है",
+                                          "Aluminum anode को corrode करता है",
+                                          "Cryolite में carbon dissolve होता है",
+                                          "High temperature पर carbon oxidation unfavorable है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Total Cu = 80 kg। 85% = 68 kg।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q41",
+                          "question":  "अगर copper ore में 8% Cu है और efficiency 85% है तो 1000 kg से कितना Cu मिलेगा?",
+                          "options":  [
+                                          "68 kg",
+                                          "80 kg",
+                                          "100 kg",
+                                          "120 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Reduction एक chemical conversion process है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q42",
+                          "question":  "Metallurgy में reduction का मुख्य उद्देश्य क्या है?",
+                          "options":  [
+                                          "Metal oxide/sulfide/halide को metallic form में convert करना",
+                                          "Metal के impurities को remove करना",
+                                          "Ore को crush करना",
+                                          "Gangue को separate करना"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Matte में Cu2S (~70%) और FeS (~30%) होता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q43",
+                          "question":  "Smelting के बाद matte का मुख्य composition क्या है?",
+                          "options":  [
+                                          "Cu2S और FeS का mixture",
+                                          "Pure metallic copper",
+                                          "CuO और Fe2O3 का mixture",
+                                          "Slag material"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Theoretical Fe = 350 g। 80% = 280 g।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q44",
+                          "question":  "अगर 500 g Fe2O3 को 80% conversion से reduce करें तो कितने g Fe मिलेगा? (Fe=56)",
+                          "options":  [
+                                          "280 g",
+                                          "210 g",
+                                          "175 g",
+                                          "140 g"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Blast furnace से pig iron निकलता है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q45",
+                          "question":  "Blast furnace से कौन सा iron produce होता है?",
+                          "options":  [
+                                          "Pig iron (3-4% carbon वाला cast iron)",
+                                          "Wrought iron (pure)",
+                                          "Steel (alloy)",
+                                          "Electrochemically pure iron"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu+1 → Cu0 reduction होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q46",
+                          "question":  "Self-reduction में कौन सी metal का oxidation और reduction दोनों होते हैं?",
+                          "options":  [
+                                          "Copper (Cu+1 से Cu0)",
+                                          "केवल sulfur oxidize होता है",
+                                          "Oxygen का oxidation होता है",
+                                          "Iron का reduction होता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu2+ + 2e− → Cu। Cu = 1 mol।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q47",
+                          "question":  "अगर 2 Faraday charge CuSO4 में pass हो तो कितने mol Cu deposit होगा?",
+                          "options":  [
+                                          "1 mol",
+                                          "2 mol",
+                                          "0.5 mol",
+                                          "4 mol"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Na+ एक spectator ion है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q48",
+                          "question":  "Hall-Heroult में Na+ ions का क्या role है?",
+                          "options":  [
+                                          "Spectator ion जो electrolyte composition maintain करता है",
+                                          "Cathode पर reduce होता है",
+                                          "Sodium oxide बनाता है",
+                                          "Fluoride separate करता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Anode के रूप में use करके 99.99% pure होता है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q49",
+                          "question":  "Copper के extraction का कौन सा step blister copper से pure copper देता है?",
+                          "options":  [
+                                          "Electrolytic refining में anode के रूप में use करके",
+                                          "Blister को सीधे casting करना",
+                                          "Additional heat treatment",
+                                          "Chemical dissolution से purify करना"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Fe ratio = 112/160 = 0.7। Fe = 490 kg।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q50",
+                          "question":  "अगर iron ore में 70% Fe2O3 है तो 1000 kg में कितने kg theoretical Fe हो सकता है?",
+                          "options":  [
+                                          "392 kg",
+                                          "490 kg",
+                                          "588 kg",
+                                          "686 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Roasting sulfides को oxides में convert करती है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q51",
+                          "question":  "Roasting के बाद ore का concentration level क्या होता है?",
+                          "options":  [
+                                          "50-60% तक improve होता है",
+                                          "100% pure हो जाता है",
+                                          "Gangue पूरी तरह से remove हो जाता है",
+                                          "कोई बदलाव नहीं"
+                                      ]
+                      },
+                      {
+                          "explanation":  "पहले iron oxidize होता है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q52",
+                          "question":  "Converter operation में सबसे पहले क्या oxidize होता है?",
+                          "options":  [
+                                          "Iron oxidize होकर FeO बनता है जो slag बनाता है",
+                                          "Copper सीधे oxidize होता है",
+                                          "Sulfur सीधे oxidize होकर SO2 निकलता है",
+                                          "Carbon oxidize होता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "10 mol electrons से Al = 10/3 mol।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q53",
+                          "question":  "अगर 10 Faraday charge से aluminum reduction हो तो कितने mol Al बनेगा?",
+                          "options":  [
+                                          "10/3 mol",
+                                          "10 mol",
+                                          "30 mol",
+                                          "3.33 mol"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Dense होने से settle होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q54",
+                          "question":  "Hall-Heroult में liquid Al को periodically क्यों निकाला जाता है?",
+                          "options":  [
+                                          "Dense होने से cathode के नीचे settle हो जाता है और electrodes में interference होता है",
+                                          "O2 से protect करने के लिए",
+                                          "Temperature control के लिए",
+                                          "Electrolyte को fresh रखने के लिए"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cathode पर pure copper deposit होता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q55",
+                          "question":  "Copper electrolytic refining में cathode mud कहाँ जमा होता है?",
+                          "options":  [
+                                          "Cathode पर नहीं जमा होता; pure Cu deposit होता है",
+                                          "Cathode के ठीक नीचे",
+                                          "Solution के bottom में",
+                                          "Anode के पास"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Fraction = 112/160 = 0.70।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q56",
+                          "question":  "Fe2O3 में Fe का mass fraction क्या है? (Fe=56, O=16)",
+                          "options":  [
+                                          "0.70 या 70%",
+                                          "0.50 या 50%",
+                                          "0.60 या 60%",
+                                          "0.80 या 80%"
+                                      ]
+                      },
+                      {
+                          "explanation":  "CaO gangue में SiO2 के साथ slag बनाता है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q57",
+                          "question":  "Blast furnace में CaCO3 को flux क्यों डाला जाता है?",
+                          "options":  [
+                                          "CaCO3 → CaO बनाता है जो SiO2 के साथ slag बनाता है",
+                                          "CaCO3 directly iron reduce करता है",
+                                          "केवल furnace को cool करने के लिए",
+                                          "CO generation में मदद करता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Matte में Cu2S (~70%) और FeS (~30%) होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q58",
+                          "question":  "Copper के extraction में मatte किसका mixture है?",
+                          "options":  [
+                                          "Cu2S और FeS का mixture",
+                                          "Pure metallic copper",
+                                          "CuO और FeO का mixture",
+                                          "केवल copper sulfide"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cathode पर reduction होता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q59",
+                          "question":  "Cathode पर Hall-Heroult में कौन सा reaction होता है?",
+                          "options":  [
+                                          "Al3+ + 3e− → Al",
+                                          "Al → Al3+ + 3e−",
+                                          "O2− + 4e− → 2O−",
+                                          "Al + 3e− → Al−3"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Anode पर oxidation होता है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q60",
+                          "question":  "Anode पर Hall-Heroult में कौन सा reaction होता है?",
+                          "options":  [
+                                          "2O2− → O2 + 4e−",
+                                          "Al3+ + 3e− → Al",
+                                          "O2 + 4e− → 2O2−",
+                                          "C + O2 → CO2"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Charge = 500 × 7200 = 3.6×10^6 C। Electrons = 3.6×10^6/96500 = 37.26 mol।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q61",
+                          "question":  "अगर 2 घंटे के लिए 500 A current pass होता है तो कितने moles electrons transfer होंगे?",
+                          "options":  [
+                                          "37.26 mol",
+                                          "74.52 mol",
+                                          "18.63 mol",
+                                          "9.31 mol"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Blister copper में 98-99% pure copper होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q62",
+                          "question":  "Copper के blister में कितना प्रतिशत pure copper होता है?",
+                          "options":  [
+                                          "98-99%",
+                                          "90-95%",
+                                          "85-90%",
+                                          "75-85%"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Al3+ की reduction potential (-1.66 V) बहुत negative है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q63",
+                          "question":  "Reduction potential की perspective से aluminium extraction में कौन सी method अपरिहार्य है?",
+                          "options":  [
+                                          "Hall-Heroult electrolytic method क्योंकि carbothermic reduction thermodynamically unfavorable है",
+                                          "Carbothermic reduction क्योंकि यह सस्ता है",
+                                          "Hydrometallurgical leaching क्योंकि Al soluble है",
+                                          "Thermitic reduction क्योंकि यह fast है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Nickel ज्यादा reactive है।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q64",
+                          "question":  "Copper के electrolytic refining में कौन सा impurity cathode mud में नहीं जाता?",
+                          "options":  [
+                                          "Nickel",
+                                          "Silver",
+                                          "Gold",
+                                          "Lead"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Al moles = 11.11। Charge = 33.33 F का approximate।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q65",
+                          "question":  "अगर 300 g Al produce करना हो तो कितना Faraday charge चाहिए? (Al=27)",
+                          "options":  [
+                                          "3.33 F",
+                                          "6.67 F",
+                                          "10.00 F",
+                                          "13.33 F"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Hearth में लगभग 1400°C का temperature होता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q66",
+                          "question":  "Blast furnace में क्या temperature पर iron molten state में रहता है?",
+                          "options":  [
+                                          "~1400°C पर molten iron निकलता है",
+                                          "~900°C",
+                                          "~1200°C",
+                                          "~1600°C"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu2O एक oxidizing agent है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q67",
+                          "question":  "Copper के self-reduction में SO2 क्यों produce होता है?",
+                          "options":  [
+                                          "S−2 oxidize होकर +4 में जाता है",
+                                          "S oxidation का कोई कारण नहीं",
+                                          "केवल thermal decomposition से",
+                                          "O2 presence से"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Current = charge/time calculation से।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q68",
+                          "question":  "JEE: अगर 1 घंटे में 0.1 mol Al produce हो तो average current कितना होगा?",
+                          "options":  [
+                                          "804 A",
+                                          "402 A",
+                                          "201 A",
+                                          "100 A"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Na3AlF6 में Al का oxidation state +3 है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q69",
+                          "question":  "Cryolite में Al का oxidation state क्या है?",
+                          "options":  [
+                                          "+3",
+                                          "0",
+                                          "+1",
+                                          "+2"
+                                      ]
+                      },
+                      {
+                          "explanation":  "2FeS + 3O2 → 2FeO + 2SO2।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q70",
+                          "question":  "Copper के converter operation में FeS का क्या होता है?",
+                          "options":  [
+                                          "FeS oxidize होकर FeO बनता है",
+                                          "FeS पूरी तरह से copper में mix हो जाता है",
+                                          "FeS को अलग किया जाता है",
+                                          "FeS से Fe extract किया जाता है"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Fe2O3 = 650 kg। Fe = 455 kg।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q71",
+                          "question":  "अगर 1 ton Fe2O3 ore में 65% Fe2O3 है तो कितने kg theoretical Fe मिलेगा?",
+                          "options":  [
+                                          "287 kg",
+                                          "350 kg",
+                                          "410 kg",
+                                          "455 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Fluorine compounds cryolite से volatile हो सकते हैं।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q72",
+                          "question":  "Hall-Heroult में oxygen evolution से कौन सी pollution problem होती है?",
+                          "options":  [
+                                          "Fluorine compounds volatilize होकर air pollution करते हैं",
+                                          "केवल O2 निकलता है",
+                                          "कोई pollution नहीं",
+                                          "केवल CO2"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Anode mud को leach करके separate किया जाता है।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q73",
+                          "question":  "Copper के anode mud से precious metals को recover करने के लिए कौन सी process use होती है?",
+                          "options":  [
+                                          "Leaching और electrolysis द्वारा",
+                                          "Melting करके",
+                                          "Simple washing से",
+                                          "Magnetic separation"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Total Cu = 250 kg। 90% = 225 kg।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q74",
+                          "question":  "अगर copper ore में 5% Cu है और efficiency 90% है तो 5000 kg ore से कितना Cu मिलेगा?",
+                          "options":  [
+                                          "225 kg",
+                                          "250 kg",
+                                          "275 kg",
+                                          "300 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "ΔG अलग-अलग metals के लिए अलग होता है।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q75",
+                          "question":  "Metallurgy में अलग-अलग metals के extraction के लिए अलग-अलग methods क्यों use होती हैं?",
+                          "options":  [
+                                          "हर metal की reduction potential अलग होती है",
+                                          "कोई निर्दिष्ट कारण नहीं",
+                                          "Cost minimization के लिए",
+                                          "सिर्फ historical reasons से"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu = 0.02 × 64 = 1.28 g।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q76",
+                          "question":  "अगर 100 mL 0.2 M CuSO4 को completely electrolyze किया जाए तो कितने g Cu deposit होगा?",
+                          "options":  [
+                                          "1.28 g",
+                                          "2.56 g",
+                                          "3.84 g",
+                                          "5.12 g"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Theoretical Al production से।",
+                          "correctIndex":  0,
+                          "id":  "chem_extraction_al_fe_cu_q77",
+                          "question":  "JEE: Hall-Heroult में 1000 A के लिए 24 घंटे में कितने kg Al बनेगा? (85% efficiency)",
+                          "options":  [
+                                          "80.2 kg",
+                                          "94.4 kg",
+                                          "108.5 kg",
+                                          "127.1 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "Cu+1 की instability work करता है।",
+                          "correctIndex":  1,
+                          "id":  "chem_extraction_al_fe_cu_q78",
+                          "question":  "Copper के self-reduction में Cu2O की role क्या है?",
+                          "options":  [
+                                          "Cu+1 oxidize होकर Cu2S को reduce करने के लिए sufficient energy देता है",
+                                          "केवल temperature बढ़ाने के लिए",
+                                          "केवल एक spectator है",
+                                          "कोई specific role नहीं"
+                                      ]
+                      },
+                      {
+                          "explanation":  "50% × 2000 = 1000 kg theoretical।",
+                          "correctIndex":  2,
+                          "id":  "chem_extraction_al_fe_cu_q79",
+                          "question":  "अगर iron ore का effective concentration (iron ही) 50% है तो 2000 kg ore से कितने kg theoretical iron हो सकता है?",
+                          "options":  [
+                                          "1000 kg",
+                                          "1400 kg",
+                                          "1600 kg",
+                                          "2000 kg"
+                                      ]
+                      },
+                      {
+                          "explanation":  "99.99% purity के लिए electrical properties ideal होते हैं।",
+                          "correctIndex":  3,
+                          "id":  "chem_extraction_al_fe_cu_q80",
+                          "question":  "Copper के final pure copper (99.99%) को coining और electrical purposes के लिए क्यों prefer किया जाता है?",
+                          "options":  [
+                                          "High purity से ductility, conductivity और corrosion resistance excellent होता है",
+                                          "Cost कम होती है",
+                                          "Processing easy होती है",
+                                          "सांस्कृतिक कारण से"
+                                      ]
+                      }
+                  ],
+    "topicName":  "Extraction of Aluminium, Iron \u0026 Copper",
+    "unitName":  "Engineering Materials",
+    "unit":  "chem_u4",
+    "topic":  "extraction_al_fe_cu"
+}

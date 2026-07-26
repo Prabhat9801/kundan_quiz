@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u1",
+  "unitName": "Basic Concepts",
+  "topic": "states_of_matter_intermolecular_forces",
+  "topicName": "States of Matter and Intermolecular Forces",
+  "questions": [
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q1",
+      "question": "ठोस पदार्थ के निम्नलिखित में से कौन सा गुण सबसे महत्वपूर्ण है?",
+      "options": [
+        "निश्चित आकार, निश्चित आयतन और कणों की कठोर व्यवस्था",
+        "अनिश्चित आकार और निश्चित आयतन",
+        "अनिश्चित आकार और अनिश्चित आयतन",
+        "अनिश्चित आयतन लेकिन निश्चित आकार"
+      ],
+      "correctIndex": 0,
+      "explanation": "ठोस पदार्थ की मुख्य विशेषता है कि इसका आकार और आयतन दोनों निश्चित होते हैं। इसमें कणों (atoms/molecules) की व्यवस्था कठोर होती है - प्रत्येक कण निश्चित स्थान पर होता है और केवल अपने स्थान के चारों ओर कंपन कर सकता है। Option B द्रव का गुण है (अनिश्चित आकार, निश्चित आयतन)। Option C गैस का गुण है (अनिश्चित आकार और आयतन)। Option D किसी भी state of matter के लिए सही नहीं है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q2",
+      "question": "द्रव के किन गुणों के कारण यह बहती है लेकिन अपना आयतन नहीं बदलती?",
+      "options": [
+        "कणों के बीच intermolecular forces कमजोर और कणों में गतिज ऊर्जा पर्याप्त है",
+        "कणों के बीच intermolecular forces बहुत मजबूत है",
+        "कणों की व्यवस्था पूरी तरह से यादृच्छिक है",
+        "कणों में गतिज ऊर्जा बिल्कुल नहीं है"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रव में intermolecular forces ठोस से कमजोर होते हैं लेकिन गैस से मजबूत होते हैं। इसलिए कणों में आंदोलन की स्वतंत्रता होती है (बह सकते हैं) फिर भी वे आपस में पास रहते हैं (आयतन नहीं बदलता)। Option B गलत है - अगर forces बहुत मजबूत होते तो द्रव ठोस बन जाता। Option C आंशिक रूप से सही है पर पूर्ण नहीं है। Option D असत्य है - द्रव के कणों में significant गतिज ऊर्जा होती है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q3",
+      "question": "गैस के अणुओं के बीच intermolecular forces लगभग कितने होते हैं?",
+      "options": [
+        "नगण्य (negligible)",
+        "बहुत अधिक",
+        "द्रव के बराबर",
+        "ठोस के बराबर"
+      ],
+      "correctIndex": 0,
+      "explanation": "गैस के कणों के बीच intermolecular forces लगभग negligible होते हैं। यही कारण है कि गैस के कणों में अधिकतम गतिज ऊर्जा और गति होती है। इसलिए गैस किसी भी container को भर लेती है और आयतन अनिश्चित रहता है। अगर Option B, C या D सही होते तो गैस इतनी आसानी से फैल नहीं सकती।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q4",
+      "question": "Hydrogen bonding निम्नलिखित में से किन तत्वों के साथ मुख्य रूप से होती है?",
+      "options": [
+        "Oxygen, Nitrogen, Fluorine",
+        "Carbon, Sulfur, Phosphorus",
+        "Silicon, Germanium, Tin",
+        "Sodium, Potassium, Calcium"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hydrogen bonding तभी बनती है जब hydrogen एक बहुत ही electronegative तत्व (Oxygen, Nitrogen, या Fluorine) से जुड़ा हो। ये तत्व अत्यधिक electronegative हैं और hydrogen को आंशिक धनावेश (partial positive charge) देते हैं। Option B (Carbon, Sulfur, Phosphorus) पर्याप्त electronegative नहीं हैं। Options C और D metallic हैं और इस प्रकार की bonding में भाग नहीं लेते।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q5",
+      "question": "निम्नलिखित में से कौन सा कथन dipole-dipole interactions के बारे में सही है?",
+      "options": [
+        "ये polar molecules के बीच होते हैं जिनमें permanent dipole moment होता है",
+        "ये सभी molecules के बीच होते हैं चाहे वे polar हों या non-polar",
+        "ये केवल non-polar molecules के बीच होते हैं",
+        "ये केवल ionic compounds में होते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dipole-dipole interactions polar molecules के बीच होती हैं जहाँ प्रत्येक molecule का अपना permanent dipole moment होता है। उदाहरण: HCl-HCl, NH3-NH3। Option B गलत है क्योंकि non-polar molecules में permanent dipole moment नहीं होता (सिर्फ induced dipole हो सकता है)। Option C गलत है - dipole-dipole polar molecules के लिए है। Option D गलत है - ionic compounds में electrostatic attractions होती हैं, dipole-dipole नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q6",
+      "question": "London dispersion forces (van der Waals forces) निम्नलिखित में से कहाँ सबसे मजबूत होती हैं?",
+      "options": [
+        "बड़े non-polar molecules में जहाँ बहुत सारे electrons हों",
+        "छोटे polar molecules में",
+        "ionic compounds में",
+        "प्रत्येक substance में समान रूप से"
+      ],
+      "correctIndex": 0,
+      "explanation": "London dispersion forces का मजबूत होना molecule के आकार और electrons की संख्या पर निर्भर करता है। जितने ज्यादा electrons होंगे, उतनी ही बड़ी electron cloud होगी और induced dipoles बनने की संभावना ज्यादा होगी। बड़े non-polar molecules (जैसे I2, Br2) में ये forces मजबूत होती हैं। Option B गलत है - polar molecules में dipole-dipole forces प्रमुख हैं। Option C गलत है - ionic में electrostatic है। Option D गलत है - ये substance और उसके structure पर निर्भर करती है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q7",
+      "question": "Ion-dipole interactions निम्नलिखित में से किस स्थिति में होती हैं?",
+      "options": [
+        "जब एक ion एक polar molecule के पास हो",
+        "जब दो ions आपस में मिलें",
+        "जब दो polar molecules आपस में मिलें",
+        "जब एक metal एक non-metal से मिले"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ion-dipole interactions तब होती हैं जब एक ion (जैसे Na+ या Cl-) एक polar molecule (जैसे H2O) के पास आता है। Ion का electric field polar molecule के dipole को orient करता है। उदाहरण: Na+ ions और H2O molecules के बीच hydration में। Option B में ion-ion interactions (electrostatic attractions) होती हैं, ion-dipole नहीं। Option C में dipole-dipole होती है। Option D में mostly covalent/metallic bonding होती है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q8",
+      "question": "Sublimation किसे कहते हैं?",
+      "options": [
+        "ठोस से सीधे गैस में परिवर्तन बिना liquid phase के",
+        "ठोस से तरल में परिवर्तन",
+        "तरल से गैस में परिवर्तन",
+        "गैस से तरल में परिवर्तन"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sublimation एक ऐसी प्रक्रिया है जिसमें ठोस directly gaseous state में बदल जाता है बिना liquid phase के। उदाहरण: शुष्क बर्फ (solid CO2) कमरे के तापमान पर sublime हो जाती है, नैप्थलीन की गंध sublimation के कारण फैलती है। Option B melting है। Option C vaporization है। Option D condensation है। Sublimation सभी substances में नहीं होती - सिर्फ जब vapor pressure ठीक triple point से ऊपर हो।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q9",
+      "question": "Critical point किसे कहते हैं?",
+      "options": [
+        "वह तापमान और दबाव जहाँ liquid और gas के बीच कोई अंतर नहीं रह जाता",
+        "वह बिंदु जहाँ ठोस liquid में बदल जाता है",
+        "वह बिंदु जहाँ liquid gas में बदल जाता है",
+        "वह बिंदु जहाँ गैस liquid में बदल जाती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Critical point (Critical temperature Tc और Critical pressure Pc) वह बिंदु है जहाँ liquid और gas दोनों के गुण समान हो जाते हैं। इस बिंदु के ऊपर substance को liquid में compress नहीं किया जा सकता भले ही pressure कितना भी बढ़ाएँ। इस अवस्था को supercritical fluid कहते हैं। Option B melting point है। Options C और D normal phase transitions हैं, critical point नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q10",
+      "question": "Phase diagram पर triple point किसे प्रदर्शित करता है?",
+      "options": [
+        "वह तापमान और दबाव जहाँ solid, liquid और gas तीनों एक साथ संतुलन में मौजूद रह सकते हैं",
+        "वह तापमान जहाँ solid gas में बदल जाता है",
+        "वह दबाव जहाँ liquid बनता है",
+        "वह बिंदु जहाँ केवल liquid मौजूद रह सकता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Triple point वह unique तापमान और दबाव है जहाँ किसी substance के तीनों phase (solid, liquid, gas) एक साथ thermodynamic equilibrium में सह-अस्तित्व में रह सकते हैं। जल का triple point 0.01°C (273.16 K) और 611.7 Pa पर है - यह international temperature scale का reference बिंदु है। Option B sublimation की बात करता है पर specific नहीं। Option C दबाव का गलत उपयोग करता है। Option D false है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q11",
+      "question": "Melting point किस बात पर निर्भर करता है?",
+      "options": [
+        "Intermolecular forces की ताकत और crystal structure पर",
+        "केवल तापमान पर",
+        "केवल दबाव पर",
+        "केवल substance का रंग और density"
+      ],
+      "correctIndex": 0,
+      "explanation": "Melting point मुख्य रूप से intermolecular forces (या crystal lattice energy) की ताकत पर निर्भर करता है। मजबूत intermolecular forces वाले substances का melting point ज्यादा होता है। उदाहरण: Diamond (बहुत मजबूत covalent bonds) का melting point 3823K है जबकि Argon (weak London forces) का melting point 83.8K है। Crystal structure भी महत्वपूर्ण है क्योंकि यह lattice energy को प्रभावित करती है। Option B गलत है - melting point तापमान पर depend नहीं करता, यह एक constant है। Options C और D महत्वहीन factors हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q12",
+      "question": "Boiling point निम्नलिखित में से किससे सबसे प्रभावित होता है?",
+      "options": [
+        "Vapor pressure और intermolecular forces से",
+        "केवल तापमान से",
+        "पदार्थ की घनत्व से",
+        "पदार्थ के color से"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह तापमान है जहाँ liquid का vapor pressure external atmospheric pressure के बराबर हो जाता है। जिन substances में intermolecular forces मजबूत होती हैं, उनका vapor pressure कम होता है और इसलिए boiling point ज्यादा होता है। उदाहरण: H2O (hydrogen bonding के कारण) का boiling point 100°C है जबकि H2S (dipole-dipole) का 212.7 K है। Option B गलत है। Option C घनत्व से direct relation नहीं है। Option D बिल्कुल relevant नहीं है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q13",
+      "question": "निम्नलिखित में से कौन सा substance सबसे ज्यादा hydrogen bonding करेगा?",
+      "options": [
+        "HF (Hydrogen Fluoride)",
+        "HCl (Hydrogen Chloride)",
+        "HBr (Hydrogen Bromide)",
+        "HI (Hydrogen Iodide)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hydrogen bonding की ताकत Fluorine की अत्यधिक electronegativity के कारण है। HF में Fluorine सबसे electronegative है इसलिए यह hydrogen से electron density को सबसे ज्यादा खींचता है, जिससे hydrogen पर maximum positive charge आता है। यह strongest hydrogen bonding बनाता है। Cl, Br, और I क्रमशः कम electronegative हैं और weaker hydrogen bonding बनाते हैं। इसलिए HF का boiling point (-19.5°C) अन्य hydrides से ज्यादा है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q14",
+      "question": "Surface tension का SI unit क्या है?",
+      "options": [
+        "N/m या J/m²",
+        "N/cm",
+        "erg/cm²",
+        "dyne/cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface tension (सतह का तनाव) का SI unit Newton per meter (N/m) या Joule per square meter (J/m²) है - ये दोनों equivalent हैं। एक बेहतर तरीका यह समझना है: surface tension = force per unit length = work per unit area। Option B गलत है क्योंकि cm SI unit नहीं है। Option C (erg/cm²) CGS system में है। Option D (dyne/cm) भी CGS में है। CGS और SI के बीच रूपांतरण: 1 dyne/cm = 0.001 N/m = 1 erg/cm²।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q15",
+      "question": "Viscosity किसे कहते हैं?",
+      "options": [
+        "किसी fluid के प्रवाह (flow) के प्रति resistance की प्रवृत्ति",
+        "किसी liquid का घनत्व (density)",
+        "किसी liquid का boiling point",
+        "किसी liquid की evaporation rate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Viscosity (श्यानता) किसी fluid की एक property है जो यह बताती है कि वह प्रवाह के विरुद्ध कितना저항 करता है। उच्च viscosity = अधिक thick/flowing में मुश्किल; निम्न viscosity = अधिक fluid/flowing में आसान। उदाहरण: शहद (honey) की viscosity जल (water) से कहीं अधिक है। Option B गलत है - density अलग property है। Option C boiling point से कोई सीधा relation नहीं। Option D evaporation rate अलग चीज है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q16",
+      "question": "Vapor pressure किससे बढ़ता है?",
+      "options": [
+        "तापमान बढ़ने से",
+        "दबाव कम करने से",
+        "container की volume कम करने से",
+        "liquid की मात्रा बढ़ाने से"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapor pressure तापमान के साथ बढ़ता है क्योंकि जब तापमान बढ़ता है तो liquid के कणों को अधिक गतिज ऊर्जा मिलती है और वे आसानी से escape कर सकते हैं (evaporate)। यह Clausius-Clapeyron equation द्वारा व्यक्त किया जाता है। Option B गलत है - external pressure कम करने से तो liquid बेहद तेजी से evaporate होगा लेकिन equilibrium vapor pressure नहीं बदलेगा। Option C भी ऐसा ही है। Option D गलत है - liquid की amount equilibrium vapor pressure को नहीं बदलती (जब तक कुछ liquid बचा हो)।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q17",
+      "question": "Van der Waals equation किस equation को modify करता है?",
+      "options": [
+        "Ideal gas equation को, अंतर-आणविक forces और atomic volume के लिए corrections करके",
+        "Boyle's law को",
+        "Charles's law को",
+        "Avogadro's law को"
+      ],
+      "correctIndex": 0,
+      "explanation": "Van der Waals equation ideal gas law को modify करता है क्योंकि real gases के लिए ideal gas law पूरी तरह सही नहीं है। Van der Waals equation है: (P + a·n²/V²)(V - n·b) = n·R·T। यहाँ 'a' intermolecular attractive forces के लिए correction है और 'b' molecular volume के लिए। ये corrections अलग-अलग gases के लिए अलग-अलग होते हैं। Option B, C, D specific laws हैं जिन्हें van der Waals directly modify नहीं करता।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q18",
+      "question": "निम्नलिखित में से कौन सी property सभी states of matter में समान रहती है?",
+      "options": [
+        "Molar mass",
+        "Density नहीं बदलती - नहीं, यह बदलती है",
+        "Shape नहीं बदलती",
+        "Volume नहीं बदलती"
+      ],
+      "correctIndex": 0,
+      "explanation": "Molar mass किसी substance की एक intrinsic property है जो उसके chemical composition पर निर्भर करती है और state of matter (solid, liquid, या gas) बदलने से नहीं बदलती। उदाहरण: H2O चाहे ice हो, liquid water हो, या steam हो, उसका molar mass 18 g/mol ही रहेगा। Option B गलत है क्योंकि density state पर निर्भर करती है - जल की density बर्फ से अधिक है। Option C गलत है - ठोस को छोड़कर अन्य states में shape अनिश्चित। Option D गलत है - gases का volume container पर निर्भर करता है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q19",
+      "question": "निम्नलिखित में से कौन सा कथन intermolecular forces के बारे में सही है?",
+      "options": [
+        "ये chemical bonds से कमजोर होती हैं पर substance के physical properties निर्धारित करती हैं",
+        "ये chemical bonds जितनी ही मजबूत होती हैं",
+        "ये substances के chemical properties को ज्यादा प्रभावित करती हैं",
+        "ये सभी substances में समान होती हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intermolecular forces chemical bonds (जैसे covalent, ionic) से कमजोर होती हैं पर substance के physical properties (melting point, boiling point, solubility, density, viscosity, surface tension) को निर्धारित करती हैं। Chemical properties मुख्य रूप से chemical bonds द्वारा निर्धारित होते हैं। इसलिए जल और हाइड्रोजन peroxide के boiling points अलग हैं (intermolecular forces अलग) भले ही दोनों में O-H bonds हों। Option B गलत है - intermolecular forces chemical bonds से कमजोर होती हैं। Option C गलत है। Option D गलत है - ये different substances में different होती हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q20",
+      "question": "Compressibility किसे कहते हैं?",
+      "options": [
+        "किसी substance के volume को दबाव से कम करने की क्षमता",
+        "किसी substance की density",
+        "किसी substance का melting point",
+        "किसी substance की thermal stability"
+      ],
+      "correctIndex": 0,
+      "explanation": "Compressibility (संपीड़न क्षमता) किसी substance की वह ability है कि pressure लागू करने से उसका volume कितना कम हो सकता है। Gases सबसे अधिक compressible होती हैं (loose packing), liquids moderately compressible होती हैं, और solids सबसे कम compressible होती हैं (tight packing)। यह intermolecular forces की ताकत और particle spacing से सम्बंधित है। Option B घनत्व से अलग concept है। Options C और D बिल्कुल unrelated हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q21",
+      "question": "यदि किसी gas के लिए van der Waals constants a = 0 है, तो यह gas कैसे व्यवहार करेगा?",
+      "options": [
+        "Ideal gas की तरह",
+        "Real gas की तरह लेकिन अपनी volume के बिना",
+        "Liquid की तरह",
+        "Intermolecular forces के साथ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Van der Waals equation में constant 'a' intermolecular attractive forces को represent करता है। यदि a = 0 है तो इसका मतलब कोई intermolecular forces नहीं है, जो ideal gas की definition है। constant 'b' अभी भी हो सकता है (molecular volume), लेकिन अगर दोनों a = 0 और b = 0 हों तो gas exactly ideal gas की तरह व्यवहार करेगा। Option B गलत है क्योंकि अगर b शून्य नहीं है तो अभी भी molecular volume effect बचा है। Option C और D गलत हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q22",
+      "question": "निम्नलिखित में से कौन सा pair सर्वाधिक hydrogen bonding दिखाएगा?",
+      "options": [
+        "HF और H2O के बीच",
+        "CH4 और C2H6 के बीच",
+        "N2 और O2 के बीच",
+        "SiH4 और GeH4 के बीच"
+      ],
+      "correctIndex": 1,
+      "explanation": "HF और H2O दोनों ही अत्यधिक electronegative oxygen/fluorine atom से जुड़े हैं इसलिए बहुत मजबूत hydrogen bonding करते हैं। जब ये एक दूसरे से interact करते हैं तो HF का H, H2O के O से hydrogen bond बनाता है और इसके विपरीत भी। Option B hydrocarbons हैं जिनमें hydrogen bonding नहीं है (सिर्फ London forces)। Option C gases हैं जिनमें weak London forces हैं। Option D जैसे ही अधिक electronegativity घटती है, hydrogen bonding कमजोर होती है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q23",
+      "question": "किस state of matter में thermal conductivity सबसे अधिक होती है?",
+      "options": [
+        "ठोस में, विशेषकर metals में जहाँ free electrons होते हैं",
+        "द्रव में",
+        "गैस में",
+        "सभी states में समान"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thermal conductivity (ऊष्मीय चालकता) ठोस में सबसे अधिक होती है, विशेषकर metals में। Metals में free electrons होते हैं जो quickly energy transfer कर सकते हैं। Solids में कणों की packing भी अधिक tight है। Liquids में thermal conductivity moderate होती है। Gases में सबसे कम क्योंकि कणों के बीच का space बहुत अधिक है और कणों की टकराव से ही heat transfer होती है। Option B और C गलत हैं। Option D तो बिल्कुल false है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q24",
+      "question": "Isotropic property किसे कहते हैं?",
+      "options": [
+        "वह गुण जो सभी दिशाओं में समान हो",
+        "वह गुण जो तापमान से नहीं बदलता",
+        "वह गुण जो केवल one direction में प्रदर्शित होता है",
+        "वह गुण जो दबाव से बदलता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Isotropic property वह होती है जो सभी दिशाओं में समान हो। अधिकांश liquids और gases isotropic होते हैं। कुछ solids (जैसे crystals) anisotropic होते हैं जहाँ कुछ गुण अलग-अलग directions में अलग होते हैं। उदाहरण: diamond anisotropic है - इसकी electrical conductivity अलग-अलग crystal planes पर अलग है। Option B thermal stability से relate है। Option C anisotropic को define करता है। Option D irrelevant है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q25",
+      "question": "क्रिस्टल structures में coordination number किसे कहते हैं?",
+      "options": [
+        "किसी एक atom के चारों ओर nearest neighbor atoms की संख्या",
+        "Crystal में total atoms की संख्या",
+        "Atoms के बीच bonds की संख्या",
+        "Crystal का refractive index"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coordination number (समन्वय संख्या) किसी central atom के तुरंत चारों ओर nearest neighbor atoms की संख्या होती है। उदाहरण: NaCl structure में Na+ की coordination number 6 है (6 Cl- atoms से surrounded), इसी तरह Cl- की भी 6 है। CsCl structure में दोनों की coordination number 8 है। यह atomic packing और crystal stability को determine करता है। Option B total atoms का count है। Option C bonding से सम्बंधित है। Option D optical property है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q26",
+      "question": "Ductility और Malleability किन substances में पाई जाती है?",
+      "options": [
+        "Metals में, क्योंकि metallic bonding में atoms rearrange हो सकते हैं",
+        "Non-metals में",
+        "Ionic compounds में",
+        "Gases में"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ductility (तनन्यता) और Malleability (आघातवर्धनीयता) metals में पाई जाती है क्योंकि metallic bonding में atoms एक दूसरे के साथ re-arrange हो सकते हैं। Metal को खींचकर (drawing) thin wires बनाए जा सकते हैं (ductility) या hammer से shape दिए जा सकते हैं (malleability)। Ionic compounds और non-metals में ये प्रदर्शित नहीं होती क्योंकि उनकी bonding rigid होती है और atomic rearrangement से bonds टूट जाते हैं। Option D गैस में ये concepts apply नहीं होती।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q27",
+      "question": "निम्नलिखित में से किस substance की surface tension सबसे अधिक है?",
+      "options": [
+        "पारा (Mercury)",
+        "पानी (Water)",
+        "तेल (Oil)",
+        "Alcohol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mercury की surface tension सभी liquids में सबसे अधिक है (~486 dyne/cm या 0.486 N/m)। इसका कारण mercury के strong metallic bonding है। Water की surface tension भी high है (~72 dyne/cm) hydrogen bonding के कारण। Oil की surface tension कम है (~30-35 dyne/cm) क्योंकि यह non-polar है और केवल weak London forces होती हैं। Alcohol की surface tension water से कम है (~20-23 dyne/cm)। यही कारण है कि mercury बूँदों का बनाता है जबकि water surface पर spread हो जाता है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q28",
+      "question": "Meniscus का बनना surface tension और किसके बीच interaction से सम्बंधित है?",
+      "options": [
+        "Liquid के molecules और container की wall के intermolecular forces",
+        "Liquid के density से",
+        "Container के material से",
+        "तापमान से"
+      ],
+      "correctIndex": 1,
+      "explanation": "Meniscus (liquid surface का curved form) surface tension और liquid के molecules तथा container की wall के बीच intermolecular forces के interaction से बनता है। अगर adhesive forces (liquid-container) cohesive forces (liquid-liquid) से अधिक हों तो meniscus concave बनता है (जैसे water in glass tube)। अगर cohesive forces अधिक हों तो convex meniscus बनता है (जैसे mercury in glass)। Option B density से सीधा सम्बंध नहीं। Option C material type से indirect effect है लेकिन primary reason intermolecular forces ही हैं। Option D temperature को affect करता है पर direct cause नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q29",
+      "question": "Capillary rise किस substance में नहीं होगी?",
+      "options": [
+        "Mercury in glass",
+        "Water in glass",
+        "Water in cloth",
+        "Oil in paper"
+      ],
+      "correctIndex": 1,
+      "explanation": "Capillary rise तब होती है जब liquid के adhesive forces container की wall से cohesive forces से अधिक होते हैं, जिससे liquid ऊपर चढ़ता है। Mercury in glass में capillary depression (opposite phenomenon) होती है क्योंकि mercury के cohesive forces glass के साथ adhesive forces से अधिक मजबूत होती हैं। इसलिए mercury glass tube में नीचे की ओर जाता है, ऊपर नहीं। Other options में सभी जगह adhesive forces greater हैं इसलिए capillary rise होती है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q30",
+      "question": "Triple point के अलावा किसी भी दूसरे point पर क्या नहीं हो सकता?",
+      "options": [
+        "Solid, liquid और gas तीनों एक साथ equilibrium में exist नहीं कर सकते",
+        "Solid और liquid एक साथ exist कर सकते हैं",
+        "Liquid और gas एक साथ exist कर सकते हैं",
+        "Solid और gas एक साथ exist कर सकते हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Triple point uniquely वह एक ही बिंदु है phase diagram पर जहाँ solid, liquid और gas तीनों एक साथ thermodynamic equilibrium में co-exist कर सकते हैं। किसी भी अन्य point पर सिर्फ दो phases एक दूसरे के साथ equilibrium में रह सकते हैं (जैसे melting curve पर solid-liquid, boiling curve पर liquid-gas, sublimation curve पर solid-gas)। Options B, C, D ये phenomena regularly होते हैं melting, boiling, और sublimation के समय।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q31",
+      "question": "Amorphous solids को क्या कहते हैं?",
+      "options": [
+        "ये solids हैं जिनमें कणों की कोई regular, repeating pattern नहीं है",
+        "ये solids हैं जिनमें perfect crystal structure होती है",
+        "ये solids हैं जो liquid से ज्यादा compressible होती हैं",
+        "ये solids हैं जिनमें कोई melting point नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amorphous solids (जैसे glass, rubber, plastics) में कणों की कोई long-range order नहीं होती - यानी कोई repeating 3D pattern नहीं है। इसके विपरीत crystalline solids में होती है। Amorphous solids को 'super-cooled liquids' भी कहते हैं क्योंकि structural रूप से ये liquids जैसे होती हैं पर दृढ़ता (rigidity) और strength crystalline solids की तरह दिखाती हैं। Option B crystalline solids को describe करता है। Option C गलत है। Option D partially सही है - कुछ amorphous materials का melting point अच्छी तरह defined नहीं होता।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q32",
+      "question": "Diffusion किसे कहते हैं?",
+      "options": [
+        "किसी substance के molecules का randomly ऊँचे concentration से कम concentration की ओर move करना",
+        "किसी substance का boil करना",
+        "किसी substance का freeze करना",
+        "किसी substance की evaporation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diffusion (विसरण) किसी substance के molecules का spontaneous movement है उच्च concentration के region से कम concentration के region की ओर। ये process random molecular motion के कारण होता है। उदाहरण: perfume की गंध room में फैलना diffusion है। समय के साथ concentration gradient disappear हो जाती है। Diffusion सभी states में होती है - gases में सबसे तेजी से, solids में सबसे धीमी। Options B, C, D phase changes हैं, diffusion नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q33",
+      "question": "किसी liquid में एक solute dissolve करने पर colligative property में क्या परिवर्तन होता है?",
+      "options": [
+        "Boiling point बढ़ता है और freezing point घटता है, solute की प्रकृति से independent",
+        "Boiling point घटता है और freezing point बढ़ता है",
+        "कोई परिवर्तन नहीं होता अगर solute non-volatile हो",
+        "सभी colligative properties decrease होती हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Colligative properties (समूह गुण) वे हैं जो solute के प्रकार पर नहीं बल्कि विलयन में dissolved particles की संख्या पर निर्भर करती हैं। Boiling point elevation (ΔTb = Kb × m) और Freezing point depression (ΔTf = Kf × m) colligative properties हैं। जब solute add होता है तो: boiling point बढ़ता है (liquid को अधिक energy चाहिए boil करने के लिए), freezing point घटता है (solute particles crystallization में obstacle बनते हैं)। यह solute की chemical nature से independent है, केवल particle count से related है। Options B, C, D गलत हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q34",
+      "question": "आदर्श solution किसे कहते हैं?",
+      "options": [
+        "एक solution जहाँ solvent-solute और solute-solute interactions बिल्कुल solvent-solvent interactions जैसे होते हैं",
+        "एक solution जहाँ solute पूरी तरह dissolve हो जाता है",
+        "एक solution जहाँ solvent और solute का boiling point difference नहीं है",
+        "एक solution जहाँ कोई vapor pressure नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ideal solution (आदर्श विलयन) वह होता है जहाँ: (1) solvent-solute interactions = solvent-solvent interactions, (2) solute-solute interactions = solvent-solvent interactions। इसका मतलब है कि एक-दूसरे के साथ interaction उतना ही अनुकूल है जितना खुद के साथ। Ideal solutions Raoult's law follow करते हैं। अधिकांश real solutions slightly deviate करते हैं क्योंकि different species के बीच interactions exactly same नहीं होते। Option B तो सभी solutions में होता है, ideal नहीं। Options C और D गलत definitions हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q35",
+      "question": "Activity coefficient क्या represent करता है?",
+      "options": [
+        "Real solution के actual behavior और ideal solution के predicted behavior के बीच deviation",
+        "Solution में solute की concentration",
+        "Solution का pH",
+        "Solution की viscosity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Activity coefficient (γ) एक factor है जो real solutions के लिए ideal behavior के predictions को correct करता है। Ideal solution के लिए activity coefficient = 1। जब activity coefficient 1 से अलग है तो यह दर्शाता है कि solution ideal से deviate कर रहा है। Non-ideal interactions (positive या negative deviations) के कारण activity coefficient 1 से अलग हो जाता है। High ionic strength वाले solutions में activity coefficients significantly differ करते हैं। Options B, C, D बिल्कुल अलग concepts हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q36",
+      "question": "Osmotic pressure का SI unit क्या है?",
+      "options": [
+        "Pascal (Pa) या Atmosphere (atm)",
+        "Joule (J)",
+        "Kelvin (K)",
+        "Mole (mol)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Osmotic pressure pressure की एक unit है। इसका SI unit Pascal (Pa) है, या कभी-कभी atmosphere (atm) में भी express किया जाता है। Osmotic pressure equation: π = i × M × R × T, जहाँ π pressure है, M molarity है, T temperature है। Option B (Joule) energy की unit है। Option C (Kelvin) temperature की unit है। Option D (Mole) amount of substance की unit है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q37",
+      "question": "Reverse osmosis में किस बात की जरूरत पड़ती है?",
+      "options": [
+        "Osmotic pressure से अधिक external pressure लागू करना ताकि solvent hypertonic solution से hypotonic की ओर flow करे",
+        "किसी special membrane की जरूरत नहीं",
+        "तापमान को boiling point तक raise करना",
+        "Strong acid या base का use करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse osmosis में naturally osmotic pressure के विरुद्ध जाने के लिए external pressure लागू करना पड़ता है। जब applied external pressure osmotic pressure से अधिक होता है, तब solvent hypertonic (concentrated) solution से hypotonic (dilute) की ओर flow करता है। यह principle पानी को desalinate करने में use होता है। Option B गलत है - semi-permeable membrane जरूरी है। Option C गलत है - heat की जरूरत नहीं है। Option D irrelevant है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q38",
+      "question": "Hypertonic solution किसे कहते हैं?",
+      "options": [
+        "वह solution जिसमें solute की concentration ज्यादा है reference solution से",
+        "वह solution जिसमें solvent की concentration ज्यादा है",
+        "वह solution जो liquid नहीं है",
+        "वह solution जिसका pH 7 है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hypertonic solution वह होता है जिसमें solute की concentration किसी reference (जैसे cell या other solution) से अधिक होती है। जब cell को hypertonic solution में रखा जाता है तो water cell से बाहर निकलती है (osmosis), और cell shrink (crenation) हो जाता है। Hypotonic solution विपरीत है - इसमें solute concentration कम होता है। Isotonic solution में दोनों sides पर concentration बराबर होता है। Options B, C, D definitions नहीं हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q39",
+      "question": "Viscosity की temperature dependence को निम्नलिखित में से कौन सा equation describe करता है?",
+      "options": [
+        "Andrade equation: η = A·e^(B/T) या η = A·e^(Ea/RT)",
+        "Boyle's law",
+        "Ideal gas law",
+        "Clausius-Clapeyron equation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Andrade equation (Andrade's viscosity equation) liquid की viscosity की temperature dependence को describe करता है। यह exponential form में है: η = A·e^(B/T) जहाँ η viscosity है, A और B constants हैं, T temperature है। इसे alternatively लिखा जा सकता है: η = A·e^(Ea/RT) जहाँ Ea activation energy है। जब temperature बढ़ता है तो liquid के molecules को अधिक thermal energy मिलता है जिससे viscosity कम हो जाती है। Option B gas की pressure से relate है। Option C gas law है। Option D phase transitions से relate है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q40",
+      "question": "Clausius-Clapeyron equation किसके लिए use होता है?",
+      "options": [
+        "Vapor pressure और temperature के बीच relationship determine करने के लिए",
+        "Density को calculate करने के लिए",
+        "pH को calculate करने के लिए",
+        "Boiling point को predict करने के लिए"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clausius-Clapeyron equation two-phase equilibrium में vapor pressure (P) और temperature (T) के relationship को describe करता है। Equation form: ln(P2/P1) = -ΔHvap/R × (1/T2 - 1/T1)। यह किसी liquid का vapor pressure जानने से अलग temperature पर vapor pressure predict करने के लिए use होता है। यह phase transition enthalpy और temperature से relate करता है। Option B, C unrelated हैं। Option D indirectly possible है लेकिन primary purpose vapor pressure से relate करना है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q41",
+      "question": "पानी की surface tension लगभग कितनी होती है?",
+      "options": [
+        "72 dyne/cm या 0.072 N/m",
+        "100 dyne/cm या 0.1 N/m",
+        "50 dyne/cm या 0.05 N/m",
+        "200 dyne/cm या 0.2 N/m"
+      ],
+      "correctIndex": 2,
+      "explanation": "पानी की surface tension (liquid-air interface पर) लगभग 72 dyne/cm (CGS) या 0.072 N/m (SI) है 20°C पर। यह hydrogen bonding की वजह से high है। तापमान बढ़ने से surface tension कम होती है क्योंकि more thermal agitation होती है। विभिन्न substances की surface tensions अलग होती हैं - mercury सबसे अधिक (~486 dyne/cm), oils सबसे कम (~20-30 dyne/cm)। Options B, C, D गलत numerical values देते हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q42",
+      "question": "Mercury की surface tension पानी से क्यों अधिक है?",
+      "options": [
+        "Mercury के atoms के बीच metallic bonding बहुत मजबूत है और mercury cohesive forces बहुत high हैं",
+        "Mercury का boiling point अधिक है",
+        "Mercury liquid है और पानी नहीं",
+        "Mercury non-toxic है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mercury की surface tension (~486 dyne/cm) पानी से (~72 dyne/cm) लगभग 6-7 गुना अधिक है। इसका कारण mercury के atoms के बीच metallic bonding बहुत मजबूत होना है। Mercury liquid state में है फिर भी इसके cohesive forces (atom-to-atom attraction) बहुत अधिक है। इसके कारण mercury बूँदों का बनाता है और glass के साथ meniscus convex बनाता है (capillary depression)। Option B तो वास्तव में mercury का boiling point पानी से अधिक है लेकिन यह surface tension का reason नहीं है। Options C और D irrelevant हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q43",
+      "question": "निम्नलिखित में से कौन सा statement van der Waals forces के बारे में सही है?",
+      "options": [
+        "ये सभी molecules के बीच present होती हैं चाहे polar हों या non-polar",
+        "ये केवल polar molecules के बीच होती हैं",
+        "ये केवल ionic compounds में होती हैं",
+        "ये केवल metals में होती हैं"
+      ],
+      "correctIndex": 2,
+      "explanation": "Van der Waals forces (कभी-कभी London dispersion forces भी कहते हैं) सभी molecules के बीच present होती हैं - polar हों या non-polar। लेकिन non-polar molecules के बीच ये एकमात्र intermolecular force होती हैं (जैसे noble gases, hydrocarbons)। Polar molecules में dipole-dipole और/या hydrogen bonding के साथ-साथ van der Waals भी present होती है। यह instantaneous dipoles से originate होती है। Options B, C, D गलत हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q44",
+      "question": "किस temperature पर पानी का density maximum होता है?",
+      "options": [
+        "4°C",
+        "0°C",
+        "100°C",
+        "-40°C"
+      ],
+      "correctIndex": 2,
+      "explanation": "पानी का density 4°C पर maximum होता है (~1.0 g/cm³ exactly)। यह एक anomaly है पानी की। 0°C से 4°C तक पानी heating पर contract (shrink) करता है, इसलिए density बढ़ता है। 4°C के ऊपर normal thermal expansion होता है। यह hydrogen bonding की complex structure की वजह से होता है। इसका महत्व यह है कि बर्फ पानी पर तैरती है (ice की density पानी से कम है), जिससे aquatic life survive कर सकते हैं। 0°C पर density कम है क्योंकि ice बनने लगता है। 100°C और -40°C पर तो पानी liquid नहीं है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q45",
+      "question": "Van der Waals equation में constant 'b' का महत्व क्या है?",
+      "options": [
+        "ये molecular volume को represent करता है - real gas के molecules का अपना volume होता है",
+        "ये intermolecular attractive forces को represent करता है",
+        "ये gas का density represent करता है",
+        "ये temperature को represent करता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Van der Waals equation में constant 'b' (excluded volume) molecular volume को represent करता है। यह fact का correction है कि ideal gas में molecules का volume negligible माना जाता है, लेकिन real gas में molecules का actual volume होता है। इसलिए available volume (V - n·b) होता है, पूरा V नहीं। Constant 'a' intermolecular attractive forces को represent करता है। बड़े molecules का 'b' बड़ा होता है। Option B गलत है - यह 'a' का काम है। Options C और D unrelated हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q46",
+      "question": "दो immiscible liquids के बीच interfacial tension किससे related होती है?",
+      "options": [
+        "दोनों liquids के बीच intermolecular forces की strength से - जितने मजबूत forces, उतना कम interfacial tension",
+        "केवल boiling points से",
+        "केवल densities से",
+        "Color से"
+      ],
+      "correctIndex": 2,
+      "explanation": "Interfacial tension (दो immiscible liquids के बीच का tension, जैसे oil-water interface) उन दोनों liquids के बीच intermolecular forces की compatibility पर निर्भर करती है। अगर दोनों similar forces (polarity, hydrogen bonding potential) हों तो वे miscible होते हैं और interfacial tension कम होती है। अगर बहुत अलग हों (जैसे oil और water) तो interfacial tension high होती है। Options B, C, D गलत factors हैं। Interfacial tension surface tension जैसा ही एक measure है लेकिन दो तरल phases के बीच।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q47",
+      "question": "Supercritical fluid क्या होती है?",
+      "options": [
+        "एक fluid जो temperature और pressure के critical point से ऊपर होती है, जहाँ liquid-gas distinction मिट जाता है",
+        "एक very dense gas",
+        "एक liquid जो freezing point से नीचे है",
+        "एक gas जो high pressure में रखी जाती है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Supercritical fluid (SCF) एक state है जब substance का temperature Tc (critical temperature) से ऊपर और pressure Pc (critical pressure) से ऊपर होता है। इस state में liquid और gas के बीच distinction disappear हो जाता है - ये एक single phase होती है जिसमें दोनों की properties होती हैं (gas की density like, liquid की solvent properties)। Supercritical CO2 (scCO2) industrial applications में use होता है - extraction, dyeing, cleaning। Option B केवल very dense gas से ज्यादा है। Options C और D गलत हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q48",
+      "question": "Joule-Thomson effect क्या है?",
+      "options": [
+        "Gas को throttle करते समय (expansion through valve) temperature में परिवर्तन, जो Inversion temperature से relate है",
+        "Gas का boil करना",
+        "Gas का freeze करना",
+        "Gas का condense करना"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joule-Thomson effect वह phenomenon है जब gas को restrict एक valve के through आने दिया जाता है (isenthalpic expansion) और इसके result में temperature change होता है। कुछ gases (जैसे CO2, N2 कम temp पर) cooling होती हैं (positive J-T coefficient), जबकि अन्य (जैसे He, H2 जब बहुत high temp पर नहीं) warming होती हैं (negative coefficient)। Inversion temperature वह होता है जहाँ J-T coefficient sign बदलता है। ये intermolecular forces पर निर्भर करता है। Options B, C, D ये ordinary phase transitions हैं, J-T effect नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q49",
+      "question": "Gibbs adsorption isotherm किसे describe करता है?",
+      "options": [
+        "Surface पर substance का accumulation किस प्रकार temperature और concentration से relate है",
+        "Liquid का boil करने की सतह",
+        "Gas का liquefaction curve",
+        "Solid का melting curve"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gibbs adsorption isotherm (Gibbs adsorption equation) बताता है कि किसी interface (जैसे air-liquid) पर कोई substance किस सीमा तक accumulate होता है। यह surface tension (γ) को concentration (c) से relate करता है। Equation: dγ = -Γ·dμ = -RT·Γ·d(ln c)। Surfactants (soaps, detergents) negative adsorption isotherm show करते हैं - interface पर accumulate होकर surface tension कम करते हैं। यह colloidal chemistry में महत्वपूर्ण है। Options B, C, D अलग topics हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q50",
+      "question": "Polymer की glass transition temperature (Tg) क्या है?",
+      "options": [
+        "वह temperature जहाँ polymer rubbery state से glassy (brittle) state में transition होता है",
+        "Polymer का melting point",
+        "Polymer का boiling point",
+        "Polymer का decomposition temperature"
+      ],
+      "correctIndex": 2,
+      "explanation": "Glass transition temperature (Tg) एक polymer की वह specific temperature है जहाँ यह flexible/rubbery state से rigid/glassy state में transition होता है (या reverse, जब heating/cooling करते हैं)। Tg से नीचे polymer brittle और hard होता है; Tg से ऊपर polymer flexible और rubbery होता है। यह polymer chain की molecular mobility पर निर्भर करता है। उदाहरण: polystyrene का Tg ~100°C है। यह melting point (Tm) से अलग है - Tm जहाँ crystalline order disappear होती है। Options B, C, D गलत definitions हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q51",
+      "question": "निम्नलिखित में से कौन सी intermolecular force सबसे मजबूत है?",
+      "options": [
+        "Hydrogen bonding",
+        "Dipole-dipole interaction",
+        "London dispersion forces",
+        "Ion-induced dipole interaction"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intermolecular forces की strength ranking: Hydrogen bonding > Ion-dipole > Dipole-dipole > London dispersion। Hydrogen bonding (जब H atom O, N, या F से bonded हो) सबसे मजबूत होती है क्योंकि इसमें high electronegativity difference और partial charges की बड़ी magnitude होती है। Ion-dipole भी बहुत strong होती है अगर large ions हों। Dipole-dipole moderate strength की है। London dispersion सबसे कमजोर है। यह ranking boiling points और melting points को explain करती है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q52",
+      "question": "किसी liquid की viscosity किससे सबसे अधिक प्रभावित होती है?",
+      "options": [
+        "Intermolecular forces की strength से और molecular structure से",
+        "केवल liquid की color से",
+        "केवल liquid की boiling point से",
+        "केवल liquid की density से"
+      ],
+      "correctIndex": 2,
+      "explanation": "Viscosity मुख्य रूप से intermolecular forces (जितने मजबूत, viscosity जितनी अधिक) और molecular structure (branched structures अक्सर lower viscosity) से प्रभावित होती है। Hydrogen bonding वाली liquids (जैसे glycerol, honey) बहुत high viscosity दिखाती हैं। Temperature से भी strongly affect होती है - जब temperature बढ़ता है तो viscosity घटती है। Option B color से कोई relation नहीं। Option C boiling point से indirect relation हो सकता है। Option D density से directly related नहीं है (water की density high है पर viscosity moderate है)।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q53",
+      "question": "Stokes' law किसके लिए use होती है?",
+      "options": [
+        "किसी sphere के fluid में terminal velocity को determine करने के लिए, जहाँ बल = 6πηrv",
+        "Gas की viscosity calculate करने के लिए",
+        "Liquid का boiling point determine करने के लिए",
+        "Surface tension measure करने के लिए"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stokes' law किसी small sphere के terminal velocity को describe करती है जब वह viscous fluid में move करता है। Equation: F_drag = 6πηrv, जहाँ η viscosity है, r sphere की radius है, v velocity है। जब terminal velocity reach हो जाता है तब drag force gravitational force के बराबर होता है। यह law viscosity measure करने में use होती है (viscometer बनाने में)। यह laminar flow के लिए valid है। Options B, C, D unrelated हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q54",
+      "question": "Ideal solution के लिए निम्नलिखित में से कौन सा statement true है?",
+      "options": [
+        "ΔH_mixing = 0 और ΔV_mixing = 0, क्योंकि solute-solvent interactions = solvent-solvent interactions",
+        "ΔH_mixing हमेशा negative होता है",
+        "ΔH_mixing हमेशा positive होता है",
+        "कोई volume change नहीं होता है लेकिन enthalpy change होता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ideal solution के लिए ΔH_mixing = 0 (no heat of mixing) और ΔV_mixing = 0 (no volume change) होते हैं क्योंकि solute-solvent interactions solvent-solvent और solute-solute interactions के समान होते हैं। Real solutions में typically ΔH_mixing ≠ 0 और/या ΔV_mixing ≠ 0 होते हैं। Positive ΔH_mixing endothermic mixing को indicate करता है (solute-solvent interactions weaker हैं), negative exothermic को (solute-solvent interactions stronger हैं)। Option B और C केवल specific cases के लिए true हो सकते हैं, ideal solutions के general case के लिए नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q55",
+      "question": "Raoult's law किस प्रकार के solutions के लिए strictly valid है?",
+      "options": [
+        "Ideal solutions के लिए, जहाँ volatile component का partial pressure उसके mole fraction से proportional है",
+        "Non-ideal solutions के लिए",
+        "Dilute solutions के लिए जहाँ solute non-volatile हो",
+        "सभी solutions के लिए"
+      ],
+      "correctIndex": 2,
+      "explanation": "Raoult's law ideal solutions के लिए strictly valid है। यह कहती है कि किसी volatile component का partial pressure = (pure liquid का vapor pressure) × (solution में component का mole fraction)। P_A = P_A^0 × x_A। Real solutions Raoult's law से deviate करते हैं - positive deviation (ΔH_mixing > 0, intermolecular forces weaker हों) या negative deviation (ΔH_mixing < 0, intermolecular forces stronger हों)। Option B गलत है। Option C partially correct है - dilute solutions ideal behavior approximate करते हैं लेकिन strictly Raoult's law follow नहीं करते। Option D गलत है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q56",
+      "question": "Azeotropic solution किसे कहते हैं?",
+      "options": [
+        "एक solution जिसका composition distillation से नहीं बदलता - बिंदु तक उसी composition के साथ boil करता है",
+        "एक solution जो crystal बनाता है",
+        "एक solution जो heat emit करता है",
+        "एक solution जो colored होता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Azeotropic solution (या azeotrope) एक special binary solution है जहाँ liquid और vapor का composition बिल्कुल same होता है। Distillation से यह composition नहीं बदल सकता - it behaves like एक single component की तरह boil करता है। उदाहरण: 95.6% ethanol + 4.4% water का azeotrope 78.15°C पर boil करता है, both liquid और vapor same composition के। Azeotropes non-ideal behavior (positive या negative deviations) की वजह से बनते हैं। Options B, C, D unrelated हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q57",
+      "question": "Hydrophobic interaction किसे कहते हैं?",
+      "options": [
+        "Non-polar molecules (या parts thereof) का polar solvent से दूर रहने की tendency, जिससे वे एक-दूसरे से attract होते हैं",
+        "Polar molecules का polar solvent में dissolve करना",
+        "Hydrogen bonding का दूसरा नाम",
+        "Ionic bonding का दूसरा नाम"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hydrophobic interaction (जल से दूरी) वह phenomenon है जहाँ non-polar molecules (या protein के non-polar parts) water से दूर रहते हैं और एक-दूसरे को attract करते हैं। यह दरअसल water-water hydrogen bonding को maximize करने की tendency है - अगर non-polar molecule को disperse करोगे तो hydrogen bonding networks disturb होंगे। इसलिए non-polar molecules cluster करते हैं। यह protein folding और biological membranes का fundamental है। Option B hydrophilic interaction है। Options C और D अलग phenomena हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q58",
+      "question": "Critical opalescence क्या है?",
+      "options": [
+        "Critical point के near तेजी से density fluctuations की वजह से light scattering जिससे fluid turbid/cloudy दिखती है",
+        "किसी liquid का color changing",
+        "Solid का melting",
+        "Gas का condensation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Critical opalescence एक optical phenomenon है जो substance को critical point के पास दिखाई देती है। Critical point के पास density fluctuations बहुत बड़े और तेजी से होते हैं, जिससे light scattering होती है और fluid turbid/cloudy दिखती है (opalescent appearance)। यह correlations length बहुत बड़ी हो जाती है critical point पर। यह purely optical effect है - substance की chemical nature नहीं बदलती। Options B, C, D phase changes हैं, critical point phenomena नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q59",
+      "question": "Nucleation किसे कहते हैं?",
+      "options": [
+        "एक new phase (जैसे liquid droplet या crystal) का formation शुरू होना, जिसमें microscopic cluster बनता है जो growth कर सकते हैं",
+        "Molecule का divide होना",
+        "Atom का split होना",
+        "Chemical reaction"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nucleation वह initial process है जहाँ किसी new phase के बीज (seed/nucleus) बनते हैं। उदाहरण: supersaturated solution में crystal nucleation, supercooled water में ice crystal formation, condensation में water droplet nucleation। Nucleus बनने के लिए thermodynamic barrier overcome करना पड़ता है। Nucleation दो प्रकार की है: homogeneous (no external surface) और heterogeneous (dust particles या container walls पर)। जब nucleus एक critical size से बड़ा हो जाए तब वह stable हो जाता है और growth शुरू होती है। Options B, C, D गलत हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q60",
+      "question": "Ostwald ripening क्या है?",
+      "options": [
+        "Colloidal dispersion में छोटे particles का dissolve होना और बड़े particles पर फिर से deposit होना, जिससे बड़े particles और भी बड़े हो जाते हैं",
+        "Liquid का boil करना",
+        "Crystal का melt करना",
+        "Particle का break होना"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ostwald ripening (या Lifshitz-Slyozov growth) colloidal systems में होने वाली एक aging process है। Thermodynamically, बड़े particles छोटे से stable होते हैं (Kelvin effect की वजह से)। समय के साथ छोटे particles dissolve हो जाते हैं और उनके molecules बड़े particles पर deposit होते हैं, जिससे बड़े particles और भी बड़े हो जाते हैं। यह particle size distribution को coarsen कर देती है। यह colloids की shelf life को limit करती है। Options B, C, D अलग processes हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q61",
+      "question": "Water की anomalous density behavior को समझाइए: 4°C पर maximum density क्यों होती है?",
+      "options": [
+        "Hydrogen bonding की वजह से पानी जम़ते समय अपने ठोस रूप (बर्फ) में less dense हो जाता है क्योंकि hydrogen bonds से arranged crystal structure बनता है जिसमें बहुत सारी empty space होती है; 0-4°C तक यह प्रभाव इतना अधिक नहीं होता; 4°C thermal expansion से ज्यादा घनिष्ठता प्रभाव महत्वपूर्ण हो जाता है",
+        "पानी में impurities होती हैं",
+        "यह सिर्फ एक coincidence है",
+        "महासागरों में salt की वजह से"
+      ],
+      "correctIndex": 3,
+      "explanation": "पानी की anomalous behavior निम्नानुसार है: hydrogen bonding की वजह से जब पानी 4°C से 0°C की ओर जाता है तब crystalline ice की ओर बढ़ने लगता है। Ice में hydrogen bonding का 3D tetrahedral network एक open structure बनाता है जिसमें बहुत सारी empty space होती है - इसलिए ice का density पानी से कम है (ice तैरती है)। 0-4°C के बीच पानी partially ordered state में है जहाँ hydrogen bonding से ordering बढ़ रही है पर अभी liquid state में है। तापमान जैसे-जैसे बढ़ता है 4°C के बाद normal thermal expansion dominant होती है। इसलिए 4°C पर density maximum है। यह aquatic ecosystems के लिए crucial है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q62",
+      "question": "एक gas को van der Waals equation से describe किया जा रहा है। यदि pressure बहुत कम है, तब van der Waals equation किस equation में convert हो जाता है?",
+      "options": [
+        "Ideal gas equation (PV = nRT), क्योंकि दोनों corrections (a और b) negligible हो जाते हैं",
+        "Boyle's law",
+        "Charles's law",
+        "कोई नहीं - van der Waals equation always अलग रहती है"
+      ],
+      "correctIndex": 3,
+      "explanation": "Van der Waals equation: (P + an²/V²)(V - nb) = nRT। जब pressure बहुत कम होता है, तब particles बहुत दूर होते हैं एक-दूसरे से। इसका मतलब: (1) an²/V² term negligible हो जाता है क्योंकि V बहुत बड़ा है, (2) nb term negligible हो जाता है V के मुकाबले। इसलिए equation simplified होकर PV = nRT (ideal gas equation) बन जाता है। Conversely, high pressure पर दोनों corrections महत्वपूर्ण हो जाते हैं। कम density gases (जैसे noble gases high temperature पर) ideal behavior show करती हैं। Options B और C specific relationships हैं, complete description नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q63",
+      "question": "एक mixture में total vapor pressure Raoult's law के अनुसार 750 mmHg है, लेकिन experimentally measured 800 mmHg है। यह किस प्रकार का deviation दिखाता है?",
+      "options": [
+        "Positive deviation, क्योंकि actual vapor pressure ideal prediction से अधिक है, जिसका मतलब intermolecular forces weaker हैं solution में pure components के relative में",
+        "Negative deviation",
+        "Ideal behavior",
+        "Data में error है"
+      ],
+      "correctIndex": 3,
+      "explanation": "Positive deviation तब होता है जब actual vapor pressure Raoult's law के predicted value से अधिक हो। यह इंगित करता है कि solute-solvent interactions weaker हैं pure solvent-solvent interactions से। इसलिए molecules को solution से escape करना easier है। Positive deviation का मतलब ΔH_mixing > 0 (endothermic) भी है - mixing में energy required है। उदाहरण: benzene + toluene (अलग-अलग ring structures) positive deviation show करते हैं। Negative deviation होता है जब actual < predicted, जिसका मतलब stronger intermolecular interactions हैं। Option B गलत है। Option C असत्य है क्योंकि deviation clear है। Option D possible नहीं है - data consistent है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q64",
+      "question": "एक solid का melting point दबाव से कैसे प्रभावित होता है?",
+      "options": [
+        "Clausius-Clapeyron equation के अनुसार, जहाँ slope (dT/dP) = ΔH_fus/(T·ΔV_fus); अगर solid का volume liquid से अधिक है तो slope negative है (melting point दबाव से घटता है) जैसे ice, अगर liquid अधिक dense है तो melting point बढ़ता है",
+        "Melting point हमेशा pressure से बढ़ता है",
+        "Melting point हमेशा pressure से घटता है",
+        "Pressure का कोई प्रभाव नहीं"
+      ],
+      "correctIndex": 3,
+      "explanation": "Melting point पर pressure का प्रभाव Clausius-Clapeyron equation द्वारा दिया जाता है: dT/dP = ΔH_fus/(T·ΔV_fus)। यहाँ ΔH_fus enthalpy of fusion है, ΔV_fus = V_liquid - V_solid है। अगर ΔV_fus > 0 (liquid अधिक dense है जैसे ज्यादातर substances में), तब slope positive है - pressure बढ़ने से melting point बढ़ता है। लेकिन anomalously अगर ΔV_fus < 0 (solid अधिक dense है जैसे ice में), तब slope negative है - pressure बढ़ने से melting point घटता है। बर्फ पर pressure लगाने से melting point घटती है, इसलिए ice skating संभव है। Option B और C specific cases के लिए सही हो सकते हैं लेकिन general नहीं है।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q65",
+      "question": "25°C पर एक substance की vapor pressure 0.5 atm है। Clausius-Clapeyron equation का use करके 50°C पर vapor pressure calculate करें। दिया गया है: ΔH_vap = 40 kJ/mol, R = 8.314 J/(mol·K)।",
+      "options": [
+        "लगभग 1.5-1.7 atm",
+        "लगभग 0.25 atm",
+        "लगभग 2.0 atm",
+        "लगभग 0.1 atm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Clausius-Clapeyron equation: ln(P2/P1) = -ΔH_vap/R × (1/T2 - 1/T1)। दिया गया है: P1 = 0.5 atm, T1 = 298 K (25°C), T2 = 323 K (50°C), ΔH_vap = 40000 J/mol, R = 8.314 J/(mol·K)।\nहल:\n1/T2 - 1/T1 = 1/323 - 1/298 = 0.003096 - 0.003356 = -0.00026 K^-1\nln(P2/P1) = -(40000/8.314) × (-0.00026) = 4807.9 × 0.00026 = 1.25\nP2/P1 = e^1.25 = 3.49\nP2 = 0.5 × 3.49 = 1.745 atm ≈ 1.5-1.7 atm\nOption B, C, D गलत calculations हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q66",
+      "question": "एक liquid का surface tension 72 dyne/cm है। इस liquid की एक droplet 1 mm radius की है। Droplet के अंदर excess pressure (Laplace pressure) calculate करें। Formula: ΔP = 2γ/r (एक droplet के लिए)।",
+      "options": [
+        "लगभग 1440 Pa या 14.4 cmH2O",
+        "लगभग 100 Pa",
+        "लगभग 5000 Pa",
+        "लगभग 500 Pa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Laplace pressure एक curved interface के अंदर excess pressure है।\nFormula: ΔP = 2γ/r\nदिया गया है: γ = 72 dyne/cm = 0.072 N/m, r = 1 mm = 0.001 m\nहल:\nΔP = 2 × 0.072 / 0.001 = 0.144 / 0.001 = 144 Pa\nया CGS में: ΔP = 2 × 72 / 0.1 cm = 1440 dyne/cm² = 1440 Pa ≈ 14.4 cmH2O\nयह excess pressure droplet को छोटा droplets में break होने से रोकता है।\nOptions B, C, D गलत numerical values हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q67",
+      "question": "किसी liquid के boiling point में elevation 0.5°C है जब 1 mole non-volatile solute को 1000 g solvent में dissolve किया जाए। इस solvent का ebullioscopic constant (Kb) क्या है? Formula: ΔTb = Kb × m।",
+      "options": [
+        "0.5 K/mol या 0.5°C/mol",
+        "1.0 K/mol",
+        "2.0 K/mol",
+        "0.25 K/mol"
+      ],
+      "correctIndex": 3,
+      "explanation": "BoilingPoint elevation: ΔTb = Kb × m\nदिया गया है: ΔTb = 0.5°C, solute = 1 mole, solvent = 1000 g = 1 kg\nMolality (m) = moles of solute / kg of solvent = 1 / 1 = 1 mol/kg\nहल:\nKb = ΔTb / m = 0.5 / 1 = 0.5 K/mol\nयह water के लिए theoretical value 0.52 K/mol के करीब है। Different solvents के अलग-अलग Kb values होते हैं।\nOptions B, C, D गलत calculations हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q68",
+      "question": "किसी liquid का freezing point depression 1.86°C है जब 1 mole non-volatile solute को 1000 g solvent में dissolve किया जाए। इस solvent का cryoscopic constant (Kf) क्या है? Formula: ΔTf = Kf × m।",
+      "options": [
+        "1.86 K/mol या 1.86°C/mol",
+        "0.93 K/mol",
+        "3.72 K/mol",
+        "0.5 K/mol"
+      ],
+      "correctIndex": 3,
+      "explanation": "Freezing point depression: ΔTf = Kf × m\nदिया गया है: ΔTf = 1.86°C, solute = 1 mole, solvent = 1000 g = 1 kg\nMolality (m) = 1 mol/kg\nहल:\nKf = ΔTf / m = 1.86 / 1 = 1.86 K/mol\nयह water के लिए known value 1.86 K/mol (या 1.853) है - यह exactly match करता है। अलग-अलग solvents के अलग Kf होते हैं।\nOptions B, C, D गलत values हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q69",
+      "question": "एक solution में osmotic pressure 25 atm है 27°C पर। इस solution की molarity क्या है? Formula: π = i × M × R × T (i = 1 non-electrolyte के लिए), R = 0.0821 L·atm/(mol·K)।",
+      "options": [
+        "लगभग 1.0 M",
+        "लगभग 0.5 M",
+        "लगभग 2.0 M",
+        "लगभग 5.0 M"
+      ],
+      "correctIndex": 3,
+      "explanation": "Osmotic pressure: π = i × M × R × T\nदिया गया है: π = 25 atm, T = 27 + 273 = 300 K, R = 0.0821 L·atm/(mol·K), i = 1 (non-electrolyte)\nहल:\nM = π / (i × R × T) = 25 / (1 × 0.0821 × 300) = 25 / 24.63 = 1.015 M ≈ 1.0 M\nOsmotic pressure colligative property है और very high होती है - इसलिए reverse osmosis में बहुत pressure चाहिए।\nOptions B, C, D गलत calculations हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q70",
+      "question": "Van der Waals equation से लगभग critical temperature (Tc) को determine करने के लिए निम्नलिखित में से कौन सा सही है?",
+      "options": [
+        "Tc = 8a/(27Rb), जहाँ a और b van der Waals constants हैं, और critical pressure Pc = a/(27b²) है",
+        "Tc = a/b",
+        "Tc = a/(2b)",
+        "Tc = 2a/b"
+      ],
+      "correctIndex": 3,
+      "explanation": "Van der Waals equation से critical constants derive होते हैं। Critical point पर:\nTc = 8a/(27Rb)\nPc = a/(27b²)\nVc = 3b\nये derive होते हैं van der Waals equation के partial derivatives को critical point पर zero set करके। यह approximation real gases के critical behavior को surprisingly well predict करती है, हालांकि quantitatively कुछ deviation होती है।\nOptions B, C, D incorrect formulas हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q71",
+      "question": "किसी gas के compressibility factor (Z) को निम्नलिखित में से क्या कहते हैं?",
+      "options": [
+        "Z = PV/(nRT), जो ideal gas से deviation को measure करता है; ideal gas के लिए Z = 1, real gas के लिए Z ≠ 1",
+        "Z gas की viscosity है",
+        "Z surface tension है",
+        "Z density है"
+      ],
+      "correctIndex": 3,
+      "explanation": "Compressibility factor (Z) real gas के ideal gas से deviation को quantify करता है।\nZ = PV/(nRT)\nIdeal gas के लिए: Z = 1 (exactly)\nReal gas के लिए: Z ≠ 1\n- अगर Z < 1: intermolecular attractive forces predominate हैं (pressure कम)\n- अगर Z > 1: molecular volume effects predominate हैं (pressure अधिक)\nZ different temperature और pressure पर अलग values लेता है। यह van der Waals equation से भी relate करता है। Option B, C, D unrelated concepts हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q72",
+      "question": "पानी और ethanol का एक mixture बनाया गया है। निम्नलिखित में से क्या संभव है?",
+      "options": [
+        "Negative deviation from Raoult's law क्योंकि एक water में सभी H-donors/acceptors groups में hydrogen bonding के लिए sites हैं, लेकिन ethanol केवल one OH group से है; जब mix होते हैं तो synergistic hydrogen bonding होती है जो pure liquids से stronger है",
+        "Positive deviation क्योंकि पानी और ethanol अलग-अलग हैं",
+        "कोई deviation नहीं",
+        "सिर्फ positive deviation possible है"
+      ],
+      "correctIndex": 3,
+      "explanation": "पानी और ethanol का mixture negative deviation दिखाता है Raoult's law से। कारण: जब दोनों mix होते हैं तब एक synergistic hydrogen bonding network बनता है जो pure liquids की hydrogen bonding से अधिक मजबूत है। पानी में multiple H-bond donors और acceptors sites हैं, ethanol का OH भी एक है। यह stronger intermolecular interactions lead करता है, इसलिए actual vapor pressure Raoult's prediction से कम है। इसके साथ mixing भी exothermic है (ΔH_mixing < 0)। यह negative deviation का एक classic example है।\nOptions B, C, D incorrect हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q73",
+      "question": "Viscosity के लिए Walther equation क्या देता है?",
+      "options": [
+        "यह viscosity-temperature relation को log-log scale में linear relation के रूप में express करता है, जो Andrade equation का modification है",
+        "यह surface tension calculate करता है",
+        "यह vapor pressure calculate करता है",
+        "यह diffusion coefficient calculate करता है"
+      ],
+      "correctIndex": 3,
+      "explanation": "Walther equation (ASTM D341 standard में) viscosity की temperature dependence को describe करता है:\nlog(log(ν + 0.7)) = A - B·log(T)\nजहाँ ν kinematic viscosity है, T absolute temperature है, A और B constants हैं।\nयह Andrade equation (η = A·e^(B/T)) का एक alternative form है जो better empirical fit देता है practical viscosity data के लिए। Walther equation पूरे temperature range में अधिक accurate है। Options B, C, D अलग properties calculate करते हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q74",
+      "question": "Helmholtz free energy (A) किसे represent करता है?",
+      "options": [
+        "A = U - TS (Internal energy minus temperature times entropy), जो constant temperature और volume पर thermodynamic potential है",
+        "यह kinetic energy है",
+        "यह enthalpy है",
+        "यह Gibbs free energy है"
+      ],
+      "correctIndex": 3,
+      "explanation": "Helmholtz free energy (A या F): A = U - TS\nयह thermodynamic potential है जो constant T और V conditions में काम करता है। ΔA natural driving force को represent करता है constant T, V process के लिए (जैसे closed rigid container में)। Spontaneous process के लिए ΔA < 0 होता है। Surface tension को भी Helmholtz free energy से relate किया जा सकता है।\nDifference:\n- Helmholtz (A): constant T, V के लिए\n- Gibbs (G = H - TS): constant T, P के लिए (अधिक common practical situations में)\nOptions B, C, D अलग properties हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q75",
+      "question": "एक liquid का surface tension 50 dyne/cm है। अगर temperature 20K बढ़ाया जाए तो surface tension में क्या change होगा अगर temperature coefficient -0.5 dyne/(cm·K) हो?",
+      "options": [
+        "Surface tension 10 dyne/cm घट जाएगी, नई value = 40 dyne/cm",
+        "Surface tension 10 dyne/cm बढ़ जाएगी",
+        "कोई change नहीं",
+        "Surface tension दोगुनी हो जाएगी"
+      ],
+      "correctIndex": 3,
+      "explanation": "Surface tension temperature के साथ decrease होती है क्योंकि thermal energy बढ़ने से molecular motion बढ़ता है और intermolecular forces का effect कम हो जाता है।\nChange in surface tension: Δγ = (dγ/dT) × ΔT\nदिया गया है: Initial γ = 50 dyne/cm, dγ/dT = -0.5 dyne/(cm·K), ΔT = 20 K\nहल:\nΔγ = (-0.5) × 20 = -10 dyne/cm\nFinal γ = 50 - 10 = 40 dyne/cm\nतो surface tension 10 dyne/cm घट गई।\nOptions B, C, D गलत हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q76",
+      "question": "एक polymer की glass transition temperature (Tg) को increase करने के लिए निम्नलिखित में से क्या किया जा सकता है?",
+      "options": [
+        "Polymer chains को cross-link करना (अधिक rigid structure) या polar side groups add करना जो stronger intermolecular interactions दें",
+        "Temperature कम करना",
+        "Molecular weight घटाना",
+        "Solvent add करना"
+      ],
+      "correctIndex": 3,
+      "explanation": "Glass transition temperature (Tg) को increase करने के तरीके:\n1. Cross-linking: ये polymer chain को restrict करता है और Tg को raise करता है (क्योंकि mobility कम होती है)\n2. Polar side groups: ये stronger intermolecular interactions (hydrogen bonding, dipole-dipole) create करते हैं, जिससे Tg बढ़ता है\n3. Plasticizers avoid करना या उन्हें हटाना\nUnderlying principle: Tg उस temperature पर होता है जहाँ polymer chain का molecular motion significantly increase होती है। अगर chains को restrict करोगे या stronger interactions होंगे तब higher energy (higher T) की जरूरत होगी mobility के लिए।\nOptions B, C, D Tg को decrease करते हैं, increase नहीं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q77",
+      "question": "किसी real gas के लिए दिया गया है: a = 3.64 bar·L²/mol² और b = 0.04267 L/mol (van der Waals constants for CO2)। इस gas के critical temperature (Tc) को approximate करें। Formula: Tc = 8a/(27Rb), R = 0.08314 bar·L/(mol·K)।",
+      "options": [
+        "लगभग 304 K (~ 31°C), जो CO2 के लिए expected value है",
+        "लगभग 200 K",
+        "लगभग 500 K",
+        "लगभग 100 K"
+      ],
+      "correctIndex": 3,
+      "explanation": "Critical temperature calculation:\nTc = 8a/(27Rb)\nदिया गया है: a = 3.64 bar·L²/mol², b = 0.04267 L/mol, R = 0.08314 bar·L/(mol·K)\nहल:\nTc = (8 × 3.64) / (27 × 0.08314 × 0.04267)\nNumerator = 29.12\nDenominator = 27 × 0.08314 × 0.04267 = 27 × 0.00355 = 0.0957\nTc = 29.12 / 0.0957 = 304.3 K ≈ 304 K ≈ 31°C\nयह CO2 का actual critical temperature है। Options B, C, D गलत values हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q78",
+      "question": "एक substance का melting point 250 K है and boiling point 400 K है (1 atm पर)। इस substance की triple point दबाव-तापमान diagram पर कहाँ होगी?",
+      "options": [
+        "Melting point (250 K) और boiling point (400 K) के बीच, approximately 150 K पर और 1 atm से कम दबाव पर (क्योंकि triple point हमेशा 1 atm से नीचे होता है)",
+        "Exactly 1 atm और 250 K पर",
+        "Exactly 1 atm और 325 K पर",
+        "1 atm से अधिक दबाव पर"
+      ],
+      "correctIndex": 3,
+      "explanation": "Triple point phase diagram पर एक unique बिंदु है जहाँ तीनों phases coexist करते हैं। Triple point pressure हमेशा normal atmospheric pressure (1 atm) से कम होता है किसी भी substance के लिए। Triple point temperature हमेशा melting point (normal pressure पर) से कम होता है क्योंकि triple point बहुत कम दबाव पर होता है।\n\nदिए गए substance के लिए:\n- Melting point = 250 K (1 atm पर)\n- Triple point तापमान < 250 K होगा\n- Triple point दबाव << 1 atm होगा\n\nJल का triple point 273.16 K (0.01°C) पर 611.7 Pa पर है - notice 273.15 K की बजाय 273.16 K है और pressure बहुत कम है।\n\nOption A सही reasoning देता है। Options B, C, D गलत positions हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q79",
+      "question": "Capillary rise का height (h) निम्नलिखित में से किन factors पर निर्भर करता है?",
+      "options": [
+        "Surface tension (γ), contact angle (θ), liquid density (ρ), tube radius (r), और gravity (g) से: h = 2γ cosθ / (ρgr)",
+        "केवल liquid की viscosity पर",
+        "केवल tube के length पर",
+        "केवल temperature पर"
+      ],
+      "correctIndex": 3,
+      "explanation": "Capillary rise height: h = 2γ cosθ / (ρgr)\n\nजहाँ:\n- γ = surface tension (higher होने से h बढ़ता है)\n- θ = contact angle (अगर θ छोटा है यानी cosθ बड़ा, h बढ़ता है)\n- ρ = liquid density (higher होने से h घटता है - भारी liquid ऊपर नहीं उठेगा)\n- r = capillary tube की radius (छोटी radius से ज्यादा h)\n- g = gravitational acceleration\n\nउदाहरण: water in glass में capillary rise होती है क्योंकि θ छोटा है (water glass को wet करता है)। Mercury में capillary depression होती है क्योंकि θ बड़ा है (>90°), इसलिए cosθ negative है।\n\nOptions B, C, D ये factors affect नहीं करते या very indirectly करते हैं।"
+    },
+    {
+      "id": "chem_states_of_matter_intermolecular_forces_q80",
+      "question": "यदि किसी liquid का viscosity 0.8 cP है (Centipoise) 25°C पर, तो यह किन units में होगी?",
+      "options": [
+        "0.8 cP = 0.008 dyne·s/cm² = 0.0008 Pa·s, क्योंकि 1 cP = 0.01 dyne·s/cm² = 0.001 Pa·s",
+        "0.8 cP = 0.8 Pa·s",
+        "0.8 cP = 8 dyne·s/cm²",
+        "0.8 cP = 0.8 N·s/m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Viscosity units conversion:\n1 Centipoise (cP) = 0.01 Poise (P) = 0.01 dyne·s/cm² (CGS)\n1 cP = 0.001 Pa·s = 0.001 N·s/m² (SI)\n\nइसलिए:\n0.8 cP = 0.8 × 0.001 Pa·s = 0.0008 Pa·s\n0.8 cP = 0.8 × 0.01 dyne·s/cm² = 0.008 dyne·s/cm²\n\nReferenceके लिए: पानी की viscosity ~1 cP है 20°C पर।\n\nOption B गलत है: 0.8 Pa·s = 800 cP (बहुत अधिक), शहद की तरह thick होगी।\nOption C गलत है: 8 dyne·s/cm² = 80 cP, गलत conversion।\nOption D गलत है: 0.8 N·s/m² = 800 cP, Option B जैसा ही गलत।"
+    }
+  ]
+}

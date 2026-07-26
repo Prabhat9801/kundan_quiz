@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u1",
+  "unitName": "Atomic Structure and Chemical Bonding",
+  "topic": "electronic_configuration",
+  "topicName": "Electronic Configuration (Pauli, Hund, Aufbau)",
+  "questions": [
+    {
+      "id": "chem_electronic_configuration_q1",
+      "question": "Pauli exclusion principle ke anusar ek atom ke kisi bhi do electrons ke chaaron quantum numbers (n, l, m, ms) same nahi ho sakte. Iska seedha parinaam yeh hai ki ek single orbital mein maximum kitne electrons rah sakte hain aur unka spin kaisa hona chahiye?",
+      "options": [
+        "2 electrons, opposite spin (ms = +1/2 aur -1/2) ke saath",
+        "1 electron, kisi bhi spin ke saath",
+        "4 electrons, same spin ke saath",
+        "3 electrons, do opposite aur ek neutral spin ke saath"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pauli exclusion principle ke anusar n, l, m teenon quantum numbers ek orbital ke sabhi electrons ke liye same hote hain, isliye do electrons ko alag rakhne ke liye chautha quantum number ms alag hona chahiye — yani +1/2 aur -1/2. Isse orbital mein maximum 2 electrons hi opposite spin ke saath fit ho sakte hain. Option B galat hai kyunki ek electron wale orbital mein bhi ms ek fixed value leta hai, lekin sawal maximum capacity ke baare mein hai. Option C aur D physically impossible hain kyunki spin quantum number sirf +1/2 ya -1/2 hi le sakta hai, teen ya char electrons ek orbital mein Pauli principle ka ullanghan (violation) karenge."
+    },
+    {
+      "id": "chem_electronic_configuration_q2",
+      "question": "Ek 3p orbital (n=3, l=1, m=0) mein do electrons maujood hain. Pauli exclusion principle ke anusar in dono electrons ke spin quantum number (ms) ki values kya hongi?",
+      "options": [
+        "Dono electrons ka ms = +1/2",
+        "Dono electrons ka ms = -1/2",
+        "Ek electron ka ms = +1/2 aur dusre ka ms = -1/2",
+        "Dono electrons ka ms = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jab n, l, aur m teeno quantum numbers same hain (yani dono electrons ek hi orbital mein hain), to Pauli exclusion principle ke anusar unka chautha quantum number ms alag hona zaroori hai, isliye ek electron +1/2 aur dusra -1/2 spin lega. Option A aur B Pauli principle ka ullanghan karenge kyunki tab chaaron quantum numbers identical ho jaate. Option D galat hai kyunki electron spin quantum number ki value kabhi 0 nahi hoti, sirf +1/2 ya -1/2 hoti hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q3",
+      "question": "Pauli exclusion principle se yeh bhi nishkarsh nikalta hai ki n=2 shell mein maximum kitne electrons samaa sakte hain?",
+      "options": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "n=2 shell mein 2s (2 electrons) aur 2p (6 electrons) subshells hote hain, isliye total maximum electrons = 2 + 6 = 8, jo general formula 2n^2 = 2(2)^2 = 8 se bhi match karta hai. Option A (4) sirf 2s subshell ke barabar hai, option B (6) sirf 2p subshell ke barabar hai, aur option D (10) n=3 shell ke 3s+3p subshells (2+6+... nahi, yeh to bhi galat combination hai) se confuse hone wala answer hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q4",
+      "question": "Kis quantum number ke through Pauli exclusion principle directly electron ke spin state ko describe karta hai?",
+      "options": [
+        "Spin quantum number (ms)",
+        "Principal quantum number (n)",
+        "Azimuthal quantum number (l)",
+        "Magnetic quantum number (m)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spin quantum number (ms) hi electron ke spin orientation (+1/2 ya -1/2) ko describe karta hai, aur Pauli exclusion principle isi quantum number ke through do electrons ko ek hi orbital mein differentiate karta hai. Option A (n) orbital ka size/energy level batata hai, option B (l) orbital ka shape (s,p,d,f) batata hai, aur option C (m) orbital ka space mein orientation batata hai — inme se koi bhi directly spin describe nahi karta."
+    },
+    {
+      "id": "chem_electronic_configuration_q5",
+      "question": "Niche diye gaye electronic arrangements mein se kaunsa Pauli exclusion principle ka ullanghan (violation) karta hai? (1) 1s orbital mein do electrons opposite spin ke saath (2) 2p orbital mein teen electrons, sabhi same spin (+1/2) ke saath alag-alag m values mein (3) 3d orbital mein ek electron",
+      "options": [
+        "Koi bhi ullanghan nahi karta",
+        "Arrangement (1)",
+        "Arrangement (2)",
+        "Arrangement (3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arrangement (1) mein do electrons alag m value nahi rakhte (same orbital) lekin unka ms opposite hai isliye yeh valid hai. Arrangement (2) mein teen electrons 2p ke teen alag orbitals (alag m values) mein hain, isliye unke n, l, m alag hain aur same spin hone se bhi Pauli ka ullanghan nahi hota (Pauli sirf same orbital ke electrons ke liye ms alag hone ki demand karta hai). Arrangement (3) mein sirf ek electron hai, koi conflict nahi. Isliye option D sahi hai — koi bhi arrangement Pauli principle ka ullanghan nahi karta."
+    },
+    {
+      "id": "chem_electronic_configuration_q6",
+      "question": "5 electrons wale 3d subshell (jisme 5 degenerate orbitals hote hain) mein Pauli exclusion principle aur Hund's rule dono ko satisfy karne wala sabse stable arrangement kya hoga?",
+      "options": [
+        "Sabhi 5 electrons paired, do orbitals khaali",
+        "Sabhi 5 electrons unpaired, ek-ek orbital mein",
+        "4 electrons paired mein aur 1 unpaired",
+        "3 electrons ek orbital mein aur 2 dusre mein"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hund's rule ke anusar degenerate orbitals mein electrons pehle singly (unpaired) fill hote hain taaki spin multiplicity maximum rahe, aur Pauli exclusion principle allow karta hai ki 5 orbitals mein 5 electrons alag-alag ms ke saath (sabhi +1/2, kyunki har orbital alag hai) fit ho jaayein. Isliye 3d^5 configuration mein sabhi 5 electrons unpaired rehte hain, jaise Mn2+ ya Fe3+ mein dekha jaata hai. Options A, B aur D Hund's rule ka ullanghan karte hain kyunki unmein electrons unnecessarily pair ho rahe hain jabki khaali degenerate orbitals available hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q7",
+      "question": "Ek orbital ka size, shape aur orientation kramashah kis-kis quantum number se determine hota hai, jinke combination se Pauli exclusion principle 'orbital identity' define karta hai?",
+      "options": [
+        "l (size), n (shape), ms (orientation)",
+        "n (size), ms (shape), l (orientation)",
+        "n (size), l (shape), m (orientation)",
+        "m (size), l (shape), n (orientation)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Principal quantum number (n) orbital ka size/energy level batata hai, azimuthal quantum number (l) orbital ka shape (s,p,d,f) define karta hai, aur magnetic quantum number (m) orbital ka space mein orientation batata hai. Yeh teen quantum numbers milkar ek unique orbital define karte hain, aur ms sirf us orbital ke andar electron ka spin state batata hai. Options B, C aur D quantum numbers ko unke actual physical significance se galat tareeke se jodte hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q8",
+      "question": "Agar kisi hypothetical universe mein Pauli exclusion principle apply nahi hota, to ek hi 1s orbital mein kitne electrons theoretically fit ho sakte the (spin restriction hatane par)?",
+      "options": [
+        "Sirf 2",
+        "Exactly 4",
+        "Exactly 8",
+        "Unlimited (jitne energy allow kare)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pauli exclusion principle hi wo restriction lagata hai jo ek orbital mein maximum 2 electrons (opposite spin ke saath) allow karta hai. Agar yeh principle na ho, to koi quantum-mechanical restriction nahi rahega jo electrons ko ek hi orbital mein bharne se roke, isliye theoretically unlimited electrons fit ho sakte the. Options A, C aur D specific numbers hain jo actually Pauli principle ke hone par apply hote hain (2 electrons), isliye yeh us scenario mein relevant nahi hain jab principle exist hi nahi karta."
+    },
+    {
+      "id": "chem_electronic_configuration_q9",
+      "question": "Pauli exclusion principle sirf electrons ke liye hi kyun applicable hota hai, protons ya neutrons ke internal arrangement ke liye bhi (nucleus ke andar) applicable hota hai — is principle ka fundamental basis kya hai?",
+      "options": [
+        "Yeh sabhi fermions (half-integer spin particles) ke liye applicable hai, sirf electrons ke liye nahi",
+        "Yeh sirf negatively charged particles ke liye applicable hai",
+        "Yeh sirf light particles ke liye applicable hai",
+        "Yeh sirf orbitals mein rehne wale particles ke liye applicable hai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pauli exclusion principle quantum mechanics ka ek general rule hai jo sabhi fermions (half-integer spin, jaise electrons, protons, neutrons) par lagu hota hai — isi wajah se nucleus mein protons aur neutrons bhi apne-apne energy levels mein Pauli restriction follow karte hain. Yeh charge (option B) ya mass/size (option C) par depend nahi karta, balki particle ke spin statistics par depend karta hai. Option D bhi incomplete hai kyunki protons/neutrons 'orbitals' mein nahi lekin nuclear energy levels mein bhi yeh principle follow hota hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q10",
+      "question": "Kisi bhi neutral atom mein maximum electrons ki sankhya jo n=3 principal shell mein rah sakte hain, Pauli exclusion principle se derive kiye gaye 2n^2 formula ke anusar kya hogi?",
+      "options": [
+        "18",
+        "8",
+        "32",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "2n^2 formula se n=3 ke liye maximum electrons = 2(3)^2 = 2 x 9 = 18, jo 3s(2) + 3p(6) + 3d(10) = 18 electrons ke barabar hai. Yeh formula seedhe Pauli exclusion principle se derive hota hai kyunki har subshell mein maximum electrons unke orbitals ki sankhya x 2 (Pauli limit) hote hain. Option A (8) n=2 shell ka answer hai, option C (32) n=4 shell ka answer hai, aur option D (10) sirf 3d subshell ka contribution hai, poore n=3 shell ka nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q11",
+      "question": "Hund's rule of maximum multiplicity ke anusar, degenerate orbitals (same energy wale orbitals) mein electrons kis tarah se fill hote hain?",
+      "options": [
+        "Pehle ek orbital pura pair hota hai, phir agla orbital fill hota hai",
+        "Electrons random order mein kisi bhi orbital mein bharte hain",
+        "Sabhi electrons hamesha lowest m value wale orbital mein fill hote hain",
+        "Pehle sabhi orbitals mein singly (unpaired) fill hote hain, phir pairing shuru hoti hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hund's rule ke anusar electrons degenerate orbitals mein pehle akele-akele (parallel spin ke saath, unpaired) fill hote hain kyunki isse electron-electron repulsion kam hoti hai aur exchange energy ke through system zyada stable hota hai; jab sabhi degenerate orbitals mein ek-ek electron aa jaata hai, tabhi pairing shuru hoti hai. Option B is principle ke exact opposite hai. Option C random nahi hota, yeh ek defined rule follow karta hai. Option D galat hai kyunki degenerate orbitals mein m value ka koi preference nahi hota, sabhi orbitals equally fill hote hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q12",
+      "question": "Carbon (Z=6) ka electronic configuration 1s2 2s2 2p2 hai. Hund's rule ke anusar dono 2p electrons ka sahi arrangement kya hoga?",
+      "options": [
+        "Dono electrons same 2p orbital mein paired (↑↓ __ __)",
+        "Dono electrons alag-alag 2p orbitals mein opposite spin ke saath (↑ ↓ __)",
+        "Ek electron 2p mein aur ek 3s mein",
+        "Dono electrons alag-alag 2p orbitals mein parallel spin ke saath (↑ ↑ __)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hund's rule ke anusar 2p ke teen degenerate orbitals mein electrons pehle singly aur parallel spin ke saath fill hote hain taaki maximum multiplicity (maximum unpaired parallel spins) maintain ho — isliye Carbon ke dono 2p electrons alag orbitals mein parallel spin (↑ ↑ __) mein rehte hain, jisse Carbon paramagnetic (2 unpaired electrons) hota hai. Option A energy ki drishti se less stable hai (unnecessary pairing + no exchange energy benefit). Option C bhi Hund's rule ka ullanghan karta hai kyunki spin parallel hona chahiye, opposite nahi. Option D Aufbau principle ka ullanghan hai kyunki 3s, 2p se higher energy par hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q13",
+      "question": "Nitrogen (Z=7, configuration 1s2 2s2 2p3) mein 2p subshell ke teenon electrons ka spin arrangement Hund's rule ke anusar kaisa hoga, aur is subshell mein kitne unpaired electrons honge?",
+      "options": [
+        "2 electrons paired, 1 unpaired — total 1 unpaired electron",
+        "Sabhi 3 electrons parallel spin ke saath, 3 alag orbitals mein — 3 unpaired electrons",
+        "Sabhi 3 electrons ek hi orbital mein — 1 unpaired electron",
+        "2 orbitals mein electrons, 1 orbital khaali — 2 unpaired electrons"
+      ],
+      "correctIndex": 1,
+      "explanation": "2p subshell mein 3 degenerate orbitals hote hain, aur Hund's rule ke anusar Nitrogen ke 3 electrons in teeno orbitals mein alag-alag, parallel spin ke saath fill hote hain (half-filled p subshell ki extra stability ke saath), isliye 3 unpaired electrons hote hain — yahi wajah hai ki N2 molecule bahut stable hota hai. Options B, C aur D sabhi Hund's rule ka ullanghan karte hain kyunki wo unnecessary pairing dikhate hain jabki khaali degenerate orbitals available hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q14",
+      "question": "Hund's rule ke peeche fundamental physical reason (exchange energy se related) kya hai jiski wajah se parallel spin wale unpaired electrons zyada stable hote hain?",
+      "options": [
+        "Parallel spin electrons ek-dusre ko strongly attract karte hain",
+        "Parallel spin electrons ek-dusre se door rehte hain, jisse electron-electron repulsion kam hoti hai aur exchange energy release hoti hai jo system ko stabilize karti hai",
+        "Parallel spin se nuclear charge badh jaata hai",
+        "Parallel spin se orbital ka size chota ho jaata hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Same spin (parallel) wale electrons quantum mechanically ek-dusre se spatially avoid karte hain (Pauli-related correlation), jisse unki average distance badh jaati hai aur coulombic repulsion kam hoti hai; is favorable interaction ko 'exchange energy' kaha jaata hai jo system ko extra stability deta hai. Options B, C aur D physically incorrect statements hain — electrons ek-dusre ko attract nahi karte (dono negative charge), nuclear charge fixed rehta hai, aur orbital size spin se change nahi hota."
+    },
+    {
+      "id": "chem_electronic_configuration_q15",
+      "question": "Oxygen atom (Z=8) ka electronic configuration 1s2 2s2 2p4 hai. Hund's rule apply karne par 2p subshell mein kitne unpaired electrons honge?",
+      "options": [
+        "4",
+        "3",
+        "0",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "2p subshell ke 3 orbitals mein pehle 3 electrons singly fill honge (parallel spin), aur chautha electron kisi ek orbital mein pairing karega (Pauli principle ke anusar opposite spin ke saath). Isliye final arrangement hoga: ek orbital paired (2 electrons), do orbitals unpaired (1-1 electron), total unpaired electrons = 2. Yahi wajah hai ki O2 molecule paramagnetic hota hai. Option A (4) sabhi electrons unpaired maan leta hai jo Pauli principle se contradict karta hai kyunki sirf 3 orbitals available hain 4 electrons ke liye. Option B (3) Nitrogen (p3) ka answer hai. Option D (0) fully-filled p6 (Neon) ka answer hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q16",
+      "question": "Kisi bhi p6 (fully-filled) ya d10 (fully-filled) subshell mein Hund's rule ke context mein unpaired electrons ki sankhya kya hoti hai?",
+      "options": [
+        "Subshell ke orbitals ki sankhya ke barabar",
+        "Sabhi electrons unpaired rehte hain",
+        "0, kyunki sabhi orbitals completely paired ho jaate hain",
+        "Yeh determine nahi kiya ja sakta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jab koi subshell fully-filled hota hai (p6 ya d10), to uske sabhi orbitals mein exactly 2-2 electrons opposite spin ke saath paired ho jaate hain, isliye Hund's rule ke rule ka application yahaan khatam ho jaata hai aur total unpaired electrons 0 hote hain — yahi wajah hai ki Ne (2p6), Ar (3p6), Zn2+ (3d10) jaise species diamagnetic hote hain. Options B, C aur D fully-filled subshell ki basic property se contradict karte hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q17",
+      "question": "Chromium (Cr, Z=24) ka anomalous configuration [Ar]3d5 4s1 hai. Hund's rule ki drishti se 3d5 configuration itna stable kyun maana jaata hai?",
+      "options": [
+        "Kyunki 3d5 mein electrons paired hokar stability laate hain",
+        "Kyunki 3d orbital 4s se lower energy ka hota hai",
+        "Kyunki 3d5 configuration mein nuclear attraction kam ho jaata hai",
+        "Kyunki 3d5 mein sabhi 5 electrons degenerate orbitals mein singly (unpaired, parallel spin) fill hote hain, jisse maximum exchange energy milti hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "3d5 mein 5 electrons 5 degenerate d-orbitals mein exactly ek-ek, parallel spin ke saath fill hote hain (half-filled subshell), jisse maximum number of exchange interactions possible hote hain aur exchange energy maximum hoti hai — yahi extra stability Cr ko [Ar]3d4 4s2 (expected Aufbau order) ki jagah [Ar]3d5 4s1 configuration apnane ke liye favor karti hai. Option B galat hai kyunki pairing se exchange energy ka fayda nahi milta. Option C factually galat hai (4s, 3d se lower energy ka hota hai jab filling ho rahi hoti hai). Option D irrelevant hai, nuclear attraction configuration se directly change nahi hota."
+    },
+    {
+      "id": "chem_electronic_configuration_q18",
+      "question": "GATE-style: 3d subshell mein 7 electrons (d7 configuration, jaise Co2+ mein) Hund's rule ke anusar arrange karne par kitne orbitals paired aur kitne unpaired honge, aur total unpaired electron count kya hoga?",
+      "options": [
+        "3 orbitals paired, 2 orbitals unpaired — total 2 unpaired electrons",
+        "Sabhi 5 orbitals unpaired — 7 unpaired electrons (impossible)",
+        "2 orbitals paired, 3 orbitals unpaired — total 3 unpaired electrons",
+        "1 orbital paired, 4 orbitals unpaired — total 4 unpaired electrons"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 degenerate d-orbitals mein pehle 5 electrons singly fill honge (5 unpaired), baaki 2 electrons (7-5=2) do orbitals mein pairing karenge. Isliye final arrangement: 2 orbitals mein 2-2 electrons (paired) aur 3 orbitals mein 1-1 electron (unpaired), total unpaired electrons = 3. Option B ka count galat hai. Option C physically impossible hai kyunki sirf 5 orbitals available hain, 7 unpaired electrons nahi ho sakte. Option D bhi calculation mein error hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q19",
+      "question": "Kis element/ion ka d-block configuration Hund's rule ke tehat sabse zyada exchange energy (maximum unpaired electrons, n=5) deta hai?",
+      "options": [
+        "3d3 (jaise Cr3+)",
+        "3d8 (jaise Ni2+)",
+        "3d10 (jaise Zn2+)",
+        "3d5 (jaise Mn2+ ya Fe3+)"
+      ],
+      "correctIndex": 3,
+      "explanation": "3d5 configuration mein 5 electrons exactly 5 degenerate orbitals mein singly fill hote hain, jisse maximum possible unpaired electrons (n=5) milte hain aur exchange energy sabse zyada hoti hai — isliye Mn2+ aur Fe3+ jaise d5 species sabse zyada paramagnetic (magnetic moment ~5.92 BM) hote hain in options mein. Option B (d3) mein 3 unpaired electrons hote hain, option C (d8) mein 2 unpaired electrons hote hain, aur option D (d10, fully-filled) mein 0 unpaired electrons hote hain — sabhi 3d5 se kam exchange energy dete hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q20",
+      "question": "Board-level: 'Degenerate orbitals' term ka matlab kya hota hai, jo Hund's rule ki definition mein use hota hai?",
+      "options": [
+        "Ek hi subshell ke wo orbitals jinki energy same hoti hai (jaise 2p ke teen orbitals)",
+        "Alag-alag subshells ke orbitals jinki energy alag hoti hai",
+        "Sirf s-orbitals, jo spherical hote hain",
+        "Wo orbitals jinme electrons nahi hote"
+      ],
+      "correctIndex": 0,
+      "explanation": "Degenerate orbitals wo orbitals hain jinki energy ek hi hoti hai — jaise ek subshell (2p, 3d, 4f, etc.) ke andar ke sabhi orbitals, kyunki unka n aur l same hote hain aur wo sirf orientation (m) mein differ karte hain. Isliye 2p ke 3 orbitals, 3d ke 5 orbitals, ya 4f ke 7 orbitals aapas mein degenerate hote hain. Option B galat hai kyunki alag subshells ki energy alag hoti hai (non-degenerate). Option C aur D definition se related hi nahi hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q21",
+      "question": "Aufbau principle ke anusar electrons kis order mein orbitals fill karte hain?",
+      "options": [
+        "Sabse highest energy orbital se shuru karke",
+        "Sabse lowest energy orbital se shuru karke, badhte hue energy order mein",
+        "Random order mein, jaisa convenient ho",
+        "Sirf principal quantum number (n) ke increasing order mein, l ko ignore karke"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aufbau principle (German word 'aufbauen' jiska matlab hai 'build up') kehta hai ki ground state atom mein electrons pehle sabse lowest available energy orbital ko fill karte hain, phir progressively higher energy orbitals ko. Option B is principle ke exact opposite hai. Option C random nahi, ek defined (n+l) rule follow karta hai. Option D galat hai kyunki sirf n dekhna sahi nahi hai — jaise 4s (n=4) 3d (n=3) se pehle fill hota hai, jo sirf n ke increasing order se match nahi karta, isliye (n+l) rule zaroori hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q22",
+      "question": "(n+l) rule ke anusar, orbitals ki relative energy unke n aur l values ke sum se decide hoti hai — jab do orbitals ka (n+l) sum equal ho, tab konsa orbital pehle fill hota hai?",
+      "options": [
+        "Jiska n value higher ho",
+        "Jiska l value higher ho",
+        "Dono simultaneously fill hote hain",
+        "Jiska n value lower ho"
+      ],
+      "correctIndex": 3,
+      "explanation": "(n+l) rule ke anusar jab do orbitals ka (n+l) sum same ho (jaise 3d: n+l=3+2=5 aur 4p: n+l=4+1=5), to lower n value wala orbital pehle fill hota hai — isliye 3d, 4p se pehle fill hota hai. Option B is rule ke opposite hai. Option C bhi galat hai kyunki tie-breaker n hai, l nahi. Option D physically incorrect hai kyunki orbitals sequentially fill hote hain, simultaneously nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q23",
+      "question": "4s aur 3d orbitals mein se Aufbau principle ke anusar konsa orbital pehle electrons se fill hota hai, aur kyun?",
+      "options": [
+        "4s pehle fill hota hai, kyunki (n+l) value 4s ke liye 4 hai jo 3d ke (n+l=5) se kam hai",
+        "3d pehle fill hota hai, kyunki d-orbitals ki energy hamesha s-orbitals se kam hoti hai",
+        "Dono orbitals simultaneously fill hote hain",
+        "4s pehle fill hota hai kyunki uska size chota hota hai"
+      ],
+      "correctIndex": 0,
+      "explanation": "4s orbital ke liye (n+l) = 4+0 = 4, jabki 3d orbital ke liye (n+l) = 3+2 = 5. Kam (n+l) value wala orbital lower energy ka hota hai, isliye 4s, 3d se pehle fill hota hai (jaise K aur Ca mein 4s1/4s2 fill hota hai, 3d se pehle). Option B ek overgeneralization hai jo hamesha true nahi hoti (yeh n aur l dono par depend karta hai). Option C incorrect hai. Option D ka reasoning (size) is context mein irrelevant hai, energy (n+l rule) hi decide karta hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q24",
+      "question": "Aufbau principle ke anusar, orbitals ke filling ka sahi increasing energy order kya hai (4s ke baad tak)?",
+      "options": [
+        "1s < 2s < 2p < 3s < 3p < 3d < 4s",
+        "1s < 2s < 2p < 3s < 3p < 4s < 3d",
+        "1s < 2p < 2s < 3p < 3s < 4s < 3d",
+        "1s < 2s < 3s < 2p < 3p < 4s < 3d"
+      ],
+      "correctIndex": 1,
+      "explanation": "(n+l) rule apply karne par sahi order hai: 1s(1) < 2s(2) < 2p(3) < 3s(3) < 3p(4) < 4s(4) < 3d(5), jahaan tie hone par lower n wala pehle aata hai (jaise 2s aur 2p dono ke n+l alag hain: 2s=2, 2p=3, koi tie nahi; 3s aur 3p: 3s=3,3p=4). Option B galat hai kyunki 3d(n+l=5), 4s(n+l=4) se baad fill hota hai, order ulta hai. Option C galat hai kyunki l ke lower value (s) wala orbital hamesha usi n ke andar pehle fill hota hai (2s pehle 2p se). Option D bhi s aur p ke beech ka sahi order nahi dikhata."
+    },
+    {
+      "id": "chem_electronic_configuration_q25",
+      "question": "5s, 4d aur 5p orbitals ka (n+l) values kramashah kya hain, aur Aufbau principle ke anusar unka filling order kya hoga?",
+      "options": [
+        "5s: n+l=5, 4d: n+l=5, 5p: n+l=5 — sabhi simultaneously fill hote hain",
+        "5s: n+l=5, 4d: n+l=6, 5p: n+l=6 — order: 5s < 4d < 5p (4d pehle kyunki lower n)",
+        "5p: n+l=6, 4d: n+l=6, 5s: n+l=5 — order: 5p < 4d < 5s",
+        "Sabhi teen orbitals same energy ke hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "5s ke liye n+l = 5+0 = 5, 4d ke liye n+l = 4+2 = 6, aur 5p ke liye n+l = 5+1 = 6. Isliye 5s sabse pehle fill hota hai (lowest n+l = 5). 4d aur 5p ka (n+l) tie hai (6-6), isliye tie-breaker se lower n (4d, n=4) pehle fill hota hai 5p (n=5) se. Sahi order: 5s < 4d < 5p. Options B, C aur D calculation ya order mein error karte hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q26",
+      "question": "JEE Mains-style: (n+l) rule ke anusar 4f aur 5d orbitals mein se konsa pehle fill hota hai, aur yeh kis element se shuru hota hai (anomaly ko chhodkar)?",
+      "options": [
+        "4f pehle fill hota hai (n+l=7 vs 5d ka n+l=7, lower n=4 jeetta hai), Cerium (Ce, Z=58) se shuru (with La anomaly)",
+        "5d pehle fill hota hai kyunki d-orbitals hamesha f-orbitals se pehle fill hote hain",
+        "4f aur 5d dono simultaneously fill hote hain har element mein",
+        "5d pehle fill hota hai kyunki uska n value zyada hai"
+      ],
+      "correctIndex": 0,
+      "explanation": "4f ke liye n+l = 4+3 = 7, aur 5d ke liye n+l = 5+2 = 7 — tie hone par lower n (4f, n=4) pehle fill hota hai 5d (n=5) se. Real periodic table mein Lanthanum (La, Z=57) mein anomaly ke roop mein 5d1 pehle bharta hai (4f0), phir Cerium (Ce, Z=58) se 4f filling shuru hoti hai ([Xe]4f1 5d1 6s2). Option B ek galat overgeneralization hai. Option C incorrect hai kyunki filling sequential hoti hai. Option D ka reasoning (higher n pehle) (n+l) rule ke bilkul opposite hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q27",
+      "question": "Board-level: Aufbau principle ka naam German word 'aufbauen' se aaya hai jiska matlab hai 'to build up'. Yeh principle kis broader physical concept par based hai?",
+      "options": [
+        "System apni sabse highest possible energy state mein sabse stable hota hai",
+        "Electrons hamesha random energy states choose karte hain",
+        "Yeh sirf hydrogen atom ke liye applicable hai",
+        "System apni sabse lowest possible energy state (ground state) mein sabse stable hota hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thermodynamics aur quantum mechanics ka basic principle hai ki koi bhi system apni sabse lowest energy (ground state) mein sabse stable hota hai, aur Aufbau principle isi concept ko electronic configuration par apply karta hai — electrons pehle lowest energy orbitals fill karte hain taaki overall atom ki energy minimum ho. Option B is fundamental principle ke opposite hai. Option C random nahi hai, defined rule follow karta hai. Option D galat hai — Aufbau principle multi-electron atoms ke liye bhi applicable hai, sirf hydrogen ke liye nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q28",
+      "question": "GATE-style: Kisi multi-electron atom mein Aufbau principle ka use karte hue electronic configuration likhte samay, orbital energies ka order sirf hydrogen-like single-electron system ke (n) order se kyun match nahi karta?",
+      "options": [
+        "Multi-electron atoms mein nucleus ka charge zero ho jaata hai",
+        "Multi-electron atoms mein Pauli principle apply nahi hota",
+        "Multi-electron atoms mein electron-electron shielding/penetration effects ki wajah se same n ke different l wale orbitals ki energy alag ho jaati hai",
+        "Hydrogen-like systems mein bhi yeh order match nahi karta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hydrogen-like (single-electron) systems mein orbital energy sirf n par depend karti hai (sabhi same n ke orbitals degenerate hote hain), lekin multi-electron atoms mein inner electrons outer electrons ko nucleus ke charge se partially shield karte hain, aur different l wale orbitals ka penetration nucleus ke paas alag hota hai (s > p > d > f penetration for same n) — isse same n ke andar bhi energy split ho jaati hai aur cross-shell overlaps (jaise 4s < 3d) create hote hain. Option B factually galat hai. Option C galat hai, Pauli principle sabhi atoms mein applicable hai. Option D galat hai, hydrogen-like systems mein yeh issue hi nahi aata kyunki wahan sirf ek electron hota hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q29",
+      "question": "Argon (Ar, Z=18) ke baad Potassium (K, Z=19) mein 19th electron kis orbital mein jaayega, Aufbau principle ke anusar?",
+      "options": [
+        "3d",
+        "4p",
+        "3p (already full, so overflow)",
+        "4s"
+      ],
+      "correctIndex": 3,
+      "explanation": "Argon ka configuration [Ne]3s2 3p6 hai (18 electrons, dono 3s aur 3p fully filled). 19th electron ke liye next lowest energy orbital 4s hai (n+l=4), na ki 3d (n+l=5) — isliye Potassium ka configuration [Ar]4s1 hota hai. Option B galat hai kyunki 3d ki energy 4s se zyada hai is stage par. Option C bhi galat hai (4p ki energy 4s se bhi zyada hai). Option D galat hai kyunki 3p already completely filled hai (6 electrons), usmein overflow ka concept nahi hota — agla electron next available orbital mein jaata hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q30",
+      "question": "Kisi bhi neutral atom ka ground-state electronic configuration likhte samay, ions ke liye electrons remove karte waqt (ionization) konsa orbital se electron pehle nikalta hai — jabki filling ke waqt woh orbital baad mein fill hua tha?",
+      "options": [
+        "3d se electron pehle nikalta hai, kyunki wahi last filled tha",
+        "Dono orbitals se electrons ek saath nikalte hain",
+        "Ionization mein koi specific order nahi hota",
+        "4s se electron pehle nikalta hai, 3d se pehle, kyunki ionization ke time 4s ki energy 3d se zyada ho jaati hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yeh ek important subtlety hai: filling ke time 4s, 3d se pehle fill hota hai (4s < 3d energy), lekin jab d-block element ionize hota hai, to already-filled 3d electrons badhe hue nuclear charge ki wajah se zyada tightly bound ho jaate hain aur 4s ki relative energy 3d se zyada ho jaati hai (orbital energies electron configuration ke saath change hoti hain) — isliye ionization mein 4s electrons pehle remove hote hain, phir 3d. Yahi wajah hai Fe ([Ar]3d6 4s2) se Fe2+ banane par configuration [Ar]3d6 hota hai (4s electrons hi nikalte hain), na ki [Ar]3d4 4s2. Options B, C aur D is well-established exception ko sahi tarah se describe nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q31",
+      "question": "Sodium (Na, Z=11) ka ground-state electronic configuration kya hai?",
+      "options": [
+        "1s2 2s2 2p6 3s1",
+        "1s2 2s2 2p5 3s2",
+        "1s2 2s2 2p6 3s2",
+        "1s2 2s3 2p6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sodium ke 11 electrons Aufbau order mein fill honge: 1s2(2) + 2s2(4) + 2p6(10) + 3s1(11) = 11 electrons total, isliye configuration 1s2 2s2 2p6 3s1 ([Ne]3s1) hota hai. Option B mein 2p mein sirf 5 electrons hain jo 2p6 (full) hone se pehle 3s fill karne ki galti hai. Option C total 12 electrons deta hai (Magnesium ke barabar). Option D invalid hai kyunki 2s subshell mein maximum 2 hi electrons ho sakte hain (Pauli principle), 2s3 possible nahi hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q32",
+      "question": "Chlorine (Cl, Z=17) ka electronic configuration kya hai, aur uske valence shell (n=3) mein kitne electrons hain?",
+      "options": [
+        "[Ne]3s2 3p6, valence shell mein 8 electrons",
+        "[Ne]3s2 3p5, valence shell mein 7 electrons",
+        "[Ar]3d5, valence shell mein 5 electrons",
+        "[Ne]3s2 3p4, valence shell mein 6 electrons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chlorine ke 17 electrons: [Ne] core (10) + 3s2(12) + 3p5(17) = 17 electrons, configuration [Ne]3s2 3p5. Valence shell (n=3) mein 3s2 + 3p5 = 7 electrons hote hain, yahi wajah hai Cl -1 charge lekar Ar jaisi stable octet configuration achieve karta hai. Option B Argon (Z=18) ka configuration hai. Option C completely irrelevant/incorrect hai (Chlorine mein d-orbital nahi bharta). Option D Sulfur (Z=16) ka configuration hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q33",
+      "question": "Iron (Fe, Z=26) ka ground-state electronic configuration Aufbau principle ke anusar kya hoga?",
+      "options": [
+        "[Ar]3d8",
+        "[Ar]3d5 4s1",
+        "[Ar]3d6 4s2",
+        "[Ar]3d4 4s2 4p2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Iron ke 26 electrons: [Ar] core (18) + 4s2(20) + 3d6(26) = 26 electrons, isliye configuration [Ar]3d6 4s2 hota hai — yeh normal Aufbau order follow karta hai (koi anomaly nahi, unlike Cr/Cu). Option B total electrons galat count karta hai (18+8=26 lekin 4s missing hai jo galat hai kyunki 4s pehle fill hota hai). Option C Chromium (Z=24) ka anomalous configuration hai. Option D mein 4p mein electrons hona galat hai kyunki 3d abhi poora nahi bhara (sirf 4)."
+    },
+    {
+      "id": "chem_electronic_configuration_q34",
+      "question": "Zinc (Zn, Z=30) ka electronic configuration kya hai, aur yeh configuration paramagnetic ya diamagnetic hai?",
+      "options": [
+        "[Ar]3d10 4s2, diamagnetic (sabhi electrons paired)",
+        "[Ar]3d9 4s2 4p1, paramagnetic",
+        "[Ar]3d10 4s1 4p1, paramagnetic",
+        "[Ar]3d8 4s2, paramagnetic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zinc ke 30 electrons: [Ar](18) + 3d10(28) + 4s2(30) = 30, configuration [Ar]3d10 4s2. Dono subshells (3d10 aur 4s2) fully-filled hain, isliye sabhi electrons paired hote hain aur Zn diamagnetic hota hai (koi unpaired electron nahi, unlike most transition metals). Options B, C aur D galat electron distributions dikhate hain jo na Aufbau principle follow karte hain na correct total electron count dete hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q35",
+      "question": "Phosphorus (P, Z=15) ke 3p subshell mein Hund's rule ke anusar kitne unpaired electrons honge?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phosphorus ka configuration [Ne]3s2 3p3 hai. 3p subshell ke 3 electrons 3 degenerate orbitals mein Hund's rule ke anusar singly (parallel spin) fill hote hain (jaise Nitrogen ke 2p3 ki tarah), isliye 3 unpaired electrons hote hain. Options B, C aur D galat counts hain jo Hund's rule ko sahi tarah se apply nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q36",
+      "question": "Silicon (Si, Z=14) ka electronic configuration [Ne]3s2 3p2 hai. Uske valence electrons ki total sankhya kya hai?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Valence electrons wo electrons hote hain jo outermost shell (n=3) mein hote hain: 3s2 + 3p2 = 4 valence electrons, jo Silicon ke tetravalent (4 bonds banane ki capacity, jaise SiO2, SiCl4 mein) nature ko explain karta hai. Option B sirf 3p electrons count karta hai, 3s ko ignore karta hai. Option C ek galat overcounting hai. Option D total electrons (14) hai, sirf valence electrons nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q37",
+      "question": "Board-level: Neon (Ne, Z=10) ka electronic configuration 1s2 2s2 2p6 hai. Yeh 'stable octet' kis principle ki wajah se achieve hota hai?",
+      "options": [
+        "Yeh sirf coincidence hai, koi specific reason nahi",
+        "Kyunki Neon ke paas sabse zyada protons hain",
+        "Kyunki 2p subshell mein electrons repel nahi karte",
+        "Fully-filled subshells (s2, p6) extra stability dete hain kyunki inme koi unpaired electron nahi hota aur symmetry maximum hoti hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fully-filled subshells (jaise 2p6) mein electron cloud spherically symmetric ho jaata hai aur sabhi electrons paired hote hain, jisse system ki overall energy minimum aur stability maximum hoti hai — yahi wajah hai noble gases (jinka outermost shell fully-filled hota hai) chemically bahut unreactive hote hain. Option B galat hai, yeh ek well-established quantum mechanical reason hai. Option C irrelevant hai — proton count directly stability ka reason nahi hai (isse to sirf atomic number badhta hai). Option D galat hai, electrons hamesha repel karte hain (same charge), lekin fully-filled subshell ki symmetry unki net repulsion ko minimize karti hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q38",
+      "question": "GATE-style: Kis pair of elements ka electronic configuration mein valence shell same number of electrons rakhta hai, isliye unki chemical properties similar hoti hain (periodic table ke same group ka basis)?",
+      "options": [
+        "Na ([Ne]3s1) aur Mg ([Ne]3s2) — dono ke valence shell mein same electrons",
+        "Na ([Ne]3s1) aur K ([Ar]4s1) — dono ke valence shell mein 1 electron",
+        "O ([He]2s2 2p4) aur N ([He]2s2 2p3) — dono ke valence shell mein same electrons",
+        "C ([He]2s2 2p2) aur Si ([Ne]3s2 3p2) — dono ke valence shell mein alag electrons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na aur K dono alkali metals (Group 1) hain aur unke valence shell mein exactly 1 electron hota hai (ns1 configuration), jo unki similar chemical reactivity (dono easily 1 electron lose karke +1 ion banate hain) ka basis hai. Option B mein Na (1 valence electron) aur Mg (2 valence electrons) alag hain, isliye alag groups mein hain. Option C mein O (6 valence electrons) aur N (5 valence electrons) bhi alag hain. Option D actually sahi observation hai (C aur Si dono ke 4 valence electrons hain, same group) lekin statement mein 'alag electrons' likha hai jo is case mein galat hai, isliye yeh option incorrect statement wala hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q39",
+      "question": "Sulfur (S, Z=16) ka electronic configuration [Ne]3s2 3p4 hai. Iske 3p subshell mein unpaired electrons ki sankhya kitni hai, aur yeh Oxygen (O, [He]2s2 2p4) ke unpaired electrons se kaise compare karta hai?",
+      "options": [
+        "S mein 4 unpaired electrons, O mein 2 unpaired electrons",
+        "S mein 2 unpaired electrons, O mein 4 unpaired electrons",
+        "Dono mein 2 unpaired electrons hain, kyunki dono p4 configuration follow karte hain (same group, similar pattern)",
+        "Dono mein 0 unpaired electrons hain"
+      ],
+      "correctIndex": 2,
+      "explanation": "S aur O dono Group 16 ke elements hain aur dono ka valence p-subshell configuration p4 hai (S: 3p4, O: 2p4). p4 mein 4 electrons 3 degenerate orbitals mein Hund's rule ke anusar arrange hote hain: pehle 3 orbitals singly filled (3 unpaired), phir 4th electron kisi ek orbital mein pair hota hai, final result = 2 unpaired electrons dono ke liye. Yahi wajah hai S aur O dono paramagnetic hote hain aur similar valence behavior dikhate hain (dono -2 oxidation state common). Options B, C aur D incorrect counts hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q40",
+      "question": "JEE Mains-style: Kis element ka electronic configuration [Ar]3d10 4s2 4p3 hai, aur uska group number kya hoga (periodic table mein)?",
+      "options": [
+        "Gallium (Ga, Z=31), Group 13",
+        "Germanium (Ge, Z=32), Group 14",
+        "Selenium (Se, Z=34), Group 16",
+        "Arsenic (As, Z=33), Group 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "[Ar]3d10 4s2 4p3 mein total electrons = 18+10+2+3 = 33, jo Arsenic (As) ka atomic number hai. Valence electrons (4s2 4p3 = 5) Group 15 (nitrogen family) ko indicate karte hain, jismein As, P, N, Sb, Bi shaamil hain. Option B (Gallium, Z=31) ka configuration [Ar]3d10 4s2 4p1 hota hai. Option C (Germanium, Z=32) ka configuration [Ar]3d10 4s2 4p2 hota hai. Option D (Selenium, Z=34) ka configuration [Ar]3d10 4s2 4p4 hota hai — sabhi ka electron count is question ke configuration se match nahi karta."
+    },
+    {
+      "id": "chem_electronic_configuration_q41",
+      "question": "Board-level: Magnesium (Mg, Z=12) apna 2 valence electrons kyun aasani se lose karke Mg2+ ion banata hai, iska electronic configuration ke terms mein reason kya hai?",
+      "options": [
+        "Mg2+ ka configuration [Ar] ban jaata hai",
+        "Magnesium electrons lose nahi karta, gain karta hai",
+        "Mg2+ ka configuration [He]2s2 hota hai",
+        "Mg2+ ka configuration [Ne] (stable noble gas configuration, fully-filled 2p6) ban jaata hai jo bahut stable hota hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mg ka configuration [Ne]3s2 hai; 2 valence electrons (3s2) lose karne par Mg2+ ban jaata hai jiska configuration [Ne] (1s2 2s2 2p6) hota hai — yeh Neon jaisa stable, fully-filled octet configuration hai, jo isochemical stability deta hai isliye Mg easily +2 ion banata hai. Option B galat hai, [Ar] configuration achieve karne ke liye Mg ko electrons gain karna padega, jo metals ke liye unfavorable hai. Option C factually galat hai (metals electrons lose karte hain, gain nahi). Option D incomplete/incorrect configuration hai jo total electron count match nahi karta."
+    },
+    {
+      "id": "chem_electronic_configuration_q42",
+      "question": "GATE-style: Titanium (Ti, Z=22) ka ground-state configuration [Ar]3d2 4s2 hai. Ti3+ ion ka electronic configuration kya hoga, aur usmein kitne unpaired electrons hain?",
+      "options": [
+        "[Ar]3d2 4s1, 3 unpaired electrons",
+        "[Ar]3d3, 3 unpaired electrons",
+        "[Ar]3d1, 1 unpaired electron",
+        "[Ar]4s2, 0 unpaired electrons"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ti se Ti3+ banane ke liye 3 electrons remove hote hain. Ionization ke time pehle 4s electrons nikalte hain (4s2 remove), phir 3d se 1 electron nikalta hai: Ti ([Ar]3d2 4s2) se 4s2 nikalne par [Ar]3d2 (Ti2+), phir 3d se 1 electron nikalne par [Ar]3d1 (Ti3+). 3d1 mein sirf 1 electron hai jo definitely unpaired hota hai, isliye 1 unpaired electron. Option B galat hai kyunki 4s electrons pehle hi nikal jaate hain totally. Option C total electrons remove karne mein galti karta hai (3 electrons removal ka galat calculation). Option D bahut zyada electrons remove kar deta hai (5 electrons, jo Ti3+ ke liye galat hai)."
+    },
+    {
+      "id": "chem_electronic_configuration_q43",
+      "question": "Kisi bhi p-block element ka valence configuration ns2 np1 hai. Yeh element periodic table ke kis group mein hoga, aur ek example element bataiye?",
+      "options": [
+        "Group 14, jaise Carbon (C)",
+        "Group 15, jaise Nitrogen (N)",
+        "Group 13, jaise Boron (B) ya Aluminium (Al)",
+        "Group 1, jaise Sodium (Na)"
+      ],
+      "correctIndex": 2,
+      "explanation": "ns2 np1 configuration mein total 3 valence electrons hote hain (2 s + 1 p), jo Group 13 (Boron family: B, Al, Ga, In, Tl) ko characterize karta hai. Boron ka configuration [He]2s2 2p1 hai jo exactly ns2 np1 pattern follow karta hai. Option B (Group 14) ke liye ns2 np2 chahiye. Option C (Group 15) ke liye ns2 np3 chahiye. Option D (Group 1) ke liye sirf ns1 chahiye (no p electrons)."
+    },
+    {
+      "id": "chem_electronic_configuration_q44",
+      "question": "Board-level: Helium (He, Z=2) ka electronic configuration 1s2 hai. Halaanki yeh s-block mein hai, phir bhi ise noble gas (Group 18) mein kyun rakha jaata hai?",
+      "options": [
+        "Kyunki Helium ka atomic mass bahut kam hai",
+        "Kyunki Helium periodic table ke top corner mein hai",
+        "Kyunki Helium radioactive hai",
+        "Kyunki uska outermost shell (n=1) completely filled hai (1s2), jo maximum stability deta hai jaisa dusre noble gases mein hota hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Helium ka n=1 shell mein sirf 1s subshell hota hai (2n^2 = 2 electrons max for n=1), aur 1s2 configuration is shell ko completely fill kar deta hai — yeh exact wahi 'completely-filled outermost shell' stability hai jo dusre noble gases (Ne: 2p6, Ar: 3p6, etc.) mein dekhi jaati hai, isliye chemically Helium bhi bahut unreactive hota hai aur Group 18 mein classify hota hai, electronic configuration ke basis par na ki s-block/p-block position ke basis par. Options B, C aur D reasons chemistry se unrelated ya factually incorrect hain (Helium radioactive nahi hai)."
+    },
+    {
+      "id": "chem_electronic_configuration_q45",
+      "question": "Chromium (Cr, Z=24) ka expected Aufbau configuration [Ar]3d4 4s2 hota, lekin actual observed configuration [Ar]3d5 4s1 hai. Iska primary reason kya hai?",
+      "options": [
+        "3d orbital ki energy 4s se hamesha kam hoti hai",
+        "Chromium ka nuclear charge insufficient hai 4s2 ko support karne ke liye",
+        "Yeh sirf experimental error hai, theoretically [Ar]3d4 4s2 hi sahi hai",
+        "Half-filled 3d5 subshell (maximum unpaired electrons) exchange energy ki wajah se extra stability deta hai, jo 4s se ek electron 3d mein shift karne ko favor karta hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "3d5 4s1 configuration mein 3d subshell half-filled ho jaata hai (5 unpaired electrons, symmetric distribution), jo maximum exchange energy provide karta hai aur is extra stability energy difference se zyada hoti hai jo 4s se 3d mein electron shift karne mein lagti hai — net result stable [Ar]3d5 4s1 configuration hai. Option B ek overgeneralization hai jo hamesha true nahi hoti. Option C factually incorrect hai. Option D galat hai — yeh well-established experimental aur theoretical fact hai, error nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q46",
+      "question": "Copper (Cu, Z=29) ka expected configuration [Ar]3d9 4s2 hota, lekin actual configuration [Ar]3d10 4s1 hai. Yeh anomaly Chromium wali anomaly se kaise different hai?",
+      "options": [
+        "Copper mein fully-filled 3d10 (symmetric, maximum orbital overlap/interelectronic stability) subshell extra stability deta hai, jabki Chromium mein half-filled 3d5 subshell extra stability deta hai",
+        "Copper aur Chromium mein exactly same reason hai (dono half-filled)",
+        "Copper mein 4s orbital completely empty ho jaata hai",
+        "Copper mein yeh anomaly sirf ions ke liye hoti hai, neutral atom ke liye nahi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chromium mein half-filled d5 (maximum exchange energy through parallel spins) stability ka source hai, jabki Copper mein fully-filled d10 (sabhi orbitals completely paired, maximum symmetry aur minimum electron-electron repulsion due to spherical symmetry) stability ka source hai — dono cases mein ek electron 4s se 3d mein shift hota hai lekin underlying reason (half-filled vs fully-filled stability) different hai. Option B galat hai, reasons different hain. Option C galat hai, 4s1 mein ek electron hota hai, completely empty nahi. Option D galat hai, yeh neutral Cu atom ki hi property hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q47",
+      "question": "Molybdenum (Mo, Z=42) periodic table mein Chromium ke same group (Group 6) mein hai. Iska electronic configuration kya hai, aur yeh Chromium wali anomaly pattern follow karta hai kya?",
+      "options": [
+        "[Kr]4d4 5s2, nahi — yeh normal Aufbau order follow karta hai",
+        "[Kr]4d5 5s1, haan — half-filled 4d5 subshell ki wajah se same type ki anomaly",
+        "[Kr]4d6, koi 5s electron nahi hota",
+        "[Kr]4d5 5s2, half-anomaly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Molybdenum Chromium ke same group (Group 6, VIB) mein hai aur similarly anomalous configuration dikhata hai: expected [Kr]4d4 5s2 ki jagah actual [Kr]4d5 5s1 hota hai, half-filled 4d5 subshell ki exchange energy stability ki wajah se — exactly Chromium jaisa pattern (same group, same reason). Option B expected (Aufbau) configuration hai, actual nahi. Options C aur D incorrect electron distributions hain jo total 42 electrons ka sahi account nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q48",
+      "question": "Silver (Ag, Z=47) Copper ke same group (Group 11) mein hai. Iska electronic configuration kya hai, aur kya yeh Copper wali anomaly pattern follow karta hai?",
+      "options": [
+        "[Kr]4d10 5s1, haan — fully-filled 4d10 subshell ki wajah se same type ki anomaly jaisa Copper mein",
+        "[Kr]4d9 5s2, nahi — normal Aufbau order follow karta hai",
+        "[Kr]4d10 5s2 5p... extra electrons kahin aur",
+        "[Kr]4d8 5s2 5p1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Silver, Copper ke same group (Group 11, coinage metals: Cu, Ag, Au) mein hai aur similarly anomalous configuration dikhata hai: expected [Kr]4d9 5s2 ki jagah actual [Kr]4d10 5s1 hota hai, fully-filled 4d10 subshell ki symmetric stability ki wajah se — exactly Copper jaisa pattern. Option B expected (Aufbau) configuration hai, actual nahi. Options C aur D incorrect/impossible electron distributions hain (total electron count galat)."
+    },
+    {
+      "id": "chem_electronic_configuration_q49",
+      "question": "Palladium (Pd, Z=46) ka electronic configuration ek aur interesting anomaly dikhata hai — [Kr]4d10 5s0, jismein 5s subshell completely empty hai. Iska reason kya hai?",
+      "options": [
+        "Palladium mein 5s orbital exist hi nahi karta",
+        "Fully-filled 4d10 subshell itni extra stability deta hai ki dono 5s electrons bhi 4d mein shift ho jaate hain",
+        "Yeh calculation error hai, actual configuration [Kr]4d8 5s2 hai",
+        "5s orbital 4d se lower energy ka hota hai, isliye 5s hamesha empty rehta hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Palladium ek extreme anomaly case hai jahaan expected [Kr]4d8 5s2 ki jagah actual configuration [Kr]4d10 5s0 hota hai — yahaan dono 5s electrons 4d mein shift ho jaate hain taaki 4d subshell completely fully-filled (d10) ho jaaye, jo itni zyada stability deta hai ki 5s ko completely empty chhodna energetically favorable ho jaata hai. Option B galat hai, 5s orbital exist karta hai lekin ground state mein khaali rehta hai. Option C galat hai, [Kr]4d10 5s0 hi experimentally verified configuration hai. Option D galat hai — 5s generally 4d se pehle fill hota hai (n+l rule), lekin Pd mein exception hai extra stability ki wajah se."
+    },
+    {
+      "id": "chem_electronic_configuration_q50",
+      "question": "Niobium (Nb, Z=41) ka electronic configuration [Kr]4d4 5s1 hai (expected [Kr]4d3 5s2 ki jagah). Yeh Chromium/Molybdenum wali anomaly se kaise similar/different hai?",
+      "options": [
+        "Bilkul same hai, yahaan bhi d5 half-filled ban jaata hai",
+        "Similar hai (ek electron 5s se 4d mein shift), lekin yahaan half-filled d5 nahi banta (sirf d4), phir bhi extra stability milti hai kam pairing energy se",
+        "Niobium mein koi anomaly nahi hoti",
+        "Niobium mein 2 electrons shift hote hain, na ki 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Niobium mein bhi ek electron 5s se 4d mein shift hota hai (5s2 se 5s1, aur 4d3 se 4d4), lekin yeh Cr/Mo se different hai kyunki yahaan half-filled d5 nahi banta (sirf d4 banta hai) — is anomaly ka reason mainly reduced electron-electron repulsion (pairing energy avoid karna) aur relatively close 4d-5s energy levels hain, na ki pure exchange energy maximization jo d5 mein hoti hai. Option B factually galat hai (d4, d5 nahi). Option C galat hai, yeh well-documented anomaly hai. Option D galat hai, sirf 1 electron shift hota hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q51",
+      "question": "Platinum (Pt, Z=78) ka electronic configuration [Xe]4f14 5d9 6s1 hai. Yeh anomaly d-block ke kis general pattern se match karti hai?",
+      "options": [
+        "Cr/Mo jaisi pattern (half-filled d5)",
+        "Yeh koi anomaly nahi hai, yeh normal Aufbau order hai",
+        "Cu/Ag jaisi pattern (ek s-electron d-subshell mein shift hokar near-complete/complete d-filling favor karta hai)",
+        "Ce/Gd jaisi f-block pattern"
+      ],
+      "correctIndex": 2,
+      "explanation": "Platinum mein expected [Xe]4f14 5d8 6s2 ki jagah actual [Xe]4f14 5d9 6s1 hota hai — ek 6s electron 5d mein shift hokar 5d ko d9 (near-complete, one electron short of d10) banata hai, jo Cu/Ag/Au jaisi pattern se similar hai (interelectronic repulsion minimize karna aur d-subshell ko zyada filled banana). Option B galat hai, yahaan half-filled d5 nahi ban raha. Option C galat hai, yeh definitely anomaly hai (expected se different). Option D irrelevant hai, yeh d-block anomaly hai, f-block nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q52",
+      "question": "Gold (Au, Z=79) ka electronic configuration kya hai, aur Platinum se kaise related hai?",
+      "options": [
+        "[Xe]4f14 5d9 6s2 — normal Aufbau order",
+        "[Xe]4f14 5d10 6s1 — Cu/Ag ki tarah fully-filled 5d10 subshell ki stability ki wajah se",
+        "[Xe]4f13 5d10 6s2",
+        "[Xe]4f14 5d8 6s2 6p1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gold, Copper aur Silver ke same group (Group 11) mein hai aur wahi anomaly pattern follow karta hai: expected [Xe]4f14 5d9 6s2 ki jagah actual [Xe]4f14 5d10 6s1 hota hai, fully-filled 5d10 subshell ki symmetric stability ki wajah se. Option B expected (unstable) configuration hai. Option C mein 4f13 galat hai (4f14 hona chahiye, f-block completely filled by this point). Option D total electron count aur distribution mein galti karta hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q53",
+      "question": "Cerium (Ce, Z=58) ka anomalous electronic configuration [Xe]4f1 5d1 6s2 hai, jabki Lanthanum (La, Z=57) ka configuration [Xe]5d1 6s2 hai (4f0). Yeh f-block anomaly Cr/Cu anomaly se kaise different hai?",
+      "options": [
+        "Yeh exactly same reason hai jaisa Cr mein hota hai (half-filled subshell)",
+        "Cerium mein koi anomaly nahi hai",
+        "Yahaan anomaly (n+l) rule ke tie-breaking mein hoti hai — La mein 5d electron pehle bharta hai 4f se pehle (chhoti energy difference ki wajah se), jabki Cr/Cu mein d-subshell ki symmetric stability (half/full-filled) primary reason hai",
+        "f-orbitals mein Pauli principle apply nahi hota"
+      ],
+      "correctIndex": 2,
+      "explanation": "La aur Ce ki anomaly mainly isliye hoti hai kyunki 4f aur 5d orbitals ki energy levels bahut close hote hain (unlike Cr/Cu jahaan clear symmetric-stability-driven shift hota hai) — La mein pehla electron 5d mein jaata hai (4f0 5d1) kyunki is stage par 5d thoda lower energy ka hai, phir Ce se 4f filling shuru hoti hai. Yeh subtle energy-level-crossover anomaly hai, na ki pure exchange-energy-driven anomaly jaisa Cr/Cu mein. Option B galat hai, reason different hai. Option C galat hai, yeh well-known lanthanide anomaly hai. Option D galat hai, Pauli principle sabhi orbitals mein universally applicable hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q54",
+      "question": "Gadolinium (Gd, Z=64) ka electronic configuration [Xe]4f7 5d1 6s2 hai. Iska reason Chromium ke [Ar]3d5 4s1 se kaise similar hai?",
+      "options": [
+        "Dono cases mein fully-filled subshell stability primary reason hai",
+        "Gadolinium mein koi anomaly nahi hai, yeh normal Aufbau order hai",
+        "Dono cases mein half-filled subshell (Gd mein 4f7, Cr mein 3d5) exchange energy ki wajah se extra stability deta hai, jisse ek electron adjacent higher orbital mein shift hota hai",
+        "4f aur 3d subshells ka koi similarity nahi hota"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gadolinium mein bhi Chromium jaisa hi principle kaam karta hai: half-filled 4f7 subshell (7 electrons, 7 degenerate f-orbitals mein sabhi unpaired, maximum exchange energy) extra stability deta hai, isliye ek 5d electron 4f mein shift hone ke bajaye (jo [Xe]4f8 6s2 banata, jo galat hai) — actually yahaan ek 6s se electron 5d mein shift hota hai taaki 4f7 (half-filled) maintain rahe with an extra 5d1 electron providing further stability, resulting in [Xe]4f7 5d1 6s2. Yeh half-filled-subshell-driven anomaly Cr ki tarah hi hai. Option B galat hai, yahaan half-filled hai fully-filled nahi. Option C galat hai, yeh definite anomaly hai. Option D galat hai, dono degenerate-orbital subshells hain jinme same exchange-energy principle apply hota hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q55",
+      "question": "GATE-style: Anomalous configurations (Cr, Cu, Mo, Ag, Pd, Pt, Au, etc.) ka common underlying theme kya hai jo unhe simple Aufbau/(n+l) rule se predict nahi kiya ja sakta?",
+      "options": [
+        "Half-filled ya fully-filled degenerate subshells ki extra exchange-energy/symmetry stability, jab ns aur (n-1)d orbitals ki energy bahut close hoti hai, ek electron shift karne ko favor karti hai",
+        "Yeh sabhi random experimental errors hain",
+        "Sirf Group 6 aur Group 11 elements mein hi anomaly hoti hai, koi common theme nahi",
+        "Yeh sabhi radioactive decay ki wajah se hoti hain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sabhi listed anomalies (Cr, Mo — half-filled d5; Cu, Ag, Au, Pt, Pd — near/fully-filled d subshell) ek common theme share karte hain: jab ns aur (n-1)d orbitals ki energies bahut close hoti hain, to half-filled ya fully-filled d-subshell ki extra stability (exchange energy ya symmetric electron distribution ki wajah se) itni significant ho jaati hai ki ek electron ns se (n-1)d mein shift karna energetically favorable ho jaata hai — yeh simple (n+l) rule se predict nahi hota, experimental spectroscopic data se hi confirm hota hai. Option B galat hai, yeh well-understood quantum mechanical phenomena hain. Option C galat hai, yeh Group 6 aur Group 11 dono se aage (Nb, Pd jaise Group 5, 10 mein bhi) extend hota hai. Option D completely irrelevant hai, radioactivity ka electronic configuration se koi direct connection nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q56",
+      "question": "Board-level: Cu2+ ion ka electronic configuration [Ar]3d9 hai, jabki neutral Cu atom ka configuration [Ar]3d10 4s1 hai. Cu2+ banane mein kaunse electrons remove hote hain?",
+      "options": [
+        "Sirf 2 electrons 3d se remove hote hain, 4s1 as-is rehta hai",
+        "Pehle 4s1 electron, phir ek 3d electron (total 2 electrons: 1 from 4s, 1 from 3d)",
+        "Sirf 2 electrons 4s se remove hote hain (lekin 4s mein sirf 1 tha, yeh impossible hai)",
+        "4s aur 3d dono se ek-ek electron nahi, balki koi bhi random 2 electrons remove hote hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cu (neutral) = [Ar]3d10 4s1. Cu2+ banane ke liye 2 electrons remove karne hain: ionization ke rule ke anusar pehle 4s electron nikalta hai ([Ar]3d10 4s1 → [Ar]3d10, yeh Cu+), phir dusra electron 3d se nikalta hai ([Ar]3d10 → [Ar]3d9, yeh Cu2+). Isliye total: 1 electron 4s se aur 1 electron 3d se. Option B galat hai kyunki 4s mein sirf 1 electron hai, 2 nahi nikal sakte usi se agar sirf 4s se lena ho poora nahi hoga bina 3d touch kiye. Option C physically impossible hai (4s mein sirf 1 electron tha). Option D galat hai, ionization order specific rule follow karta hai (4s pehle), random nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q57",
+      "question": "JEE Mains-style: Cr3+ ion ka electronic configuration kya hai (Cr neutral ka configuration [Ar]3d5 4s1 hai), aur usmein kitne unpaired electrons hain?",
+      "options": [
+        "[Ar]3d5, 5 unpaired electrons (4s untouched)",
+        "[Ar]3d3, 3 unpaired electrons",
+        "[Ar]3d2 4s1, 3 unpaired electrons",
+        "[Ar]3d4, 4 unpaired electrons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cr (neutral) = [Ar]3d5 4s1. Cr3+ banane ke liye 3 electrons remove karne hain: pehle 4s1 electron (1 electron), phir 3d se 2 electrons (3d5 → 3d3), total configuration [Ar]3d3. 3d3 mein 3 electrons 3 alag degenerate orbitals mein Hund's rule ke anusar unpaired rehte hain, isliye 3 unpaired electrons. Option B galat hai, ionization mein electrons dono 4s aur d se nikalte hain (not just leaving 3d5 intact), aur yahaan total electron removal count galat hai (5 se seedha 3+ nahi ban sakta bina calculation ke). Option C galat electron distribution hai. Option D galat total electron count hai (3d4 galat hai, sirf 3d3 hona chahiye 3 electrons removal ke baad)."
+    },
+    {
+      "id": "chem_electronic_configuration_q58",
+      "question": "Mercury (Hg, Z=80) ka electronic configuration [Xe]4f14 5d10 6s2 hai — yeh Gold (Au) se ek electron zyada hai lekin anomaly follow nahi karta. Iska kya reason ho sakta hai?",
+      "options": [
+        "Mercury mein bhi anomaly hoti hai, yeh galat statement hai",
+        "Mercury radioactive hai isliye normal rule follow nahi karta",
+        "Mercury mein 5d10 subshell already fully-filled hai (Au se inherited), aur extra electron 6s mein stably fit ho jaata hai bina kisi shift ki zaroorat ke, kyunki koi additional stability benefit nahi milta shift karne se",
+        "6s orbital Mercury mein exist nahi karta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Au ([Xe]4f14 5d10 6s1) mein 5d subshell already fully-filled (d10) hai. Jab Hg banta hai (Au se ek electron zyada), to yeh extra electron simply 6s mein add ho jaata hai ([Xe]4f14 5d10 6s2) kyunki 5d already completely filled hai — isse further shift karne ka koi stability benefit nahi milta (d10 se aage koi d-orbital nahi bacha), isliye Hg normal Aufbau-consistent configuration follow karta hai (no anomaly beyond what Au already established). Option B galat hai, Hg mein additional anomaly nahi hoti. Option C irrelevant hai, radioactivity ka isse koi lena-dena nahi. Option D factually galat hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q59",
+      "question": "GATE-style: Niobium (Nb, Z=41) ka [Kr]4d4 5s1 configuration dekhte hue, Nb3+ ion ka configuration kya hoga, aur usmein kitne unpaired electrons honge?",
+      "options": [
+        "[Kr]4d2, 2 unpaired electrons",
+        "[Kr]4d4, 4 unpaired electrons (5s1 intact)",
+        "[Kr]4d1 5s1, 2 unpaired electrons",
+        "[Kr]4d3, 3 unpaired electrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nb (neutral) = [Kr]4d4 5s1. Nb3+ banane ke liye 3 electrons remove: pehle 5s1 (1 electron), phir 4d se 2 electrons (4d4 → 4d2), final configuration [Kr]4d2. 4d2 mein 2 electrons 2 alag degenerate orbitals mein unpaired rehte hain (Hund's rule), isliye 2 unpaired electrons. Option B galat hai, ionization order (5s pehle) follow nahi karta. Option C galat electron distribution hai. Option D galat total electron removal count hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q60",
+      "question": "Fe2+ ion ka electronic configuration [Ar]3d6 hai (Fe neutral: [Ar]3d6 4s2). Hund's rule apply karne par 3d6 mein kitne unpaired electrons honge, aur spin-only magnetic moment (formula: mu = sqrt(n(n+2)) BM) kya hoga?",
+      "options": [
+        "6 unpaired electrons, mu = sqrt(6x8) = sqrt(48) ≈ 6.93 BM",
+        "2 unpaired electrons, mu = sqrt(2x4) = sqrt(8) ≈ 2.83 BM",
+        "4 unpaired electrons, mu = sqrt(4x6) = sqrt(24) ≈ 4.90 BM",
+        "5 unpaired electrons, mu = sqrt(5x7) = sqrt(35) ≈ 5.92 BM"
+      ],
+      "correctIndex": 2,
+      "explanation": "Step 1: 3d6 mein 5 degenerate orbitals hote hain. Hund's rule ke anusar pehle 5 electrons har orbital mein 1-1 (5 unpaired) fill honge, 6th electron kisi ek orbital mein pair hoga. Final: 4 orbitals unpaired (1 electron each) + 1 orbital paired (2 electrons) = 4 unpaired electrons. Step 2: magnetic moment formula mu = sqrt(n(n+2)) mein n=4 substitute karne par: mu = sqrt(4 x 6) = sqrt(24) ≈ 4.90 BM. Option B (6 unpaired) galat hai kyunki sirf 5 orbitals available hain, 6 unpaired possible nahi. Option C (2 unpaired) aur Option D (5 unpaired) galat n values ke saath calculation karte hain jo actual d6 Hund's rule filling se match nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q61",
+      "question": "Mn2+ ion ka electronic configuration [Ar]3d5 hai. Iska spin-only magnetic moment kya hoga?",
+      "options": [
+        "sqrt(35) ≈ 5.92 BM",
+        "sqrt(24) ≈ 4.90 BM",
+        "sqrt(15) ≈ 3.87 BM",
+        "sqrt(8) ≈ 2.83 BM"
+      ],
+      "correctIndex": 0,
+      "explanation": "Step 1: 3d5 mein 5 electrons 5 degenerate orbitals mein Hund's rule ke anusar sabhi singly (unpaired) fill hote hain (half-filled subshell), isliye n = 5 unpaired electrons. Step 2: mu = sqrt(n(n+2)) = sqrt(5 x 7) = sqrt(35) ≈ 5.92 BM. Yeh d-block ions mein sabse zyada magnetic moment hai (maximum unpaired electrons possible in d-subshell). Option B (4.90 BM) d6 configuration (jaise Fe2+) ke liye hota. Option C (3.87 BM) d3 ya d7 configuration ke liye hota. Option D (2.83 BM) d2 ya d8 configuration ke liye hota."
+    },
+    {
+      "id": "chem_electronic_configuration_q62",
+      "question": "Cu2+ ion ka electronic configuration [Ar]3d9 hai. Iska spin-only magnetic moment aur diamagnetic/paramagnetic nature kya hoga?",
+      "options": [
+        "0 unpaired electrons, mu = 0, diamagnetic",
+        "1 unpaired electron, mu = sqrt(3) ≈ 1.73 BM, paramagnetic",
+        "3 unpaired electrons, mu = sqrt(15) ≈ 3.87 BM, paramagnetic",
+        "9 unpaired electrons, mu = sqrt(99), paramagnetic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Step 1: 3d9 mein 5 degenerate orbitals mein 9 electrons: pehle 5 orbitals singly fill (5 unpaired), remaining 4 electrons 4 orbitals mein pair karte hain, isliye final = 4 orbitals paired + 1 orbital unpaired = 1 unpaired electron. Step 2: mu = sqrt(1 x 3) = sqrt(3) ≈ 1.73 BM, jo Cu2+ ko weakly paramagnetic banata hai. Option B galat hai (d9 fully-filled d10 nahi hai, isme 1 unpaired hai zaroor). Option C aur D galat n values ke saath incorrect calculations hain — 9 unpaired electrons physically impossible hai (max 5 unpaired kisi bhi d-subshell mein)."
+    },
+    {
+      "id": "chem_electronic_configuration_q63",
+      "question": "Board-level: Zn2+ ion ka configuration [Ar]3d10 hai. Kya yeh paramagnetic ya diamagnetic hoga, aur kyun?",
+      "options": [
+        "Diamagnetic, kyunki 3d10 fully-filled hai aur sabhi electrons paired hain (0 unpaired electrons)",
+        "Paramagnetic, kyunki d-block ion hai",
+        "Paramagnetic, kyunki 10 unpaired electrons hote hain",
+        "Diamagnetic, kyunki Zn2+ mein koi electron hi nahi hota"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d10 configuration mein sabhi 5 orbitals completely fill hote hain (2-2 electrons har orbital mein, opposite spins ke saath), isliye 0 unpaired electrons hote hain — koi bhi species jisme sabhi electrons paired hain, diamagnetic hoti hai (external magnetic field se weakly repelled). Yeh interesting hai kyunki Zn2+ ek d-block ion hai lekin fully-filled d-subshell ki wajah se diamagnetic hai, unlike most transition metal ions jo paramagnetic hote hain. Option B ek overgeneralization hai (sabhi d-block ions paramagnetic nahi hote). Option C galat hai, max unpaired electrons 5 hi ho sakte hain, 10 nahi (Pauli principle). Option D factually galat hai, Zn2+ mein 28 electrons hote hain."
+    },
+    {
+      "id": "chem_electronic_configuration_q64",
+      "question": "GATE-style: Co2+ ion ka configuration [Ar]3d7 hai. Iska spin-only magnetic moment kya hoga (formula mu = sqrt(n(n+2)) BM use karke)?",
+      "options": [
+        "n=2 unpaired electrons, mu = sqrt(8) ≈ 2.83 BM",
+        "n=3 unpaired electrons, mu = sqrt(15) ≈ 3.87 BM",
+        "n=7 unpaired electrons, mu = sqrt(63) ≈ 7.94 BM",
+        "n=1 unpaired electron, mu = sqrt(3) ≈ 1.73 BM"
+      ],
+      "correctIndex": 1,
+      "explanation": "Step 1: 3d7 mein 5 degenerate orbitals mein 7 electrons: pehle 5 orbitals singly fill (5 unpaired), remaining 2 electrons 2 orbitals mein pair karte hain, isliye final = 2 orbitals paired + 3 orbitals unpaired = 3 unpaired electrons. Step 2: mu = sqrt(3 x 5) = sqrt(15) ≈ 3.87 BM. Option B (2.83 BM, n=2) d8 configuration (jaise Ni2+) ke liye sahi hota. Option C physically impossible hai (7 unpaired electrons 5 orbitals mein nahi ho sakte). Option D (1.73 BM, n=1) d9 configuration (jaise Cu2+) ke liye sahi hota."
+    },
+    {
+      "id": "chem_electronic_configuration_q65",
+      "question": "Ni2+ ion ka configuration [Ar]3d8 hai. Iska spin-only magnetic moment kya hoga?",
+      "options": [
+        "sqrt(15) ≈ 3.87 BM",
+        "sqrt(24) ≈ 4.90 BM",
+        "sqrt(3) ≈ 1.73 BM",
+        "sqrt(8) ≈ 2.83 BM"
+      ],
+      "correctIndex": 3,
+      "explanation": "Step 1: 3d8 mein 5 orbitals mein 8 electrons: pehle 5 singly fill (5 unpaired), remaining 3 electrons 3 orbitals mein pair karte hain, final = 3 paired orbitals + 2 unpaired orbitals = 2 unpaired electrons. Step 2: mu = sqrt(2 x 4) = sqrt(8) ≈ 2.83 BM. Option B (3.87 BM) d3/d7 ke liye hai. Option C (4.90 BM) d4/d6 ke liye hai. Option D (1.73 BM) d1/d9 ke liye hai — yeh symmetric mirroring pattern (dn aur d(10-n) same unpaired count) important hai numerical solving ke liye."
+    },
+    {
+      "id": "chem_electronic_configuration_q66",
+      "question": "JEE Mains-style: Ek transition metal ion M2+ ka spin-only magnetic moment experimentally 4.90 BM measure kiya gaya. Iske d-subshell mein kitne unpaired electrons hone chahiye, aur yeh kaunsi d^n configuration(s) ho sakti hain?",
+      "options": [
+        "3 unpaired electrons; d3 ya d7 configuration",
+        "5 unpaired electrons; sirf d5 configuration",
+        "2 unpaired electrons; d2 ya d8 configuration",
+        "4 unpaired electrons; d4 ya d6 configuration"
+      ],
+      "correctIndex": 3,
+      "explanation": "mu = sqrt(n(n+2)) = 4.90 ko solve karne ke liye: n(n+2) = 4.90^2 ≈ 24.01 ≈ 24, isliye n^2 + 2n - 24 = 0, jise solve karne par n = 4 (positive root: n = [-2 + sqrt(4+96)]/2 = [-2+10]/2 = 4). n=4 unpaired electrons d4 (jaise Mn3+, Cr2+) ya d6 (jaise Fe2+, Co3+) configuration se possible hai (dono symmetric mirror pairs hain jo 4 unpaired dete hain, Hund's rule ke anusar). Option B (n=3) mu = sqrt(15) ≈ 3.87 BM dega, 4.90 nahi. Option C incomplete hai (sirf d5 nahi, calculation se n=4 aata hai, d5 se n=5 aata). Option D (n=2) mu = sqrt(8) ≈ 2.83 BM dega."
+    },
+    {
+      "id": "chem_electronic_configuration_q67",
+      "question": "Sc3+ ion ka electronic configuration [Ar] (yani 3d0 4s0) hai. Iska magnetic behavior kya hoga?",
+      "options": [
+        "Paramagnetic, mu = sqrt(3) BM",
+        "Diamagnetic, kyunki koi unpaired electron nahi hai (d0 configuration)",
+        "Paramagnetic, kyunki Sc transition metal hai",
+        "Diamagnetic, lekin d10 configuration ki wajah se"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sc (Z=21, [Ar]3d1 4s2) se 3 electrons remove karne par Sc3+ = [Ar] (koi d ya extra electron nahi, pure noble gas configuration). Ismein 0 unpaired electrons hain, isliye Sc3+ diamagnetic hai. Yeh interesting hai kyunki Sc ek transition metal hai lekin uska +3 ion (jo sabse common oxidation state hai) mein koi d-electron nahi bachta, isliye Sc3+ ke compounds generally colorless/diamagnetic hote hain. Option B galat calculation hai. Option C ek galat overgeneralization hai. Option D factually galat hai, yeh d0 hai d10 nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q68",
+      "question": "GATE-style: V3+ ion ka configuration kya hoga (V neutral: [Ar]3d3 4s2), aur iska spin-only magnetic moment kitna hoga?",
+      "options": [
+        "[Ar]3d2, mu = sqrt(8) ≈ 2.83 BM (2 unpaired electrons)",
+        "[Ar]3d3 4s0... yeh galat hai, 4s electron rehna chahiye tha",
+        "[Ar]3d0 4s2, mu = 0 BM",
+        "[Ar]3d1 4s1, mu = sqrt(3) ≈ 1.73 BM"
+      ],
+      "correctIndex": 0,
+      "explanation": "V (neutral) = [Ar]3d3 4s2. V3+ banane ke liye 3 electrons remove karne hain: ionization rule ke anusar pehle 4s2 (2 electrons) nikalte hain ([Ar]3d3 4s2 → [Ar]3d3, yeh V2+), phir 3d se 1 electron nikalta hai ([Ar]3d3 → [Ar]3d2, yeh V3+). 3d2 mein 2 electrons 2 alag degenerate orbitals mein Hund's rule ke anusar unpaired rehte hain, isliye n=2 unpaired electrons, mu = sqrt(2x4) = sqrt(8) ≈ 2.83 BM. Option B ionization order ko galat samajhta hai (4s electrons hamesha pehle nikalte hain). Option C bahut zyada electrons remove kar deta hai. Option D galat electron distribution hai (4s mein koi electron bachna nahi chahiye V3+ mein)."
+    },
+    {
+      "id": "chem_electronic_configuration_q69",
+      "question": "Board-level: Cr3+ ion (configuration [Ar]3d3) ke coordination compounds generally paramagnetic hote hain. Iska magnetic moment approximately kya hoga?",
+      "options": [
+        "sqrt(24) ≈ 4.90 BM (4 unpaired electrons)",
+        "sqrt(8) ≈ 2.83 BM (2 unpaired electrons)",
+        "sqrt(15) ≈ 3.87 BM (3 unpaired electrons)",
+        "0 BM (diamagnetic)"
+      ],
+      "correctIndex": 2,
+      "explanation": "3d3 mein 3 electrons 3 alag degenerate orbitals mein Hund's rule ke anusar unpaired rehte hain (5 orbitals available, sirf 3 electrons, sabhi singly fill honge), isliye n=3 unpaired electrons. mu = sqrt(3 x 5) = sqrt(15) ≈ 3.87 BM. Yahi wajah hai Cr3+ ke complexes (jaise [Cr(H2O)6]3+) characteristically paramagnetic hote hain. Option B, C aur D galat n values assume karte hain jo d3 configuration ke actual Hund's rule filling se match nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q70",
+      "question": "JEE Mains-style: Do ions X (d4 configuration) aur Y (d6 configuration) ke spin-only magnetic moments compare kiye ja rahe hain (dono high-spin free-ion assumption ke saath). Kaunsa statement sahi hai?",
+      "options": [
+        "X ka magnetic moment Y se zyada hoga",
+        "Y ka magnetic moment X se zyada hoga",
+        "X aur Y dono ka magnetic moment same hoga (mu = sqrt(24) ≈ 4.90 BM dono ke liye), kyunki dono mein 4 unpaired electrons hote hain",
+        "X aur Y dono diamagnetic honge"
+      ],
+      "correctIndex": 2,
+      "explanation": "d4: 5 orbitals mein 4 electrons sabhi singly fill honge (Hund's rule), 4 unpaired electrons. d6: 5 electrons singly fill (5 unpaired), 6th electron pair karta hai, net = 4 unpaired electrons (5 - 1 pairing = 4). Dono cases mein n=4 unpaired electrons hote hain, isliye dono ka mu = sqrt(4x6) = sqrt(24) ≈ 4.90 BM same hoga — yeh d^n aur d^(10-n) ke beech symmetric mirroring pattern ka classic example hai. Options B aur C galat comparisons hain. Option D completely galat hai, dono paramagnetic hain (unpaired electrons hone ki wajah se)."
+    },
+    {
+      "id": "chem_electronic_configuration_q71",
+      "question": "GATE-style: Ek ion ka spin-only magnetic moment 0 BM measure kiya gaya (completely diamagnetic). Yeh kaunsi d^n configuration(s) indicate karta hai?",
+      "options": [
+        "d0 ya d10 (sabhi electrons ya to absent hain ya completely paired hain)",
+        "Sirf d5 (half-filled)",
+        "d4 ya d6",
+        "Koi bhi d^n configuration ho sakti hai"
+      ],
+      "correctIndex": 0,
+      "explanation": "mu = 0 BM ka matlab hai n (unpaired electrons) = 0, jo sqrt(0(0+2)) = 0 se satisfy hota hai. d0 configuration mein koi electron nahi hai (0 unpaired obviously), aur d10 configuration mein sabhi 5 orbitals completely paired hain (0 unpaired) — dono cases mein diamagnetic behavior milta hai. Option B galat hai, d5 mein 5 unpaired electrons hote hain (maximum paramagnetic), 0 nahi. Option C galat hai, d4/d6 mein 4 unpaired electrons hote hain. Option D galat hai, sirf specific configurations (d0, d10) yeh condition satisfy karti hain, sabhi nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q72",
+      "question": "Board-level: Co3+ ion ka configuration [Ar]3d6 hai. High-spin free-ion assumption ke anusar iske unpaired electrons ki sankhya aur magnetic moment kya hoga?",
+      "options": [
+        "4 unpaired electrons, mu = sqrt(24) ≈ 4.90 BM",
+        "6 unpaired electrons, mu = sqrt(48) BM",
+        "0 unpaired electrons, diamagnetic",
+        "2 unpaired electrons, mu = sqrt(8) BM"
+      ],
+      "correctIndex": 0,
+      "explanation": "3d6 configuration mein (Fe2+ ki tarah, same electron count) 5 degenerate orbitals mein 6 electrons: pehle 5 singly fill (5 unpaired), 6th electron pair karta hai, final = 4 unpaired electrons. mu = sqrt(4x6) = sqrt(24) ≈ 4.90 BM. (Note: actual Co3+ complexes often low-spin/diamagnetic due to strong ligand field, lekin free-ion/high-spin assumption ke anusar yeh calculation hoti hai jo isme use ho rahi hai.) Option B physically impossible hai (max 5 unpaired in d-subshell). Options C aur D galat calculations hain jo d6 ki Hund's rule filling se match nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q73",
+      "question": "GATE-style: Fe3+ ion (configuration [Ar]3d5) aur Mn2+ ion (configuration [Ar]3d5) — dono isoelectronic hain d-subshell mein. Inke magnetic moments ka comparison kya hoga?",
+      "options": [
+        "Fe3+ ka magnetic moment zyada hoga kyunki iska nuclear charge zyada hai",
+        "Mn2+ ka magnetic moment zyada hoga",
+        "Dono same magnetic moment (mu = sqrt(35) ≈ 5.92 BM) rakhenge, kyunki dono mein 5 unpaired electrons hote hain (identical d-electron count)",
+        "Dono diamagnetic honge kyunki dono +ve charge wale ions hain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fe3+ aur Mn2+ dono ka d-electron count same hai (3d5, kyunki Fe: Z=26, 3 electrons remove karne par 26-3=23 electrons, [Ar]3d5; Mn: Z=25, 2 electrons remove karne par 25-2=23 electrons, [Ar]3d5). Dono mein Hund's rule se 5 unpaired electrons hote hain (half-filled d-subshell), isliye dono ka spin-only magnetic moment identical hota hai: mu = sqrt(5x7) = sqrt(35) ≈ 5.92 BM — magnetic moment sirf unpaired electron count par depend karta hai, nuclear charge par nahi. Option B ka reasoning (nuclear charge) is formula ke liye irrelevant hai. Option C galat comparison hai. Option D completely galat hai, dono mein 5 unpaired electrons hain jo paramagnetic banata hai, charge sign se koi lena dena nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q74",
+      "question": "Board-level: Kisi ion X2+ ka magnetic moment 1.73 BM hai. X ka d-electron configuration kya ho sakta hai (do possible options, symmetric pair)?",
+      "options": [
+        "d2 ya d8",
+        "d3 ya d7",
+        "d1 ya d9",
+        "d5 (sirf ek option)"
+      ],
+      "correctIndex": 2,
+      "explanation": "mu = sqrt(n(n+2)) = 1.73 ko solve karne par n(n+2) ≈ 3, jisse n=1 (kyunki 1x3=3). n=1 unpaired electron d1 configuration (jaise Ti3+ nahi yahan generic X2+, matlab jaisa hypothetical d1 metal ion) ya d9 configuration (jaise Cu2+) se possible hai, kyunki d1 mein 1 electron unpaired hota hai aur d9 mein bhi Hund's rule se sirf 1 unpaired electron (4 paired + 1 unpaired) hota hai — yeh symmetric mirror pair hai. Option B, C sahi hote agar mu different hota (2.83 BM ke liye d2/d8, 3.87 BM ke liye d3/d7). Option D galat hai, d5 mein 5 unpaired electrons hote hain jo mu=5.92 BM dega, 1.73 nahi."
+    },
+    {
+      "id": "chem_electronic_configuration_q75",
+      "question": "Board-level: Na+, Mg2+, Al3+, F- aur O2- — yeh sabhi ions isoelectronic hain kyunki inke total electrons same hain. Yeh sabhi kis noble gas ke electronic configuration ke barabar hain?",
+      "options": [
+        "Argon (Ar), 18 electrons",
+        "Neon (Ne), 10 electrons ([He]2s2 2p6)",
+        "Helium (He), 2 electrons",
+        "Krypton (Kr), 36 electrons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na+ (11-1=10), Mg2+ (12-2=10), Al3+ (13-3=10), F- (9+1=10), aur O2- (8+2=10) — sabhi ke total electrons 10 hain, jo Neon (Ne, Z=10) ke electronic configuration (1s2 2s2 2p6) ke exactly barabar hai. Yeh isoelectronic species hone ki wajah se inki electronic configuration identical hoti hai (halaanki nuclear charge alag hai, jo unke size mein difference laata hai). Option B (Argon, 18 electrons) K+, Ca2+, Cl-, S2- jaise ions ke liye sahi hota. Options C aur D electron count se match nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q76",
+      "question": "GATE-style: Cl-, K+, Ca2+ aur S2- — yeh sabhi kis noble gas configuration ke isoelectronic hain, aur inka total electron count kya hai?",
+      "options": [
+        "Neon (Ne), 10 electrons",
+        "Krypton (Kr), 36 electrons",
+        "Xenon (Xe), 54 electrons",
+        "Argon (Ar), 18 electrons ([Ne]3s2 3p6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cl- (17+1=18), K+ (19-1=18), Ca2+ (20-2=18), aur S2- (16+2=18) — sabhi ke total electrons 18 hain, jo Argon (Ar, Z=18) ke configuration [Ne]3s2 3p6 ke barabar hai. Yeh classic isoelectronic series hai jo commonly ionic radius comparison questions mein use hoti hai (same electron count, alag nuclear charge → alag size). Options B, C aur D electron counts is series se match nahi karte."
+    },
+    {
+      "id": "chem_electronic_configuration_q77",
+      "question": "Board-level: N3-, O2-, F-, Na+, Mg2+ series mein, sabse chhota ion kaunsa hoga aur sabse bada kaunsa, isoelectronic species ke context mein (electronic configuration same hone ke bawajood)?",
+      "options": [
+        "N3- sabse chhota, Mg2+ sabse bada",
+        "Sabhi same size ke honge kyunki electronic configuration same hai",
+        "Mg2+ sabse chhota (highest nuclear charge, sabse zyada electron-nucleus attraction), N3- sabse bada (lowest nuclear charge)",
+        "Na+ sabse chhota, F- sabse bada"
+      ],
+      "correctIndex": 2,
+      "explanation": "Isoelectronic series mein sabhi species ka electron count same hota hai (10 electrons, Ne configuration), lekin nuclear charge (proton count) alag hota hai: N(7) < O(8) < F(9) < Na(11) < Mg(12). Zyada nuclear charge same electrons ko zyada strongly attract karta hai, jisse electron cloud contract hota hai — isliye Mg2+ (highest Z=12) sabse chhota hoga aur N3- (lowest Z=7) sabse bada hoga. Option B order ko reverse kar deta hai. Option C galat hai kyunki electronic configuration same hone ka matlab size same nahi hota, nuclear charge bhi matter karta hai. Option D beech ke ions ko incorrectly extreme bata raha hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q78",
+      "question": "JEE Mains-style: Ek atom X ka electronic configuration [Ar]3d10 4s2 4p5 hai. Iske isoelectronic anion X- ka configuration kya hoga, aur yeh kis noble gas jaisa hoga?",
+      "options": [
+        "[Ar]3d10 4s2 4p4",
+        "[Kr]4d1",
+        "[Ar]3d10 4s1 4p6",
+        "[Ar]3d10 4s2 4p6, jo Krypton (Kr) jaisa hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "X ka configuration [Ar]3d10 4s2 4p5 hai (yeh Bromine, Br, Z=35 hai: 18+10+2+5=35). X- (Br-) mein 1 extra electron add hone se 4p5 se 4p6 ban jaata hai, final configuration [Ar]3d10 4s2 4p6 (36 electrons), jo exactly Krypton (Kr, Z=36) ke configuration ke barabar hai. Option B electron ghata deta hai badhane ke bajaye. Option C completely galat/unrelated configuration hai. Option D mein electron 4s se hata kar 4p mein daal diya hai jo galat hai, extra electron simply 4p subshell complete karta hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q79",
+      "question": "GATE-style: NO molecule mein Nitrogen aur Oxygen ke unpaired electrons (Hund's rule ke anusar unki individual atomic configurations mein: N ka 2p3 aur O ka 2p4) ko combine karke socha jaaye, to NO molecule paramagnetic kyun hota hai (jabki N2 aur O2 dono homonuclear molecules alag magnetic behavior dikhate hain)?",
+      "options": [
+        "NO diamagnetic hota hai, yeh galat premise hai",
+        "NO mein electrons hamesha paired hote hain kyunki yeh stable molecule hai",
+        "NO mein total valence electrons odd number (11) hote hain, isliye molecular orbital theory ke anusar kam se kam 1 electron unpaired rehna hi hoga, jisse NO paramagnetic hota hai",
+        "Sirf N2 paramagnetic hota hai, O2 nahi"
+      ],
+      "correctIndex": 2,
+      "explanation": "N (2p3, 5 valence electrons) aur O (2p4, 6 valence electrons) milkar NO banate hain, jisme total valence electrons = 5+6 = 11 (odd number). Molecular orbital theory ke anusar odd number of electrons wale kisi bhi molecule mein kam se kam ek electron unpaired rehna zaroori hai (electrons pairs mein filling ke baad bhi ek bachega), isliye NO paramagnetic hota hai — yeh direct consequence hai atomic electronic configurations (jo Hund's rule follow karti hain) ke molecular orbital filling par carry-forward hone ka. Option B factually galat hai (NO experimentally paramagnetic hai). Option C galat hai, odd-electron molecules mein pairing complete nahi ho sakti. Option D factually galat hai — dono N2 (diamagnetic) aur O2 (paramagnetic, do unpaired electrons in antibonding pi* orbitals) apni alag properties rakhte hain, yeh statement bhi is context mein misleading hai."
+    },
+    {
+      "id": "chem_electronic_configuration_q80",
+      "question": "Board-level: n=4 principal shell mein total kitne orbitals possible hain (4s + 4p + 4d + 4f subshells ko combine karke), aur yeh formula se kaise match karta hai?",
+      "options": [
+        "10 orbitals",
+        "16 orbitals (1+3+5+7), jo n^2 formula (4^2=16) se match karta hai",
+        "32 orbitals, jo 2n^2 formula se match karta hai",
+        "9 orbitals"
+      ],
+      "correctIndex": 1,
+      "explanation": "n=4 shell mein 4 subshells possible hain: 4s (l=0, 1 orbital), 4p (l=1, 3 orbitals), 4d (l=2, 5 orbitals), aur 4f (l=3, 7 orbitals). Total orbitals = 1+3+5+7 = 16, jo general formula 'total orbitals in shell n = n^2' se match karta hai (4^2=16). Note: yeh orbitals ki sankhya hai, electrons ki nahi — max electrons (2n^2=32) is Pauli exclusion principle se aata hai kyunki har orbital mein max 2 electrons ho sakte hain (16 orbitals x 2 = 32). Option B (10) galat hai. Option C (32) actually max electrons hai, orbitals nahi — is question mein specifically orbitals poochhe gaye hain. Option D (9) bhi galat count hai."
+    }
+  ]
+}

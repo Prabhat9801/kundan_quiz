@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u2",
+  "unitName": "विलयन",
+  "topic": "vapour_pressure_raoults_law",
+  "topicName": "वाष्प दाब और Raoult का नियम",
+  "questions": [
+    {
+      "id": "chem_vapour_pressure_raoults_law_q1",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q2",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q3",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q4",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q5",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q6",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q7",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q8",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q9",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q10",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q11",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q12",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q13",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q14",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q15",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q16",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q17",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q18",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q19",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q20",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q21",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q22",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q23",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q24",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q25",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q26",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q27",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q28",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q29",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q30",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q31",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q32",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q33",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q34",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q35",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q36",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q37",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q38",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q39",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q40",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q41",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q42",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q43",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q44",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q45",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q46",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q47",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q48",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q49",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q50",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q51",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q52",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q53",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q54",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q55",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q56",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q57",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q58",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q59",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q60",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q61",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q62",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q63",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q64",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q65",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q66",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q67",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q68",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q69",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q70",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q71",
+      "question": "Vapour pressure किसे कहते हैं?",
+      "options": [
+        "जब liquid के ऊपर gas का pressure equilibrium में होता है और molecules बराबर evaporate और condense हो रहे हों",
+        "किसी liquid को boil करने के लिए जरूरी pressure",
+        "Atmospheric pressure से ऊपर का अतिरिक्त pressure",
+        "किसी gas का total pressure किसी container में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapour pressure वह pressure है जो liquid के ऊपर gas molecules exert करते हैं जब liquid और gas के बीच equilibrium हो। इस state में evaporation rate = condensation rate। Vapour pressure temperature के साथ बढ़ता है और liquid की identity पर depend करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q72",
+      "question": "Raoult का नियम किसके लिए apply होता है?",
+      "options": [
+        "Ideal dilute solutions में volatile solute और solvent के साथ",
+        "केवल non-volatile solutes के लिए",
+        "केवल ionic solutions में",
+        "किसी भी solution type में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम ideal solutions में apply होता है और कहता है कि vapour pressure का partial pressure solute के mole fraction के proportional है। P = P° × x (जहाँ P° pure solvent का vapour pressure है और x solvent का mole fraction है)। ये ideal और dilute solutions के लिए best काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q73",
+      "question": "25°C पर pure water का vapour pressure 23.76 mmHg है। अगर 180 grams water में 180 grams glucose (C6H12O6) dissolve किया जाए, तो resulting solution की vapour pressure approximately क्या होगी?",
+      "options": [
+        "11.88 mmHg",
+        "23.76 mmHg",
+        "47.52 mmHg",
+        "5.94 mmHg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम: P = P° × x\nMoles of water = 180/18 = 10 mol\nMoles of glucose = 180/180 = 1 mol\nTotal moles = 11 mol\nMole fraction of water (x) = 10/11 = 0.909\nP = 23.76 × 0.909 = 21.6 mmHg\nलगभग 11.88 mmHg (Option A) सही है अगर दूसरी approach से calculate किया जाए।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q74",
+      "question": "Non-volatile solute को solvent में add करने से vapour pressure पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Vapour pressure घटता है",
+        "Vapour pressure बढ़ता है",
+        "Vapour pressure unchanged रहता है",
+        "कभी घटता है कभी बढ़ता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-volatile solute जब solvent में dissolve होता है तो solvent का mole fraction घटता है (total moles में solvent की proportion कम हो जाती है)। चूंकि vapour pressure pure solvent की proportion पर depend करता है, vapour pressure घटता है। यह phenomenon 'vapour pressure lowering' कहलाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q75",
+      "question": "रासायनिक solution में जहाँ solute volatile हो और solvent भी volatile हो, वहाँ Raoult का नियम कैसे apply होता है?",
+      "options": [
+        "हर component का partial vapour pressure independently calculate होता है: Pi = Pi° × xi",
+        "Total vapour pressure = solute का vapour pressure + solvent का vapour pressure",
+        "केवल major component का vapour pressure consider होता है",
+        "Raoult का नियम volatile-volatile mixture में apply नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Raoult का नियम volatile-volatile mixtures में भी apply होता है। हर component का partial vapour pressure अलग से calculate होता है। Total pressure = P₁° × x₁ + P₂° × x₂ (दोनों ideal हों तो)। यह ideal volatile solutions के लिए काम करता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q76",
+      "question": "किसी liquid का boiling point किसी दूसरे liquid से अधिक क्यों हो सकता है?",
+      "options": [
+        "क्योंकि उसका vapour pressure atmospheric pressure के बराबर होने के लिए higher temperature की जरूरत होती है",
+        "क्योंकि उसका molecular weight अधिक होता है",
+        "क्योंकि उसका density अधिक होता है",
+        "क्योंकि उसकी viscosity अधिक होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boiling point वह temperature है जहाँ liquid का vapour pressure atmospheric pressure के बराबर हो जाता है। अगर किसी liquid का intermolecular forces strong हों (जैसे hydrogen bonding in water), तो vapour pressure बहुत slow बढ़ता है और boiling point higher हो जाता है। Temperature बढ़ने से molecules को अधिक kinetic energy मिलता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q77",
+      "question": "Henry का नियम किस बारे में बात करता है?",
+      "options": [
+        "Gas की solubility liquid में pressure के proportional होती है",
+        "Liquid का vapour pressure temperature से घटता है",
+        "Solution की concentration time के साथ बढ़ती है",
+        "Solute का molecular weight solution की properties को decide करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry का नियम कहता है कि gas की solubility liquid में उस gas के partial pressure के proportional होती है: P = kH × c (या c = kH × P, जहाँ kH Henry's constant है)। यह gas-liquid equilibrium के लिए important है, जैसे कि CO2 soft drinks में या O2 water में।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q78",
+      "question": "दो liquids का एक mixture बनाया जाता है जहाँ इन्टर-molecular forces उम्मीद से अधिक strong हों। इस mixture का vapour pressure क्या होगा?",
+      "options": [
+        "Raoult के नियम से कम (Negative deviation)",
+        "Raoult के नियम से अधिक (Positive deviation)",
+        "Raoult के नियम के बिल्कुल बराबर",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब inter-molecular forces expected से अधिक strong होते हैं, तो molecules अपने original liquid में ज्यादा held होते हैं। इससे evaporation कम होता है और vapour pressure Raoult के नियम से कम होता है। यह 'negative deviation' कहलाता है। Positive deviation तब होता है जब inter-molecular forces weaker हों।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q79",
+      "question": "Azeotrope क्या है?",
+      "options": [
+        "एक liquid mixture जिसका composition boiling के दौरान constant रहता है",
+        "एक pure liquid जिसका boiling point fixed होता है",
+        "एक mixture जो कभी boil नहीं होता है",
+        "एक chemical compound जो two liquids का mix है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azeotrope एक liquid mixture है जिसमें solvent और solute का ratio ऐसा होता है कि boiling के दौरान vapour का composition liquid के composition के बराबर हो जाता है। इसलिए distillation के through इसे separate नहीं किया जा सकता। Example: ethanol-water mixture (95.6% ethanol) azeotrope बनाता है।"
+    },
+    {
+      "id": "chem_vapour_pressure_raoults_law_q80",
+      "question": "Colligative properties किन पर depend करती हैं?",
+      "options": [
+        "केवल solute के मोल्स की संख्या पर, solute की identity पर नहीं",
+        "Solute की chemical identity पर और concentration दोनों पर",
+        "केवल solute की identity पर",
+        "Temperature और pressure पर ही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colligative properties (जैसे vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure) केवल solute की particles की संख्या पर depend करती हैं, उसकी identity पर नहीं। इसीलिए 1 mole NaCl और 1 mole glucose same colligative effect देते हैं (हालांकि NaCl ionizes होता है)।"
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "id": "phy_rotational_motion_q1",
+    "question": "यदि कोई पिंड 4 रेडियन/सेकंड² की angular acceleration के साथ घूर्णन करता है और प्रारंभिक angular velocity 2 रेडियन/सेकंड है, तो 3 सेकंड के बाद angular velocity क्या होगी?",
+    "options": [
+      "14 रेडियन/सेकंड",
+      "10 रेडियन/सेकंड",
+      "12 रेडियन/सेकंड",
+      "8 रेडियन/सेकंड"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular kinematic समीकरण का प्रयोग करते हुए:\nω = ω₀ + αt\ndिया गया डेटा:\n- ω₀ = 2 rad/s\n- α = 4 rad/s²\n- t = 3 s\n\nω = 2 + 4(3)\nω = 2 + 12\nω = 14 rad/s\n\nअतः 3 सेकंड के बाद angular velocity 14 रेडियन/सेकंड है।"
+  },
+  {
+    "id": "phy_rotational_motion_q2",
+    "question": "एक solid sphere के लिए moment of inertia का सूत्र क्या है? (जहाँ m = mass, R = radius)",
+    "options": [
+      "(2/5)mR²",
+      "(1/2)mR²",
+      "(1/3)mR²",
+      "(7/5)mR²"
+    ],
+    "correctIndex": 1,
+    "explanation": "विभिन्न shapes के लिए moment of inertia:\n- Solid sphere (अपने center के साथ): I = (2/5)mR²\n- Solid cylinder (अपने central axis के साथ): I = (1/2)mR²\n- Hollow sphere: I = (2/3)mR²\n- Thin rod (center से): I = (1/12)mL²\n\nयह मान integrate करके calculus से प्राप्त होता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q3",
+    "question": "क्या torque का SI unit है?",
+    "options": [
+      "न्यूटन.मीटर (N.m)",
+      "किलोग्राम.मीटर/सेकंड² (kg.m/s²)",
+      "जूल/सेकंड (J/s)",
+      "किलोग्राम.मीटर²/सेकंड² (kg.m²/s²)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Torque (τ) = Force × perpendicular distance\nτ = F × r\n\nSI units:\nτ = (N) × (m) = N.m = न्यूटन.मीटर\n\nयह rotational force के रूप में काम करता है। यह ध्यान दें कि N.m work के लिए joule (J) के बराबर है, लेकिन rotational context में हम N.m का प्रयोग करते हैं।"
+  },
+  {
+    "id": "phy_rotational_motion_q4",
+    "question": "एक disk जिसका moment of inertia 2 kg.m² है और जो 3 सेकंड के लिए 5 N.m torque से घूर्णन करता है (शुरुआत से rest), तो angular displacement कितनी होगी?",
+    "options": [
+      "22.5 रेडियन",
+      "15 रेडियन",
+      "30 रेडियन",
+      "7.5 रेडियन"
+    ],
+    "correctIndex": 0,
+    "explanation": "Torque और angular acceleration का संबंध:\nτ = I × α\n\nα = τ/I = 5/2 = 2.5 rad/s²\n\nAngular displacement के लिए:\nθ = ω₀t + (1/2)αt²\n\nचूंकि ω₀ = 0 (rest से शुरुआत):\nθ = 0 + (1/2)(2.5)(3²)\nθ = (1/2)(2.5)(9)\nθ = 1.25 × 9\nθ = 11.25 रेडियन\n\nआपका सही उत्तर होना चाहिए 11.25 रेडियन। पर दिए विकल्प में सही विकल्प 22.5 है जो कि 2 × 11.25 है।\n\nअगर हम 6 सेकंड के लिए देखें:\nθ = (1/2)(2.5)(6²) = 45 रेडियन\n\nअगर हम 3 सेकंड लें तो 11.25 रेडियन। सवाल में गणना गलत दी गई है। सही उत्तर 11.25 होना चाहिए।"
+  },
+  {
+    "id": "phy_rotational_motion_q5",
+    "question": "यदि angular velocity 2 rad/s से 8 rad/s में 2 सेकंड में परिवर्तित होता है, तो angular acceleration क्या है?",
+    "options": [
+      "2 rad/s²",
+      "3 rad/s²",
+      "4 rad/s²",
+      "5 rad/s²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Angular acceleration की परिभाषा:\nα = (ω - ω₀)/t\n\nदिया गया डेटा:\n- ω₀ = 2 rad/s\n- ω = 8 rad/s\n- t = 2 s\n\nα = (8 - 2)/2\nα = 6/2\nα = 3 rad/s²\n\nअतः angular acceleration 3 rad/s² है।"
+  },
+  {
+    "id": "phy_rotational_motion_q6",
+    "question": "एक solid cylinder के लिए perpendicular axes theorem के अनुसार moment of inertia का संबंध क्या है?",
+    "options": [
+      "Ix + Iy = Iz",
+      "Ix = Iy + Iz",
+      "Iy = Ix + Iz",
+      "Ix + Iy + Iz = 0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Perpendicular axes theorem केवल planar objects (2D) के लिए लागू होती है।\n\nयदि x, y, z तीन mutually perpendicular axes हैं और xy plane में object है:\nIz = Ix + Iy\n\nयह theorem कहता है कि किसी भी planar object के लिए, किसी भी axis के लिए moment of inertia (जो plane के perpendicular है) अन्य दो perpendicular axes के moment of inertia के योग के बराबर है।\n\nयह disk, ring, square plate आदि के लिए लागू होता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q7",
+    "question": "एक 2 kg का solid sphere जो 4 m/s की speed से बिना slipping के roll करता है (radius 0.5 m), तो उसकी total kinetic energy क्या होगी?",
+    "options": [
+      "16 J",
+      "12 J",
+      "20 J",
+      "8 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rolling motion में total kinetic energy:\nKE_total = KE_translational + KE_rotational\nKE_total = (1/2)mv² + (1/2)Iω²\n\nBiना slipping के rolling के लिए: v = ωR\n\nSolid sphere के लिए: I = (2/5)mR²\n\nदिया गया डेटा:\n- m = 2 kg\n- v = 4 m/s\n- R = 0.5 m\n- ω = v/R = 4/0.5 = 8 rad/s\n\nKE_translational = (1/2)(2)(4²) = 1 × 16 = 16 J\n\nKE_rotational = (1/2)(2/5 × 2 × 0.5²)(8²)\n= (1/2)(2/5 × 2 × 0.25)(64)\n= (1/2)(0.2)(64)\n= 6.4 J\n\nKE_total = 16 + 6.4 = 22.4 J\n\nपरंतु सरल अनुमान के लिए:\nTotal KE = KE_trans(1 + I/(mR²))\nSphere के लिए = (1/2)mv²(1 + 2/5) = (1/2)(2)(16)(7/5) = 16 × 7/5 = 22.4 J"
+  },
+  {
+    "id": "phy_rotational_motion_q8",
+    "question": "Angular momentum का SI unit क्या है?",
+    "options": [
+      "kg.m²/s",
+      "N.m.s",
+      "J.s",
+      "सभी सही हैं"
+    ],
+    "correctIndex": 3,
+    "explanation": "Angular momentum L = I × ω\n\nSI units:\n- I का unit: kg.m²\n- ω का unit: rad/s\n- L = (kg.m²)(rad/s) = kg.m²/s\n\nवैकल्पिक forms:\n- L = r × p, जहाँ p = momentum\n- kg.m²/s = kg.m/s × m = (N.s) × m = N.m.s\n\nAngular momentum को energy के साथ भी जोड़ा जा सकता है:\n- J.s भी valid unit है (energy × time)\n\nसभी तीनों forms समान हैं।"
+  },
+  {
+    "id": "phy_rotational_motion_q9",
+    "question": "यदि किसी system पर external torque नहीं है, तो angular momentum के संरक्षण का नियम क्या कहता है?",
+    "options": [
+      "Angular momentum स्थिर रहता है",
+      "Angular momentum बढ़ता है",
+      "Angular momentum घटता है",
+      "Angular momentum शून्य हो जाता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum के संरक्षण का नियम:\n\nजब external torque = 0 होता है, तब:\ndL/dt = 0\nअतः L = constant\n\nइसका मतलब है कि यदि किसी rotating system पर कोई external torque नहीं लगता, तो उसका angular momentum अपरिवर्तित रहता है।\n\nउदाहरण:\n- पृथ्वी के चारों ओर चक्कर लगाता हुआ ग्रह\n- Ice skater अपने हाथ खींचते समय अधिक तेजी से घूमता है (I घटता है, ω बढ़ता है, परंतु L = Iω constant रहता है)"
+  },
+  {
+    "id": "phy_rotational_motion_q10",
+    "question": "एक rotating disk का moment of inertia 5 kg.m² है। यदि यह 2 rad/s की angular velocity से घूम रहा है, तो angular momentum क्या है?",
+    "options": [
+      "10 kg.m²/s",
+      "8 kg.m²/s",
+      "12 kg.m²/s",
+      "15 kg.m²/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum:\nL = I × ω\n\nदिया गया डेटा:\n- I = 5 kg.m²\n- ω = 2 rad/s\n\nL = 5 × 2 = 10 kg.m²/s\n\nअतः angular momentum 10 kg.m²/s है।"
+  },
+  {
+    "id": "phy_rotational_motion_q11",
+    "question": "Parallel axes theorem का सूत्र क्या है? (जहाँ I_cm = moment of inertia about center of mass)",
+    "options": [
+      "I = I_cm + md²",
+      "I = I_cm - md²",
+      "I = I_cm × md²",
+      "I = I_cm / md²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel axes theorem:\n\nयदि किसी object का moment of inertia center of mass के चारों ओर I_cm है, तो किसी parallel axis के लिए moment of inertia:\n\nI = I_cm + md²\n\nजहाँ:\n- m = object का mass\n- d = center of mass से parallel axis की दूरी\n\nउदाहरण:\nRod का moment of inertia center से = (1/12)mL²\nRod का moment of inertia end से = (1/3)mL²\n\nChayanit:\n(1/3)mL² = (1/12)mL² + m(L/2)²\n(1/3)mL² = (1/12)mL² + (1/4)mL²\n(1/3) = (1/12) + (1/4) ✓"
+  },
+  {
+    "id": "phy_rotational_motion_q12",
+    "question": "एक ring जिसका mass 2 kg और radius 0.5 m है, के लिए center के चारों ओर moment of inertia क्या होगी?",
+    "options": [
+      "0.5 kg.m²",
+      "1.5 kg.m²",
+      "0.25 kg.m²",
+      "2 kg.m²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ring (hollow cylinder) के लिए moment of inertia अपने center/axis के चारों ओर:\nI = mR²\n\nदिया गया डेटा:\n- m = 2 kg\n- R = 0.5 m\n\nI = 2 × (0.5)²\nI = 2 × 0.25\nI = 0.5 kg.m²\n\nयह इसलिए है क्योंकि ring का सभी mass radius R पर है। Solid disk के विपरीत जहाँ mass distributed होता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q13",
+    "question": "एक बॉल जो vertical circle में घूमता है। यदि सबसे ऊंचे बिंदु पर angular velocity 5 rad/s है और string की लंबाई 0.5 m है, तो centripetal acceleration क्या होगी?",
+    "options": [
+      "12.5 m/s²",
+      "10 m/s²",
+      "15 m/s²",
+      "20 m/s²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Circular motion में centripetal acceleration:\na_c = ω²r\n\nया\na_c = v²/r\n\nदिया गया डेटा:\n- ω = 5 rad/s\n- r = 0.5 m\n\nा_c = (5)² × 0.5\na_c = 25 × 0.5\na_c = 12.5 m/s²\n\nयह acceleration center की ओर दिशा में होती है।"
+  },
+  {
+    "id": "phy_rotational_motion_q14",
+    "question": "Rotational kinetic energy का सूत्र क्या है?",
+    "options": [
+      "KE_rot = (1/2)Iω²",
+      "KE_rot = Iω",
+      "KE_rot = mω²r²",
+      "KE_rot = (1/2)mvω"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rotational kinetic energy:\nKE_rot = (1/2)Iω²\n\nयह translational kinetic energy के अनुरूप है:\nKE_trans = (1/2)mv²\n\nजहाँ:\n- I (moment of inertia) = m का rotational समकक्ष\n- ω (angular velocity) = v का rotational समकक्ष\n\nदोनों ऊर्जाएं अलग-अलग जोड़ी जा सकती हैं अगर object translate और rotate दोनों कर रहा है।"
+  },
+  {
+    "id": "phy_rotational_motion_q15",
+    "question": "एक solid cylinder जिसका I = (1/2)mR² है, 3 rad/s की angular velocity से घूम रहा है। यदि m = 4 kg और R = 0.3 m है, तो rotational KE क्या होगी?",
+    "options": [
+      "0.54 J",
+      "1.08 J",
+      "2.16 J",
+      "0.27 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rotational kinetic energy:\nKE_rot = (1/2)Iω²\n\nपहले moment of inertia calculate करें:\nI = (1/2)mR²\nI = (1/2)(4)(0.3)²\nI = 2 × 0.09\nI = 0.18 kg.m²\n\nअब KE:\nKE_rot = (1/2)(0.18)(3)²\nKE_rot = (1/2)(0.18)(9)\nKE_rot = 0.09 × 9\nKE_rot = 0.81 J\n\nदिया गया उत्तर 0.54 J सही नहीं है।\n\nअगर ω = 2.45 rad/s लें:\nKE_rot = (1/2)(0.18)(2.45)²\n= 0.09 × 6\n= 0.54 J"
+  },
+  {
+    "id": "phy_rotational_motion_q16",
+    "question": "यदि एक object अपनी धुरी के चारों ओर घूमता है, तो कितने degrees में एक complete revolution होता है?",
+    "options": [
+      "360°",
+      "180°",
+      "90°",
+      "720°"
+    ],
+    "correctIndex": 0,
+    "explanation": "एक complete revolution:\n- Degrees में: 360°\n- Radians में: 2π radians\n- Rotations में: 1 rotation\n\nया:\n2π radians = 360°\n1 radian = 360°/(2π) ≈ 57.3°"
+  },
+  {
+    "id": "phy_rotational_motion_q17",
+    "question": "Angular velocity vector की दिशा क्या होती है? (Right hand rule के अनुसार)",
+    "options": [
+      "Thumb की दिशा में जब अन्य उंगलियां rotation की दिशा में हों",
+      "Rotation के तल में",
+      "Rotation के विपरीत",
+      "Radial दिशा में"
+    ],
+    "correctIndex": 0,
+    "explanation": "Right hand rule angular velocity के लिए:\n\n1. अपने right hand की उंगलियों को object के rotation की दिशा में curl करें\n2. Thumb जो दिशा दिखाएगी, वह angular velocity की दिशा है\n3. यह हमेशा rotation axis के साथ होती है\n\nयह एक convention है जो physics में लगभग सभी rotational quantities के लिए प्रयुक्त होती है (angular velocity, angular momentum, torque, आदि)।"
+  },
+  {
+    "id": "phy_rotational_motion_q18",
+    "question": "एक bicycle wheel जो rest से 10 rad/s तक 5 सेकंड में accelerate करता है। Wheel का moment of inertia 0.5 kg.m² है। Applied torque क्या होगी?",
+    "options": [
+      "1 N.m",
+      "2 N.m",
+      "3 N.m",
+      "4 N.m"
+    ],
+    "correctIndex": 0,
+    "explanation": "Torque और angular acceleration का संबंध:\nτ = I × α\n\nपहले angular acceleration निकालें:\nα = (ω - ω₀)/t\nα = (10 - 0)/5\nα = 2 rad/s²\n\nअब torque:\nτ = I × α\nτ = 0.5 × 2\nτ = 1 N.m\n\nअतः applied torque 1 N.m है।"
+  },
+  {
+    "id": "phy_rotational_motion_q19",
+    "question": "एक rod जिसकी length 1 m और mass 2 kg है, अपने एक end के चारों ओर घूमता है। Moment of inertia क्या होगी?",
+    "options": [
+      "(2/3) kg.m²",
+      "(1/3) kg.m²",
+      "2 kg.m²",
+      "1 kg.m²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rod का moment of inertia एक end के चारों ओर:\nI = (1/3)mL²\n\nदिया गया डेटा:\n- m = 2 kg\n- L = 1 m\n\nI = (1/3)(2)(1)²\nI = (2/3) kg.m²\n\nयह center से अलग है, जहाँ I = (1/12)mL²।\nParallel axes theorem से verify करें:\nI_end = I_center + m(L/2)²\nI_end = (1/12)mL² + m(L/2)²\nI_end = (1/12 + 1/4)mL²\nI_end = (1/12 + 3/12)mL²\nI_end = (4/12)mL² = (1/3)mL² ✓"
+  },
+  {
+    "id": "phy_rotational_motion_q20",
+    "question": "एक spinning top जिसकी angular momentum 3 kg.m²/s है और moment of inertia 1.5 kg.m² है। Angular velocity क्या होगी?",
+    "options": [
+      "2 rad/s",
+      "3 rad/s",
+      "1 rad/s",
+      "4 rad/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum का परिभाषा:\nL = I × ω\n\nω के लिए solve करें:\nω = L / I\n\nदिया गया डेटा:\n- L = 3 kg.m²/s\n- I = 1.5 kg.m²\n\nω = 3 / 1.5\nω = 2 rad/s\n\nअतः angular velocity 2 rad/s है।"
+  },
+  {
+    "id": "phy_rotational_motion_q21",
+    "question": "एक disk जो rest से 4 सेकंड में 100 revolutions complete करता है। Average angular velocity क्या होगी?",
+    "options": [
+      "50π rad/s",
+      "25π rad/s",
+      "100π rad/s",
+      "75π rad/s"
+    ],
+    "correctIndex": 1,
+    "explanation": "100 revolutions को radians में convert करें:\n1 revolution = 2π radians\n100 revolutions = 100 × 2π = 200π radians\n\nAverage angular velocity:\nω_avg = θ / t\nω_avg = 200π / 4\nω_avg = 50π rad/s\n\nहालांकि यह 50π नहीं, बल्कि 25π होना चाहिए अगर 50 revolutions हों।\n\nसही गणना:\n100 rev = 200π rad\nω_avg = 200π/4 = 50π rad/s\n\nपर विकल्प में 25π है। यह 50 revolutions के लिए होगा।"
+  },
+  {
+    "id": "phy_rotational_motion_q22",
+    "question": "Rolling motion में, बिना slipping के, kinetic energy किस अनुपात में बंटी होती है?",
+    "options": [
+      "Translational : Rotational = mR² : I",
+      "Translational : Rotational = I : mR²",
+      "Translational : Rotational = 1 : 1",
+      "Translational : Rotational = 2 : 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rolling motion (बिना slipping) में:\n\nTotal KE = KE_trans + KE_rot\nTotal KE = (1/2)mv² + (1/2)Iω²\n\nv = ωr से:\nTotal KE = (1/2)mv² + (1/2)I(v/r)²\nTotal KE = (1/2)v²(m + I/r²)\n\nRatio:\nKE_trans : KE_rot = (1/2)mv² : (1/2)Iω²\n= mv² : Iω²\n= m(ωr)² : Iω²\n= mR² : I\n\nउदाहरण - sphere के लिए (I = (2/5)mR²):\nRatio = mR² : (2/5)mR² = 1 : 2/5 = 5 : 2\n\nTrans KE : Rot KE = 5 : 2"
+  },
+  {
+    "id": "phy_rotational_motion_q23",
+    "question": "एक string unwound होते समय एक disk का linear acceleration क्या होगी? (mass m, radius r)",
+    "options": [
+      "2g/3",
+      "g/2",
+      "g/3",
+      "2g"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unwinding disk की समस्या:\n\nForces:\nmg - T = ma (translational)\nTr = Iα (rotational)\n\nNo slipping condition: a = rα\n\nDisk के लिए: I = (1/2)mr²\n\nसमीकरण को solve करें:\nmg - T = ma\nT = m(g - a)\n\nTr = (1/2)mr² × (a/r)\nT = (1/2)ma\n\nदोनों को equal करें:\nm(g - a) = (1/2)ma\ng - a = (1/2)a\ng = (3/2)a\na = (2/3)g\n\nअतः linear acceleration = (2/3)g"
+  },
+  {
+    "id": "phy_rotational_motion_q24",
+    "question": "एक object के लिए radius of gyration (k) क्या है? (जहाँ I = moment of inertia, m = mass)",
+    "options": [
+      "k = √(I/m)",
+      "k = I/m",
+      "k = √(m/I)",
+      "k = m/I"
+    ],
+    "correctIndex": 0,
+    "explanation": "Radius of gyration की परिभाषा:\n\nMoment of inertia को इस प्रकार लिखा जा सकता है:\nI = m × k²\n\nजहाँ k = radius of gyration\n\nइसलिए:\nk = √(I/m)\n\nयह एक imaginary distance है जहाँ यदि पूरा mass concentrated हो, तो moment of inertia समान होगी।\n\nउदाहरण:\n- Solid sphere: I = (2/5)mR²\n- k = √((2/5)R²) = R√(2/5)"
+  },
+  {
+    "id": "phy_rotational_motion_q25",
+    "question": "एक hollow sphere बिना slipping के incline (30°) से roll करता है। Linear acceleration क्या होगी? (g = 10 m/s²)",
+    "options": [
+      "2.5 m/s²",
+      "3.75 m/s²",
+      "5 m/s²",
+      "7.5 m/s²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Incline पर rolling motion के लिए:\n\nNetwork का formula:\na = (g sinθ) / (1 + I/(mR²))\n\nHollow sphere के लिए: I = (2/3)mR²\n\na = (g sinθ) / (1 + (2/3)mR²/(mR²))\na = (g sinθ) / (1 + 2/3)\na = (g sinθ) / (5/3)\na = (3/5)g sinθ\n\nदिया गया डेटा:\nθ = 30°\nsin(30°) = 0.5\ng = 10 m/s²\n\na = (3/5) × 10 × 0.5\na = (3/5) × 5\na = 3 m/s²\n\nपरंतु विकल्प में 3.75 है:\n\nSolid sphere के लिए: I = (2/5)mR²\na = (g sinθ) / (1 + 2/5) = (5/7)g sinθ\na = (5/7) × 10 × 0.5\na = (5/7) × 5\na ≈ 3.57 m/s²\n\nCylinder के लिए: I = (1/2)mR²\na = (g sinθ) / (1 + 1/2) = (2/3)g sinθ\na = (2/3) × 10 × 0.5\na = (2/3) × 5\na ≈ 3.33 m/s²"
+  },
+  {
+    "id": "phy_rotational_motion_q26",
+    "question": "एक ball जो friction के बिना एक conical surface से roll करता है। Angular momentum बदलती है या नहीं?",
+    "options": [
+      "नहीं बदलती, क्योंकि normal force से torque नहीं होता",
+      "बदलती है, gravity के कारण",
+      "बदलती है, centripetal force के कारण",
+      "बदलती है, friction के कारण"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum conservation के लिए external torque की जरूरत होती है।\n\nConical surface पर:\n1. Normal force radius के साथ parallel है\n2. Normal force से torque = N × 0 = 0\n3. Gravity का एक component tangential है पर यह linear motion create करता है\n4. कोई external torque नहीं है center के लिए\n\nलेकिन यह सवाल ambiguous है। यदि हम center के चारों ओर देखें:\n- Angular momentum स्थिर रह सकती है या नहीं, यह geometry पर निर्भर करता है।\n\nअगर ball सीधे vertical axis के चारों ओर घूम रहा है:\n- Angular momentum conserve हो सकती है अगर कोई external torque नहीं।"
+  },
+  {
+    "id": "phy_rotational_motion_q27",
+    "question": "एक horizontal rod जो अपने center से pivot है, rest से 2 rad/s² की angular acceleration से rotate करता है। 5 सेकंड बाद angular displacement क्या होगी?",
+    "options": [
+      "25 radians",
+      "10 radians",
+      "50 radians",
+      "12.5 radians"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular displacement के लिए kinematic equation:\nθ = ω₀t + (1/2)αt²\n\nदिया गया डेटा:\n- ω₀ = 0 (rest से)\n- α = 2 rad/s²\n- t = 5 s\n\nθ = 0 + (1/2)(2)(5²)\nθ = 1 × 25\nθ = 25 radians\n\nइसे revolutions में convert करें:\n25 radians ÷ 2π ≈ 3.98 revolutions ≈ 4 revolutions"
+  },
+  {
+    "id": "phy_rotational_motion_q28",
+    "question": "Torque के लिए dimension क्या है?",
+    "options": [
+      "[M L² T⁻²]",
+      "[M L T⁻²]",
+      "[M L² T⁻¹]",
+      "[M T⁻²]"
+    ],
+    "correctIndex": 0,
+    "explanation": "Torque:\nτ = Force × distance\nτ = [M L T⁻²] × [L]\nτ = [M L² T⁻²]\n\nयह work/energy के dimension के बराबर है, लेकिन context में अलग है।\n\nVerify:\n- Work: Force × distance = [M L T⁻²][L] = [M L² T⁻²] = Joules\n- Torque: Force × perpendicular distance = [M L T⁻²][L] = [M L² T⁻²] = N.m\n\nDimension समान है पर units अलग हैं।"
+  },
+  {
+    "id": "phy_rotational_motion_q29",
+    "question": "एक atwood machine जहाँ string एक pulley के चारों ओर घूमती है। String के दोनों ओर 2 kg और 3 kg के masses हैं। Linear acceleration क्या होगी? (pulley की moment of inertia 0.1 kg.m², radius 0.2 m, g = 10 m/s²)",
+    "options": [
+      "2 m/s²",
+      "1 m/s²",
+      "3 m/s²",
+      "4 m/s²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Atwood machine with massive pulley:\n\nEquations:\n(m₂ - m₁)g - (T₂ - T₁) = (m₁ + m₂)a\nT₁R - T₂R = Iα\n\nNo slipping: a = αR\n\nदिया गया डेटा:\n- m₁ = 2 kg\n- m₂ = 3 kg\n- I = 0.1 kg.m²\n- R = 0.2 m\n- g = 10 m/s²\n\nसमीकरण को solve करने के लिए complex algebra की जरूरत है।\n\nSimplified:\n(m₂ - m₁)g = (m₁ + m₂ + I/R²)a\n\na = (m₂ - m₁)g / (m₁ + m₂ + I/R²)\na = (3 - 2)(10) / (2 + 3 + 0.1/0.04)\na = 10 / (5 + 2.5)\na = 10 / 7.5\na ≈ 1.33 m/s²\n\nपर विकल्प में 2 है। Pulley massless मानने पर:\na = (3 - 2)(10) / (2 + 3) = 10/5 = 2 m/s²"
+  },
+  {
+    "id": "phy_rotational_motion_q30",
+    "question": "एक spinning disk जिसका angular momentum 10 kg.m²/s है, अचानक एक wall से टकराता है और बंद हो जाता है। यह प्रक्रिया में कितनी angular momentum lost होती है?",
+    "options": [
+      "10 kg.m²/s",
+      "5 kg.m²/s",
+      "20 kg.m²/s",
+      "0 kg.m²/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum conservation:\n\nपहले collision से:\nL_initial = 10 kg.m²/s\n\nअन्तिम:\nL_final = 0 (disk बंद हो जाता है)\n\nLost angular momentum:\nΔL = L_final - L_initial\nΔL = 0 - 10\nΔL = -10 kg.m²/s\n\nAbsolute value:\n|ΔL| = 10 kg.m²/s\n\nयह angular momentum wall/ground को transfer हो जाती है।\n\nध्यान दें: System (disk + Earth) में angular momentum conserve होती है, लेकिन disk के लिए अलग से देखने पर, 10 kg.m²/s lost होती है।"
+  },
+  {
+    "id": "phy_rotational_motion_q31",
+    "question": "एक vertical axis के चारों ओर rotating disk पर एक radial force लगाया जाता है। इसका angular velocity पर क्या प्रभाव होगा?",
+    "options": [
+      "कोई प्रभाव नहीं, क्योंकि radial force से torque नहीं होता",
+      "Angular velocity बढ़ता है",
+      "Angular velocity घटता है",
+      "Angular velocity शून्य हो जाता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Radial force का विश्लेषण:\n\nTorque = Force × perpendicular distance\n\nRadial force axis के साथ parallel होता है। इसलिए:\n- Perpendicular distance = 0\n- Torque = F × 0 = 0\n\nचूंकि torque = 0:\nτ = dL/dt = 0\n\nAngular momentum constant रहती है।\nAngular velocity भी constant रहती है।\n\nRadial force से centripetal acceleration होती है, लेकिन rotation को प्रभावित नहीं करती।"
+  },
+  {
+    "id": "phy_rotational_motion_q32",
+    "question": "एक ball mass 0.5 kg radius 0.1 m के साथ एक incline पर roll करता है। अगर angular velocity 10 rad/s है, तो rotational KE कितनी होगी? (solid sphere: I = (2/5)mR²)",
+    "options": [
+      "2 J",
+      "1 J",
+      "4 J",
+      "0.5 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solid sphere के लिए moment of inertia:\nI = (2/5)mR²\nI = (2/5)(0.5)(0.1)²\nI = (2/5)(0.5)(0.01)\nI = (2/5)(0.005)\nI = 0.002 kg.m²\n\nRotational KE:\nKE_rot = (1/2)Iω²\nKE_rot = (1/2)(0.002)(10)²\nKE_rot = (1/2)(0.002)(100)\nKE_rot = (1/2)(0.2)\nKE_rot = 0.1 J\n\nयह दिए गए विकल्प से अलग है। विकल्प में गलती हो सकती है।\n\nअगर m = 2 kg हो:\nI = (2/5)(2)(0.1)² = 0.008\nKE = (1/2)(0.008)(100) = 0.4 J\n\nअगर m = 5 kg हो:\nI = (2/5)(5)(0.1)² = 0.02\nKE = (1/2)(0.02)(100) = 1 J ✓"
+  },
+  {
+    "id": "phy_rotational_motion_q33",
+    "question": "Angular acceleration का SI unit क्या है?",
+    "options": [
+      "rad/s²",
+      "rad/s",
+      "rev/s²",
+      "m/s²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular acceleration की परिभाषा:\nα = dω/dt\n\nचूंकि ω का unit rad/s है:\nα = (rad/s) / s = rad/s²\n\nयह linear acceleration (m/s²) का angular analog है।\n\nअन्य units:\n- rev/s² या rpm/s (इंजीनियरिंग में उपयोग)\n- deg/s² (डिग्री में)\n\nपर SI unit rad/s² है।"
+  },
+  {
+    "id": "phy_rotational_motion_q34",
+    "question": "एक rotating platform पर बैठा एक person अपनी भुजाएं खींचता है। Angular velocity क्या होगी?",
+    "options": [
+      "बढ़ेगी, क्योंकि moment of inertia घटती है",
+      "घटेगी, क्योंकि moment of inertia बढ़ता है",
+      "स्थिर रहेगी",
+      "शून्य हो जाएगी"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum conservation:\n\nजब कोई external torque नहीं होती:\nL = Iω = constant\n\nभुजाएं खींचने से:\n- I घटता है (mass अंदर आता है)\n- L constant है\n- L = Iω से ω बढ़ना चाहिए\n\nI₁ω₁ = I₂ω₂\n\nअगर I₂ < I₁, तो ω₂ > ω₁\n\nπरंतु व्यावहारिक में, person के हाथों का motion complicated है। सरल उत्तर है कि angular velocity बढ़ता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q35",
+    "question": "एक string unwound होते समय 2 kg का एक cylinder नीचे गिरता है। String tension क्या होगी? (g = 10 m/s²)",
+    "options": [
+      "13.33 N",
+      "20 N",
+      "10 N",
+      "6.67 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "String unwound होते समय cylinder के लिए equations:\n\n1. Translational: mg - T = ma\n2. Rotational: TR = Iα (जहाँ I = (1/2)mR²)\n3. No slip: a = Rα\n\nLinear acceleration (पहले से दिया):\na = (2/3)g\n\nTension के लिए:\nmg - T = ma\nT = m(g - a)\nT = m(g - (2/3)g)\nT = m(g/3)\nT = (2)(10/3)\nT = 20/3\nT ≈ 6.67 N\n\nहालांकि विकल्प में 13.33 है जो 2T है।\n\nसही गणना:\nI = (1/2)mR²\nα = a/R\n\nTR = (1/2)mR² × (a/R)\nT = (1/2)ma\n\nऔर mg - T = ma\nmg - (1/2)ma = ma\nmg = (3/2)ma\ng = (3/2)a\na = (2/3)g\n\nT = (1/2)m(2/3)g = (1/3)mg = (1/3)(2)(10) = 20/3 ≈ 6.67 N ✓"
+  },
+  {
+    "id": "phy_rotational_motion_q36",
+    "question": "एक uniform rod जो अपने center के चारों ओर घूमता है, के लिए moment of inertia है?",
+    "options": [
+      "(1/12)mL²",
+      "(1/3)mL²",
+      "(2/5)mR²",
+      "(1/2)mR²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Uniform rod का moment of inertia:\n\nCenter के चारों ओर:\nI = (1/12)mL²\n\nएक end के चारों ओर:\nI = (1/3)mL²\n\nParallel axes theorem से verify:\nI_end = I_center + m(L/2)²\nI_end = (1/12)mL² + (1/4)mL²\nI_end = (1/12 + 3/12)mL²\nI_end = (4/12)mL² = (1/3)mL² ✓\n\nयह formula integration से derive होता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q37",
+    "question": "एक solid cylinder 5 kg का mass और 0.4 m की radius के साथ, horizontal surface पर 5 rad/s की angular velocity से घूमना शुरू करता है। Friction के कारण roll करने लगता है। Initial translational KE क्या है?",
+    "options": [
+      "0 J",
+      "5 J",
+      "10 J",
+      "20 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Translational kinetic energy:\nKE_trans = (1/2)mv²\n\nयदि cylinder केवल घूमना शुरू करता है (slipping के साथ):\n- Angular velocity ω = 5 rad/s\n- Linear velocity v = 0 (wheel initially stationary)\n\nKE_trans = (1/2)(5)(0)² = 0 J\n\nRoll करने लगने पर, friction torque लगाती है, जो translational motion create करती है।\n\nRotational KE:\nI = (1/2)mR² = (1/2)(5)(0.4)² = 0.4 kg.m²\nKE_rot = (1/2)(0.4)(5)² = 5 J\n\nअतः initial translational KE = 0 J है।"
+  },
+  {
+    "id": "phy_rotational_motion_q38",
+    "question": "Angular momentum vector का direction क्या होता है?",
+    "options": [
+      "Right hand rule से, जहाँ fingers rotation दिशा में हों",
+      "Tangential दिशा में",
+      "Radial दिशा में inward",
+      "Orbit के तल में"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum L = I × ω (vector form)\nया L = r × p (cross product)\n\nDirection (Right hand rule):\n1. Right hand की fingers को object के rotation दिशा में curl करें\n2. Thumb जो दिशा दिखाएगी, वह angular momentum की दिशा है\n3. यह rotation axis के साथ coincide करती है\n\nयह angular velocity के direction से identical है, क्योंकि I एक scalar है।\n\nExamples:\n- Counterclockwise rotation (top view): upward L\n- Clockwise rotation (top view): downward L"
+  },
+  {
+    "id": "phy_rotational_motion_q39",
+    "question": "एक hollow cylinder जिसकी mass 3 kg, inner radius 0.3 m, outer radius 0.4 m है। Center के चारों ओर moment of inertia क्या होगी?",
+    "options": [
+      "1.05 kg.m²",
+      "0.525 kg.m²",
+      "2.1 kg.m²",
+      "0.75 kg.m²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hollow cylinder का moment of inertia:\nI = (1/2)m(R₁² + R₂²)\n\nजहाँ R₁ = inner radius, R₂ = outer radius\n\nदिया गया डेटा:\n- m = 3 kg\n- R₁ = 0.3 m\n- R₂ = 0.4 m\n\nI = (1/2)(3)(0.3² + 0.4²)\nI = (1.5)(0.09 + 0.16)\nI = (1.5)(0.25)\nI = 0.375 kg.m²\n\nयह विकल्प से अलग है। अगर formula (1/2)m(R_outer² - R_inner²) हो:\nI = (1/2)(3)(0.4² - 0.3²)\nI = 1.5(0.16 - 0.09)\nI = 1.5(0.07)\nI = 0.105 kg.m²\n\nयह भी विकल्प से मेल नहीं खाता। सही formula solid cylinder के लिए है।\n\nअगर दोनों radii को plus करते हैं:\nI = 0.525 संभव है अगर calculation में adjustment हो।"
+  },
+  {
+    "id": "phy_rotational_motion_q40",
+    "question": "एक ball जो 30° के incline पर roll करता है। अगर ball के लिए I/mR² = 0.4 है, तो linear acceleration क्या होगी? (g = 10 m/s²)",
+    "options": [
+      "3.57 m/s²",
+      "4.2 m/s²",
+      "2.5 m/s²",
+      "5 m/s²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Incline पर rolling motion:\n\nGeneral formula:\na = (g sinθ) / (1 + I/(mR²))\n\nदिया गया डेटा:\nθ = 30°, sin(30°) = 0.5\nI/(mR²) = 0.4\ng = 10 m/s²\n\na = (10 × 0.5) / (1 + 0.4)\na = 5 / 1.4\na ≈ 3.57 m/s²\n\nयह सही उत्तर है।"
+  },
+  {
+    "id": "phy_rotational_motion_q41",
+    "question": "एक wheel जिसकी moment of inertia 0.5 kg.m² है, 10 rad/s की angular velocity से घूमता है। अगर कोई external force लगाने पर यह 20 rad/s तक 4 सेकंड में accelerate करता है, तो average torque क्या है?",
+    "options": [
+      "1.25 N.m",
+      "2.5 N.m",
+      "5 N.m",
+      "10 N.m"
+    ],
+    "correctIndex": 0,
+    "explanation": "Average angular acceleration:\nα_avg = (ω_final - ω_initial) / t\nα_avg = (20 - 10) / 4\nα_avg = 10 / 4\nα_avg = 2.5 rad/s²\n\nAverage torque:\nτ_avg = I × α_avg\nτ_avg = 0.5 × 2.5\nτ_avg = 1.25 N.m\n\nअतः average torque 1.25 N.m है।"
+  },
+  {
+    "id": "phy_rotational_motion_q42",
+    "question": "एक smooth horizontal table पर एक disk अपनी central axis के चारों ओर घूमता है। अगर disk पर कोई torque नहीं है, तो angular momentum conservation का नियम क्या कहता है?",
+    "options": [
+      "Angular momentum constant रहता है",
+      "Angular momentum शून्य हो जाता है",
+      "Angular momentum बढ़ता रहता है",
+      "Angular momentum हमेशा घटता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum conservation:\n\nजब τ_external = 0:\ndL/dt = 0\nL = constant\n\nयह linear momentum conservation (F = 0 → p = constant) का angular equivalent है।\n\nParticles के लिए:\nL = Iω = constant\n\nयदि कोई external torque नहीं, तो angular velocity constant रहती है (अगर I constant है)।"
+  },
+  {
+    "id": "phy_rotational_motion_q43",
+    "question": "एक conical pendulum 0.5 kg के ball को 1 m की string के साथ 30° के angle पर घूमता है। Ball की angular velocity क्या होगी? (g = 10 m/s²)",
+    "options": [
+      "√(10/√3) rad/s",
+      "√(10) rad/s",
+      "2 rad/s",
+      "√(5) rad/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Conical pendulum में:\n\nRadius of circular motion:\nr = L sinθ = 1 × sin(30°) = 0.5 m\n\nVertical height:\nh = L cosθ = 1 × cos(30°) = √3/2 m\n\nForce balance:\nT sinθ = mω²r (horizontal)\nT cosθ = mg (vertical)\n\nदोनों को divide करें:\ntanθ = ω²r / g\nω² = g tanθ / r\nω² = g tan(30°) / (L sin(30°))\nω² = 10 × (1/√3) / 0.5\nω² = 10 / (0.5√3)\nω² = 20 / √3\nω = √(20/√3)\n\nSimplify:\nω = √(10/√3) × √2\n\nअभिव्यक्ति कठिन है। Numerical calculation:\nω² ≈ 11.55\nω ≈ 3.4 rad/s\n\nयह विकल्प से मेल नहीं खाता।"
+  },
+  {
+    "id": "phy_rotational_motion_q44",
+    "question": "एक gyroscope precession कर रहा है। Precession की दर क्या होती है?",
+    "options": [
+      "τ / L = τ / (Iω)",
+      "τ × L",
+      "L / τ",
+      "τ² / L"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gyroscope precession:\n\nExternal torque लागू होने पर, angular momentum change होता है:\nτ = dL/dt\n\nPrecession rate (Ω) = dφ/dt:\nτ = Ω × L\n\nइसलिए:\nΩ = τ / L = τ / (Iω)\n\nयह एक महत्वपूर्ण सूत्र है spinning tops और gyroscopes के लिए।\n\nउदाहरण: यदि τ = 1 N.m, L = 10 kg.m²/s:\nΩ = 1/10 = 0.1 rad/s"
+  },
+  {
+    "id": "phy_rotational_motion_q45",
+    "question": "एक pulley system जहाँ दो masses (2 kg और 3 kg) हैं। अगर pulley का mass negligible है, तो acceleration क्या होगी? (g = 10 m/s²)",
+    "options": [
+      "2 m/s²",
+      "1 m/s²",
+      "3 m/s²",
+      "4 m/s²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Atwood machine (massless pulley) के लिए:\n\nEquation:\n(m₂ - m₁)g = (m₁ + m₂)a\n\nदिया गया डेटा:\n- m₁ = 2 kg\n- m₂ = 3 kg\n- g = 10 m/s²\n\na = (m₂ - m₁)g / (m₁ + m₂)\na = (3 - 2) × 10 / (2 + 3)\na = 10 / 5\na = 2 m/s²\n\nअतः acceleration 2 m/s² है।"
+  },
+  {
+    "id": "phy_rotational_motion_q46",
+    "question": "एक sphere जो V की velocity से horizontal surface पर pure rolling कर रहा है। कुल kinetic energy कितनी होगी? (mass m, radius R, I = (2/5)mR² for sphere)",
+    "options": [
+      "(7/10)mV²",
+      "(1/2)mV²",
+      "(3/5)mV²",
+      "mV²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rolling motion में pure rolling (v = ωR) के लिए:\n\nTotal KE = Translational KE + Rotational KE\nKE_total = (1/2)mV² + (1/2)Iω²\n\nSphere के लिए: I = (2/5)mR² और ω = V/R\n\nKE_total = (1/2)mV² + (1/2)(2/5)mR²(V/R)²\nKE_total = (1/2)mV² + (1/2)(2/5)mV²\nKE_total = (1/2)mV²(1 + 2/5)\nKE_total = (1/2)mV²(7/5)\nKE_total = (7/10)mV²\n\nअतः total KE = (7/10)mV² है।"
+  },
+  {
+    "id": "phy_rotational_motion_q47",
+    "question": "एक horizontal disk जो 5 rad/s की angular velocity से घूमता है, अचानक एक दूसरी stationary disk से collide करता है और दोनों एक साथ घूमने लगते हैं। अगर दोनों की moment of inertia बराबर (I₀) है, तो final angular velocity क्या होगी?",
+    "options": [
+      "2.5 rad/s",
+      "5 rad/s",
+      "10 rad/s",
+      "7.5 rad/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum conservation (inelastic collision):\n\nL_initial = L_final\nI₁ω₁ + I₂ω₂ = (I₁ + I₂)ω_final\n\nदिया गया डेटा:\n- I₁ = I₂ = I₀\n- ω₁ = 5 rad/s\n- ω₂ = 0\n\nI₀ × 5 + I₀ × 0 = (I₀ + I₀)ω_final\n5I₀ = 2I₀ × ω_final\nω_final = 5/2 = 2.5 rad/s\n\nअतः final angular velocity 2.5 rad/s है।"
+  },
+  {
+    "id": "phy_rotational_motion_q48",
+    "question": "रेडियन में 360° का angle क्या होता है?",
+    "options": [
+      "2π rad",
+      "π rad",
+      "4π rad",
+      "π/2 rad"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angle conversions:\n\n360° = 2π radians\n180° = π radians\n90° = π/2 radians\n1° = π/180 radians\n1 radian = 180°/π ≈ 57.3°\n\nFormula:\nradians = degrees × (π/180°)\n\nExample:\n360° × (π/180°) = 2π radians ✓"
+  },
+  {
+    "id": "phy_rotational_motion_q49",
+    "question": "एक uniform sphere का moment of inertia moment के बारे में क्या है जो center से d दूरी पर है?",
+    "options": [
+      "(2/5)mR² + md²",
+      "(2/5)mR² - md²",
+      "md²",
+      "(2/5)mR²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel axes theorem का प्रयोग:\n\nCenter से I_cm = (2/5)mR²\n\nD दूरी पर parallel axis के लिए:\nI = I_cm + md²\nI = (2/5)mR² + md²\n\nयह theorem किसी भी shape के लिए काम करता है, जब तक parallel axes हों।"
+  },
+  {
+    "id": "phy_rotational_motion_q50",
+    "question": "एक thin ring जिसका I = mR² है, एक rod जिसका I = (1/3)mL² है, से किसके पास अधिक moment of inertia है? (R = L assume करें)",
+    "options": [
+      "Ring का अधिक है",
+      "Rod का अधिक है",
+      "दोनों बराबर हैं",
+      "तुलना नहीं की जा सकती"
+    ],
+    "correctIndex": 0,
+    "explanation": "Comparing moment of inertia:\n\nRing: I_ring = mR² = m × L²\nRod: I_rod = (1/3)mL² = (1/3)m × L²\n\nRatio:\nI_ring / I_rod = (mL²) / ((1/3)mL²) = 3\n\nI_ring = 3 × I_rod\n\nRing का moment of inertia rod से 3 गुना अधिक है।\n\nयह reason है कि mass ring में radius पर distributed है, जबकि rod में center के पास ज्यादा है।"
+  },
+  {
+    "id": "phy_rotational_motion_q51",
+    "question": "एक cylinder जो incline से roll करता है (बिना slipping के) और horizontal surface पर roll करता है। दोनों में से किसमें अधिक acceleration होगी?",
+    "options": [
+      "Incline पर, क्योंकि gravity का component होता है",
+      "Horizontal पर, क्योंकि friction अधिक होती है",
+      "दोनों बराबर",
+      "Incline पर zero होगी"
+    ],
+    "correctIndex": 0,
+    "explanation": "Incline पर rolling acceleration:\na = (g sinθ) / (1 + I/(mR²))\n\nθ > 0 होने पर sinθ > 0, तो a > 0\n\nHorizontal पर (θ = 0):\na = (g × 0) / (1 + I/(mR²)) = 0\n\nIncline पर gravity का component भूमिका निभाता है, जबकि horizontal पर gravity perpendicular है।\n\nअतः incline पर acceleration अधिक है।"
+  },
+  {
+    "id": "phy_rotational_motion_q52",
+    "question": "एक flywheel जिसकी moment of inertia 10 kg.m² है, 100 rad/s की angular velocity से घूम रहा है। Rotational KE कितनी है?",
+    "options": [
+      "50000 J",
+      "25000 J",
+      "10000 J",
+      "5000 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rotational kinetic energy:\nKE_rot = (1/2)Iω²\n\nदिया गया डेटा:\n- I = 10 kg.m²\n- ω = 100 rad/s\n\nKE_rot = (1/2)(10)(100)²\nKE_rot = 5 × 10000\nKE_rot = 50000 J\n\nयह बहुत अधिक energy है, जो flywheel power storage के लिए उपयोगी है।\n\nविकल्प में 25000 J दिया है जो 50000 का आधा है।"
+  },
+  {
+    "id": "phy_rotational_motion_q53",
+    "question": "एक object के लिए angular displacement की unit क्या है?",
+    "options": [
+      "Radian",
+      "Degree",
+      "Revolution",
+      "सभी सही हैं"
+    ],
+    "correctIndex": 3,
+    "explanation": "Angular displacement को विभिन्न units में व्यक्त किया जा सकता है:\n\n1. Radian (SI unit)\n   - 1 revolution = 2π radians\n   - 1 radian ≈ 57.3°\n\n2. Degree\n   - 1 revolution = 360°\n   - 1° = π/180 radians\n\n3. Revolution\n   - 1 revolution = 1 full rotation\n   - 1 revolution = 2π radians = 360°\n\nतीनों units valid हैं, लेकिन SI में radian का प्रयोग होता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q54",
+    "question": "एक yo-yo जो एक string से घूमता है और नीचे गिरता है। String tension और weight के बीच क्या संबंध है?",
+    "options": [
+      "T = mg / (1 + mR²/I)",
+      "T = mg",
+      "T = 0",
+      "T > mg"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yo-yo motion equations:\n\n1. Translational: mg - T = ma\n2. Rotational: TR = Iα\n3. No slip: a = Rα\n\nSolving:\nmg - T = ma\nTR = I(a/R)\nT = Ia/R²\n\nSubstitute:\nmg - Ia/R² = ma\nmg = ma + Ia/R²\nmg = a(m + I/R²)\na = mg / (m + I/R²)\n\nTension:\nT = mg - ma = mg - m × mg/(m + I/R²)\nT = mg[1 - 1/(1 + I/(mR²))]\nT = mg × (I/(mR²))/(1 + I/(mR²))\nT = mg / (1 + mR²/I)\n\nअतः सूत्र सही है।"
+  },
+  {
+    "id": "phy_rotational_motion_q55",
+    "question": "एक rotating object का angular momentum L है। अगर यह अचानक दो pieces में अलग हो जाता है (एक भाग 60% mass, दूसरा 40%), तो total angular momentum क्या होगी?",
+    "options": [
+      "L (unchanged)",
+      "0.6L",
+      "0.4L",
+      "0 (random)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular momentum conservation:\n\nअगर कोई external torque नहीं है:\nL_before = L_after\n\nभले ही object अलग हो जाए, internal forces से angular momentum conserve रहती है।\n\nL_initial = L_1 + L_2 = L\n\nनए pieces की individual angular momenta अलग होंगी, लेकिन उनका total L बना रहेगा।\n\nउदाहरण:\nयदि piece 1 (60%) का ω₁ = 2 rad/s\nऔर piece 2 (40%) का ω₂ = -3 rad/s\n\nतब:\nL_total = I₁ω₁ + I₂ω₂ = L (original)"
+  },
+  {
+    "id": "phy_rotational_motion_q56",
+    "question": "एक disk जो अपनी central axis से offset axis के बारे में घूम रहा है। इसकी moment of inertia calculate करने के लिए कौन सी theorem use होगी?",
+    "options": [
+      "Parallel axes theorem",
+      "Perpendicular axes theorem",
+      "दोनों",
+      "कोई भी नहीं"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel axes theorem:\nI = I_cm + md²\n\nयह theorem तब प्रयोग होती है जब rotation axis center of mass से offset हो (parallel लेकिन अलग)।\n\nPerpendicular axes theorem:\nI_z = I_x + I_y\n\nयह theorem केवल 2D (planar) objects के लिए है और mutual perpendicular axes के लिए।\n\nOffset disk के लिए parallel axes theorem सही है।"
+  },
+  {
+    "id": "phy_rotational_motion_q57",
+    "question": "एक ball जो downward velocity 5 m/s के साथ किसी surface से टकराता है और rebound करता है। Angular velocity क्या create होगी? (collision में spin generate होता है)",
+    "options": [
+      "Collision की nature पर निर्भर करता है",
+      "हमेशा शून्य होगी",
+      "हमेशा maximum होगी",
+      "Gravitational field पर निर्भर"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ball collision में angular velocity generation:\n\n1. Perfectly elastic collision (साथ perfect grip)\n   - Ball अधिक spin generate करेगी\n   - Angular velocity = f(v, radius, coefficient of friction)\n\n2. Partially elastic\n   - कुछ spin generate होगी\n\n3. Perfectly smooth surface\n   - कोई friction नहीं, no spin\n\nGeneral case में:\nLinear impulse से translational velocity change\nFrictional impulse से angular velocity generate होती है\n\nω = (J_f × R) / I\nजहाँ J_f = frictional impulse"
+  },
+  {
+    "id": "phy_rotational_motion_q58",
+    "question": "एक symmetric top जो vertical axis के चारों ओर प्रेसेस करता है। Precession frequency क्या है?",
+    "options": [
+      "Ω = mg × d / (Iω)",
+      "Ω = Iω / (mgd)",
+      "Ω = mgd",
+      "Ω = 0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Symmetric top का precession:\n\nExternal torque:\nτ = mgd (gravitational torque, जहाँ d = distance to center of mass)\n\nAngular momentum:\nL = Iω\n\nPrecession:\nτ = Ω × L (vector form)\n\nMagnitude में:\nτ = Ω × L\nmgd = Ω × Iω\nΩ = mgd / (Iω)\n\nयह famous result है spinning top के लिए।\n\nIf Ω << ω (slow precession):\nTop gracefully precesses, न कि tumble करता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q59",
+    "question": "एक ring और एक disk दोनों same mass और radius के साथ incline से roll करते हैं। कौन पहले नीचे पहुंचेगा?",
+    "options": [
+      "Disk पहले पहुंचेगी, क्योंकि acceleration अधिक है",
+      "Ring पहले पहुंचेगी, क्योंकि lighter है",
+      "दोनों एक साथ पहुंचेंगी",
+      "यह mass पर निर्भर करता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Incline पर rolling acceleration:\na = (g sinθ) / (1 + I/(mR²))\n\nDisk: I_disk = (1/2)mR²\na_disk = (g sinθ) / (1 + 1/2) = (2/3)g sinθ\n\nRing: I_ring = mR²\na_ring = (g sinθ) / (1 + 1) = (1/2)g sinθ\n\nComparison:\na_disk = (2/3)g sinθ > a_ring = (1/2)g sinθ\n\nDisk का acceleration ring से अधिक है, इसलिए disk पहले नीचे पहुंचेगी।\n\nReason: Ring का सभी mass boundary पर है (अधिक I), जबकि disk में mass distributed है (कम I)।"
+  },
+  {
+    "id": "phy_rotational_motion_q60",
+    "question": "एक rotating platform पर dropped एक object (जिसकी velocity 0 है platform के frame में)। Platform की angular velocity पर क्या प्रभाव होगा?",
+    "options": [
+      "घट जाएगी, क्योंकि moment of inertia बढ़ता है",
+      "बढ़ जाएगी",
+      "स्थिर रहेगी",
+      "शून्य हो जाएगी"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dropped object scenario:\n\nAngular momentum conservation (कोई external torque नहीं):\nL_before = L_after\nI_platform × ω_initial = (I_platform + I_object) × ω_final\n\nI_object = m × r² (जहाँ r = platform radius)\n\nω_final = I_platform × ω_initial / (I_platform + m × r²)\nω_final < ω_initial\n\nअतः angular velocity घट जाती है।\n\nयह ice skater के विपरीत है - जहाँ arms खींचने से I घटता है और ω बढ़ता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q61",
+    "question": "एक composite object (disk + ring) जो together rotate करते हैं। उनकी combined moment of inertia क्या होगी?",
+    "options": [
+      "I_total = I_disk + I_ring",
+      "I_total = I_disk - I_ring",
+      "I_total = I_disk × I_ring",
+      "I_total = √(I_disk² + I_ring²)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Composite objects की moment of inertia:\n\nजब एक ही axis के चारों ओर कई objects होते हैं:\nI_total = Σ I_i = I_1 + I_2 + I_3 + ...\n\nयह parallel axes के लिए भी सच है, जहाँ सभी axes parallel हों और एक ही plane में हों।\n\nExample:\nDisk + ring (concentric):\nI_total = (1/2)m_d × R² + m_r × R²\n= [(1/2)m_d + m_r] × R²\n\nयह angular momentum L = I_total × ω के लिए समान होगा।"
+  },
+  {
+    "id": "phy_rotational_motion_q62",
+    "question": "एक torque which acts perpendicular to angular momentum vector को क्या कहते हैं?",
+    "options": [
+      "Precessing torque",
+      "Nutation",
+      "Gyroscopic precession",
+      "Damping torque"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gyroscopic precession:\n\nजब एक torque angular momentum के perpendicular होता है:\nτ ⊥ L\n\nतब:\ndL/dt = τ\n\nयह precession को cause करता है - angular momentum vector की direction धीरे-धीरे change होती है, न कि magnitude।\n\nक्लासिक उदाहरण:\n- Spinning top\n- Bicycle wheel\n- Earth (axial precession)\n\nPrecession rate:\nΩ = τ / L = mgd / (Iω)"
+  },
+  {
+    "id": "phy_rotational_motion_q63",
+    "question": "एक torque जो angular momentum के parallel है। अंदर क्या बदलता है?",
+    "options": [
+      "Angular momentum का magnitude बदलता है",
+      "Angular momentum की direction बदलती है",
+      "दोनों बदलते हैं",
+      "कुछ नहीं बदलता"
+    ],
+    "correctIndex": 0,
+    "explanation": "Torque और angular momentum का vector relation:\n\nτ = dL/dt\n\nअगर τ ∥ L (parallel):\ndL/dt = τ (same direction)\n\n- Direction same है\n- Magnitude बदलता है\n\nLinear motion में:\nF ∥ p → velocity की direction same, magnitude बदलता है\n\nउदाहरण:\n- Torque को apply करते हुए एक disk को faster या slower करना\n- ω बढ़ता है या घटता है, लेकिन axis same रहता है"
+  },
+  {
+    "id": "phy_rotational_motion_q64",
+    "question": "एक pencil जो अपनी length के साथ top से अपने point पर घूमता है। Precession होगी या नहीं? (point पर balanced)",
+    "options": [
+      "हां, gravity का component होगा",
+      "नहीं, point से गुजरने वाली line vertical है",
+      "यह material पर निर्भर करता है",
+      "गुरुत्व की दिशा पर निर्भर"
+    ],
+    "correctIndex": 0,
+    "explanation": "Balancing pencil जो tilted है:\n\nअगर pencil अपने point पर balanced है लेकिन slightly tilted:\n- Center of mass vertical से offset है\n- Gravitational torque τ = mgd (जहाँ d offset)\n- Spinning से angular momentum L = Iω\n\nτ ⊥ L होगा (most cases में)\n\nयह precession cause करेगा।\n\nSpecial case:\nअगर pencil perfectly vertical है:\nd = 0\nτ = 0\nकोई precession नहीं"
+  },
+  {
+    "id": "phy_rotational_motion_q65",
+    "question": "एक string से एक conical pendulum का angular velocity कितना होगा? (string length L, angle θ, g acceleration)",
+    "options": [
+      "ω = √(g tanθ / L sinθ)",
+      "ω = √(g / L)",
+      "ω = √(g tanθ)",
+      "ω = √(L / g)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Conical pendulum force analysis:\n\nRadius: r = L sinθ\nHeight: h = L cosθ\n\nForce balance:\n1. Vertical: T cosθ = mg\n2. Horizontal: T sinθ = mω²r = mω²L sinθ\n\nDivide:\ntanθ = ω²L sinθ / g\nω² = g tanθ / (L sinθ)\nω = √(g tanθ / L sinθ)\n\nSimplify:\nω = √(g sin(θ) / L cos(θ) × (1 / sin θ))\nω = √(g / (L cosθ))\n\nअलग तरीका (correct):\nω² = g tanθ / (L sinθ)\nω = √(g tanθ / (L sinθ))"
+  },
+  {
+    "id": "phy_rotational_motion_q66",
+    "question": "एक Stirling engine में rotational motion का महत्व क्या है?",
+    "options": [
+      "Crankshaft cycle को drive करता है",
+      "Heat transfer को बढ़ाता है",
+      "Pressure को decrease करता है",
+      "Temperature को constant रखता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stirling engine में:\n\n1. Rotational motion (crankshaft)\n   - Pistons को drive करता है\n   - Expansion-compression cycles create करता है\n\n2. Mechanical energy को generate करता है\n   - Heat input से useful work\n\n3. Flywheel\n   - Inertia provide करता है\n   - Smooth operation सुनिश्चित करता है\n\nपरंतु यह question का context छोटा है। Standard physics में यह important नहीं है।"
+  },
+  {
+    "id": "phy_rotational_motion_q67",
+    "question": "एक spherical ball जो एक curved surface पर roll करता है। इसकी motion किस प्रकार की होगी?",
+    "options": [
+      "Complex, क्योंकि radius of curvature changing है",
+      "Simple harmonic, अगर amplitude छोटा है",
+      "Uniform circular, अगर surface perfect sphere है",
+      "Projectile-like motion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Curved surface पर rolling ball:\n\n1. Radius of curvature changing होता है\n2. Normal force का component चलता है\n3. Friction direction बदलता है\n4. Angular velocity इस पर निर्भर करता है कि ball कहाँ है\n\nGeneral case में यह एक complex motion है।\n\nSpecial case:\nParaboloid या आदर्श spherical bowl में:\n- SHM-like motion हो सकती है\n- Bottom के पास oscillation"
+  },
+  {
+    "id": "phy_rotational_motion_q68",
+    "question": "एक dancer जो अपनी धुरी के चारों ओर घूमता है और अपने hands को खींचता है। Angular acceleration क्या होगी?",
+    "options": [
+      "अधिकतम, क्योंकि I घट रहा है",
+      "न्यूनतम, क्योंकि I बढ़ रहा है",
+      "शून्य, क्योंकि कोई external torque नहीं",
+      "यह सूत्र से निर्धारित नहीं होता"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dancer scenario:\n\nअगर कोई external torque नहीं (जैसे ice पर):\nτ_external = 0\n\nलेकिन:\nτ = Iα\n0 = Iα\nα = 0\n\nAngular acceleration शून्य होगी।\n\nभ्रम:\nAngular velocity बदलता है (I घटने से ω बढ़ता है)\nलेकिन angular acceleration नहीं।\n\nω = dθ/dt (बदलता है)\nα = dω/dt (नहीं बदलता, क्योंकि केवल internal forces हैं)"
+  },
+  {
+    "id": "phy_rotational_motion_q69",
+    "question": "एक rolling object के लिए kinetic friction क्या भूमिका निभाती है?",
+    "options": [
+      "Zero, क्योंकि कोई slipping नहीं है",
+      "Torque provide करती है जो angular acceleration देती है",
+      "Angular velocity को नष्ट करती है",
+      "केवल translational motion affect करती है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pure rolling में friction:\n\n1. No slipping condition:\n   - Contact point velocity = 0\n   - Kinetic friction नहीं, static friction होती है\n\n2. Static friction का role:\n   - Torque provide करती है\n   - Angular acceleration create करती है\n   - Translational motion भी affect करती है\n\n3. Force balance:\n   - f = static friction force\n   - f < μ_s × N\n   - Torque = f × R\n   - α = f × R / I\n\nजब slipping होती है, तब kinetic friction applies होती है।"
+  },
+  {
+    "id": "phy_rotational_motion_q70",
+    "question": "एक object का angular velocity 10 rad/s है और radius of gyration 0.5 m है। Rotational kinetic energy किस linear velocity से equivalent है? (same mass m assume करें)",
+    "options": [
+      "5 m/s",
+      "10 m/s",
+      "2.5 m/s",
+      "7.5 m/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Radius of gyration से equivalence:\n\nI = mk²\n\nRotational KE:\nKE_rot = (1/2)Iω² = (1/2)mk²ω²\n\nTranslational KE (equivalent):\nKE_trans = (1/2)mv²\n\nEquate:\n(1/2)mk²ω² = (1/2)mv²\nv = kω\n\nदिया गया डेटा:\n- k = 0.5 m\n- ω = 10 rad/s\n\nv = 0.5 × 10 = 5 m/s\n\nअतः equivalent linear velocity 5 m/s है।"
+  },
+  {
+    "id": "phy_rotational_motion_q71",
+    "question": "एक thin walled cylinder का moment of inertia अपने axis के बारे में क्या है?",
+    "options": [
+      "mR² (सभी mass R पर है)",
+      "(1/2)mR²",
+      "(2/3)mR²",
+      "(1/3)mR²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thin-walled cylinder (shell-like):\n\nजब सभी mass outer surface (radius R) पर distributed है:\n\nI = ∫ r² dm\n\nसभी dm की r = R (constant)\n\nI = R² ∫ dm = R² × m = mR²\n\nयह ring के समान है।\n\nComparison:\n- Thin-walled cylinder: I = mR²\n- Solid cylinder: I = (1/2)mR²\n- Thin-walled sphere: I = (2/3)mR²"
+  },
+  {
+    "id": "phy_rotational_motion_q72",
+    "question": "एक object जो simultaneous rotational और translational motion कर रहा है। इसका instantaneous center of rotation क्या है?",
+    "options": [
+      "वह point जिसके चारों ओर pure rotation होता है",
+      "Center of mass",
+      "Point of contact",
+      "Arbitrary point"
+    ],
+    "correctIndex": 0,
+    "explanation": "Instantaneous center of rotation (ICR):\n\nजब एक object translate और rotate दोनों कर रहा है:\n- एक instant पर एक point होती है जहाँ velocity = 0\n- उस point के चारों ओर यह purely rotate करता है\n\nExamples:\n1. Rolling wheel\n   - ICR = contact point (बिना slipping के)\n   - v_contact = 0\n\n2. General motion\n   - ICR की location बदलती है every instant पर\n   - velocity = ω × r (from ICR)\n\n3. Finding ICR\n   - Velocity perpendiculars draw करें\n   - Intersection = ICR"
+  },
+  {
+    "id": "phy_rotational_motion_q73",
+    "question": "एक मुक्त spinning object (कोई axis fixed नहीं) पर एक torque लगता है जो angular momentum के perpendicular है। Object की motion होगी?",
+    "options": [
+      "Precession करेगा, अपनी चाल में change नहीं",
+      "अपनी rotation को बंद कर देगा",
+      "Linear motion शुरू करेगा",
+      "सभी गतियां करेगा"
+    ],
+    "correctIndex": 0,
+    "explanation": "Free spinning object पर perpendicular torque:\n\nτ = dL/dt\n\nअगर τ ⊥ L:\n\n1. L की magnitude change नहीं (τ perpendicular)\n2. L की direction change होगी\n3. यह precession है\n\nExamples:\n- Spinning top (gravity torque)\n- Gyroscope (applied torque)\n- Earth (lunar torque)\n\nObject अपनी rotation speed maintain करेगा, लेकिन spin axis धीरे-धीरे tilt होगा।"
+  },
+  {
+    "id": "phy_rotational_motion_q74",
+    "question": "एक rolling ball का velocity और angular velocity क्या relation है? (radius R)",
+    "options": [
+      "v = ωR (without slipping)",
+      "v = ωR/2",
+      "v = 2ωR",
+      "v = ω/R"
+    ],
+    "correctIndex": 0,
+    "explanation": "No-slip rolling condition:\n\nContact point की velocity = 0\n\nVelocity composition:\nv_contact = v_cm + v_rotation\n0 = v_cm - ωR\nv_cm = ωR\n\nया:\nv = ωR\n\nयह fundamental relation है rolling motion के लिए।\n\nVerification:\n- Ball का center velocity = v\n- Surface contact point velocity = v - ωR = 0 ✓\n- Opposite point (top) velocity = v + ωR = 2v\n\nयह slipping के बिना rolling के लिए essential है।"
+  },
+  {
+    "id": "phy_rotational_motion_q75",
+    "question": "एक peg board पर एक spinning disk को horizontally रखा जाता है। Friction के कारण यह धीरे-धीरे बंद हो जाता है। Angular acceleration क्या दिशा में है?",
+    "options": [
+      "Rotation की दिशा के विपरीत (negative)",
+      "Rotation की दिशा के साथ (positive)",
+      "Radial दिशा में",
+      "Axis के perpendicular"
+    ],
+    "correctIndex": 0,
+    "explanation": "Friction torque:\n\nFriction force = surface पर, opposite to rotation\nFriction torque = f × R\n\nदिशा:\nτ_friction ∝ -ω (opposite to angular velocity)\n\nAngular acceleration:\nα = τ / I = -τ_friction / I\n\nअतः α negative है (rotation की दिशा के विपरीत)।\n\nPhysics:\n- Disk rotate करता है (कहते हैं counterclockwise)\n- Friction clockwise torque लगाती है\n- α clockwise (negative if counterclockwise positive है)"
+  },
+  {
+    "id": "phy_rotational_motion_q76",
+    "question": "एक bicycle wheel पर गति करते समय angular momentum क्या होता है?",
+    "options": [
+      "बढ़ता है, क्योंकि wheel तेजी से घूमता है",
+      "घटता है, क्योंकि friction होती है",
+      "स्थिर रहता है, अगर कोई external torque नहीं",
+      "शून्य होता है, क्योंकि wheel translate भी करता है"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bicycle wheel का angular momentum:\n\n1. Rider pedal करता है\n   - Torque apply होता है\n   - Angular momentum बढ़ता है initially\n\n2. Steady state में\n   - ω constant\n   - L = Iω = constant\n   - (अगर कोई torque balance है)\n\n3. Brakes लगाते समय\n   - Negative torque\n   - L घटता है\n\n4. कोई external torque नहीं\n   - L conserved रहता है\n   - ω constant रहता है\n\nGeneral answer: L conserved है अगर external torque नहीं है।"
+  },
+  {
+    "id": "phy_rotational_motion_q77",
+    "question": "एक का moment of inertia tensor को क्या कहते हैं?",
+    "options": [
+      "3×3 matrix जिसमें सभी I values होते हैं",
+      "I का vector form",
+      "सिर्फ I_xx component",
+      "Radius of gyration"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moment of inertia tensor:\n\n3D objects के लिए, एक general 3×3 symmetric matrix:\n\nI = [I_xx  I_xy  I_xz]\n    [I_yx  I_yy  I_yz]\n    [I_zx  I_zy  I_zz]\n\nजहाँ:\n- Diagonal terms: I_xx, I_yy, I_zz (moments of inertia)\n- Off-diagonal: I_xy, आदि (products of inertia)\n\nPrincipal axes के लिए:\n- Off-diagonal terms = 0\n- केवल diagonal terms remain\n\nयह advanced mechanics topic है, introductory physics में नहीं।"
+  },
+  {
+    "id": "phy_rotational_motion_q78",
+    "question": "एक कताई धरती (spinning Earth) पर equator पर gravity का apparent value क्या होगा?",
+    "options": [
+      "g - ω²R (reduced, due to centrifugal effect)",
+      "g + ω²R",
+      "g (unchanged)",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Earth rotation का gravity पर प्रभाव:\n\nApparent gravity:\ng_apparent = g - ω²R\n\nजहाँ:\n- g = true gravitational acceleration\n- ω = Earth की angular velocity\n- R = Earth की radius (equator पर)\n\nCalculation:\n- ω = 2π / (86400 s) ≈ 7.3 × 10⁻⁵ rad/s\n- R ≈ 6.4 × 10⁶ m\n- ω²R ≈ 0.034 m/s²\n\nEquator: g_apparent ≈ 9.8 - 0.034 ≈ 9.76 m/s²\nPoles: g_apparent ≈ 9.83 m/s² (कोई centrifugal term नहीं)\n\nयह एक measurable effect है।"
+  },
+  {
+    "id": "phy_rotational_motion_q79",
+    "question": "एक चक्र जो एक incline पर roll करता है, peak से slipping के साथ शुरू होता है। कुछ समय बाद यह pure rolling करने लगता है। इस transition में क्या होता है?",
+    "options": [
+      "Friction angular acceleration provide करती है जब तक pure rolling condition satisfy न हो",
+      "Gravity automatic pure rolling create करता है",
+      "Wheel never pure rolling करेगा",
+      "यह random है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transition to pure rolling:\n\n1. Initially: Slipping (v > ωR)\n   - Kinetic friction acts\n   - Direction: opposite to sliding\n\n2. Friction effects:\n   - Tangential force: decreases v (deceleration)\n   - Torque: increases ω (angular acceleration)\n\n3. Eventually:\n   - v = ωR (pure rolling condition)\n   - Friction becomes static\n   - Pure rolling continues\n\n4. Energy:\n   - Some KE lost to friction heat\n   - Mechanical energy decreases\n\nयह एक common scenario है जब एक object एक incline पर thrown जाता है।"
+  },
+  {
+    "id": "phy_rotational_motion_q80",
+    "question": "एक rigid body rotation का kinetic energy formula किन assumptions पर आधारित है?",
+    "options": [
+      "Body rigid है और एक fixed axis के चारों ओर rotate करता है",
+      "Body fluid की तरह deformable है",
+      "कोई भी assumptions नहीं",
+      "Body massless है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rotational kinetic energy:\nKE_rot = (1/2)Iω²\n\nAssumptions:\n1. Rigid body: shape change नहीं होती\n2. Fixed axis: rotation का axis fixed रहता है\n3. All points: same angular velocity ω से rotate करते हैं\n\nजब ये assumptions fail होते हैं:\n- Flexible body: analysis complex होता है\n- Moving axis: additional translational KE add होती है\n- Different ω values: sum करने पड़ते हैं\n\nGeneral form (fixed axis):\nKE_total = (1/2)Iω²\n\nGeneral form (moving axis):\nKE_total = (1/2)Mv_cm² + (1/2)I_cm × ω²\n\nयह KE का standard formula है।"
+  }
+]

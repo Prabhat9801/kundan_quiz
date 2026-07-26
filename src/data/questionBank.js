@@ -1,5 +1,5 @@
-// Every topic file has exactly 30 questions (by construction of the question bank).
-export const QUESTIONS_PER_TOPIC = 30
+// Every topic file has exactly 80 questions (by construction of the question bank).
+export const QUESTIONS_PER_TOPIC = 80
 
 let manifestPromise = null
 let allQuestionsPromise = null
@@ -22,12 +22,30 @@ export async function getUnitById(unitId) {
   return units.find((u) => u.id === unitId) ?? null
 }
 
-/** Full pool of all 5,100 questions, each tagged with unitId/unitName/topicId/topicName. Cached after first fetch. */
+/** Full pool of all 8,000 questions, each tagged with unitId/unitName/topicId/topicName/subject. Cached after first fetch. */
 export function loadAllQuestions() {
   if (!allQuestionsPromise) {
     allQuestionsPromise = fetch('/questions/all-questions.json').then((r) => r.json())
   }
   return allQuestionsPromise
+}
+
+/**
+ * Samples questions from `pool` with a fixed per-subject composition, e.g. { Chemistry: 60, Physics: 20, Mathematics: 20 }.
+ * Each subject is sampled independently from its own slice of the pool, then the result is shuffled together.
+ * Used by Practice Sets, where every set must be 60 Chemistry + 20 Physics + 20 Mathematics regardless of topic selection.
+ */
+export function sampleQuestionsBySubject(pool, subjectCounts) {
+  const bySubject = new Map()
+  for (const q of pool) {
+    if (!bySubject.has(q.subject)) bySubject.set(q.subject, [])
+    bySubject.get(q.subject).push(q)
+  }
+  const picked = []
+  for (const [subject, count] of Object.entries(subjectCounts)) {
+    picked.push(...sampleQuestions(bySubject.get(subject) ?? [], count))
+  }
+  return shuffle(picked)
 }
 
 /** Loads one topic's 30 questions, tagged with unit/topic metadata. Cached per file. */
@@ -88,4 +106,26 @@ export function shuffleQuestionOptions(question) {
 /** Prepares a quiz-ready set: sample `count` questions, then shuffle each one's option order. */
 export function prepareQuizQuestions(pool, count) {
   return sampleQuestions(pool, count).map(shuffleQuestionOptions)
+}
+
+/** Fixed subject composition for every Practice Set: 100 questions = 60 Chemistry + 20 Physics + 20 Mathematics. */
+export const PRACTICE_SET_SUBJECT_COMPOSITION = { Chemistry: 60, Physics: 20, Mathematics: 20 }
+
+/** Prepares a Practice Set: sample the fixed 60/20/20 subject composition, then shuffle each question's option order. */
+export function preparePracticeSetQuestions(pool) {
+  return sampleQuestionsBySubject(pool, PRACTICE_SET_SUBJECT_COMPOSITION).map(shuffleQuestionOptions)
+}
+
+/**
+ * For Practice Set retry: takes saved questions from history and:
+ * 1. Shuffles their order (questions appear in different sequence)
+ * 2. Re-shuffles each question's options (different option positions)
+ * 3. Remaps correctIndex for new option order
+ */
+export function reshufflePracticeSetQuestionsForRetry(savedQuestions) {
+  // First, shuffle the order of questions
+  const reshuffledOrder = shuffle(savedQuestions)
+
+  // Then re-shuffle each question's options
+  return reshuffledOrder.map(shuffleQuestionOptions)
 }

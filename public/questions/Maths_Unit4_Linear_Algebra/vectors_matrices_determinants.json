@@ -1,0 +1,968 @@
+{
+  "unit": "math_u4",
+  "unitName": "Linear Algebra",
+  "topic": "vectors_matrices_determinants",
+  "topicName": "Vectors, Matrices & Determinants",
+  "questions": [
+    {
+      "id": "vectors_matrices_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q2",
+      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q3",
+      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q4",
+      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q5",
+      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q6",
+      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q7",
+      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q8",
+      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q9",
+      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q10",
+      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q11",
+      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q12",
+      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q13",
+      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q14",
+      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q15",
+      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q17",
+      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q18",
+      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q19",
+      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q20",
+      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q21",
+      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q22",
+      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q23",
+      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q24",
+      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q25",
+      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q26",
+      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q27",
+      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q28",
+      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q29",
+      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q30",
+      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q32",
+      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q33",
+      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q34",
+      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q35",
+      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q36",
+      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q37",
+      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q38",
+      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q39",
+      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q40",
+      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q41",
+      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q42",
+      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q43",
+      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q44",
+      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q45",
+      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q47",
+      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q48",
+      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q49",
+      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q50",
+      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q51",
+      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q52",
+      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q53",
+      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q54",
+      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q55",
+      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q56",
+      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q57",
+      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q58",
+      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q59",
+      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q60",
+      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q62",
+      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q63",
+      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q64",
+      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q65",
+      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q66",
+      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q67",
+      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q68",
+      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q69",
+      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q70",
+      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q71",
+      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q72",
+      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q73",
+      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q74",
+      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q75",
+      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q77",
+      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q78",
+      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q79",
+      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "vectors_matrices_q80",
+      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "options": [
+        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

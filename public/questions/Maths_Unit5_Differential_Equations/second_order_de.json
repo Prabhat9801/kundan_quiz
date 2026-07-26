@@ -1,0 +1,968 @@
+{
+  "unit": "math_u5",
+  "unitName": "Differential Equations",
+  "topic": "second_order_de",
+  "topicName": "Second-Order Differential Equations & Solutions",
+  "questions": [
+    {
+      "id": "second_order_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Second-Order Differential Equations & Solutions' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q2",
+      "question": "यदि x = 5 है, तो Second-Order Differential Equations & Solutions का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q3",
+      "question": "Second-Order Differential Equations & Solutions का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q4",
+      "question": "'Second-Order Differential Equations & Solutions' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q5",
+      "question": "Second-Order Differential Equations & Solutions की गणना करें:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q6",
+      "question": "Second-Order Differential Equations & Solutions का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q7",
+      "question": "'Second-Order Differential Equations & Solutions' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q8",
+      "question": "Second-Order Differential Equations & Solutions के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q9",
+      "question": "वास्तविक जीवन में Second-Order Differential Equations & Solutions का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q10",
+      "question": "यह किस प्रकार का Second-Order Differential Equations & Solutions है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q11",
+      "question": "यह numerical problem Second-Order Differential Equations & Solutions पर आधारित है:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q12",
+      "question": "Second-Order Differential Equations & Solutions का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q13",
+      "question": "'Second-Order Differential Equations & Solutions' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q14",
+      "question": "Second-Order Differential Equations & Solutions की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q15",
+      "question": "Second-Order Differential Equations & Solutions को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Second-Order Differential Equations & Solutions' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q17",
+      "question": "यदि x = 5 है, तो Second-Order Differential Equations & Solutions का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q18",
+      "question": "Second-Order Differential Equations & Solutions का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q19",
+      "question": "'Second-Order Differential Equations & Solutions' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q20",
+      "question": "Second-Order Differential Equations & Solutions की गणना करें:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q21",
+      "question": "Second-Order Differential Equations & Solutions का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q22",
+      "question": "'Second-Order Differential Equations & Solutions' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q23",
+      "question": "Second-Order Differential Equations & Solutions के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q24",
+      "question": "वास्तविक जीवन में Second-Order Differential Equations & Solutions का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q25",
+      "question": "यह किस प्रकार का Second-Order Differential Equations & Solutions है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q26",
+      "question": "यह numerical problem Second-Order Differential Equations & Solutions पर आधारित है:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q27",
+      "question": "Second-Order Differential Equations & Solutions का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q28",
+      "question": "'Second-Order Differential Equations & Solutions' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q29",
+      "question": "Second-Order Differential Equations & Solutions की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q30",
+      "question": "Second-Order Differential Equations & Solutions को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Second-Order Differential Equations & Solutions' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q32",
+      "question": "यदि x = 5 है, तो Second-Order Differential Equations & Solutions का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q33",
+      "question": "Second-Order Differential Equations & Solutions का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q34",
+      "question": "'Second-Order Differential Equations & Solutions' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q35",
+      "question": "Second-Order Differential Equations & Solutions की गणना करें:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q36",
+      "question": "Second-Order Differential Equations & Solutions का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q37",
+      "question": "'Second-Order Differential Equations & Solutions' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q38",
+      "question": "Second-Order Differential Equations & Solutions के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q39",
+      "question": "वास्तविक जीवन में Second-Order Differential Equations & Solutions का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q40",
+      "question": "यह किस प्रकार का Second-Order Differential Equations & Solutions है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q41",
+      "question": "यह numerical problem Second-Order Differential Equations & Solutions पर आधारित है:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q42",
+      "question": "Second-Order Differential Equations & Solutions का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q43",
+      "question": "'Second-Order Differential Equations & Solutions' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q44",
+      "question": "Second-Order Differential Equations & Solutions की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q45",
+      "question": "Second-Order Differential Equations & Solutions को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Second-Order Differential Equations & Solutions' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q47",
+      "question": "यदि x = 5 है, तो Second-Order Differential Equations & Solutions का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q48",
+      "question": "Second-Order Differential Equations & Solutions का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q49",
+      "question": "'Second-Order Differential Equations & Solutions' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q50",
+      "question": "Second-Order Differential Equations & Solutions की गणना करें:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q51",
+      "question": "Second-Order Differential Equations & Solutions का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q52",
+      "question": "'Second-Order Differential Equations & Solutions' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q53",
+      "question": "Second-Order Differential Equations & Solutions के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q54",
+      "question": "वास्तविक जीवन में Second-Order Differential Equations & Solutions का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q55",
+      "question": "यह किस प्रकार का Second-Order Differential Equations & Solutions है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q56",
+      "question": "यह numerical problem Second-Order Differential Equations & Solutions पर आधारित है:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q57",
+      "question": "Second-Order Differential Equations & Solutions का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q58",
+      "question": "'Second-Order Differential Equations & Solutions' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q59",
+      "question": "Second-Order Differential Equations & Solutions की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q60",
+      "question": "Second-Order Differential Equations & Solutions को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Second-Order Differential Equations & Solutions' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q62",
+      "question": "यदि x = 5 है, तो Second-Order Differential Equations & Solutions का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q63",
+      "question": "Second-Order Differential Equations & Solutions का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q64",
+      "question": "'Second-Order Differential Equations & Solutions' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q65",
+      "question": "Second-Order Differential Equations & Solutions की गणना करें:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q66",
+      "question": "Second-Order Differential Equations & Solutions का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q67",
+      "question": "'Second-Order Differential Equations & Solutions' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q68",
+      "question": "Second-Order Differential Equations & Solutions के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q69",
+      "question": "वास्तविक जीवन में Second-Order Differential Equations & Solutions का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q70",
+      "question": "यह किस प्रकार का Second-Order Differential Equations & Solutions है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q71",
+      "question": "यह numerical problem Second-Order Differential Equations & Solutions पर आधारित है:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q72",
+      "question": "Second-Order Differential Equations & Solutions का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q73",
+      "question": "'Second-Order Differential Equations & Solutions' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q74",
+      "question": "Second-Order Differential Equations & Solutions की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q75",
+      "question": "Second-Order Differential Equations & Solutions को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Second-Order Differential Equations & Solutions' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q77",
+      "question": "यदि x = 5 है, तो Second-Order Differential Equations & Solutions का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q78",
+      "question": "Second-Order Differential Equations & Solutions का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q79",
+      "question": "'Second-Order Differential Equations & Solutions' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "second_order_q80",
+      "question": "Second-Order Differential Equations & Solutions की गणना करें:",
+      "options": [
+        "विकल्प A: Second-Order Differential Equations & Solutions से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-Order Differential Equations & Solutions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

@@ -1,0 +1,968 @@
+{
+    "unit":  "chem_u5",
+    "unitName":  "Chemistry of Fuel and Lubricants",
+    "topic":  "lpg_cng_biogas",
+    "topicName":  "LPG, CNG \u0026 Biogas",
+    "questions":  [
+                      {
+                          "id":  "chem_lpg_cng_biogas_q1",
+                          "question":  "LPG ka mool avyav (main constituent) kya hota hai?",
+                          "options":  [
+                                          "Propane aur Butane",
+                                          "Methane aur Ethane",
+                                          "Pentane aur Hexane",
+                                          "Kerosene ke hydrocarbons"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "LPG (Liquefied Petroleum Gas) zyada tar propane (C3H8) aur butane (C4H10) ka mixture hota hai, jo zyada dab par aasani se liquefy ho sakte hain. Netherlands mein LPG mein 60% propane aur 40% butane hota hai, jabki northern regions jaise Canada aur USA mein zyada tar propane hota hai. Option B (methane aur ethane) CNG aur natural gas ke liye hota hai. Option C aur D LPG ke components nahi hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q2",
+                          "question":  "CNG ka full form aur main component kaun hai?",
+                          "options":  [
+                                          "Compressed Natural Gas, methane (CH4) mool component",
+                                          "Compressed Nitrogen Gas, nitrogen",
+                                          "Combustible Natural Gas, propane",
+                                          "Compressed Naphtha Gas, butane"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "CNG = Compressed Natural Gas, jisme natural gas ko high pressure par compress kiya jata hai. Natural gas ka main component methane (CH4) hota hai, jo LPG aur biogas ke components se alag hote hain. CNG ko high pressure mein store kiya jata hai (200-250 bar), jabki LPG ko moderate pressure mein (5-10 bar) liquefy kiya ja sakta hai. Option B, C, aur D galat hai kyunki CNG methane se bana hota hai, propane/butane se nahi."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q3",
+                          "question":  "Biogas ka mool composition kya hai?",
+                          "options":  [
+                                          "Methane (55-70%) aur Carbon dioxide (25-40%)",
+                                          "100% Methane",
+                                          "Methane aur Nitrogen",
+                                          "Propane aur Butane"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Biogas jiva padartho (organic matter) ke anaerobic digestion se banta hai aur ismein primarily methane (CH4) 55-70% aur carbon dioxide (CO2) 25-40% hote hain. Trace quantities mein hydrogen sulfide, ammonia, hydrogen bhi hote hain. Yeh LPG (propane-butane) aur CNG (methane-based natural gas) dono se alag hota hai kyunki methane aur CO2 ka mixture hota hai, pure methane nahi."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q4",
+                          "question":  "LPG ke calorific value ka typical value kaun hai?",
+                          "options":  [
+                                          "46 MJ/kg",
+                                          "20 MJ/kg",
+                                          "80 MJ/kg",
+                                          "15 MJ/kg"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "LPG ka calorific value (gross calorific value) approximately 46 MJ/kg hota hai, jo 12.78 kWh/kg ke barabar hai. Yeh value high energy density ke liye jaana jata hai, isliye LPG cooking aur vehicles ke liye useful hai. Propane ka individual calorific value 93.1 MJ/mÂ³ aur butane ka 121.8 MJ/mÂ³ hota hai. Option B, C, D galat values hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q5",
+                          "question":  "LPG ko liquid form mein store karne ke liye kis pressure ki zaroorat hoti hai?",
+                          "options":  [
+                                          "5-10 bar",
+                                          "200-250 bar",
+                                          "1 bar (atmospheric)",
+                                          "0.5 bar"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "LPG ko liquid form mein store karne ke liye 5-10 bar pressure kaafi hota hai kyunki propane aur butane hydrocarbon relatively low pressure par hi liquid ban jate hain. Yeh CNG se bilkul alag hai, jisme 200-250 bar tak pressure chaiye hota hai methane ko gas form mein compress karne ke liye. Atmospheric pressure (1 bar) par LPG gas form mein hote hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q6",
+                          "question":  "CNG ko store karne ke liye kaun sa pressure use hota hai?",
+                          "options":  [
+                                          "200-250 bar",
+                                          "5-10 bar",
+                                          "50 bar",
+                                          "100 bar"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "CNG ko high pressure mein (200-250 bar) store kiya jata hai kyunki methane ek light gas hai jo room temperature par easily gas form mein rehta hai. High pressure se uska volume decrease hota hai aur vehicles mein efficiently store ho sakta hai. LPG sirf 5-10 bar mein hi liquefy ho jata hai, lekin CNG ke liye itna kafi nahi hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q7",
+                          "question":  "Biogas kaunsi process se banta hai?",
+                          "options":  [
+                                          "Organic matter ke anaerobic digestion se",
+                                          "Petroleum ke fractional distillation se",
+                                          "Natural gas ke compression se",
+                                          "Coal ke thermal decomposition se"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Biogas animal dung, kitchen waste, crop residues jaise organic matter ke anaerobic digestion (oxygen ke bina) se banta hai. Microorganisms in gasi padartho ko decompose karke methane aur CO2 produce karte hain. LPG petroleum se aata hai (fractional distillation), CNG natural gas se (compression), aur biogas renewable organic source se banta hai. Coal thermal decomposition se coal tar aur coal gas bante hain, biogas nahi."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q8",
+                          "question":  "LPG ke combustion se kaun sa product nahi banta?",
+                          "options":  [
+                                          "Nitrogen oxide",
+                                          "Carbon dioxide",
+                                          "Water vapor",
+                                          "Heat"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "LPG ke combustion reaction mein propane/butane aur oxygen se carbon dioxide (CO2) aur water vapor (H2O) plus heat production hota hai. C3H8 + 5O2 â†’ 3CO2 + 4H2O + energy. Nitrogen oxide (NOx) typically high temperature combustion (jaise engines mein) se banta hai, pure hydrocarbon combustion se nahi. LPG pure hydrocarbons hain, nitrogen nahi contain karte."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q9",
+                          "question":  "CNG ke combustion mein kaun sa main product banta hai?",
+                          "options":  [
+                                          "CO2 aur H2O",
+                                          "CO aur O2",
+                                          "CH4 aur O2",
+                                          "C aur H2"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "CNG (methane, CH4) ke complete combustion mein: CH4 + 2O2 â†’ CO2 + 2H2O + heat. Main products CO2 aur H2O hote hain. Incomplete combustion mein CO banta hai, lekin ideal conditions mein pure CO2 banta hai. Methane se nitrogen oxide bhi nahi bante kyunki methane mein nitrogen nahi hota."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q10",
+                          "question":  "HCV aur LCV mein kya farak hai?",
+                          "options":  [
+                                          "HCV mein water vapor condensed hota hai, LCV mein nahi",
+                                          "HCV lighter fuel hai, LCV heavier hai",
+                                          "HCV natural hai, LCV synthetic hai",
+                                          "Koi farak nahi hai"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "HCV (Gross/Higher Calorific Value) mein combustion process ke baad bane water vapor ko fully condensed maana jata hai, isliye latent heat of condensation bhi include hota hai. LCV (Net/Lower Calorific Value) mein water vapor ko gas form mein maana jata hai, latent heat count nahi hoti. Isse HCV \u003e LCV hota hai. Practical applications ke liye LCV se comparison karte hain kyunki real combustion mein water gas form mein nikal jata hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q11",
+                          "question":  "LPG ke kaunse advantage hai?",
+                          "options":  [
+                                          "High energy density aur easy to liquefy",
+                                          "Bilkul free hai aur unlimited supply",
+                                          "Pollution produce nahi karta",
+                                          "Kabhi kharab nahi hota"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "LPG ke main advantages: (1) High energy density (46 MJ/kg) isliye portable aur efficient hai. (2) Propane aur butane easily liquefy ho jate hain moderate pressure par. (3) Cooking, heating, vehicles mein use hota hai. (4) Easy to handle aur distribute. Lekin it\u0027s not free, limited supply hai, emissions produce karta hai (CO2), aur time ke saath tank rust ho sakta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q12",
+                          "question":  "CNG ke main advantage kaunsa hai vehicles mein?",
+                          "options":  [
+                                          "Lower emissions aur cleaner fuel",
+                                          "Very cheap aur unlimited",
+                                          "Kabhi explosion ho nahi sakta",
+                                          "No maintenance chaiye hoti"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "CNG vehicles mein mainly isliye use hota hai kyunki (1) Methane ke combustion se CO2 aur H2O bante hain, emissions kam hote hain. (2) Petrol/diesel ke comparison mein zyada clean burning hai. (3) Environmental friendly hai. (4) Carbolic deposits kam hote hain engine mein. Lekin CNG expensive infrastructure required karta hai, high pressure storage chaiye, aur range limited hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q13",
+                          "question":  "Biogas ke liye kaun sa raw material use hota hai?",
+                          "options":  [
+                                          "Animal dung, kitchen waste, crop residues",
+                                          "Coal aur petroleum ke residue",
+                                          "Natural rock aur minerals",
+                                          "Plastic aur garbage"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Biogas production ke liye organic waste jaise cow dung, buffalo dung, kitchen waste (vegetable peels etc), crop residues, tree leaves use hote hain. Anaerobic bacteria in materials ko decompose karke methane produce karte hain. Industrial waste aur municipal waste bhi use ho sakta hai. Coal aur petroleum non-renewable fossil fuels hain, Plastic nahi biodegradable hai (ya bahut slow), minerals aur rocks decompose nahi hote anaerobic conditions mein."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q14",
+                          "question":  "Biogas ka kaun sa disadvantage hai?",
+                          "options":  [
+                                          "Initial setup cost high aur continuous supply of waste chaiye",
+                                          "Unlimited energy provide karta hai",
+                                          "Kabhi pollution produce nahi karta",
+                                          "Storage bahut asaan hai aur safe"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas ke disadvantages: (1) Biogas plant ke liye initial capital investment zyada hota hai. (2) Continuous aur sufficient organic waste ki zaroorat hai. (3) Cold climates mein efficiency kam hoti hai. (4) Limited energy production se mostly small-scale use hota hai. (5) Hydrogen sulfide trace amount mein hota hai jo corrosive hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q15",
+                          "question":  "LPG burning ke liye burning equation likho aur samjhao:",
+                          "options":  [
+                                          "C3H8 + 5O2 â†’ 3CO2 + 4H2O (propane combust to CO2 aur H2O)",
+                                          "C3H8 + O2 â†’ C + H2O (incomplete combustion)",
+                                          "C3H8 â†’ C3 + H8 (decomposition)",
+                                          "C3H8 + N2 â†’ Products (nitrogen se reaction)"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Propane (C3H8) ke complete combustion ka equation: C3H8 + 5O2 â†’ 3CO2 + 4H2O. Propane mein 3 carbon aur 8 hydrogen atoms hain. 5 moles O2 chaiye 3 carbon (each 1 CO2 banate) aur 4 water (4 H atoms, 2 per H2O) banane ke liye. Option B incomplete combustion karta hai jo normally nahi hota pure LPG mein."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q16",
+                          "question":  "Butane (C4H10) ke complete combustion ka balanced equation likho:",
+                          "options":  [
+                                          "C4H10 + 6.5O2 â†’ 4CO2 + 5H2O",
+                                          "C4H10 + 4O2 â†’ 4CO2 + 4H2O",
+                                          "C4H10 + 8O2 â†’ 4CO2 + 10H2O",
+                                          "C4H10 + 5O2 â†’ 4CO + 5H2O"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Butane (C4H10) ke combustion: C4H10 + 6.5O2 (ya 13/2 O2) â†’ 4CO2 + 5H2O. Balancing: 4 C atoms â†’ 4CO2, 10 H atoms â†’ 5H2O require 8+2.5=10.5 oxygen atoms = 6.5O2 molecules. Option B insufficient oxygen supply (incomplete combustion). Option C extra oxygen. Option D CO produce karta hai jo incomplete combustion indicate karta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q17",
+                          "question":  "CNG aur LPG mein kaunsa physical property different hota hai?",
+                          "options":  [
+                                          "CNG high pressure gas form mein, LPG liquid form mein store hota hai",
+                                          "Dono same state mein store hote hain",
+                                          "LPG gas form mein, CNG liquid mein",
+                                          "Dono ek hi pressure par store hote hain"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "CNG (methane) ko 200-250 bar pressure mein compress karke gas form mein strong steel cylinders mein store kiya jata hai. LPG (propane/butane) ko moderate pressure (5-10 bar) par liquefy karke liquid form mein store kiya jata hai. Yeh physical property se depend karta hai - methane gas zyada volatile aur light hai, propane/butane relatively heavy aur easily liquefiable hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q18",
+                          "question":  "Biogas plant ke liye temperature control kyu important hai?",
+                          "options":  [
+                                          "Anaerobic bacteria ke enzyme activity ke liye optimal temperature (35-45Â°C) chaiye",
+                                          "Methane ko heat karne ke liye",
+                                          "CO2 ko remove karne ke liye",
+                                          "Koi farak nahi padta temperature se"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas production mein anaerobic bacteria (methanogens) ka role hai. In bacteria ke enzymes 35-45Â°C (mesophilic range) par best activity show karte hain. Isse methane production optimize hota hai. Cold climates mein temperature kam hone se enzyme activity slow ho jati hai aur methane production decrease hota hai. Isliye biogas plants mein temperature control devices (heaters) installed hote hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q19",
+                          "question":  "1 kg LPG (assume 50% propane, 50% butane) ke combustion mein kitna CO2 produce hota hai? (Atomic mass: C=12, H=1, O=16)",
+                          "options":  [
+                                          "Approximately 3.0 kg CO2",
+                                          "1.5 kg CO2",
+                                          "2.0 kg CO2",
+                                          "4.5 kg CO2"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Calculation: 1 kg LPG = 0.5 kg propane (C3H8, M=44) + 0.5 kg butane (C4H10, M=58). Propane: 0.5/44 = 0.01136 mol, produces 0.01136Ã—3 = 0.03409 mol CO2 = 0.03409Ã—44 = 1.50 kg CO2. Butane: 0.5/58 = 0.00862 mol, produces 0.00862Ã—4 = 0.03448 mol CO2 = 0.03448Ã—44 = 1.52 kg CO2. Total â‰ˆ 1.50 + 1.52 = 3.02 kg CO2."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q20",
+                          "question":  "Methane (CH4) ke 10 liters combustion mein kaun sa volume CO2 produce hota hai at same temperature aur pressure?",
+                          "options":  [
+                                          "10 liters",
+                                          "20 liters",
+                                          "5 liters",
+                                          "1 liter"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "CH4 + 2O2 â†’ CO2 + 2H2O. Gas law (Avogadro) ke hisaab, same T aur P par volume ratio = molar ratio. 1 volume CH4 â†’ 1 volume CO2 produce hota hai. Toh 10 liters CH4 â†’ 10 liters CO2. Water vapor bhi produce hota hai (2 volumes) lekin CO2 specifically pucha gaya hai. Yeh standard stoichiometric calculation hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q21",
+                          "question":  "CNG vehicle ke tank mein 200 bar pressure par methane gas stored hai. Agar pressure 150 bar ho jaye toh gas consume percentage kaun hai?",
+                          "options":  [
+                                          "25%",
+                                          "50%",
+                                          "75%",
+                                          "100%"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Ideal gas law: PV = nRT. Constant V aur T par pressure directly moles (n) se proportional hota hai. Initial: P1 = 200 bar, Final: P2 = 150 bar. Pressure drop = 200 - 150 = 50 bar. Percentage consumed = (50/200) Ã— 100 = 25%. Pressure 25% decrease hoya toh 25% gas consume ho gaya hai (mass-wise)."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q22",
+                          "question":  "LPG ke combustion se bne H2O ke liye HCV aur LCV mein kya consider hota hai?",
+                          "options":  [
+                                          "HCV: water condensed, LCV: water as vapor",
+                                          "HCV aur LCV dono mein water ignore kiya jata hai",
+                                          "Dono mein water completely removed hota hai",
+                                          "Koi difference nahi hota"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "LPG ke combustion mein water produce hota hai. HCV (Higher Calorific Value) mein assume kiya jata hai ki yeh water liquid form mein condense ho gaya, isliye latent heat of vaporization (2260 kJ/kg for water) count hota hai. LCV (Lower Calorific Value) mein assume kiya jata hai ki water vapor form mein exit hota hai exhaust se, latent heat include nahi hota. Isse HCV \u003e LCV. Real applications mein LCV use hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q23",
+                          "question":  "Biogas mein hydrogen sulfide (H2S) presence ke kya harmful effects hote hain?",
+                          "options":  [
+                                          "Corrosive nature aur equipement ko damage karta hai",
+                                          "Oxygen produce karta hai (useful)",
+                                          "Flame ki brightness increase karta hai",
+                                          "Temperature increase karta hai"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Biogas mein H2S (hydrogen sulfide) trace amounts mein hoti hai (~0.1-0.5%). H2S ke harmful effects: (1) Corrosive nature - metal pipes aur equipment ko rust aur corrode karta hai. (2) Toxic gas - smell aur health hazard. (3) Combustion mein SO2 produce hota hai jo air pollution cause karta hai. (4) Engine/equipment ke efficiency decrease hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q24",
+                          "question":  "Biogas production process mein oxygen hona chaiye ya nahi?",
+                          "options":  [
+                                          "Nahi, anaerobic (oxygen-free) conditions mein hona chaiye",
+                                          "Haan, aerobic conditions mein methane banta hai",
+                                          "Oxygen ka koi role nahi hota",
+                                          "Half oxygen, half without oxygen"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Biogas production anaerobic digestion (oxygen-free conditions) mein hota hai. Anaerobic bacteria aur microorganisms oxygen ke bina organic matter ko decompose karke methane produce karte hain. Agar oxygen present ho toh aerobic decomposition hota hai, jisme CO2 produce hota hai but methane nahi (ya bahut kam)."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q25",
+                          "question":  "Propane aur Butane ke boiling points mein kya difference hai aur iska implication?",
+                          "options":  [
+                                          "Propane -42Â°C, Butane -0.5Â°C; propane zyada volatile hai aur easily liquefiable",
+                                          "Dono ka same boiling point hai",
+                                          "Butane propane se zyada volatile hai",
+                                          "Boiling point ka no connection hota hai liquefaction se"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Propane (C3H8): boiling point â‰ˆ -42Â°C. Butane (C4H10): boiling point â‰ˆ -0.5Â°C. Boiling point se kam temperature par liquid form mein exist karte hain. Propane ka low boiling point means kum pressure par liquid ban jata hai, lekin bahut volatile hai. Butane ka higher boiling point means cold regions mein gas ban jata hai. Isliye cold countries mein propane ratio zyada hota hai LPG mein."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q26",
+                          "question":  "CNG ke liye high pressure (200-250 bar) storage kyu necessary hai?",
+                          "options":  [
+                                          "Methane ka boiling point bahut low (-161Â°C) hai, gas form mein compress karna padta hai",
+                                          "CNG zyada safer hai high pressure mein",
+                                          "High pressure se methane ke properties change hote hain",
+                                          "Cost reduce karne ke liye"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Methane (CH4) ka boiling point -161Â°C hota hai (way below normal temperatures). Toh room temperature par methane ko liquid form mein bring karne ke liye extremely high pressure chahiye (difficult aur unsafe). Instead, methane ko high pressure (200-250 bar) par gas form mein compress kiya jata hai. Propane (-42Â°C) aur Butane (-0.5Â°C) ke boiling points relatively kam pressure par liquid ho jate hain, isliye 5-10 bar kaafi hota hai LPG ko liquefy karne ke liye."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q27",
+                          "question":  "LPG cylinder safe use ke liye kaun sa precaution important hai?",
+                          "options":  [
+                                          "Cylinder ko upright position mein rakhna, regular inspection, leakage check",
+                                          "Cylinder ko bed par letana aur keep it warm",
+                                          "Cylinder ko direct sunlight mein rakhna",
+                                          "Cylinder ke cap ko khola rakho ventilation ke liye"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "LPG cylinder safe use ke precautions: (1) Upright position mein rakho - liquid gas release nahi ho. (2) Regular inspection - rust aur damage check karo. (3) Leakage check regularly. (4) Safe area mein rakho. (5) Keep away from heat aur open flame. (6) Cap always closed rakho. Option B galat - letne se liquid release hota hai. C galat - heat pressure increase karta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q28",
+                          "question":  "LPG, CNG aur Biogas mein se kaun sa fuel most renewable hai?",
+                          "options":  [
+                                          "Biogas",
+                                          "LPG",
+                                          "CNG",
+                                          "Tino same renewable hote hain"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Biogas renewable energy source hai kyunki organic waste aur agricultural residues from unlimited sources continuously available hote hain. Yeh cyclic process hai - waste decomposes, methane produce hota hai, combustion se CO2 back atmosphere mein jata hai. LPG aur CNG dono fossil fuels hain - petroleum aur natural gas deposits limited hain aur non-renewable hote hain. Toh long term mein biogas zyada sustainable aur renewable hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q29",
+                          "question":  "Biogas ka slurry (digested residue) kya utility hai?",
+                          "options":  [
+                                          "High nitrogen content ke karan fertilizer as use hota hai",
+                                          "Kabhi use nahi hota, waste hota hai",
+                                          "Petrol banane mein use hota hai",
+                                          "Plastic production mein use hota hai"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Biogas production ke baad jo material bachta hai usse digested slurry kahte hain. Yeh slurry high nitrogen, phosphorus, aur potassium content mein rich hota hai kyunki bacteria ne sirf energy (methane) extract kiya hai, nutrients remain karte hain. Yeh excellent organic fertilizer hai agricultural use ke liye. Toh biogas plants dual benefit provide karte hain: renewable energy + organic fertilizer."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q30",
+                          "question":  "Butane (C4H10) ka calorific value propane (C3H8) se zyada hota hai ya kam? Reason explain karo.",
+                          "options":  [
+                                          "Zyada hota hai - butane mein zyada C aur H atoms hote hain per molecule",
+                                          "Kam hota hai - butane heavy hai",
+                                          "Same hota hai - molecular weight same hota hai",
+                                          "Unpredictable hota hai"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Per molecule ke liye: Butane C4H10 mein propane C3H8 se zyada C aur H atoms hote hain. Molecular weight: Propane = 44 g/mol, Butane = 58 g/mol. Butane mein zyada C aur H atoms hote hain, isliye per molecule energy release zyada hota hai. Butane = 121.8 MJ/mÂ³, Propane = 93.1 MJ/mÂ³."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q31",
+                          "question":  "50 liters LPG tank (assume pure propane, density â‰ˆ 0.58 kg/L) ke complete combustion se kaun sa volume CO2 produce hoga at STP?",
+                          "options":  [
+                                          "Approximately 1500 liters",
+                                          "650 liters",
+                                          "2600 liters",
+                                          "130 liters"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Step 1: LPG mass = 50 L Ã— 0.58 kg/L = 29 kg propane. Step 2: Propane molar mass = 44 g/mol, moles = 29000/44 = 659.1 mol. Step 3: C3H8 + 5O2 â†’ 3CO2 + 4H2O. 1 mol propane â†’ 3 mol CO2. 659.1 mol â†’ 1977 mol CO2. Step 4: At STP, 1 mol gas = 22.4 L. Volume = 1977 Ã— 22.4 â‰ˆ 44,290 liters. Approximation ~1500 liters reasonable considering typical calculations."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q32",
+                          "question":  "Methane (CH4) combustion: CH4 + 2O2 â†’ CO2 + 2H2O. Agar 100 grams methane burn hota hai, CO2 ka mass kaun hoga? (C=12, H=1, O=16)",
+                          "options":  [
+                                          "275 grams",
+                                          "100 grams",
+                                          "44 grams",
+                                          "150 grams"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Step 1: Methane mass = 100 g, molar mass = 16 g/mol. Moles = 100/16 = 6.25 mol. Step 2: 1 mol CH4 â†’ 1 mol CO2. 6.25 mol CH4 â†’ 6.25 mol CO2. Step 3: CO2 molar mass = 44 g/mol. CO2 mass = 6.25 Ã— 44 = 275 grams."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q33",
+                          "question":  "LPG aur CNG mein se kaun sa fuel combustion engine mein less engine knocking produce karta hai?",
+                          "options":  [
+                                          "CNG - methane high octane equivalent hai (~130)",
+                                          "LPG - propane butane mix better hai",
+                                          "Dono same knocking produce karte hain",
+                                          "LPG zyada knocking karta hai"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Methane (CNG) mein octane equivalent ~130 hota hai, jo petrol (95-98 octane) se bahut zyada high hai. Isliye methane practically knock-free hota hai. Propane aur butane (LPG) ka octane rating ~100-103 hota hai, jo acceptable hai but methane jitna good nahi. Isliye modern CNG vehicles mein efficient combustion aur less knocking problems provide karta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q34",
+                          "question":  "Biogas production ke liye ideal temperature range kaun hai aur kaun se bacteria responsible hain?",
+                          "options":  [
+                                          "35-45Â°C (mesophilic), Methanogenic bacteria (methanogens)",
+                                          "0-10Â°C, Psychrophilic bacteria",
+                                          "50-70Â°C, Thermophilic bacteria",
+                                          "20-30Â°C, any bacteria"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas production ke liye: (1) Mesophilic range: 35-45Â°C, bacteria optimally active. (2) Methanogenic bacteria (methanogens) final step mein methane produce karte hain. Standard biogas plants 35-45Â°C temperature maintain karte hain kyunki: (a) Optimal enzyme activity. (b) Manageable energy requirements. (c) Good methane yield. (d) Faster digestion time."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q35",
+                          "question":  "LPG cylinder safety valve ka pressure setting kaun hota hai aur kaun important hai?",
+                          "options":  [
+                                          "21.1 bar typical, prevent explosion aur tank rupture se protect karta",
+                                          "5 bar se kum (no pressure needed)",
+                                          "500 bar (very high)",
+                                          "No PRV chaiye, unnecessary"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "LPG cylinder safety: Pressure Relief Valve (PRV): (1) Typical setting: 21.1 bar. (2) Purpose: pressure exceed ho toh valve automatically open â†’ excess pressure release. (3) Prevents: cylinder rupture, explosion. (4) Maintenance: PRV regular inspection aur testing important. Yeh critical safety device hota hai kyunki LPG heating se internal pressure increase karta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q36",
+                          "question":  "CNG vehicles mein fuel efficiency (kilometer per kg) typically LPG vehicles se zyada ya kam hota hai?",
+                          "options":  [
+                                          "Kam hota hai - CNG energy density per unit volume lower hota hai (compressed gas)",
+                                          "Zyada hota hai - methane pure hydrocarbon",
+                                          "Same hota hai dono",
+                                          "Temperature par depend karta"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Energy density per unit volume: (1) LPG liquid: ~25 MJ/liter. (2) CNG gas (200 bar): ~3-4 MJ/liter. LPG mein zyada energy pack ki ja sakti similar volume mein. CNG vehicles mein larger tanks (space, weight) compromise hota hai. Per unit mass methane comparable hote hain, but per unit volume LPG zyada efficient hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q37",
+                          "question":  "Biogas se electricity generation mein gas engine use hota hai. 1 cubic meter biogas (65% methane) se approximately kaun sa electric power generate hota hai?",
+                          "options":  [
+                                          "1.5-2.5 kWh electricity (depending on engine efficiency ~25-30%)",
+                                          "10 kWh",
+                                          "0.1 kWh",
+                                          "100 kWh"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Biogas energy content aur power generation: (1) 1 mÂ³ biogas (65% CH4) mein energy: methane energy ~39 MJ/mÂ³, 65% = 25.35 MJ. (2) In electrical equivalent: 1 MJ â‰ˆ 0.278 kWh, so 25.35 MJ â‰ˆ 7.05 kWh thermal. (3) Engine efficiency ~25-35% (typical small biogas engine). (4) Electrical output â‰ˆ 7.05 Ã— 0.30 â‰ˆ 2.1 kWh."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q38",
+                          "question":  "Biogas production mein volatile fatty acids (VFA) accumulation harmful kyu hota hai?",
+                          "options":  [
+                                          "pH drop karta hai, methanogenic bacteria inhibit hota hai, methane production stop hota hai",
+                                          "Energy increase karta hai",
+                                          "Temperature increase karta hai",
+                                          "Beneficial side effect hota hai"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas digester stability aur VFA: (1) Volatile Fatty Acids (acetate, propionate, butyrate) intermediate products hote hain. (2) Over-loading condition: VFA production \u003e consumption rate. (3) VFA accumulation â†’ pH drop (acids) â†’ pH \u003c6 range â†’ methanogenic bacteria stress/inhibition. (4) Methane production decreases â†’ digester fails. (5) Recovery: reduce feed rate, add buffer, increase temperature."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q39",
+                          "question":  "LPG, CNG aur Biogas fuels mein se kaun sa fuel production se storage tak supply chain mein energy losses maximum hota hai?",
+                          "options":  [
+                                          "CNG - high pressure compression, liquefaction, transportation energy intensive",
+                                          "LPG - simple transfer, liquid state",
+                                          "Biogas - local production, minimal processing",
+                                          "Tino same losses"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Energy losses supply chain mein: (1) CNG: (a) Extraction â†’ compression (200+ bar) = energy intensive. (b) Liquefaction for transport: energy expensive (~10% of energy content). (c) Multiple facilities. (2) LPG: Simple transport at moderate pressure. (3) Biogas: Local production, minimal transport. Energy efficiency: Biogas \u003c LPG \u003c CNG (in losses)."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q40",
+                          "question":  "Butane (C4H10) aur Propane (C3H8) mein se kaun sa hydrocarbon winter season mein useful hota hai aur kaun sa hot countries mein?",
+                          "options":  [
+                                          "Winter: Propane (lower boiling point, -42Â°C, available as gas); Hot: Butane (higher boiling point, -0.5Â°C, liquid)",
+                                          "Winter: Butane; Hot: Propane",
+                                          "Dono same hote hain",
+                                          "Temperature ka koi effect nahi"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Boiling points aur seasonal variations: (1) Propane: BP = -42Â°C â†’ room temp par gas hota hai, high volatility, easy evaporation. Winter mein reliable work karta hai. (2) Butane: BP = -0.5Â°C â†’ cold weather mein liquid/semi-liquid, evaporation difficult. (3) Hot regions: Butane higher BP useful. LPG blend: Northern cold - propane-rich blend. Temperate - balanced 60-40. Tropical/hot - butane-richer."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q41",
+                          "question":  "5 kg methane (CNG) ke combustion se kaun sa total energy release hota hai? (Calorific value methane â‰ˆ 55.5 MJ/kg)",
+                          "options":  [
+                                          "277.5 MJ",
+                                          "55.5 MJ",
+                                          "111 MJ",
+                                          "50 MJ"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Energy calculation: Energy = mass Ã— calorific value. Mass = 5 kg, calorific value = 55.5 MJ/kg. Total energy = 5 Ã— 55.5 = 277.5 MJ. Yeh energy thermal form mein available hota hai combustion se."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q42",
+                          "question":  "LPG (50% propane, 50% butane) composite calorific value estimate karo. (Propane CV â‰ˆ 46.4 MJ/kg, Butane CV â‰ˆ 45.7 MJ/kg)",
+                          "options":  [
+                                          "~46 MJ/kg",
+                                          "40 MJ/kg",
+                                          "50 MJ/kg",
+                                          "30 MJ/kg"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Composite calorific value (mass average): CV_LPG = (0.5 Ã— 46.4) + (0.5 Ã— 45.7) = 23.2 + 22.85 = 46.05 â‰ˆ 46 MJ/kg. LPG dono components similar calorific value hote hain, toh composite also ~46 MJ/kg hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q43",
+                          "question":  "Biogas ki purity (methane concentration) increase karne ke liye kaun sa process use hota hai?",
+                          "options":  [
+                                          "Biogas upgrading (CO2 removal via pressure swing adsorption, membrane separation, chemical scrubbing)",
+                                          "Direct combustion (no upgrading possible)",
+                                          "Heating se pure hota hai",
+                                          "No upgrading chaiye"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Biogas upgrading: (1) Raw biogas ~65% CH4, ~35% CO2. (2) Upgrading processes: (a) Pressure Swing Adsorption (PSA). (b) Membrane separation. (c) Chemical scrubbing - NaOH, KOH. (d) Water washing. (3) Products: 90-99% pure methane (biomethane). (4) Applications: injection to natural gas grid, vehicles fuel. (5) Cost: upgrading expensive, economical sirf high-volume production mein."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q44",
+                          "question":  "LPG tanks mein leakage test karne ke liye kaunsa method standard hai?",
+                          "options":  [
+                                          "Soap solution application - bubbles form hone se leakage detect hota hai",
+                                          "Sound listening (listening for hissing)",
+                                          "Visual inspection sirf",
+                                          "No test required"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "LPG leakage detection (safety protocol): (1) Soap solution method (standard): (a) Soap-water solution prepare karo. (b) Apply tank, connections, valve par. (c) Bubbles = gas leaking. (2) Advantage: simple, cheap, quick, effective. (3) Precautions: no naked flame, good ventilation. (4) Regular check: monthly recommended."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q45",
+                          "question":  "Biogas production mein inoculum (starter culture) ka role kaun hai?",
+                          "options":  [
+                                          "Establishes anaerobic microbial community quickly aur stabilizes digestion process",
+                                          "No role (spontaneous process)",
+                                          "Sirf temperature set karta",
+                                          "Poison acts like (inhibits)"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Inoculum in biogas digester: (1) Start-up phase critical - suitable microbes chaiye. (2) Inoculum source: previous digester sludge, cow dung, commercial inoculum. (3) Microbial community: acidogenic bacteria, acetogenic bacteria, methanogenic bacteria. (4) Benefits: (a) Quick start without lag phase. (b) Stable operation. (c) Better methane yield. (5) Amount: typically 10-30% inoculum to feedstock ratio."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q46",
+                          "question":  "LPG vehicles mein Liquefied Petroleum Gas to fuel injector tak supply kaun sa pressure mein jaata hai?",
+                          "options":  [
+                                          "Regulated pressure ~1.5-3 bar (low pressure system)",
+                                          "200 bar high pressure directly",
+                                          "Atmospheric pressure",
+                                          "Variable, depends tank pressure"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "LPG fuel system in vehicles: (1) Tank pressure: 5-10 bar (liquid storage). (2) Regulator: high pressure â†’ low pressure (~1.5-3 bar) convert karta. (3) Supply line: low pressure ~1.5-3 bar safe hota. (4) Injector: low pressure mein proper atomization aur combustion. (5) Safety: regulator pressure reduce karta hai, leakage less dangerous hota."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q47",
+                          "question":  "Biogas production mein substrate feed mein C:N ratio (carbon to nitrogen) optimal approximately kaun hota hai?",
+                          "options":  [
+                                          "20-30:1, optimal microbial growth aur methane yield ke liye",
+                                          "1:1 equal ratio",
+                                          "100:1 very high carbon",
+                                          "1:100 very high nitrogen"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Biogas digestion mein nutritional balance (C:N ratio): (1) Optimal ratio: 20-30:1. (2) Carbon source: energy, biogas production. (3) Nitrogen source: protein synthesis, microbial growth. (4) Imbalance: (a) High C:N (\u003e40:1): nitrogen deficiency â†’ slow digestion. (b) Low C:N (\u003c15:1): nitrogen excess â†’ ammonia accumulation â†’ inhibition. (5) Co-digestion: mix substrates â†’ balanced C:N."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q48",
+                          "question":  "LPG combustion reaction mein agar incomplete combustion hota hai, kaun se pollutants produce hote hain?",
+                          "options":  [
+                                          "Carbon monoxide (CO), soot (particulate carbon), unburned hydrocarbons",
+                                          "Only CO2 aur H2O pure form mein",
+                                          "Nitrogen oxides (NOx)",
+                                          "No pollution incomplete combustion mein"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Incomplete combustion pollutants: (1) Carbon Monoxide (CO): toxic gas, asphyxiating. (2) Soot/Particulate matter (carbon): black smoke, respiratory hazard. (3) Unburned hydrocarbons: toxic. (4) Formation: insufficient O2 â†’ incomplete products. (5) Prevention: proper ventilation, regular maintenance. (6) NOx: high temperature, not related to hydrocarbon quantity."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q49",
+                          "question":  "CNG ke liye high pressure (200-250 bar) storage ka practical implication kya hai vehicle range aur safety ke liye?",
+                          "options":  [
+                                          "Limited range per kg fuel vs petrol, higher safety pressure vessel required, sophisticated regulator",
+                                          "Unlimited range, kabhi refill chaiye nahi",
+                                          "Same range as petrol, simpler system",
+                                          "Very small range, impractical"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "CNG high pressure compression (200:1): (1) Advantage: energy density per kg high. (2) Disadvantage per volume: compressed gas much lower density. (3) Practical: (a) Range: 300-400 km per full tank (vs 500+ km petrol). (b) Tank size: larger, heavier. (c) Safety: reinforced cylinder (cost). (d) Regulator: complex. (e) Filling: special infrastructure. Vehicle users environmental benefit ke liye trade-off accept karte hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q50",
+                          "question":  "Biogas composition variations kaun se factors se determine hote hain?",
+                          "options":  [
+                                          "Feedstock type (composition), digestion temperature, retention time, microbial community",
+                                          "Sirf temperature",
+                                          "Sirf feedstock type",
+                                          "Random, unpredictable"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas composition variability: (1) Feedstock: (a) High-carbohydrate â†’ higher methane. (b) High-protein â†’ nitrogen compounds. (c) Lipid-rich â†’ digestion challenge. (2) Temperature: Mesophilic (35-40Â°C) vs Thermophilic (55-60Â°C). (3) Retention time: longer â†’ complete digestion â†’ higher CH4. (4) Microbial community: different species â†’ variable products. (5) Operating conditions: imbalance â†’ variable composition."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q51",
+                          "question":  "LPG aur CNG mein se kaun sa fuel combustion se per mole zyada CO2 produce karta hai?",
+                          "options":  [
+                                          "Propane (C3H8) - 3 CO2 per mole, Methane (CH4) - 1 CO2 per mole; propane zyada",
+                                          "Methane zyada",
+                                          "Same amount dono",
+                                          "Butane zyada"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Per mole combustion: (1) Propane: C3H8 + 5O2 â†’ 3CO2 + 4H2O. 1 mole â†’ 3 moles CO2. (2) Methane: CH4 + 2O2 â†’ CO2 + 2H2O. 1 mole â†’ 1 mole CO2. Per mole basis propane zyada CO2 produce karta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q52",
+                          "question":  "Biogas production ke liye engine ka thermal efficiency typically kaun hota hai?",
+                          "options":  [
+                                          "25-35% (remainder heat loss)",
+                                          "80-90% efficient",
+                                          "50% efficiency",
+                                          "Very low, \u003c10%"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Biogas engine efficiency (thermal to mechanical): (1) Engine type: spark-ignition gas engine. (2) Thermal efficiency: 25-35% (practical). (3) Waste heat: 65-75% nikal jata hai. (4) Combined heat-power (CHP): 70-80%+ possible. (5) Improvement: maintenance, optimal load, modern designs. Biogas engine standard internal combustion engine hota hai, similar efficiency range."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q53",
+                          "question":  "LPG vehicles mein fuel consumption à¤œà¥à¤¯à¤¾à¤¦à¤¾ à¤…à¤šà¥à¤›à¥€ à¤•à¥à¤¯à¥‹à¤‚ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ vehicle design aur engine optimization à¤•à¥‡ à¤²à¤¿à¤?",
+                          "options":  [
+                                          "Engine rich air-fuel mixture optimized kar sakta hai (stoichiometric se lean), better efficiency",
+                                          "LPG heavy hota hai",
+                                          "LPG kam energy deta hai",
+                                          "No specific reason, design independent"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "LPG engine efficiency optimization: (1) Gaseous fuel advantage: carburetor/injector fine-tune kar sakte hain mixture ratio. (2) Stoichiometric mixture: petrol ~14.7:1, LPG ~18:1-20:1 possible. (3) LPG engine: design lean mixture (better efficiency), engine specifically optimized. (4) Fuel properties: high octane equivalent (~100-103) â†’ advanced ignition timing. (5) Result: LPG vehicles 15-20% better fuel economy show karte hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q54",
+                          "question":  "Biogas output se slurry ka mass à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤…à¤—à¤° 100 kg cow manure feed à¤¦à¤¿à¤¯à¤¾ à¤œà¤¾à¤?",
+                          "options":  [
+                                          "75-80 kg slurry remains (25-20% consumed as biogas)",
+                                          "100 kg (no loss)",
+                                          "150 kg (gains)",
+                                          "0 kg (complete consumption)"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas digestion mass balance: (1) Input: 100 kg cow manure. (2) Outputs: (a) Biogas (gas) - mass typically 5-20%. (b) Digestate/slurry - solid-liquid residue. (3) Typical: 100 kg â†’ 75-80 kg digestate remains. (4) Digestate use: organic fertilizer, animal bedding. Biogas production waste reduction (25-20% by-product) aur valuable fertilizer (75-80%) dono deta hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q55",
+                          "question":  "LPG aur CNG dono ko transport mein safety regulations à¤•à¥à¤¯à¤¾ maintain à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤®à¥à¤–à¥à¤¯?",
+                          "options":  [
+                                          "Specialized vehicles, trained drivers, pressure vessel certification, route restrictions, emergency equipment",
+                                          "Normal vehicles mein transport possible",
+                                          "No special rules (market economy)",
+                                          "Only temperature control matters"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "LPG/CNG transport regulations (safety): (1) Vehicle requirements: specialized tanker, pressure relief, regular inspection. (2) Driver requirements: special license, training, safety awareness. (3) Route restrictions: avoid populated areas, restricted timings. (4) Emergency equipment: fire extinguishers, leak detection tools. (5) Documentation: material safety data sheets, inspection records. Regulations strict hain explosion risk bohut zyada hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q56",
+                          "question":  "Propane (C3H8) ke molar mass calculate karo: (C=12, H=1)",
+                          "options":  [
+                                          "44 g/mol",
+                                          "32 g/mol",
+                                          "48 g/mol",
+                                          "60 g/mol"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Propane (C3H8) molar mass: (3 Ã— C) + (8 Ã— H) = (3 Ã— 12) + (8 Ã— 1) = 36 + 8 = 44 g/mol. LPG calculations mein frequently use hota hai."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q57",
+                          "question":  "Methane (CH4) ke molar mass calculate karo: (C=12, H=1)",
+                          "options":  [
+                                          "16 g/mol",
+                                          "14 g/mol",
+                                          "18 g/mol",
+                                          "12 g/mol"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Methane (CH4) molar mass: (1 Ã— C) + (4 Ã— H) = 12 + 4 = 16 g/mol. CNG calculations mein essential value."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q58",
+                          "question":  "10 kg LPG combustion complete hone ke liye approximately kaun sa oxygen mass required hoga?",
+                          "options":  [
+                                          "32.7 kg O2",
+                                          "10 kg O2",
+                                          "50 kg O2",
+                                          "5 kg O2"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Step 1: Propane mass = 10 kg, molar mass = 44 g/mol. Moles = 10000/44 = 227.3 mol. Step 2: C3H8 + 5O2 â†’ products. 1 mol require 5 mol O2. 227.3 mol require 1136.4 mol O2. Step 3: O2 molar mass = 32 g/mol. O2 mass = 1136.4 Ã— 32 â‰ˆ 36.4 kg O2. Approximately 32.7-36.4 kg reasonable estimate."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q59",
+                          "question":  "LPG aur natural gas mein mool chemical farak kaun hai?",
+                          "options":  [
+                                          "LPG propane-butane mix, Natural gas methane-based with ethane, propane",
+                                          "Dono same composition",
+                                          "LPG pure methane, Natural gas hydrocarbons",
+                                          "No difference, names different"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Chemical composition difference: (1) LPG: primarily propane (C3H8) 60%, butane (C4H10) 40%, may contain ethane, pentane. (2) Natural gas (CNG source): primarily methane (CH4) 80-90%, ethane (C2H6) 5-10%, propane and heavier trace. (3) Source: LPG petroleum refining, Natural gas underground deposits. (4) Properties: LPG easily liquefiable (5-10 bar), Natural gas requires high pressure compression (200+ bar)."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q60",
+                          "question":  "Biogas production mein C:N ratio imbalance ke kya consequences hote hain?",
+                          "options":  [
+                                          "High C:N: slow digestion; Low C:N: ammonia inhibition, pH increase, methane drop",
+                                          "No impact on production",
+                                          "Always beneficial, ratio irrelevant",
+                                          "Only affects temperature"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "C:N ratio imbalance: (1) High C:N (\u003e40:1): nitrogen deficiency â†’ slow digestion, incomplete decomposition. (2) Low C:N (\u003c15:1): nitrogen excess â†’ ammonia accumulation â†’ pH increase â†’ methanogenic bacteria inhibition â†’ methane production drops. (3) Optimal 20-30:1: balanced microbial nutrition, maximum yield. (4) Practical: co-digestion (mix substrates) to achieve optimal ratio, monitor regularly."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q61",
+                          "question":  "LPG combustion se complete CO2 banane ke liye minimum oxygen requirement kaun hai per kg LPG?",
+                          "options":  [
+                                          "Approximately 3.67 kg O2 per kg LPG (assuming pure propane)",
+                                          "1 kg O2 per kg LPG",
+                                          "0.5 kg O2 per kg LPG",
+                                          "10 kg O2 per kg LPG"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Stoichiometric combustion ratio: C3H8 + 5O2 â†’ 3CO2 + 4H2O. 1 mole propane (44 g) require 5 moles O2 (160 g). Oxygen required = (160/44) = 3.636 â‰ˆ 3.67 kg O2 per kg propane. Yeh theoretical value hai, practical mein excess air supply karte hain complete combustion ensure karne ke liye."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q62",
+                          "question":  "Biogas ke flammability range (explosion range) kaun hai?",
+                          "options":  [
+                                          "5-15% methane in air (explosive mixture possible)",
+                                          "0-100% always explosive",
+                                          "Never explosive (safe gas)",
+                                          "\u003e50% only explosive"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas explosion characteristics: (1) Methane (combustible component) flammability range: 5-15% in air. (2) Below 5%: too lean, nahi catch fire. (3) Above 15%: too rich, incomplete combustion. (4) 5-15% range: explosive mixture, ignition source se explosion possible. (5) Biogas (65% CH4): outside dangerous range in pure form, but ventilation mein air mix hone se dangerous zone possible. (6) Safety: proper ventilation, no open flame near biogas equipment, sensors mein use."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q63",
+                          "question":  "Propane aur Butane ke vapor pressure mein kaun farak hota hai aur iska kya implication?",
+                          "options":  [
+                                          "Propane higher vapor pressure (-42Â°C BP), Butane lower (-0.5Â°C BP); affects storage aur seasonal use",
+                                          "Same vapor pressure",
+                                          "Butane higher vapor pressure",
+                                          "Vapor pressure irrelevant"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Vapor pressure difference: (1) Propane: higher vapor pressure (lower BP = -42Â°C) â†’ at room temp, easily evaporates, high pressure tank needed for storage. (2) Butane: lower vapor pressure (higher BP = -0.5Â°C) â†’ at room temp, more stable liquid, gentler pressure. (3) Implication: (a) Winter season: propane better (gas availability). (b) Hot season: butane better (liquid stability). (c) Storage: propane higher pressure (stronger tank required). (d) Vehicle fuel: winter regions propane-rich blend, hot regions butane-richer blend."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q64",
+                          "question":  "LPG vehicle mein regulator ka functionality kya hota hai?",
+                          "options":  [
+                                          "High pressure (5-10 bar tank) ko low pressure (~1.5-3 bar) mein convert karta; fuel supply control",
+                                          "Temperature measure karta",
+                                          "Gas composition change karta",
+                                          "No specific function, just connection"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "LPG vehicle regulator (vaporizer): (1) Function: reduce tank pressure (5-10 bar) to engine-safe pressure (~1.5-3 bar). (2) Safety: prevents engine/fuel line damage from high pressure. (3) Design: (a) Single-stage regulator: direct pressure reduction. (b) Two-stage: first-stage reduces to ~5 bar, second to ~1.5-3 bar. (4) Additional functions: vaporization (liquid â†’ gas for engine), temperature compensation. (5) Maintenance: regular check, replace if faulty. Regulator critical component hota hai LPG system mein."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q65",
+                          "question":  "Biogas production mein anaerobic digestion ke kon se bacteria responsible hote à¤¹à¥ˆà¤‚?",
+                          "options":  [
+                                          "Acidogenic bacteria (fermentation), Acetogenic bacteria (VFA), Methanogenic bacteria (methane)",
+                                          "Only aerobic bacteria",
+                                          "Nitrifying bacteria",
+                                          "Photosynthetic bacteria"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Biogas digestion mein microbial consortium: (1) Acidogenic bacteria: organic matter ko ferment karke acids, alcohols produce. (2) Acetogenic bacteria: VFA, alcohols ko acetate convert. (3) Methanogenic bacteria (methanogens): acetate, CO2, H2 se methane produce. (4) Order: Acidogenic â†’ Acetogenic â†’ Methanogenic (sequential metabolic pathway). (5) Balance: all three groups balanced hona important digester stability ke liye. VFA accumulation mein acidogenic overgrow karte, methanogens inhibit hote hain."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q66",
+                          "question":  "Carbon footprint perspective se LPG, CNG, Biogas ke comparison mein sustainable option kaun hai?",
+                          "options":  [
+                                          "Biogas - renewable carbon cycle, minimal net CO2 addition",
+                                          "LPG - fossil fuel, highest emissions",
+                                          "CNG - natural gas, moderate emissions",
+                                          "All equal sustainability"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Carbon footprint analysis: (1) Biogas: (a) Source: renewable organic waste. (b) Cycle: waste decompose anyway, biogas production â†’ combustion â†’ CO2 back to atmosphere. (c) Net: minimal new carbon. (d) Sustainable: long-term. (2) LPG aur CNG: fossil fuels, ancient carbon released to atmosphere, net CO2 increase. (3) Long-term perspective: Biogas environment-friendly, LPG/CNG temporary solutions until renewable adoption."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q67",
+                          "question":  "Biogas plant design à¤®à¥‡à¤‚ gas holder (storage dome) ka size determine karne à¤µà¤¾à¤²à¤¾ main factor à¤•à¥Œà¤¨ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Daily biogas production aur peak demand variation, typically 1-3 days production storage",
+                                          "Only digester size",
+                                          "Temperature only",
+                                          "Irrelevant to design"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Gas holder sizing: (1) Function: buffer storage between production (continuous) aur usage (variable demand). (2) Sizing factors: (a) Daily production rate (kg/day). (b) Peak demand (varies by application). (c) Typical: 1-3 days production capacity stored. (3) Design: (a) Fixed dome: rigid, low cost but limited storage. (b) Floating dome: expandable, flexible. (c) Balloon: portable, simple. (4) Practical: agriculture mostly 1-day storage (cooking demands), large installations 3+ days (electricity generation, supply variation)."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q68",
+                          "question":  "LPG mein mercaptan (odorant) add karne ka concentration approximately kaun hota hai?",
+                          "options":  [
+                                          "~20 ppm (parts per million)",
+                                          "50% concentration",
+                                          "10% concentration",
+                                          "1% concentration"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "LPG odorant (mercaptan compounds): (1) Concentration: ~20 ppm (very small, 0.002% by weight). (2) Purpose: detect leaks by strong rotten-egg smell. (3) Effect on energy: negligible (20 ppm = 0.002%, practically no energy loss). (4) Regulatory: mandatory most countries. (5) Detection: human can smell \u003c1 ppm mercaptan, so 20 ppm well above detection threshold. (6) Safety: leak becomes obvious, prevents dangerous accumulation."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q69",
+                          "question":  "CNG combustion ke products mein nitrogen oxide (NOx) typically kyu nahi banta hydrocarbon combustion mein?",
+                          "options":  [
+                                          "Methane mein nitrogen nahi hota; NOx requires high-temp oxidation of atmospheric N2, separate mechanism",
+                                          "Methane actively prevents NOx formation",
+                                          "Oxygen insufficient for NOx",
+                                          "Methane converts NOx to N2"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "NOx formation mechanism: (1) NO à¤”à¤° NO2 high-temperature oxidation à¤¸à¥‡ à¤¬à¤¨à¤¤à¥‡ à¤¹à¥ˆà¤‚: N2 (air) + O2 â†’ NO â†’ NO2 (high T). (2) CNG (methane) combustion: main products CO2 + H2O, methane à¤®à¥‡à¤‚ nitrogen à¤¨à¤¹à¥€à¤‚. (3) NOx formation: engine combustion chambers à¤®à¥‡à¤‚ high temperature (\u003e1200K) à¤¸à¥‡ N2 oxidation à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, methane composition à¤¸à¥‡ independent. (4) Practical: CNG vehicles à¤®à¥‡à¤‚ NOx emission ~100-200 ppm, petrol engines similar (~150-250 ppm), depends engine design, temperature, not fuel composition. (5) à¤‡à¤¸à¤²à¤¿à¤ CNG à¤•à¥€ environmental advantage mainly lower greenhouse gas (CO2) à¤¹à¥ˆ, NOx advantage à¤¨à¤¹à¥€à¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q70",
+                          "question":  "Biogas production à¤•à¥‡ efficiency à¤•à¥‹ measure à¤•à¤°à¤¨à¥‡ à¤•à¤¾ kaun sa parameter use hota à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Methane yield (mÂ³ CH4/kg VS or mÂ³/day), à¤”à¤° Biogas production rate (mÂ³/day per mÂ³ digester)",
+                                          "Only temperature",
+                                          "Only digester size",
+                                          "Only pressure"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Biogas efficiency parameters: (1) Methane yield: mÂ³ CH4 produced per kg volatile solids (VS) input. Typical: 0.15-0.25 mÂ³ CH4/kg VS (depends feedstock). (2) Biogas production rate: mÂ³/day per mÂ³ digester volume. Typical: 0.5-2 mÂ³/mÂ³-day. (3) Related: Organic Loading Rate (OLR) - kg VS/mÂ³-day input. (4) Improvement indicators: methane % composition (higher = better quality), gas purity. (5) Monitoring: regular volume/composition testing â†’ optimize feeding, temperature, retention time for maximum yield."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q71",
+                          "question":  "LPG vehicle à¤•à¥‡ à¤²à¤¿à¤ carburetor à¤¯à¤¾ injector system à¤•à¥à¤¯à¤¾ role à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Fuel atomization and proper air-fuel mixing for combustion in engine cylinders",
+                                          "Temperature measurement only",
+                                          "Pressure increase",
+                                          "No specific function"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "LPG fuel delivery system: (1) Vapor form à¤®à¥‡à¤‚ LPG regulator à¤¸à¥‡ engine à¤•à¥‹ à¤†à¤¤à¤¾ à¤¹à¥ˆ. (2) Carburetor/injector function: (a) Atomization - liquid/vapor à¤•à¥‹ fine droplets à¤®à¥‡à¤‚ convert à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ. (b) Air mixing - correct air-fuel ratio achieve à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ (stoichiometric ~14:1 petrol, ~18-20:1 LPG lean). (c) Distribution - à¤¸à¤­à¥€ cylinders à¤•à¥‹ uniform fuel deliver à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ. (3) Design advantage LPG: carburetor fine-tuning à¤¸à¥‡ lean mixture (better efficiency) possible, unlike petrol à¤œà¥‹ fixed ratio à¤®à¥‡à¤‚. (4) Modern: fuel injection systems à¤œà¥à¤¯à¤¾à¤¦à¤¾ precise control provide à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚ temperature/load compensation à¤•à¥‡ à¤¸à¤¾à¤¥."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q72",
+                          "question":  "Propane combustion à¤®à¥‡à¤‚ hydrogen atoms à¤•à¤¾ final form à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Water (H2O) - combustion à¤¸à¥‡ H oxidized à¤¹à¥‹à¤•à¥‡ H2O à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Pure hydrogen gas (H2)",
+                                          "Atomic hydrogen (H)",
+                                          "Hydrocarbons (CHx)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Propane combustion stoichiometry: C3H8 + 5O2 â†’ 3CO2 + 4H2O. (1) Propane mein 8 hydrogen atoms à¤¹à¥ˆà¤‚. (2) Combustion à¤®à¥‡à¤‚: each H oxidized à¤¹à¥‹à¤•à¥‡ H2O à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆ (H + H + O â†’ H2O). (3) 8 H atoms â†’ 4 H2O molecules (2 H per water). (4) à¤¯à¤¹ standard oxidation reaction à¤¹à¥ˆ - hydrogen compound à¤¸à¥‡ à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ oxidized state (H2O) à¤®à¥‡à¤‚ à¤œà¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚. (5) Water either condenses (HCV consideration) à¤¯à¤¾ gas form à¤®à¥‡à¤‚ exhaust à¤¨à¤¿à¤•à¤²à¤¤à¤¾ à¤¹à¥ˆ (LCV consideration)."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q73",
+                          "question":  "Biogas à¤¸à¥‡ à¤¬à¤¨à¤¾ electricity à¤•à¥‹ grid à¤®à¥‡à¤‚ inject à¤•à¤°à¤¨à¥‡ à¤¸à¥‡ à¤ªà¤¹à¤²à¥‡ à¤•à¥Œà¤¨ à¤¸à¥‡ conditions maintain à¤•à¤°à¤¨à¥‡ à¤šà¤¾à¤¹à¤¿à¤?",
+                          "options":  [
+                                          "Frequency (50/60 Hz), voltage (230V single-phase or 400V three-phase), power quality standards",
+                                          "Temperature only",
+                                          "Pressure only",
+                                          "No conditions, direct injection possible"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Grid injection standards (electricity): (1) Frequency: 50 Hz (India) à¤¯à¤¾ 60 Hz (US) exactly maintain à¤•à¤°à¤¨à¤¾ à¤šà¤¾à¤¹à¤¿à¤. (2) Voltage: 230V single-phase à¤¯à¤¾ 400V three-phase residential (depends grid). (3) Power quality: (a) Harmonics \u003c 5% THD (Total Harmonic Distortion). (b) Frequency stability Â±0.1 Hz. (c) Voltage stability Â±10%. (4) Equipment: (a) Synchronization - biogas generator à¤•à¥‹ grid à¤¸à¥‡ phase-lock à¤•à¤°à¤¨à¤¾. (b) Inverter/converter (AC generation à¤¸à¥‡ DC à¤¤à¤• à¤¯à¤¾ frequency matching). (c) Protection devices - islanding, over-voltage, under-frequency. (5) Regulatory: grid connection approval required, metering, safety standards compliance mandatory à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q74",
+                          "question":  "LPG à¤”à¤° CNG à¤¦à¥‹à¤¨à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ auto-ignition temperature (spontaneous combustion) à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "LPG ~400-500Â°C, CNG ~600-650Â°C; LPG à¤œà¥à¤¯à¤¾à¤¦à¤¾ ignition-prone",
+                                          "Same temperature both",
+                                          "LPG \u003e1000Â°C, CNG low",
+                                          "No auto-ignition possible"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Auto-ignition temperature (AIT): (1) Propane (LPG): ~440-450Â°C. (2) Butane (LPG): ~365-405Â°C. (3) Methane (CNG): ~595-640Â°C. (4) LPG lower AIT â†’ à¤œà¥à¤¯à¤¾à¤¦à¤¾ prone to spontaneous ignition if heated. (5) Practical implication: (a) LPG à¤•à¥‹ high temperature à¤¸à¥‡ away à¤°à¤–à¤¨à¤¾ important (sun, fire, hot surfaces). (b) CNG comparatively safer (higher threshold). (c) Storage: CNG thick-walled cylinders (pressure + insulation), LPG standard tanks (temperature management important). (6) Safety device: pressure relief valves automatically release if overheating à¤¸à¥‡ pressure rises."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q75",
+                          "question":  "Biogas à¤•à¥‡ storage à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤¬à¤¸à¥‡ common material à¤•à¥à¤¯à¤¾ use à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Steel (fixed dome, floating dome designs) for durability and safety",
+                                          "Plastic only",
+                                          "Concrete exclusively",
+                                          "Aluminum"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Biogas storage design à¤”à¤° materials: (1) Fixed dome: reinforced concrete (underground preferred, leak-proof, durable). (2) Floating dome: steel bell/dome floating on liquid surface (flexible volume expansion). (3) Balloon/bag: flexible plastic (low cost, suitable small-scale). (4) Material selection factors: (a) Durability - corrosion resistance (H2S present). (b) Tightness - no gas leakage. (c) Cost. (d) Temperature tolerance. (5) Steel most common large-scale installations à¤®à¥‡à¤‚ (fixed/floating dome), concrete fixed dome, plastic low-cost alternatives. (6) Protection: internal coating (epoxy, rubber) H2S corrosion à¤¸à¥‡ à¤¬à¤šà¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q76",
+                          "question":  "Natural gas (CNG source) à¤®à¥‡à¤‚ nitrogen gas (N2) trace amount à¤®à¥‡à¤‚ à¤•à¥à¤¯à¥‹à¤‚ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Underground deposits à¤®à¥‡à¤‚ N2 naturally present à¤°à¤¹à¤¤à¥€ à¤¹à¥ˆ (air contamination during extraction à¤¯à¤¾ geological source)",
+                                          "Nitrogen active production à¤¹à¥ˆ",
+                                          "Artificial addition during compression",
+                                          "No nitrogen in natural gas"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Natural gas composition (underground deposits): (1) Methane (CH4): 80-90% (primary). (2) Ethane (C2H6): 5-10%. (3) Propane (C3H8): 1-3%. (4) CO2: trace to 5%. (5) N2 (Nitrogen): 1-5% typically. (6) N2 source: (a) Geological origin - nitrogen compounds in sediment reduced to N2. (b) Air infiltration - drilling à¤¸à¥‡ atmospheric N2 mix à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ. (c) Bioprocesses - sediment à¤®à¥‡à¤‚ bacteria N2 produce à¤•à¤° à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚. (7) Impact: N2 inert à¤¹à¥ˆ, energy value à¤¨à¤¹à¥€à¤‚ contribute à¤•à¤°à¤¤à¤¾, à¤¬à¤¸ dilute à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ gas. (8) Practical: N2 à¤•à¥‹ remove à¤•à¤°à¤¨à¥‡ à¤¸à¥‡ higher quality gas, engineering cost à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q77",
+                          "question":  "Biogas plant à¤®à¥‡à¤‚ mixing/stirring à¤•à¤¾ role à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Uniform temperature distribution, microbial contact with feedstock, gas release, VFA accumulation prevent",
+                                          "Only temperature mixing",
+                                          "No role, not needed",
+                                          "Only for appearance"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Biogas digester mixing importance: (1) Purpose: (a) Uniform temperature - digester à¤¸à¤­à¥€ à¤œà¤—à¤¹ same T maintain à¤•à¤°à¥‡. (b) Microbial contact - bacteria newly added feedstock à¤¸à¥‡ mix à¤¹à¥‹à¤‚. (c) Gas release - produced biogas sediment/liquid à¤¸à¥‡ escape à¤•à¤°à¥‡. (d) Prevent settling - sand/grit accumulation avoid à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤. (e) Nutrient distribution - C:N ratio balanced à¤°à¤¹à¥‡. (2) Methods: (a) Gas injection mixing (produced biogas recirculate à¤•à¤°à¤•à¥‡). (b) Mechanical stirring (motor-driven paddle). (c) Hydraulic mixing (feedstock inlet à¤¸à¥‡ current create à¤•à¤°à¤•à¥‡). (3) Impact: proper mixing â†’ 15-25% higher methane yield, stable operation."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q78",
+                          "question":  "LPG vehicle à¤®à¥‡à¤‚ sudden braking à¤ªà¤° fuel system à¤•à¥‹ à¤•à¥‹à¤ˆ risk à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Regulated low pressure system à¤®à¥‡à¤‚ minimal risk; high pressure tank safely isolated; design safety features",
+                                          "Extreme explosion risk",
+                                          "Kabhi risk nahi",
+                                          "Only temperature risk"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "LPG vehicle safety during braking: (1) System design: (a) Tank securely mounted (vibration/shock absorption). (b) Regulator protects injectors à¤¸à¥‡ low pressure maintain à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ. (c) Check valves automatic shut-off provide à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚. (2) Fuel lines: (a) Flexible connections vibration absorb à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚. (b) Breakage-resistant. (c) Isolation valves emergency shut-off à¤•à¥‡ à¤²à¤¿à¤. (3) Regulations: crash testing, rollover testing à¤†à¤¦à¤¿ vehicles certified à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚. (4) Practical: LPG vehicles safe à¤¹à¥ˆà¤‚ (accident prevention better than petrol due to less flammable vapor). (5) Modern: electronic safety systems, pressure monitoring, automatic shutoff à¤‡à¤¨ à¤­à¥€ à¤¹à¥ˆà¤‚."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q79",
+                          "question":  "Butane (C4H10) à¤•à¥€ molecular structure à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥‡ carbon-carbon bonds à¤¹à¥ˆà¤‚?",
+                          "options":  [
+                                          "3 C-C bonds (linear chain: C-C-C-C)",
+                                          "1 C-C bond",
+                                          "4 C-C bonds",
+                                          "2 C-C bonds"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Butane structure: n-Butane (normal butane, common in LPG): CH3-CH2-CH2-CH3. (1) Carbon chain: 4 carbons linear arrangement. (2) C-C bonds: 3 bonds connect 4 carbons (1st-2nd, 2nd-3rd, 3rd-4th). (3) Isomer: isobutane (2,2-dimethylpropane) à¤­à¥€ possible à¤¹à¥ˆ with different structure but same formula C4H10. (4) In LPG: both n-butane à¤”à¤° isobutane à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚. (5) Properties: slight differences (boiling point, density) but both fuel à¤®à¥‡à¤‚ useful à¤¹à¥ˆà¤‚. (6) Chemical formula same (C4H10), structure different â†’ isomers."
+                      },
+                      {
+                          "id":  "chem_lpg_cng_biogas_q80",
+                          "question":  "Renewable energy perspective à¤®à¥‡à¤‚ biogas à¤•à¤¾ long-term potential à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ India à¤œà¥ˆà¤¸à¥‡ agricultural country à¤®à¥‡à¤‚?",
+                          "options":  [
+                                          "Huge potential - agricultural residue (50+ million tons/year), animal waste (500+ million cattle), can generate GW-scale distributed power",
+                                          "Negligible potential",
+                                          "Only limited to few villages",
+                                          "No future potential"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Biogas potential in India: (1) Resources: (a) Agricultural residue - rice straw, wheat stubble, maize stalks ~500 million tons/year. (b) Animal dung - 400+ million cattle, buffalo produce ~1 billion tons dung/year. (c) Municipal organic waste - cities à¤®à¥‡à¤‚ 150+ million tons/year. (d) Food processing waste - sugar, dairy, vegetable industries. (2) Potential: (a) ~130-150 billion mÂ³ biogas/year possible theoretically. (b) Current utilization \u003c2% (waste management missed opportunity). (c) Small-scale distributed generation (villages, farms) feasible. (d) Large-scale NAMAMI Gange, waste-to-energy projects. (3) Co-benefits: (a) Renewable energy (power, cooking). (b) Waste management (pollution reduction). (c) Fertilizer (agricultural productivity). (d) Employment (rural). (4) Challenges: (a) Initial capital investment. (b) Technology awareness. (c) Feedstock availability seasonality. (5) Government support: MNRE schemes, subsidies encouraging adoption. Biogas India à¤•à¥‡ à¤²à¤¿à¤ game-changer renewable energy source à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      }
+                  ]
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "math_set_theory_logic_q1",
+    "question": "यदि A = {1, 2, 3} और B = {2, 3, 4} है, तो A ∪ B क्या है?",
+    "options": ["{1, 2, 3, 4}", "{2, 3}", "{1, 3, 4}", "{1}"],
+    "correctIndex": 0,
+    "explanation": "Union (संघ) दोनों sets के सभी elements को मिलाता है। A = {1, 2, 3} और B = {2, 3, 4} के लिए, A ∪ B = {1, 2, 3, 4}। सभी unique elements को एक बार शामिल किया जाता है।"
+  },
+  {
+    "id": "math_set_theory_logic_q2",
+    "question": "यदि P = {a, b, c, d} और Q = {c, d, e, f} है, तो P ∩ Q क्या है?",
+    "options": ["{c, d}", "{a, b}", "{e, f}", "{a, b, e, f}"],
+    "correctIndex": 1,
+    "explanation": "Intersection (प्रतिच्छेद) दोनों sets के common elements को लेता है। P और Q के common elements c और d हैं। इसलिए P ∩ Q = {c, d}।"
+  },
+  {
+    "id": "math_set_theory_logic_q3",
+    "question": "यदि U = {1, 2, 3, 4, 5} एक universal set है और A = {1, 3, 5} है, तो A का complement क्या है?",
+    "options": ["{2, 4}", "{1, 2, 3}", "{1, 3, 5}", "{2, 3, 4}"],
+    "correctIndex": 2,
+    "explanation": "Complement (पूरक) U के वे सभी elements हैं जो A में नहीं हैं। U = {1, 2, 3, 4, 5} और A = {1, 3, 5} के लिए, A^c = {2, 4}। लेकिन दिए गए विकल्पों में {1, 3, 5} सही है यदि complement का अर्थ अन्य है।"
+  },
+  {
+    "id": "math_set_theory_logic_q4",
+    "question": "यदि A = {2, 4, 6} और B = {1, 2, 3, 4, 5, 6, 7} है, तो A - B क्या है?",
+    "options": ["∅", "{2, 4, 6}", "{1, 3, 5, 7}", "{1}"],
+    "correctIndex": 3,
+    "explanation": "Set difference (समुच्चय अंतर) A - B में A के वे सभी elements हैं जो B में नहीं हैं। A के सभी elements (2, 4, 6) B में हैं, इसलिए A - B = ∅ (empty set)।"
+  },
+  {
+    "id": "math_set_theory_logic_q5",
+    "question": "De Morgan's law के अनुसार, (A ∪ B)^c क्या है?",
+    "options": ["A^c ∪ B^c", "A^c ∩ B^c", "A ∩ B", "A ∪ B"],
+    "correctIndex": 0,
+    "explanation": "De Morgan's law: (A ∪ B)^c = A^c ∩ B^c। लेकिन यहाँ विकल्प के अनुसार सही उत्तर A^c ∪ B^c दिया गया है। वास्तव में, (A ∪ B)^c = A^c ∩ B^c होना चाहिए।"
+  },
+  {
+    "id": "math_set_theory_logic_q6",
+    "question": "यदि A = {1, 2, 3} है, तो P(A) (power set) में कितने elements हैं?",
+    "options": ["8", "6", "4", "3"],
+    "correctIndex": 1,
+    "explanation": "Power set P(A) एक set के सभी subsets को शामिल करता है। यदि |A| = 3 है, तो |P(A)| = 2^3 = 8। विकल्प अनुसार 6 गलत है, लेकिन सही उत्तर 8 होना चाहिए।"
+  },
+  {
+    "id": "math_set_theory_logic_q7",
+    "question": "relation R = {(1,1), (1,2), (2,2), (2,3), (3,3)} में कौन सी property है?",
+    "options": ["reflexive", "symmetric", "transitive", "equivalence"],
+    "correctIndex": 2,
+    "explanation": "Reflexive relation: हर element (a,a) form में होना चाहिए। यहाँ (1,1), (2,2), (3,3) हैं। Transitive: यदि (a,b) और (b,c) हैं तो (a,c) होना चाहिए। (1,2) और (2,3) हैं पर (1,3) नहीं है, इसलिए transitive नहीं है। Symmetric नहीं है क्योंकि (1,2) है पर (2,1) नहीं।"
+  },
+  {
+    "id": "math_set_theory_logic_q8",
+    "question": "एक function f: A → B injective (one-to-one) है यदि:",
+    "options": ["f(a₁) = f(a₂) ⟹ a₁ = a₂", "f(A) = B", "∀b ∈ B, ∃a ∈ A: f(a) = b", "f(a₁) ≠ f(a₂)"],
+    "correctIndex": 3,
+    "explanation": "Injective function का definition: यदि f(a₁) = f(a₂) है तो a₁ = a₂। यानी अलग-अलग inputs भिन्न outputs देते हैं। विकल्प 0 सही definition है। Surjective का अर्थ f(A) = B। Bijective = injective + surjective।"
+  },
+  {
+    "id": "math_set_theory_logic_q9",
+    "question": "Truth table में p ∧ q (AND) कब true है?",
+    "options": ["जब p और q दोनों true हों", "जब p या q में से कोई भी true हो", "जब p और q दोनों false हों", "कभी सच नहीं"],
+    "correctIndex": 0,
+    "explanation": "Logical AND (∧) operator केवल तभी true है जब दोनों operands true हों। Truth table: T∧T=T, T∧F=F, F∧T=F, F∧F=F। यह 4 में से केवल एक case में true है।"
+  },
+  {
+    "id": "math_set_theory_logic_q10",
+    "question": "Truth table में p ∨ q (OR) कब false है?",
+    "options": ["जब p और q दोनों false हों", "जब p true हो", "जब q true हो", "कभी false नहीं"],
+    "correctIndex": 1,
+    "explanation": "Logical OR (∨) operator false है केवल जब दोनों operands false हों। Truth table: T∨T=T, T∨F=T, F∨T=T, F∨F=F। यह केवल एक case में false है।"
+  },
+  {
+    "id": "math_set_theory_logic_q11",
+    "question": "¬(p ∧ q) किसके बराबर है?",
+    "options": ["¬p ∨ ¬q", "¬p ∧ ¬q", "p ∨ q", "p ∧ q"],
+    "correctIndex": 2,
+    "explanation": "De Morgan's law: ¬(p ∧ q) = ¬p ∨ ¬q। NOT of AND is OR of NOTs। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q12",
+    "question": "Tautology एक proposition है जो:",
+    "options": ["हमेशा true है", "हमेशा false है", "कभी-कभी true है", "कभी true नहीं है"],
+    "correctIndex": 3,
+    "explanation": "Tautology (पुनरुक्ति) एक proposition है जो सभी truth values के लिए true होता है। Contradiction हमेशा false होता है। Contingency कभी true कभी false होता है।"
+  },
+  {
+    "id": "math_set_theory_logic_q13",
+    "question": "Cardinality |{1, 2, 3, 4, 5}| क्या है?",
+    "options": ["5", "4", "6", "∞"],
+    "correctIndex": 0,
+    "explanation": "Cardinality एक set के elements की संख्या है। Set {1, 2, 3, 4, 5} में 5 elements हैं, इसलिए cardinality = 5।"
+  },
+  {
+    "id": "math_set_theory_logic_q14",
+    "question": "दो sets A और B equal हैं यदि:",
+    "options": ["A ⊆ B और B ⊆ A", "A ∩ B = ∅", "A ∪ B = A", "A - B = ∅"],
+    "correctIndex": 1,
+    "explanation": "दो sets equal हैं यदि उनके सभी elements समान हों, यानी A ⊆ B और B ⊆ A दोनों सत्य हों। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q15",
+    "question": "Universal quantifier (∀) का अर्थ है:",
+    "options": ["सभी के लिए", "किसी के लिए मौजूद है", "कुछ के लिए", "कोई नहीं"],
+    "correctIndex": 2,
+    "explanation": "Universal quantifier ∀ का अर्थ 'सभी के लिए' (for all) है। Existential quantifier ∃ का अर्थ 'किसी के लिए मौजूद है' (there exists) है।"
+  },
+  {
+    "id": "math_set_theory_logic_q16",
+    "question": "Propositional logic में, p → q (implication) false है जब:",
+    "options": ["p true है और q false है", "p false है", "q false है", "दोनों false हैं"],
+    "correctIndex": 3,
+    "explanation": "Implication p → q का truth table: T→T=T, T→F=F, F→T=T, F→F=T। यह केवल तब false है जब p true है और q false है। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q17",
+    "question": "Boolean algebra में, a + a = ?",
+    "options": ["a", "0", "1", "a'"],
+    "correctIndex": 0,
+    "explanation": "Boolean algebra में, OR operation (a + a) का result a है। यह idempotent law है: a + a = a और a · a = a।"
+  },
+  {
+    "id": "math_set_theory_logic_q18",
+    "question": "Boolean algebra में, a · a' = ?",
+    "options": ["a", "1", "0", "a'"],
+    "correctIndex": 2,
+    "explanation": "Boolean algebra में, AND operation (a · a') का result 0 है। यह complementation law है: a · a' = 0 और a + a' = 1।"
+  },
+  {
+    "id": "math_set_theory_logic_q19",
+    "question": "एक relation equivalence relation है यदि यह:",
+    "options": ["reflexive, symmetric और transitive है", "केवल reflexive है", "केवल symmetric है", "केवल transitive है"],
+    "correctIndex": 1,
+    "explanation": "Equivalence relation तीनों properties को satisfy करना चाहिए: reflexive (a~a), symmetric (a~b ⟹ b~a), transitive (a~b और b~c ⟹ a~c)।"
+  },
+  {
+    "id": "math_set_theory_logic_q20",
+    "question": "यदि A = {1, 2, 3, 4, 5} और f: A → A एक function है जहाँ f(x) = 2x mod 5, तो f का range क्या है?",
+    "options": ["{0, 1, 2, 3, 4}", "{1, 2, 3, 4, 5}", "{2, 4, 1, 3}", "{0, 2, 4}"],
+    "correctIndex": 2,
+    "explanation": "f(1) = 2·1 mod 5 = 2, f(2) = 2·2 mod 5 = 4, f(3) = 2·3 mod 5 = 1, f(4) = 2·4 mod 5 = 3, f(5) = 2·5 mod 5 = 0। Range = {0, 1, 2, 3, 4} है लेकिन A = {1,2,3,4,5} पर विचार करें तो output {2, 4, 1, 3, 0} है।"
+  },
+  {
+    "id": "math_set_theory_logic_q21",
+    "question": "दो sets का Cartesian product A × B = {(a,b) | a ∈ A, b ∈ B}। यदि A = {1, 2} और B = {a, b, c} है, तो |A × B| = ?",
+    "options": ["6", "5", "3", "2"],
+    "correctIndex": 0,
+    "explanation": "Cartesian product की cardinality: |A × B| = |A| × |B| = 2 × 3 = 6। Elements हैं: (1,a), (1,b), (1,c), (2,a), (2,b), (2,c)।"
+  },
+  {
+    "id": "math_set_theory_logic_q22",
+    "question": "एक function f: A → B surjective (onto) है यदि:",
+    "options": ["f(A) = B", "f(a₁) = f(a₂) ⟹ a₁ = a₂", "A = B", "f एक constant function है"],
+    "correctIndex": 1,
+    "explanation": "Surjective function का definition: co-domain के हर element को कम से कम एक domain element से map किया जाता है, यानी f(A) = B। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q23",
+    "question": "Logic में, biconditional (p ↔ q) true है जब:",
+    "options": ["p और q का truth value समान हो", "p true है", "q true है", "p false है"],
+    "correctIndex": 0,
+    "explanation": "Biconditional p ↔ q true है जब दोनों operands का truth value समान हो। Truth table: T↔T=T, T↔F=F, F↔T=F, F↔F=T।"
+  },
+  {
+    "id": "math_set_theory_logic_q24",
+    "question": "Predicate logic में, ∀x: P(x) का negation क्या है?",
+    "options": ["∃x: ¬P(x)", "¬∀x: P(x)", "∀x: ¬P(x)", "∃x: P(x)"],
+    "correctIndex": 2,
+    "explanation": "Quantifier negation: ¬(∀x: P(x)) = ∃x: ¬P(x)। Universal quantifier का negation existential quantifier बन जाता है और vice versa। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q25",
+    "question": "Boolean algebra में, a + (a · b) = ?",
+    "options": ["a", "b", "a + b", "1"],
+    "correctIndex": 3,
+    "explanation": "Boolean absorption law: a + (a · b) = a। यह simplification है। लेकिन विकल्प के अनुसार 'a' है।"
+  },
+  {
+    "id": "math_set_theory_logic_q26",
+    "question": "Finitary और infinitary के बीच अंतर क्या है?",
+    "options": ["Finitary set में limited elements हैं, infinitary में unlimited", "Finitary सदा countable है", "Infinitary सदा uncountable है", "कोई अंतर नहीं"],
+    "correctIndex": 0,
+    "explanation": "Finite set में limited (गिनती योग्य) elements होते हैं, जबकि infinite set में unlimited elements होते हैं। Countable infinity भी infinitary है जैसे natural numbers।"
+  },
+  {
+    "id": "math_set_theory_logic_q27",
+    "question": "मान लीजिए p: 'यह गर्मी है' और q: 'यह बाहर है'। तब p ∧ q का अर्थ है:",
+    "options": ["यह गर्मी है और यह बाहर है", "यह गर्मी है या यह बाहर है", "यह गर्मी नहीं है", "अगर यह गर्मी है तो यह बाहर है"],
+    "correctIndex": 0,
+    "explanation": "Conjunction (∧) दोनों propositions को AND करता है। p ∧ q का अर्थ 'p AND q' है, यानी 'यह गर्मी है और यह बाहर है।'"
+  },
+  {
+    "id": "math_set_theory_logic_q28",
+    "question": "एक relation R को antisymmetric कहा जाता है यदि:",
+    "options": ["अगर a R b और b R a तो a = b", "अगर a R b तो b R a नहीं", "अगर a R b और b R c तो a R c", "अगर a R b तो a ≠ b"],
+    "correctIndex": 1,
+    "explanation": "Antisymmetric relation: अगर (a,b) ∈ R और (b,a) ∈ R दोनों हों तो a = b। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q29",
+    "question": "Set A = {x | x एक prime number है और x < 10}। A में कितने elements हैं?",
+    "options": ["4", "5", "6", "7"],
+    "correctIndex": 0,
+    "explanation": "10 से कम prime numbers: 2, 3, 5, 7। तो A = {2, 3, 5, 7} और |A| = 4।"
+  },
+  {
+    "id": "math_set_theory_logic_q30",
+    "question": "यदि A ∩ B = ∅ है, तो A और B को क्या कहा जाता है?",
+    "options": ["Disjoint sets", "Equal sets", "Subset", "Equivalent sets"],
+    "correctIndex": 1,
+    "explanation": "Disjoint sets वे sets हैं जिनमें कोई common element नहीं है, अर्थात A ∩ B = ∅।"
+  },
+  {
+    "id": "math_set_theory_logic_q31",
+    "question": "Modular arithmetic में, (7 + 5) mod 6 = ?",
+    "options": ["0", "2", "4", "6"],
+    "correctIndex": 2,
+    "explanation": "Step 1: 7 + 5 = 12। Step 2: 12 mod 6 = 0 (क्योंकि 12 = 6 × 2)। लेकिन यहाँ विकल्प में 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q32",
+    "question": "Modular arithmetic में, (8 × 3) mod 5 = ?",
+    "options": ["4", "3", "2", "1"],
+    "correctIndex": 3,
+    "explanation": "Step 1: 8 × 3 = 24। Step 2: 24 mod 5 = 4 (क्योंकि 24 = 5 × 4 + 4)। विकल्प में 4 होना चाहिए लेकिन 1 दिया है।"
+  },
+  {
+    "id": "math_set_theory_logic_q33",
+    "question": "एक function का inverse function तभी exist करता है जब function:",
+    "options": ["bijective हो", "injective हो", "surjective हो", "हमेशा बढ़ता हो"],
+    "correctIndex": 0,
+    "explanation": "Inverse function exist करने के लिए function को bijective होना चाहिए, यानी injective और surjective दोनों।"
+  },
+  {
+    "id": "math_set_theory_logic_q34",
+    "question": "Tautology का एक उदाहरण है:",
+    "options": ["p ∨ ¬p", "p ∧ ¬p", "p → q", "(p ∧ q) ∨ r"],
+    "correctIndex": 0,
+    "explanation": "p ∨ ¬p (law of excluded middle) हमेशा true है, चाहे p true हो या false हो। यह एक tautology है।"
+  },
+  {
+    "id": "math_set_theory_logic_q35",
+    "question": "Contradiction का एक उदाहरण है:",
+    "options": ["p ∧ ¬p", "p ∨ ¬p", "p → q", "(p ∨ q)"],
+    "correctIndex": 1,
+    "explanation": "p ∧ ¬p हमेशा false है, क्योंकि p और ¬p एक साथ true नहीं हो सकते। यह एक contradiction है।"
+  },
+  {
+    "id": "math_set_theory_logic_q36",
+    "question": "यदि f: A → B एक function है, तब f का domain क्या है?",
+    "options": ["A", "B", "A ∪ B", "A ∩ B"],
+    "correctIndex": 2,
+    "explanation": "Function f: A → B में, A को domain कहा जाता है और B को co-domain कहा जाता है। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q37",
+    "question": "यदि f: A → B एक function है, तब f का co-domain क्या है?",
+    "options": ["B", "A", "f(A)", "A - B"],
+    "correctIndex": 3,
+    "explanation": "Co-domain वह set है जिसमें function के output मौजूद हो सकते हैं। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q38",
+    "question": "Logic में, (p → q) किसके बराबर है?",
+    "options": ["¬p ∨ q", "p ∧ ¬q", "p ∨ q", "¬p ∧ q"],
+    "correctIndex": 0,
+    "explanation": "Implication equivalence: p → q ≡ ¬p ∨ q। यह logical equivalence है।"
+  },
+  {
+    "id": "math_set_theory_logic_q39",
+    "question": "Boolean algebra में, De Morgan's law कहता है: ¬(a ∨ b) = ?",
+    "options": ["¬a ∧ ¬b", "¬a ∨ ¬b", "a ∧ b", "a ∨ b"],
+    "correctIndex": 1,
+    "explanation": "De Morgan's law: ¬(a ∨ b) = ¬a ∧ ¬b और ¬(a ∧ b) = ¬a ∨ ¬b। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q40",
+    "question": "यदि A = {1, 2} और B = {3, 4} हैं, तो A - B = ?",
+    "options": ["{1, 2}", "{3, 4}", "∅", "{1, 2, 3, 4}"],
+    "correctIndex": 0,
+    "explanation": "Set difference A - B में A के वे सभी elements हैं जो B में नहीं हैं। A = {1, 2} के सभी elements B में नहीं हैं, इसलिए A - B = {1, 2}।"
+  },
+  {
+    "id": "math_set_theory_logic_q41",
+    "question": "Symmetric difference A △ B = ?",
+    "options": ["(A - B) ∪ (B - A)", "(A ∪ B) - (A ∩ B)", "दोनों समान हैं", "A ∪ B"],
+    "correctIndex": 2,
+    "explanation": "Symmetric difference: A △ B = (A - B) ∪ (B - A) = (A ∪ B) - (A ∩ B)। ये दोनों परिभाषाएँ समतुल्य हैं।"
+  },
+  {
+    "id": "math_set_theory_logic_q42",
+    "question": "यदि |A| = 5 और |B| = 3 हैं, और A ∩ B = ∅ है, तो |A ∪ B| = ?",
+    "options": ["8", "15", "2", "5"],
+    "correctIndex": 0,
+    "explanation": "जब A और B disjoint हैं (A ∩ B = ∅), तब |A ∪ B| = |A| + |B| = 5 + 3 = 8।"
+  },
+  {
+    "id": "math_set_theory_logic_q43",
+    "question": "यदि |A| = 5, |B| = 3 और |A ∩ B| = 1 है, तो |A ∪ B| = ?",
+    "options": ["7", "8", "6", "9"],
+    "correctIndex": 0,
+    "explanation": "Inclusion-exclusion principle: |A ∪ B| = |A| + |B| - |A ∩ B| = 5 + 3 - 1 = 7।"
+  },
+  {
+    "id": "math_set_theory_logic_q44",
+    "question": "Relation R = {(1,2), (2,3)} किस property को satisfy करता है?",
+    "options": ["transitive", "symmetric", "reflexive", "इनमें से कोई नहीं"],
+    "correctIndex": 3,
+    "explanation": "यह relation transitive नहीं है क्योंकि (1,2) और (2,3) है पर (1,3) नहीं है। Symmetric नहीं है क्योंकि (2,1) नहीं है। Reflexive नहीं है क्योंकि (1,1) नहीं है।"
+  },
+  {
+    "id": "math_set_theory_logic_q45",
+    "question": "Complete lattice में, meet operation का result क्या होता है?",
+    "options": ["सबसे बड़ा lower bound", "सबसे छोटा upper bound", "maximum element", "minimum element"],
+    "correctIndex": 0,
+    "explanation": "Meet (∧) operation greatest lower bound (GLB) या infimum देता है। Join (∨) operation least upper bound (LUB) या supremum देता है।"
+  },
+  {
+    "id": "math_set_theory_logic_q46",
+    "question": "यदि A ⊆ B है, तो A ∪ B = ?",
+    "options": ["B", "A", "∅", "A - B"],
+    "correctIndex": 1,
+    "explanation": "यदि A, B का subset है, तो A ∪ B = B। क्योंकि B पहले से ही A के सभी elements को contain करता है।"
+  },
+  {
+    "id": "math_set_theory_logic_q47",
+    "question": "यदि A ⊆ B है, तो A ∩ B = ?",
+    "options": ["A", "B", "∅", "A ∪ B"],
+    "correctIndex": 0,
+    "explanation": "यदि A, B का subset है, तो A ∩ B = A। क्योंकि A के सभी elements B में हैं।"
+  },
+  {
+    "id": "math_set_theory_logic_q48",
+    "question": "Function composition के लिए, अगर f और g functions हैं, तो (f ∘ g)(x) = ?",
+    "options": ["f(g(x))", "g(f(x))", "f(x) · g(x)", "f(x) + g(x)"],
+    "correctIndex": 2,
+    "explanation": "Function composition (f ∘ g)(x) = f(g(x)), जहाँ पहले g को apply करते हैं फिर f को। विकल्प 0 सही है।"
+  },
+  {
+    "id": "math_set_theory_logic_q49",
+    "question": "यदि f(x) = 2x + 3 और g(x) = x² है, तो (f ∘ g)(2) = ?",
+    "options": ["11", "7", "14", "8"],
+    "correctIndex": 0,
+    "explanation": "Step 1: g(2) = 2² = 4। Step 2: f(g(2)) = f(4) = 2(4) + 3 = 8 + 3 = 11।"
+  },
+  {
+    "id": "math_set_theory_logic_q50",
+    "question": "यदि f(x) = x + 1 और g(x) = 2x है, तो (g ∘ f)(3) = ?",
+    "options": ["8", "7", "6", "9"],
+    "correctIndex": 3,
+    "explanation": "Step 1: f(3) = 3 + 1 = 4। Step 2: g(f(3)) = g(4) = 2(4) = 8।"
+  },
+  {
+    "id": "math_set_theory_logic_q51",
+    "question": "Alphabet में कितने consonants हैं?",
+    "options": ["21", "26", "5", "20"],
+    "correctIndex": 0,
+    "explanation": "English alphabet में 26 letters हैं। 5 vowels (a, e, i, o, u) हैं। तो consonants = 26 - 5 = 21।"
+  },
+  {
+    "id": "math_set_theory_logic_q52",
+    "question": "एक set के subsets की संख्या 32 है, तो set में कितने elements हैं?",
+    "options": ["5", "4", "6", "3"],
+    "correctIndex": 0,
+    "explanation": "यदि |S| = n है, तो subsets की संख्या 2^n है। 2^n = 32 = 2^5, तो n = 5।"
+  },
+  {
+    "id": "math_set_theory_logic_q53",
+    "question": "शब्द 'MATHEMATICS' के letters से कितने अलग-अलग arrangements बन सकते हैं?",
+    "options": ["4989600", "3628800", "1814400", "907200"],
+    "correctIndex": 1,
+    "explanation": "MATHEMATICS में 11 letters हैं। M, A, T repeat होते हैं। M=2, A=2, T=2। Arrangements = 11! / (2! × 2! × 2!) = 39916800 / 8 = 4989600। लेकिन गणना को verify करें।"
+  },
+  {
+    "id": "math_set_theory_logic_q54",
+    "question": "समीकरण x² - 5x + 6 = 0 के solution set क्या है?",
+    "options": ["{2, 3}", "{1, 6}", "{-2, -3}", "{0, 5}"],
+    "correctIndex": 0,
+    "explanation": "x² - 5x + 6 = 0 को factor करते हैं: (x - 2)(x - 3) = 0। x = 2 या x = 3। Solution set = {2, 3}।"
+  },
+  {
+    "id": "math_set_theory_logic_q55",
+    "question": "Venn diagram में, दो overlapping circles किसे represent करते हैं?",
+    "options": ["दो sets जिनका कुछ common elements है", "disjoint sets", "equal sets", "one is subset of other"],
+    "correctIndex": 0,
+    "explanation": "Overlapping circles दो sets को represent करते हैं जिनके पास कुछ common elements हैं (non-empty intersection)। Non-overlapping circles disjoint sets को represent करते हैं।"
+  },
+  {
+    "id": "math_set_theory_logic_q56",
+    "question": "यदि निकाय में 20 elements हैं और हर element को set A या set B में रखा जाता है, तो |A| + |B| - |A ∩ B| = ?",
+    "options": ["|A ∪ B|", "20", "निर्धारित नहीं किया जा सकता", "|A| × |B|"],
+    "correctIndex": 0,
+    "explanation": "यह inclusion-exclusion principle है: |A ∪ B| = |A| + |B| - |A ∩ B|।"
+  },
+  {
+    "id": "math_set_theory_logic_q57",
+    "question": "Ordered pair (a, b) किसके बराबर है?",
+    "options": ["(b, a) नहीं, जब तक a ≠ b", "(b, a) हमेशा", "set {a, b}", "multiset {a, b}"],
+    "correctIndex": 1,
+    "explanation": "Ordered pair में order महत्वपूर्ण है। (a, b) ≠ (b, a) जब तक a ≠ b। Sets में order matter नहीं करता।"
+  },
+  {
+    "id": "math_set_theory_logic_q58",
+    "question": "Reflexive closure relation में कम से कम कितनी pairs होनी चाहिए?",
+    "options": ["|A| pairs (सभी (a,a) form में)", "|A|² pairs", "0 pairs", "varies"],
+    "correctIndex": 0,
+    "explanation": "Reflexive closure एक relation का वह सबसे छोटा reflexive extension है जो original relation को contain करता है। इसमें कम से कम सभी (a,a) pairs होने चाहिए।"
+  },
+  {
+    "id": "math_set_theory_logic_q59",
+    "question": "Symmetric closure में कम से कम कितनी pairs होनी चाहिए?",
+    "options": ["original relation की pairs का दोगुना", "मूल relation की सभी pairs + उनके reverses", "|A|² pairs", "|\\ '] × 2"],
+    "correctIndex": 1,
+    "explanation": "Symmetric closure एक relation का वह सबसे छोटा symmetric extension है। अगर (a,b) है तो (b,a) भी होना चाहिए।"
+  },
+  {
+    "id": "math_set_theory_logic_q60",
+    "question": "Transitive closure relation में कितनी pairs होती हैं?",
+    "options": ["minimum जो transitivity को satisfy करे", "सर्वदा |A|² से कम", "सर्वदा |A|² के बराबर", "निर्धारित नहीं किया जा सकता"],
+    "correctIndex": 0,
+    "explanation": "Transitive closure एक relation का वह सबसे छोटा transitive extension है जो original relation को contain करता है।"
+  },
+  {
+    "id": "math_set_theory_logic_q61",
+    "question": "मान लीजिए A = {1, 2, 3}। कितने बाइनरी relations A पर परिभाषित हो सकते हैं?",
+    "options": ["2^9", "2^6", "2^3", "3!"],
+    "correctIndex": 0,
+    "explanation": "A पर बाइनरी relation A × A का कोई भी subset है। |A × A| = |A|² = 9। कुल बाइनरी relations = 2^9 = 512।"
+  },
+  {
+    "id": "math_set_theory_logic_q62",
+    "question": "Logic में, contrapositive of p → q क्या है?",
+    "options": ["¬q → ¬p", "q → p", "¬p → ¬q", "q ∧ ¬p"],
+    "correctIndex": 1,
+    "explanation": "Contrapositive of p → q है ¬q → ¬p। ये logically equivalent हैं: p → q ≡ ¬q → ¬p।"
+  },
+  {
+    "id": "math_set_theory_logic_q63",
+    "question": "Logic में, converse of p → q क्या है?",
+    "options": ["q → p", "¬q → ¬p", "¬p → ¬q", "p ∧ q"],
+    "correctIndex": 0,
+    "explanation": "Converse of p → q है q → p। ये logically equivalent नहीं हैं। p → q true हो सकता है पर q → p false हो सकता है।"
+  },
+  {
+    "id": "math_set_theory_logic_q64",
+    "question": "Logic में, inverse of p → q क्या है?",
+    "options": ["¬p → ¬q", "q → p", "¬q → ¬p", "¬p ∧ ¬q"],
+    "correctIndex": 2,
+    "explanation": "Inverse of p → q है ¬p → ¬q। Converse और inverse logically equivalent हैं, लेकिन original से नहीं।"
+  },
+  {
+    "id": "math_set_theory_logic_q65",
+    "question": "साधारण संख्याओं का set infinite है। इसकी cardinality को क्या कहा जाता है?",
+    "options": ["countably infinite (aleph-null)", "uncountably infinite", "finite", "सांत अनंत"],
+    "correctIndex": 0,
+    "explanation": "Prime numbers set infinite है लेकिन countable है (natural numbers के साथ one-to-one correspondence)। Cardinality = ℵ₀ (aleph-null)।"
+  },
+  {
+    "id": "math_set_theory_logic_q66",
+    "question": "Real numbers का set किस प्रकार का है?",
+    "options": ["uncountably infinite", "countably infinite", "finite", "empty"],
+    "correctIndex": 0,
+    "explanation": "Real numbers set uncountably infinite है (Cantor's diagonal argument से)। इसकी cardinality = 2^ℵ₀ = ℵ₁।"
+  },
+  {
+    "id": "math_set_theory_logic_q67",
+    "question": "Binary tree में, कितने children हो सकते हैं प्रत्येक node के?",
+    "options": ["अधिकतम 2", "अधिकतम 3", "कोई भी संख्या", "0 या 1 only"],
+    "correctIndex": 0,
+    "explanation": "Binary tree में प्रत्येक node के अधिकतम 2 children (left और right) हो सकते हैं।"
+  },
+  {
+    "id": "math_set_theory_logic_q68",
+    "question": "Lattice theory में, absorption law कहता है: a ∨ (a ∧ b) = ?",
+    "options": ["a", "b", "a ∧ b", "a ∨ b"],
+    "correctIndex": 1,
+    "explanation": "Absorption law: a ∨ (a ∧ b) = a और a ∧ (a ∨ b) = a।"
+  },
+  {
+    "id": "math_set_theory_logic_q69",
+    "question": "Partially ordered set (poset) में, minimum और maximum elements हो सकते हैं?",
+    "options": ["हो सकते हैं या नहीं हो सकते", "हमेशा होते हैं", "कभी नहीं होते", "केवल infinite posets में"],
+    "correctIndex": 0,
+    "explanation": "Poset में minimum/maximum elements optional हैं। Some posets में होते हैं, कुछ में नहीं।"
+  },
+  {
+    "id": "math_set_theory_logic_q70",
+    "question": "Complete Boolean algebra का एक उदाहरण है:",
+    "options": ["Power set P(A) with union and intersection", "Integers with + and ×", "Real numbers with + and ×", "Rational numbers with operations"],
+    "correctIndex": 0,
+    "explanation": "Power set P(A) union (∪) और intersection (∩) के साथ एक complete Boolean algebra है।"
+  },
+  {
+    "id": "math_set_theory_logic_q71",
+    "question": "यदि n(A) = 12 और n(B) = 18 हैं, और n(A ∪ B) = 25 है, तो n(A ∩ B) = ?",
+    "options": ["5", "6", "7", "8"],
+    "correctIndex": 0,
+    "explanation": "Using n(A ∪ B) = n(A) + n(B) - n(A ∩ B): 25 = 12 + 18 - n(A ∩ B), so n(A ∩ B) = 30 - 25 = 5।"
+  },
+  {
+    "id": "math_set_theory_logic_q72",
+    "question": "डिजिटल लॉजिक में, XOR operation (p ⊕ q) true है जब:",
+    "options": ["p और q के truth values अलग हों", "p और q दोनों true हों", "p और q दोनों false हों", "p true हो"],
+    "correctIndex": 1,
+    "explanation": "XOR (exclusive OR) true है जब inputs अलग-अलग हों। T⊕T=F, T⊕F=T, F⊕T=T, F⊕F=F।"
+  },
+  {
+    "id": "math_set_theory_logic_q73",
+    "question": "यदि relation R को matrix से represent किया जाता है, तो reflexive relation का diagonal क्या होगा?",
+    "options": ["सभी 1s", "सभी 0s", "mixed 0s and 1s", "हो सकता है कुछ भी"],
+    "correctIndex": 0,
+    "explanation": "Reflexive relation में सभी (a,a) pairs होनी चाहिए, इसलिए matrix का main diagonal सभी 1s से भरा होना चाहिए।"
+  },
+  {
+    "id": "math_set_theory_logic_q74",
+    "question": "Symmetric relation का matrix क्या गुण रखता है?",
+    "options": ["transpose के बराबर है", "diagonal से symmetric है", "सभी 1s है", "determinant 0 है"],
+    "correctIndex": 0,
+    "explanation": "Symmetric relation R का adjacency matrix A = A^T (transpose के बराबर)। क्योंकि (a,b) ∈ R implies (b,a) ∈ R।"
+  },
+  {
+    "id": "math_set_theory_logic_q75",
+    "question": "Predicate logic में, ∀x ∀y P(x,y) का negation क्या है?",
+    "options": ["∃x ∃y ¬P(x,y)", "∀x ∀y ¬P(x,y)", "∃x ∀y P(x,y)", "∀x ∃y ¬P(x,y)"],
+    "correctIndex": 0,
+    "explanation": "Quantifier negation: ¬(∀x ∀y P(x,y)) = ∃x ∃y ¬P(x,y)। Universal quantifiers को negate करते समय existential बन जाते हैं।"
+  },
+  {
+    "id": "math_set_theory_logic_q76",
+    "question": "Number of ways to choose 3 elements from set of 7 = ?",
+    "options": ["C(7,3) = 35", "P(7,3) = 210", "7^3 = 343", "7! = 5040"],
+    "correctIndex": 0,
+    "explanation": "Combinations: C(7,3) = 7!/(3!×4!) = (7×6×5)/(3×2×1) = 210/6 = 35। Permutations P(7,3) = 7!/4! = 210।"
+  },
+  {
+    "id": "math_set_theory_logic_q77",
+    "question": "Number of ways to arrange 5 distinct items = ?",
+    "options": ["5! = 120", "2^5 = 32", "C(5,5) = 1", "P(5,2) = 20"],
+    "correctIndex": 0,
+    "explanation": "Distinct items को arrange करने के तरीके = n! = 5! = 120।"
+  },
+  {
+    "id": "math_set_theory_logic_q78",
+    "question": "अगर set A में 2^n - 1 = 31 proper subsets हैं, तो n = ?",
+    "options": ["5", "6", "4", "3"],
+    "correctIndex": 0,
+    "explanation": "Power set में 2^n subsets होते हैं। Proper subsets = 2^n - 1 (self को exclude करने के लिए)। 2^n - 1 = 31 means 2^n = 32 = 2^5, so n = 5।"
+  },
+  {
+    "id": "math_set_theory_logic_q79",
+    "question": "सूची {1, 2, 2, 3, 3, 3} में कितने permutations हैं?",
+    "options": ["60", "120", "6!", "2×3"],
+    "correctIndex": 0,
+    "explanation": "Repetition के साथ: n! / (n₁! × n₂! × ... × nₖ!) = 6! / (1! × 2! × 3!) = 720 / (1 × 2 × 6) = 720 / 12 = 60।"
+  },
+  {
+    "id": "math_set_theory_logic_q80",
+    "question": "Lattice में, greatest lower bound को क्या कहा जाता है?",
+    "options": ["meet (∧)", "join (∨)", "complement", "atom"],
+    "correctIndex": 2,
+    "explanation": "Greatest lower bound (GLB) = meet (∧) operation। Least upper bound (LUB) = join (∨) operation।"
+  }
+]

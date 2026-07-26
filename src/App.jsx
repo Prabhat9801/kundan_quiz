@@ -12,7 +12,7 @@ function App() {
       <header className="border-b border-slate-200 bg-white sticky top-0 z-10">
         <div className="mx-auto max-w-4xl px-3 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between gap-2">
           <Link to="/" className="text-sm sm:text-lg font-semibold text-indigo-700 truncate">
-            Electronic Mechanic Quiz
+            Lab Assistant (Science) Quiz
           </Link>
           <Link
             to="/history"

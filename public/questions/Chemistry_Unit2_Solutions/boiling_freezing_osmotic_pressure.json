@@ -1,0 +1,968 @@
+{
+    "unit":  "chem_u2",
+    "unitName":  "Solutions",
+    "topic":  "chem_boiling_freezing_osmotic_pressure",
+    "topicName":  "Elevation of B.P., Depression of F.P. \u0026 Osmotic Pressure",
+    "questions":  [
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q1",
+                          "question":  "Jab kisi achar ke pani mein koi non-volatile solute add kiya jaata hai, tab uska boiling point kyon badhta hai?",
+                          "options":  [
+                                          "Kyunki solute ke molecules pani ke molecules ko hataate hain aur vaporization ke liye zyada temperature chahiye",
+                                          "Kyunki solute se heat produce hota hai",
+                                          "Kyunki solute pani ke molecules ko chemical bonding mein bind kar deta hai",
+                                          "Kyunki solute pani ke pressure ko badhata hai"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Boiling point elevation ek colligative property hai."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q2",
+                          "question":  "10 g glucose (molar mass 180 g/mol) ko 500 g pani mein dissolve kiya gaya. Iska freezing point depression kitna hoga? (Kf for water = 1.86 K·kg/mol)",
+                          "options":  [
+                                          "0.206 K",
+                                          "0.412 K",
+                                          "0.103 K",
+                                          "0.618 K"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "ΔTf = Kf × m. Moles = 10/180 = 0.0556 mol. m = 0.1111. ΔTf = 0.206 K."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q3",
+                          "question":  "Freezing point depression aur boiling point elevation dono ek phenomenon ka part hain. Ye kya kahlaata hai?",
+                          "options":  [
+                                          "Colligative property",
+                                          "Additive property",
+                                          "Extensive property",
+                                          "Intensive property"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Colligative properties particles par depend karte hain."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q4",
+                          "question":  "Osmotic pressure formula?",
+                          "options":  [
+                                          "π = CRT",
+                                          "π = PRT",
+                                          "π = nRT",
+                                          "π = mRT"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Van\u0027t Hoff: π = CRT."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q5",
+                          "question":  "0.1 M NaCl 27°C par osmotic pressure? (R = 0.0821)",
+                          "options":  [
+                                          "4.93 atm",
+                                          "2.46 atm",
+                                          "9.86 atm",
+                                          "1.23 atm"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "π = 0.2 × 0.0821 × 300 = 4.93 atm."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q6",
+                          "question":  "Kb kis par depend karta?",
+                          "options":  [
+                                          "Sirf solvent par",
+                                          "Sirf solute par",
+                                          "Dono par",
+                                          "Temperature par"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Kb solvent-specific hai."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q7",
+                          "question":  "FP -0.93°C molality?",
+                          "options":  [
+                                          "0.5 mol/kg",
+                                          "1.0 mol/kg",
+                                          "0.25 mol/kg",
+                                          "2.0 mol/kg"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "m = 0.93/1.86 = 0.5."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q8",
+                          "question":  "Van\u0027t Hoff factor i matlab?",
+                          "options":  [
+                                          "Ratio observed/expected non-electrolyte",
+                                          "Moles solute",
+                                          "Vaporization efficiency",
+                                          "Temperature coefficient"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "i = observed/expected."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q9",
+                          "question":  "10 g solute 250 g pani FP -0.372°C. MW?",
+                          "options":  [
+                                          "200 g/mol",
+                                          "100 g/mol",
+                                          "400 g/mol",
+                                          "50 g/mol"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "m = 0.2. n = 0.05. M = 200."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q10",
+                          "question":  "Naphthalene benzene mein FP kam kyon?",
+                          "options":  [
+                                          "Crystal lattice disrupt",
+                                          "Insulator",
+                                          "Denser",
+                                          "Heat"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Lattice formation difficult."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q11",
+                          "question":  "5 g urea 1 L osmotic pressure 25°C?",
+                          "options":  [
+                                          "2.04 atm",
+                                          "1.02 atm",
+                                          "4.08 atm",
+                                          "0.51 atm"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "π = 2.04 atm."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q12",
+                          "question":  "Kb Kf alag kyun?",
+                          "options":  [
+                                          "Enthalpy different",
+                                          "Temperature response",
+                                          "Formula",
+                                          "Direction"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Latent heats different."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q13",
+                          "question":  "i = 1.5 solute?",
+                          "options":  [
+                                          "Partial dissociation",
+                                          "Complete dissociation",
+                                          "Not dissolving",
+                                          "Hydrating"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Partial dissociation."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q14",
+                          "question":  "Colligative properties?",
+                          "options":  [
+                                          "Particles number par depend",
+                                          "Ionic compounds",
+                                          "Non-volatile",
+                                          "Dilute solutions"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Particles count matters."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q15",
+                          "question":  "1.86 g 100 g pani -1.86°C MW?",
+                          "options":  [
+                                          "18.6 g/mol",
+                                          "37.2 g/mol",
+                                          "186 g/mol",
+                                          "9.3 g/mol"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "M = 18.6 g/mol."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q16",
+                          "question":  "ΔTb/ΔTf ratio?",
+                          "options":  [
+                                          "0.275",
+                                          "3.63",
+                                          "1.0",
+                                          "0.953"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Kb/Kf = 0.275."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q17",
+                          "question":  "Semipermeable membrane property?",
+                          "options":  [
+                                          "Osmotic pressure",
+                                          "Boiling point",
+                                          "Freezing point",
+                                          "Vapor pressure"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Osmotic pressure."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q18",
+                          "question":  "0.1 M CaCl₂ i=3 FP?",
+                          "options":  [
+                                          "-0.558°C",
+                                          "-0.186°C",
+                                          "-0.279°C",
+                                          "-0.372°C"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "-0.558°C."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q19",
+                          "question":  "Non-volatile non-electrolyte i?",
+                          "options":  [
+                                          "1",
+                                          "0",
+                                          "\u003e1",
+                                          "\u003c1"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "i = 1."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q20",
+                          "question":  "Kb units?",
+                          "options":  [
+                                          "K·kg/mol",
+                                          "K/mol",
+                                          "K·mol/kg",
+                                          "mol/(K·kg)"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "K·kg/mol."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q21",
+                          "question":  "18 g glucose 500 g pani BP elevation?",
+                          "options":  [
+                                          "0.1024 K",
+                                          "0.2048 K",
+                                          "0.0512 K",
+                                          "0.3072 K"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "0.1024 K."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q22",
+                          "question":  "Abnormal MW?",
+                          "options":  [
+                                          "Dissociate/associate",
+                                          "Volatile solvent",
+                                          "High temperature",
+                                          "Non-polar"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Dissociation/association."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q23",
+                          "question":  "Ideal solution?",
+                          "options":  [
+                                          "Zero solute-solvent",
+                                          "Complete dissolution",
+                                          "Colorless",
+                                          "Stable"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Zero interactions."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q24",
+                          "question":  "0.5 m urea BP?",
+                          "options":  [
+                                          "100.256°C",
+                                          "100.512°C",
+                                          "100.128°C",
+                                          "101.024°C"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "100.256°C."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q25",
+                          "question":  "π = nRT/V mein V?",
+                          "options":  [
+                                          "Total volume",
+                                          "Solvent only",
+                                          "Solute",
+                                          "Molar volume"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Total solution."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q26",
+                          "question":  "Temperature increase π?",
+                          "options":  [
+                                          "Increase",
+                                          "Decrease",
+                                          "Unchanged",
+                                          "Variable"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "π ∝ T."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q27",
+                          "question":  "0.02 M NaCl 0°C π?",
+                          "options":  [
+                                          "0.896 atm",
+                                          "0.448 atm",
+                                          "1.792 atm",
+                                          "0.224 atm"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "0.896 atm."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q28",
+                          "question":  "Hypertonic vs hypotonic?",
+                          "options":  [
+                                          "Higher/lower solute, shrink/swell",
+                                          "FP difference",
+                                          "Non-electrolytes",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Concentration difference."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q29",
+                          "question":  "Isotonic 0.9% NaCl?",
+                          "options":  [
+                                          "Equal FP aur π",
+                                          "Higher FP lower π",
+                                          "Lower FP higher π",
+                                          "Different"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Equilibrium."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q30",
+                          "question":  "Pure vs solution BP FP?",
+                          "options":  [
+                                          "Higher/lower",
+                                          "Solute higher",
+                                          "Same",
+                                          "Equal magnitude"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Elevated/depressed."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q31",
+                          "question":  "CH2O MW 180 formula?",
+                          "options":  [
+                                          "C6H12O6",
+                                          "CH2O",
+                                          "C3H6O3",
+                                          "C2H4O2"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "6 × CH2O."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q32",
+                          "question":  "Raoult vapor pressure lowering nahi?",
+                          "options":  [
+                                          "Volatile solute",
+                                          "Non-volatile",
+                                          "Ideal",
+                                          "Dilute"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Volatile contribution."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q33",
+                          "question":  "6 g acetic acid 100 g FP?",
+                          "options":  [
+                                          "0.1806 K",
+                                          "0.186 K",
+                                          "0.372 K",
+                                          "0.093 K"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Weak acid."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q34",
+                          "question":  "0.5 mol 250 mL 20°C π?",
+                          "options":  [
+                                          "49.2 atm",
+                                          "24.6 atm",
+                                          "98.4 atm",
+                                          "12.3 atm"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "49.2 atm."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q35",
+                          "question":  "Sucrose vs NaCl same molality FP?",
+                          "options":  [
+                                          "NaCl zyada",
+                                          "Sucrose zyada",
+                                          "Equal",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "NaCl double due to dissociation."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q36",
+                          "question":  "Semipermeable water direction?",
+                          "options":  [
+                                          "Solution taraf",
+                                          "Solvent taraf",
+                                          "No movement",
+                                          "Random"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Higher concentration."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q37",
+                          "question":  "Glucose MW error?",
+                          "options":  [
+                                          "2.8% normal error",
+                                          "Dissociation",
+                                          "Technique",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Experimental error."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q38",
+                          "question":  "NaCl KCl 0.2 M combined FP?",
+                          "options":  [
+                                          "-0.744°C",
+                                          "-0.372°C",
+                                          "-1.488°C",
+                                          "-0.186°C"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "-0.744°C."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q39",
+                          "question":  "Temperature Kf?",
+                          "options":  [
+                                          "Negligible",
+                                          "Increase",
+                                          "Decrease",
+                                          "Exponential"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Practically constant."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q40",
+                          "question":  "CaCl₂ MgCl₂ particles?",
+                          "options":  [
+                                          "Both 3",
+                                          "Different",
+                                          "Don\u0027t dissolve",
+                                          "Variable"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "3 particles each."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q41",
+                          "question":  "ΔTb 0.256 ΔTf 0.512 solvent?",
+                          "options":  [
+                                          "Impossible regular",
+                                          "Water",
+                                          "Benzene",
+                                          "Ether"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Ratio mismatch."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q42",
+                          "question":  "Cell isotonic pure water?",
+                          "options":  [
+                                          "Swell burst",
+                                          "Shrivel",
+                                          "Unchanged",
+                                          "Dead"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Hypotonic."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q43",
+                          "question":  "Urea glucose concentration BP?",
+                          "options":  [
+                                          "Equal",
+                                          "Urea zyada",
+                                          "Glucose zyada",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Non-electrolytes."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q44",
+                          "question":  "HCl i ≈ 2?",
+                          "options":  [
+                                          "Complete ionization",
+                                          "Association",
+                                          "Volatile",
+                                          "H-bonding"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Strong acid."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q45",
+                          "question":  "0.1 M AlCl₃ i=4 FP?",
+                          "options":  [
+                                          "0.744 K",
+                                          "0.186 K",
+                                          "0.372 K",
+                                          "1.488 K"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "0.744 K."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q46",
+                          "question":  "Raoult colligative relationship?",
+                          "options":  [
+                                          "Consequences",
+                                          "Independent",
+                                          "Ideal",
+                                          "Liquid"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Raoult foundation."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q47",
+                          "question":  "[Cu(NH3)4]SO4 i?",
+                          "options":  [
+                                          "~2",
+                                          "~4",
+                                          "~5",
+                                          "~1"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "2 particles."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q48",
+                          "question":  "Na2SO4 i 2.7 vs 3?",
+                          "options":  [
+                                          "Ion pairing",
+                                          "Incomplete",
+                                          "Water loss",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Associations."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q49",
+                          "question":  "A volatile B non-volatile BP?",
+                          "options":  [
+                                          "Pure A higher",
+                                          "Lower",
+                                          "Same",
+                                          "B"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Non-volatile raises BP."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q50",
+                          "question":  "Kb determination?",
+                          "options":  [
+                                          "Non-volatile ideal constant pressure",
+                                          "Volatile",
+                                          "Non-ideal",
+                                          "Changing"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Standard assumptions."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q51",
+                          "question":  "Kb physical meaning?",
+                          "options":  [
+                                          "ΔT at 1 molal",
+                                          "BP absolute",
+                                          "Vaporization",
+                                          "Pressure"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "1 molal increase."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q52",
+                          "question":  "Sucrose freeze sugar ice?",
+                          "options":  [
+                                          "Precipitate",
+                                          "Ice forms",
+                                          "Never",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Sugar crystallizes."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q53",
+                          "question":  "π negative?",
+                          "options":  [
+                                          "Nahi positive",
+                                          "Concentrated",
+                                          "High temp",
+                                          "Scale"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Always positive."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q54",
+                          "question":  "0.15 m NaCl BP?",
+                          "options":  [
+                                          "100.1536°C",
+                                          "100.0768°C",
+                                          "100.307°C",
+                                          "100.0384°C"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "0.1536 K."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q55",
+                          "question":  "Raoult deviation?",
+                          "options":  [
+                                          "Solute-solvent interactions",
+                                          "Volatile",
+                                          "High temp",
+                                          "Pressure"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Different forces."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q56",
+                          "question":  "MW 98 vs 49?",
+                          "options":  [
+                                          "Dimer",
+                                          "Dissociate",
+                                          "Temperature",
+                                          "Measure"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Association."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q57",
+                          "question":  "Kf derive?",
+                          "options":  [
+                                          "RT2f/(1000·Hf)",
+                                          "Empirical",
+                                          "Van\u0027t Hoff",
+                                          "Ideal gas"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Thermodynamic."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q58",
+                          "question":  "Glucose fructose BP?",
+                          "options":  [
+                                          "Equal",
+                                          "Glucose zyada",
+                                          "Fructose zyada",
+                                          "Cannot"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Non-electrolytes."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q59",
+                          "question":  "π application?",
+                          "options":  [
+                                          "Selective removal",
+                                          "Temperature",
+                                          "pH",
+                                          "Density"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Separation."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q60",
+                          "question":  "1 m glucose vs NaCl FP?",
+                          "options":  [
+                                          "Glucose higher",
+                                          "Equal",
+                                          "NaCl higher",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Different depression."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q61",
+                          "question":  "A volatile B non-volatile pressure?",
+                          "options":  [
+                                          "Lower than A",
+                                          "Same",
+                                          "Higher",
+                                          "B"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Raoult effect."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q62",
+                          "question":  "MgSO4 i 1.5?",
+                          "options":  [
+                                          "Ion pair",
+                                          "No dissolution",
+                                          "Hydration",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Ion pairing."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q63",
+                          "question":  "i in formula?",
+                          "options":  [
+                                          "Effective particles",
+                                          "Non-volatile",
+                                          "Temperature",
+                                          "Pressure"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Dissociation."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q64",
+                          "question":  "0.1 mol/L glucose π 25°C?",
+                          "options":  [
+                                          "2.44 atm",
+                                          "1.22 atm",
+                                          "4.88 atm",
+                                          "0.61 atm"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "2.44 atm."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q65",
+                          "question":  "Normal BP vapor pressure?",
+                          "options":  [
+                                          "VP lower higher temp",
+                                          "VP increase",
+                                          "Pressure",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Raoult."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q66",
+                          "question":  "NaCl i 1.8?",
+                          "options":  [
+                                          "10% pairing",
+                                          "Incomplete",
+                                          "Hydration",
+                                          "Concentration"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Association."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q67",
+                          "question":  "Road salt winter?",
+                          "options":  [
+                                          "FP depress ice melts",
+                                          "Heat",
+                                          "Friction",
+                                          "Light"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Colligative."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q68",
+                          "question":  "Colloidal π?",
+                          "options":  [
+                                          "π = CRT valid",
+                                          "Higher",
+                                          "Negligible",
+                                          "Different"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Particles matter."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q69",
+                          "question":  "Weak electrolyte i \u003c 2?",
+                          "options":  [
+                                          "Partial ionization",
+                                          "Complete",
+                                          "Association",
+                                          "Hydration"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Partial dissociation."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q70",
+                          "question":  "Saline 0.9% isotonic?",
+                          "options":  [
+                                          "RBC match",
+                                          "Taste",
+                                          "Shelf life",
+                                          "Cost"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Equilibrium."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q71",
+                          "question":  "ΔTb limit?",
+                          "options":  [
+                                          "Critical/decompose",
+                                          "Unlimited",
+                                          "200°C",
+                                          "Solute"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Practical limit."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q72",
+                          "question":  "MW temp error?",
+                          "options":  [
+                                          "5-10% error",
+                                          "No effect",
+                                          "Cancels",
+                                          "BP compensate"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Direct effect."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q73",
+                          "question":  "VP lowering FP related?",
+                          "options":  [
+                                          "Yes Raoult",
+                                          "Independent",
+                                          "BP only",
+                                          "Pressure"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "All colligatives."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q74",
+                          "question":  "CaCl2 i 2.7 concentration?",
+                          "options":  [
+                                          "Medium 0.5-2 M",
+                                          "Very low",
+                                          "Very high",
+                                          "Cannot"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "More pairing."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q75",
+                          "question":  "Reverse osmosis pressure?",
+                          "options":  [
+                                          "π higher reverse",
+                                          "Lower",
+                                          "Irrelevant",
+                                          "Same"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Overcomes osmotic."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q76",
+                          "question":  "-5°C vs -10°C concentration?",
+                          "options":  [
+                                          "Double",
+                                          "Same",
+                                          "Unclear",
+                                          "First"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Direct proportional."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q77",
+                          "question":  "Kb order water benzene nitrobenzene?",
+                          "options":  [
+                                          "Nitrobenzene \u003e Benzene \u003e Water",
+                                          "Water",
+                                          "Benzene",
+                                          "Equal"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Latent heat."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q78",
+                          "question":  "Dilute colligative?",
+                          "options":  [
+                                          "Linear ideal",
+                                          "Practical",
+                                          "Temperature",
+                                          "Solubility"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Ideal behavior."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q79",
+                          "question":  "i \u003c 1 possible?",
+                          "options":  [
+                                          "Nahi minimum 1",
+                                          "High pressure",
+                                          "Association",
+                                          "Decompose"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Impossible."
+                      },
+                      {
+                          "id":  "chem_boiling_freezing_osmotic_pressure_q80",
+                          "question":  "Lab Kb calculate ΔTb?",
+                          "options":  [
+                                          "Kb = ΔTb/m procedure",
+                                          "Direct scale",
+                                          "Van\u0027t Hoff",
+                                          "Osmotic"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Measure calculate."
+                      }
+                  ]
+}

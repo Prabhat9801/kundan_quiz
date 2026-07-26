@@ -26,7 +26,12 @@ export default function Review() {
 
   function handleRetry() {
     if (!attempt) return
-    navigate('/quiz', { state: attempt.retryConfig })
+    const retryState = {
+      ...attempt.retryConfig,
+      // For practice sets, include previous attempt ID so we can load and reshuffle same questions
+      previousAttemptId: attempt.mode === 'practiceset' ? attempt.id : undefined,
+    }
+    navigate('/quiz', { state: retryState })
   }
 
   if (notFound) {
@@ -63,7 +68,7 @@ export default function Review() {
             onClick={handleRetry}
             className="rounded-lg bg-indigo-600 px-4 py-2.5 sm:py-2 text-sm font-semibold text-white hover:bg-indigo-700"
           >
-            🔁 Retry (naye random questions)
+            🔁 Retry {attempt.mode === 'practiceset' ? '(same questions, shuffled)' : '(naye random questions)'}
           </button>
           <button
             type="button"

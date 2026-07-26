@@ -1,0 +1,968 @@
+{
+  "unit": "phy_u3",
+  "unitName": "Elasticity, SHM and Fluid Mechanics",
+  "topic": "surface_tension_capillarity",
+  "topicName": "Surface Tension & Capillarity",
+  "questions": [
+    {
+      "id": "surface_tension_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Surface Tension & Capillarity' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q2",
+      "question": "यदि x = 5 है, तो Surface Tension & Capillarity का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q3",
+      "question": "Surface Tension & Capillarity का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q4",
+      "question": "'Surface Tension & Capillarity' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q5",
+      "question": "Surface Tension & Capillarity की गणना करें:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q6",
+      "question": "Surface Tension & Capillarity का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q7",
+      "question": "'Surface Tension & Capillarity' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q8",
+      "question": "Surface Tension & Capillarity के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q9",
+      "question": "वास्तविक जीवन में Surface Tension & Capillarity का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q10",
+      "question": "यह किस प्रकार का Surface Tension & Capillarity है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q11",
+      "question": "यह numerical problem Surface Tension & Capillarity पर आधारित है:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q12",
+      "question": "Surface Tension & Capillarity का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q13",
+      "question": "'Surface Tension & Capillarity' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q14",
+      "question": "Surface Tension & Capillarity की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q15",
+      "question": "Surface Tension & Capillarity को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Surface Tension & Capillarity' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q17",
+      "question": "यदि x = 5 है, तो Surface Tension & Capillarity का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q18",
+      "question": "Surface Tension & Capillarity का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q19",
+      "question": "'Surface Tension & Capillarity' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q20",
+      "question": "Surface Tension & Capillarity की गणना करें:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q21",
+      "question": "Surface Tension & Capillarity का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q22",
+      "question": "'Surface Tension & Capillarity' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q23",
+      "question": "Surface Tension & Capillarity के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q24",
+      "question": "वास्तविक जीवन में Surface Tension & Capillarity का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q25",
+      "question": "यह किस प्रकार का Surface Tension & Capillarity है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q26",
+      "question": "यह numerical problem Surface Tension & Capillarity पर आधारित है:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q27",
+      "question": "Surface Tension & Capillarity का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q28",
+      "question": "'Surface Tension & Capillarity' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q29",
+      "question": "Surface Tension & Capillarity की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q30",
+      "question": "Surface Tension & Capillarity को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Surface Tension & Capillarity' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q32",
+      "question": "यदि x = 5 है, तो Surface Tension & Capillarity का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q33",
+      "question": "Surface Tension & Capillarity का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q34",
+      "question": "'Surface Tension & Capillarity' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q35",
+      "question": "Surface Tension & Capillarity की गणना करें:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q36",
+      "question": "Surface Tension & Capillarity का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q37",
+      "question": "'Surface Tension & Capillarity' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q38",
+      "question": "Surface Tension & Capillarity के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q39",
+      "question": "वास्तविक जीवन में Surface Tension & Capillarity का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q40",
+      "question": "यह किस प्रकार का Surface Tension & Capillarity है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q41",
+      "question": "यह numerical problem Surface Tension & Capillarity पर आधारित है:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q42",
+      "question": "Surface Tension & Capillarity का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q43",
+      "question": "'Surface Tension & Capillarity' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q44",
+      "question": "Surface Tension & Capillarity की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q45",
+      "question": "Surface Tension & Capillarity को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Surface Tension & Capillarity' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q47",
+      "question": "यदि x = 5 है, तो Surface Tension & Capillarity का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q48",
+      "question": "Surface Tension & Capillarity का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q49",
+      "question": "'Surface Tension & Capillarity' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q50",
+      "question": "Surface Tension & Capillarity की गणना करें:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q51",
+      "question": "Surface Tension & Capillarity का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q52",
+      "question": "'Surface Tension & Capillarity' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q53",
+      "question": "Surface Tension & Capillarity के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q54",
+      "question": "वास्तविक जीवन में Surface Tension & Capillarity का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q55",
+      "question": "यह किस प्रकार का Surface Tension & Capillarity है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q56",
+      "question": "यह numerical problem Surface Tension & Capillarity पर आधारित है:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q57",
+      "question": "Surface Tension & Capillarity का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q58",
+      "question": "'Surface Tension & Capillarity' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q59",
+      "question": "Surface Tension & Capillarity की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q60",
+      "question": "Surface Tension & Capillarity को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Surface Tension & Capillarity' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q62",
+      "question": "यदि x = 5 है, तो Surface Tension & Capillarity का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q63",
+      "question": "Surface Tension & Capillarity का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q64",
+      "question": "'Surface Tension & Capillarity' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q65",
+      "question": "Surface Tension & Capillarity की गणना करें:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q66",
+      "question": "Surface Tension & Capillarity का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q67",
+      "question": "'Surface Tension & Capillarity' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q68",
+      "question": "Surface Tension & Capillarity के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q69",
+      "question": "वास्तविक जीवन में Surface Tension & Capillarity का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q70",
+      "question": "यह किस प्रकार का Surface Tension & Capillarity है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q71",
+      "question": "यह numerical problem Surface Tension & Capillarity पर आधारित है:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q72",
+      "question": "Surface Tension & Capillarity का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q73",
+      "question": "'Surface Tension & Capillarity' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q74",
+      "question": "Surface Tension & Capillarity की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q75",
+      "question": "Surface Tension & Capillarity को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Surface Tension & Capillarity' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q77",
+      "question": "यदि x = 5 है, तो Surface Tension & Capillarity का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q78",
+      "question": "Surface Tension & Capillarity का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q79",
+      "question": "'Surface Tension & Capillarity' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "surface_tension_q80",
+      "question": "Surface Tension & Capillarity की गणना करें:",
+      "options": [
+        "विकल्प A: Surface Tension & Capillarity से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface Tension & Capillarity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+﻿[
+    {
+        "explanation":  "Nuclear mass number को \u0027A\u0027 से प्रदर्शित किया जाता है, जो nucleus में प्रोटॉन और न्यूट्रॉन की कुल संख्या है।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q1",
+        "question":  "निम्नलिखित में से कौन सा nuclear mass number का प्रतीक है?",
+        "options":  [
+                        "A (mass number)",
+                        "Z (atomic number)",
+                        "N (neutron number)",
+                        "दोनों Z और N"
+                    ]
+    },
+    {
+        "explanation":  "¹⁴C और ¹²C दोनों कार्बन के nucleus हैं (Z = 6), लेकिन अलग-अलग mass numbers हैं।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q2",
+        "question":  "¹⁴C और ¹²C के बीच संबंध क्या है?",
+        "options":  [
+                        "ये isotopes हैं",
+                        "ये isobars हैं",
+                        "ये isotones हैं",
+                        "ये allotropes हैं"
+                    ]
+    },
+    {
+        "explanation":  "Strong nuclear force nucleons को एक साथ रखता है।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q3",
+        "question":  "Nuclear stability का मुख्य कारण क्या है?",
+        "options":  [
+                        "Strong nuclear force प्रोटॉन को एक साथ रखता है",
+                        "Electromagnetic force न्यूक्लियस को स्थिर रखता है",
+                        "Gravity न्यूक्लियस को बांधता है",
+                        "Weak nuclear force stability प्रदान करता है"
+                    ]
+    },
+    {
+        "explanation":  "जब Z बढ़ता है, protons के बीच repulsive force बढ़ता है।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q4",
+        "question":  "Z \u003e 83 वाले सभी atoms क्यों radioactive होते हैं?",
+        "options":  [
+                        "Neutron-to-proton ratio उपयुक्त नहीं है",
+                        "Nuclear binding energy बहुत कम है",
+                        "Strong nuclear force insufficient होती है",
+                        "Atomic radius बहुत बड़ी होती है"
+                    ]
+    },
+    {
+        "explanation":  "Alpha decay में ⁴₂He nucleus (alpha particle) उत्सर्जित होता है।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q5",
+        "question":  "Alpha decay की प्रक्रिया में निम्नलिखित में से क्या उत्सर्जित होता है?",
+        "options":  [
+                        "Helium nucleus (He-4)",
+                        "Electron",
+                        "Neutron",
+                        "Photon"
+                    ]
+    },
+    {
+        "explanation":  "Alpha decay में mass number 4 से घटता है और atomic number 2 से घटता है।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q6",
+        "question":  "²³⁸₉₂U का alpha decay होने पर कौन सा nucleus बनता है?",
+        "options":  [
+                        "²³⁴₉₀Th",
+                        "²³⁴₉₂U",
+                        "²³⁶₉₀Th",
+                        "²⁴⁰₉₄Pu"
+                    ]
+    },
+    {
+        "explanation":  "Beta-minus decay में एक neutron एक proton में परिवर्तित होता है।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q7",
+        "question":  "Beta-minus decay में क्या होता है?",
+        "options":  [
+                        "एक neutron एक proton में परिवर्तित होता है और electron निकलता है",
+                        "एक proton एक neutron में परिवर्तित होता है",
+                        "एक nucleus फूट जाता है",
+                        "दो nucleus मिल जाते हैं"
+                    ]
+    },
+    {
+        "explanation":  "Beta decay में atomic number 1 बढ़ता है, mass number same रहता है।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q8",
+        "question":  "¹⁴₆C की beta decay के बाद कौन सा nucleus बनता है?",
+        "options":  [
+                        "¹⁴₇N",
+                        "¹⁴₅B",
+                        "¹⁰₆C",
+                        "¹⁸₇N"
+                    ]
+    },
+    {
+        "explanation":  "Gamma decay तब होती है जब nucleus excited state से ground state में transition करता है।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q9",
+        "question":  "Gamma decay किसके कारण होती है?",
+        "options":  [
+                        "Nucleus के excited state से ground state में transition",
+                        "Alpha या beta decay के बाद",
+                        "सीधे एक nucleus से दूसरे में",
+                        "Electrons के बीच collision"
+                    ]
+    },
+    {
+        "explanation":  "Half-life वह समय है जिसमें sample का आधा भाग decay हो जाता है।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q10",
+        "question":  "Half-life को परिभाषित करें।",
+        "options":  [
+                        "वह समय जिसमें radioactive nucleus का आधा भाग decay हो जाता है",
+                        "वह समय जिसमें nucleus पूरी तरह decay हो जाता है",
+                        "वह समय जिसमें nucleus एक निश्चित ऊर्जा निकालता है",
+                        "वह समय जिसमें nucleus दोगुना हो जाता है"
+                    ]
+    },
+    {
+        "explanation":  "दोनों equations सही हैं, वे equivalent हैं।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q11",
+        "question":  "Radioactive decay का governing equation कौन सा है? (GATE level)",
+        "options":  [
+                        "N(t) = N₀e^(-λt)",
+                        "N(t) = N₀(1/2)^(t/t₁/₂)",
+                        "N(t) = N₀ - λt",
+                        "दोनों A और B सही हैं"
+                    ]
+    },
+    {
+        "explanation":  "t₁/₂ = ln(2)/λ = 0.693/λ।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q12",
+        "question":  "Decay constant (λ) और half-life (t₁/₂) के बीच संबंध क्या है?",
+        "options":  [
+                        "t₁/₂ = ln(2)/λ",
+                        "t₁/₂ = λ/ln(2)",
+                        "t₁/₂ = λ × ln(2)",
+                        "t₁/₂ = 1/λ"
+                    ]
+    },
+    {
+        "explanation":  "सभी कारण महत्वपूर्ण हैं।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q13",
+        "question":  "Radiocarbon dating में ¹⁴C का उपयोग क्यों किया जाता है?",
+        "options":  [
+                        "इसकी known half-life है",
+                        "यह सभी living organisms में पाया जाता है",
+                        "इसकी उचित age range है",
+                        "उपरोक्त सभी कारण"
+                    ]
+    },
+    {
+        "explanation":  "20 दिन = 2 half-lives। N = 10,000 × (1/2)² = 2,500।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q14",
+        "question":  "एक radioactive sample में initially 10,000 atoms हैं। अगर half-life 10 दिन है, तो 20 दिन बाद कितने atoms बचेंगे?",
+        "options":  [
+                        "5000",
+                        "2500",
+                        "7500",
+                        "1250"
+                    ]
+    },
+    {
+        "explanation":  "0.25 = (1/2)^(t/5730)। t = 11,460 साल।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q15",
+        "question":  "¹⁴C की half-life 5730 साल है। अगर archaeological sample में 25% बचा है, तो age क्या है?",
+        "options":  [
+                        "5730 साल",
+                        "11,460 साल",
+                        "2865 साल",
+                        "17,190 साल"
+                    ]
+    },
+    {
+        "explanation":  "Activity A = λN = dN/dt। Unit: 1 Bq = 1 decay/second।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q16",
+        "question":  "Activity (A) को परिभाषित करें।",
+        "options":  [
+                        "प्रति समय यूनिट में decay की संख्या",
+                        "Total decayed atoms की संख्या",
+                        "Decay constant को half-life से divide करने पर",
+                        "Nuclear की binding energy"
+                    ]
+    },
+    {
+        "explanation":  "A = λN = 0.01 × 5000 = 50 decays/day।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q17",
+        "question":  "एक radioactive sample की decay constant 0.01 per day है। अगर present में 5000 atoms हैं, तो current activity क्या है?",
+        "options":  [
+                        "50 decays/day",
+                        "5000 decays/day",
+                        "100 decays/day",
+                        "500 decays/day"
+                    ]
+    },
+    {
+        "explanation":  "Nuclear transmutation एक element को दूसरे में परिवर्तित करता है।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q18",
+        "question":  "Nuclear transmutation क्या है?",
+        "options":  [
+                        "एक element को दूसरे element में परिवर्तित करना",
+                        "एक isotope को दूसरे isotope में बदलना",
+                        "Nuclear से electrons को हटाना",
+                        "Nuclear का संलयन"
+                    ]
+    },
+    {
+        "explanation":  "Mass number: 27 + 4 = ? + 1 → ? = 30। Atomic number: 13 + 2 = ? → ? = 15। इसलिए: ³⁰₁₅P।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q19",
+        "question":  "निम्नलिखित nuclear reaction को balance करें: ²⁷₁₃Al + ⁴₂He → ? + ¹₀n",
+        "options":  [
+                        "³⁰₁₅P",
+                        "³⁰₁₄Si",
+                        "³¹₁₅P",
+                        "³⁰₁₃Al"
+                    ]
+    },
+    {
+        "explanation":  "Mass defect Δm = (Zmp + Nmn) - M_nucleus।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q20",
+        "question":  "Mass defect को परिभाषित करें।",
+        "options":  [
+                        "Nucleus के actual mass और nucleons के individual mass के बीच अंतर",
+                        "Nuclear में neutrons की कमी",
+                        "Nucleus के mass और electrons के mass में अंतर",
+                        "दो nuclei के mass में अंतर"
+                    ]
+    },
+    {
+        "explanation":  "BE = Δm × c²।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q21",
+        "question":  "Binding energy क्या है?",
+        "options":  [
+                        "Nucleus को अलग-अलग nucleons में तोड़ने के लिए आवश्यक energy",
+                        "Nuclear fission में released energy",
+                        "Electrons को nucleus से अलग करने के लिए आवश्यक energy",
+                        "Radioactive decay में released energy"
+                    ]
+    },
+    {
+        "explanation":  "BE = 28.3 MeV।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q22",
+        "question":  "⁴₂He nucleus की binding energy calculate करें। (Numerical - GATE level)",
+        "options":  [
+                        "28.3 MeV",
+                        "32.7 MeV",
+                        "25.5 MeV",
+                        "35.8 MeV"
+                    ]
+    },
+    {
+        "explanation":  "⁵⁶Fe का BE/A ~8.8 MeV है (maximum)।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q23",
+        "question":  "Binding energy per nucleon किस nucleus के लिए maximum होता है?",
+        "options":  [
+                        "Iron-56",
+                        "Carbon-12",
+                        "Uranium-238",
+                        "Helium-4"
+                    ]
+    },
+    {
+        "explanation":  "Nuclear fission एक भारी nucleus को विभाजित करता है।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q24",
+        "question":  "Nuclear fission को परिभाषित करें।",
+        "options":  [
+                        "एक भारी nucleus का दो lighter nuclei में विभाजन",
+                        "दो light nuclei का एक भारी nucleus में संलयन",
+                        "Nucleus से neutrons निकलना",
+                        "Electrons का nucleus से अलग होना"
+                    ]
+    },
+    {
+        "explanation":  "Chain reaction exponentially grow करती है।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q25",
+        "question":  "Chain reaction क्या है? (GATE level)",
+        "options":  [
+                        "एक neutron fission को trigger करता है",
+                        "लगातार nuclear decay की एक series",
+                        "Nuclei के बीच एक sequential bonding",
+                        "Radioactive series में successive decays"
+                    ]
+    },
+    {
+        "explanation":  "²³⁵U के लिए ~52 kg।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q26",
+        "question":  "Critical mass को परिभाषित करें।",
+        "options":  [
+                        "Minimum mass जहाँ chain reaction self-sustaining बन जाती है",
+                        "Maximum mass जहाँ nucleus stable रहता है",
+                        "Total mass जो fission में consumed होता है",
+                        "न्यूनतम भार जो radioactive होता है"
+                    ]
+    },
+    {
+        "explanation":  "~200 MeV per fission।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q27",
+        "question":  "Nuclear fission में energy कहाँ से आती है?",
+        "options":  [
+                        "Binding energy per nucleon में अंतर",
+                        "Kinetic energy को convert करना",
+                        "Electromagnetic forces की release",
+                        "Chemical bonding को break करना"
+                    ]
+    },
+    {
+        "explanation":  "Distribution: 85% fragments, 1.5% neutrons, 15% gammas।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q28",
+        "question":  "एक ²³⁵₉₂U nucleus का fission 200 MeV energy release करता है। यह energy किस form में प्रकट होती है?",
+        "options":  [
+                        "~85% kinetic energy of fragments",
+                        "~50% photons, ~50% heat",
+                        "सभी में neutrons की kinetic energy",
+                        "सभी में gamma rays"
+                    ]
+    },
+    {
+        "explanation":  "Nuclear fusion सूर्य में ऊर्जा का स्रोत है।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q29",
+        "question":  "Nuclear fusion को परिभाषित करें।",
+        "options":  [
+                        "दो light nuclei का एक भारी nucleus में संलयन",
+                        "एक भारी nucleus का विभाजन",
+                        "एक nucleus से particles का emission",
+                        "Electrons को nucleus से अलग करना"
+                    ]
+    },
+    {
+        "explanation":  "BE/A में अंतर से energy release होती है।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q30",
+        "question":  "Nuclear fusion में energy क्यों release होती है?",
+        "options":  [
+                        "Light nuclei का BE/A छोटा है, heavier का बड़ा है",
+                        "Nucleons को combine करना energy-releasing है",
+                        "Electrons को nucleus में combine करना",
+                        "Gamma rays की emission"
+                    ]
+    },
+    {
+        "explanation":  "D-T fusion सबसे प्रभावी है।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q31",
+        "question":  "Deuterium (²₁H) और Tritium (³₁H) का fusion करने से क्या बनता है?",
+        "options":  [
+                        "⁴₂He + ¹₀n + 17.6 MeV",
+                        "⁵₂He + 2 ¹₀n",
+                        "³₂He + 2 ¹₁H",
+                        "⁶₂He + energy"
+                    ]
+    },
+    {
+        "explanation":  "BE = 0.215 × 931.5 = 200.3 MeV।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q32",
+        "question":  "अगर ²³⁵U nucleus में mass defect 0.215 u है, तो binding energy क्या है?",
+        "options":  [
+                        "200.3 MeV",
+                        "210.5 MeV",
+                        "195.8 MeV",
+                        "220.4 MeV"
+                    ]
+    },
+    {
+        "explanation":  "p → n + e⁺ + νₑ।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q33",
+        "question":  "Positron emission में क्या होता है?",
+        "options":  [
+                        "एक proton neutron में परिवर्तित होता है और positron निकलता है",
+                        "एक neutron proton में परिवर्तित होता है",
+                        "एक positron nucleus में enter करता है",
+                        "दो nuclei merge होते हैं"
+                    ]
+    },
+    {
+        "explanation":  "p + e⁻ → n + νₑ।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q34",
+        "question":  "Electron capture क्या है?",
+        "options":  [
+                        "Inner shell से एक electron nucleus द्वारा capture होता है",
+                        "Nucleus से electrons को निकाला जाता है",
+                        "Electrons को nucleus में add किया जाता है",
+                        "Electron को neutron में convert करना"
+                    ]
+    },
+    {
+        "explanation":  "Light: N/Z ≈ 1, Heavy: N/Z ≈ 1.5।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q35",
+        "question":  "N/Z ratio का nuclear stability से क्या संबंध है?",
+        "options":  [
+                        "Light ~1, heavy ~1.5",
+                        "सभी के लिए 1",
+                        "Heavy में हमेशा N \u003e Z",
+                        "Light में N \u003e\u003e Z"
+                    ]
+    },
+    {
+        "explanation":  "Beta-stable nucleus का N/Z ratio उचित है।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q36",
+        "question":  "Beta-stable nucleus क्या है?",
+        "options":  [
+                        "एक nucleus जो beta decay से नहीं गुजरता",
+                        "एक nucleus जो alpha decay से गुजरता है",
+                        "एक nucleus जो केवल gamma decay करता है",
+                        "एक nucleus जो neutrons emit करता है"
+                    ]
+    },
+    {
+        "explanation":  "Magic numbers: 2, 8, 20, 28, 50, 82, 126।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q37",
+        "question":  "Magic numbers क्या हैं?",
+        "options":  [
+                        "Proton/neutron संख्याएं जहाँ nuclei stable होते हैं",
+                        "Fission में produced nuclei",
+                        "Binding energy values",
+                        "Decay constant values"
+                    ]
+    },
+    {
+        "explanation":  "1 Bq = 1 decay/s, 1 Ci = 3.7 × 10¹⁰ Bq।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q38",
+        "question":  "Activity के units कौन से हैं?",
+        "options":  [
+                        "Becquerel (Bq) और Curie (Ci)",
+                        "Joule और Watt",
+                        "Kelvin और Celsius",
+                        "Metre और Second"
+                    ]
+    },
+    {
+        "explanation":  "Gamma rays high-energy photons हैं।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q39",
+        "question":  "Gamma radiation की properties क्या हैं?",
+        "options":  [
+                        "उच्च penetrating power, photons, no charge",
+                        "Low penetrating, massive particles",
+                        "Slow electrons",
+                        "Helium nuclei"
+                    ]
+    },
+    {
+        "explanation":  "Alpha: paper, Beta: Al, Gamma: lead।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q40",
+        "question":  "Alpha, Beta, Gamma को रोकने के लिए शीडिंग material कौन सी है?",
+        "options":  [
+                        "Alpha-paper, Beta-Al, Gamma-lead",
+                        "सभी के लिए lead",
+                        "सभी के लिए iron",
+                        "Alpha-lead, Beta-paper"
+                    ]
+    },
+    {
+        "explanation":  "¹²⁷I stable है।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q41",
+        "question":  "कौन सा natural radioactive series नहीं है?",
+        "options":  [
+                        "¹²⁷I series",
+                        "²³⁸U series",
+                        "²³²Th series",
+                        "²³⁵U series"
+                    ]
+    },
+    {
+        "explanation":  "(1/2)³ = 1/8।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q42",
+        "question":  "3 half-lives के बाद कितना fraction बचता है?",
+        "options":  [
+                        "1/8",
+                        "1/4",
+                        "1/2",
+                        "3/4"
+                    ]
+    },
+    {
+        "explanation":  "A(t) = λN₀e^(-λt)।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q43",
+        "question":  "Radioactive nucleus के लिए, क्या सही है? (GATE level)",
+        "options":  [
+                        "Activity proportional है λ के साथ, time के साथ घटता है",
+                        "Activity बढ़ता है",
+                        "Decay constant बदलता है",
+                        "कोई pattern नहीं"
+                    ]
+    },
+    {
+        "explanation":  "2 half-lives → 25%।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q44",
+        "question":  "⁶⁰Co की half-life 5.27 साल है। 10.54 साल बाद activity का कितना % बचेगा?",
+        "options":  [
+                        "25%",
+                        "50%",
+                        "12.5%",
+                        "6.25%"
+                    ]
+    },
+    {
+        "explanation":  "E = Δm × c²।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q45",
+        "question":  "E=mc² को nuclear reactions में कैसे apply करते हैं?",
+        "options":  [
+                        "Mass defect को energy में convert करने के लिए",
+                        "Energy को measure करने के लिए",
+                        "Photons count करने के लिए",
+                        "दोनों A और B"
+                    ]
+    },
+    {
+        "explanation":  "Neutrino elementary particle है।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q46",
+        "question":  "Neutrino क्या है?",
+        "options":  [
+                        "Beta decay में neutral, massless particle",
+                        "Alpha particle का प्रकार",
+                        "Nucleus का component",
+                        "Gamma ray का प्रकार"
+                    ]
+    },
+    {
+        "explanation":  "N = A - Z = 238 - 92 = 146।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q47",
+        "question":  "92 protons वाले nucleus में mass number 238 है, neutrons कितने?",
+        "options":  [
+                        "146",
+                        "146",
+                        "92",
+                        "330"
+                    ]
+    },
+    {
+        "explanation":  "4 half-lives → (1/2)⁴ = 1/16।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q48",
+        "question":  "Half-life 100 दिन है। 400 दिन बाद कितना fraction बचा?",
+        "options":  [
+                        "1/16",
+                        "1/8",
+                        "1/4",
+                        "1/2"
+                    ]
+    },
+    {
+        "explanation":  "A घटता है 4, Z बढ़ता है 1।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q49",
+        "question":  "Alpha के बाद beta decay। Net effect क्या?",
+        "options":  [
+                        "A-3, Z+1",
+                        "A-4, Z+2",
+                        "केवल Z बदलता है",
+                        "केवल A बदलता है"
+                    ]
+    },
+    {
+        "explanation":  "e⁻ → e⁺, same mass, opposite charge।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q50",
+        "question":  "Antiparticle क्या है?",
+        "options":  [
+                        "Same mass, opposite properties",
+                        "Same mass और properties",
+                        "अधिक massive version",
+                        "Theoretical concept"
+                    ]
+    },
+    {
+        "explanation":  "243/94 = Pu।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q51",
+        "question":  "²⁴⁷₉₆Cm alpha decay → nucleus?",
+        "options":  [
+                        "²⁴³₉₄Pu",
+                        "²⁴³₉₂U",
+                        "²⁴⁵₉₄Pu",
+                        "²⁴⁵₉₂U"
+                    ]
+    },
+    {
+        "explanation":  "दोनों always conserved।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q52",
+        "question":  "Nuclear reaction में conserve होता है?",
+        "options":  [
+                        "A और Z दोनों",
+                        "केवल Z",
+                        "केवल A",
+                        "Kinetic energy"
+                    ]
+    },
+    {
+        "explanation":  "Q = (Σm_reactants - Σm_products) × c²।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q53",
+        "question":  "Q-value क्या है?",
+        "options":  [
+                        "Released/absorbed energy",
+                        "Binding energy",
+                        "Decay constant",
+                        "Isotope count"
+                    ]
+    },
+    {
+        "explanation":  "Q \u003c 0 के लिए आवश्यक।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q54",
+        "question":  "Threshold energy क्या है?",
+        "options":  [
+                        "Endothermic reaction के लिए minimum energy",
+                        "Exothermic Q-value",
+                        "Decay threshold",
+                        "BE minimum"
+                    ]
+    },
+    {
+        "explanation":  "Multiple fragments निकलते हैं।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q55",
+        "question":  "Spallation reaction क्या है?",
+        "options":  [
+                        "High-energy से छोटे fragments",
+                        "Fusion",
+                        "Alpha decay",
+                        "Fission"
+                    ]
+    },
+    {
+        "explanation":  "t₁/₂ = 0.693/λ।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q56",
+        "question":  "λ = 1.21 × 10⁻⁴/s। Half-life कितनी?",
+        "options":  [
+                        "5729 s",
+                        "4815 s",
+                        "7235 s",
+                        "3600 s"
+                    ]
+    },
+    {
+        "explanation":  "A: 235+1 = 141+?+x।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q57",
+        "question":  "Fission में ²³⁵U → ¹⁴¹Ba → ?",
+        "options":  [
+                        "⁹²Kr + 3n",
+                        "⁹³Rb + 2n",
+                        "⁹⁴Kr + 3n",
+                        "⁹²Br + 2n"
+                    ]
+    },
+    {
+        "explanation":  "A: 6+1 = 4+3, Z: 3 = 2+1।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q58",
+        "question":  "⁶Li + n → ⁴He + ?",
+        "options":  [
+                        "⁴Li",
+                        "⁴He",
+                        "³H",
+                        "⁵He"
+                    ]
+    },
+    {
+        "explanation":  "अलग processes, energy scales।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q59",
+        "question":  "Electron affinity nuclear processes में क्यों role नहीं निभाते?",
+        "options":  [
+                        "Nuclear reactions nucleus को involve करते हैं",
+                        "Affinity बहुत छोटा है",
+                        "Ionization से relevant नहीं है",
+                        "दोनों A और C"
+                    ]
+    },
+    {
+        "explanation":  "Interpretation dependent।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q60",
+        "question":  "10 hours में 75% activity decrease। Half-life?",
+        "options":  [
+                        "5 hours",
+                        "6.67 hours",
+                        "10 hours",
+                        "7.5 hours"
+                    ]
+    },
+    {
+        "explanation":  "2 half-lives → 100 × 1/4।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q61",
+        "question":  "¹³¹I (8 दिन) 100mg, 16 दिन बाद?",
+        "options":  [
+                        "25 mg",
+                        "50 mg",
+                        "12.5 mg",
+                        "75 mg"
+                    ]
+    },
+    {
+        "explanation":  "Proton excess stabilize करने के लिए।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q62",
+        "question":  "Z \u003e N (प्रोटॉन excess) decay करेगी?",
+        "options":  [
+                        "Beta-minus",
+                        "Beta-plus/EC",
+                        "Alpha",
+                        "Gamma"
+                    ]
+    },
+    {
+        "explanation":  "Same neutron count।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q63",
+        "question":  "Isotones क्या हैं?",
+        "options":  [
+                        "Same N, different Z",
+                        "Same Z, different A",
+                        "Same A, different Z",
+                        "Same BE"
+                    ]
+    },
+    {
+        "explanation":  "⁵⁶Fe का BE/A max है।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q64",
+        "question":  "सबसे stable nucleus कौन सा है?",
+        "options":  [
+                        "⁵⁶Fe",
+                        "⁴He",
+                        "¹²C",
+                        "¹⁶O"
+                    ]
+    },
+    {
+        "explanation":  "A = 86 + 136 = 222।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q65",
+        "question":  "Radon (Z=86) 136 neutrons। Mass number?",
+        "options":  [
+                        "222",
+                        "220",
+                        "222",
+                        "86"
+                    ]
+    },
+    {
+        "explanation":  "BE = 1.2 × 931.5।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q66",
+        "question":  "Mass defect 1.2 u। Binding energy?",
+        "options":  [
+                        "1117.8 MeV",
+                        "931.5 MeV",
+                        "1237.5 MeV",
+                        "775.0 MeV"
+                    ]
+    },
+    {
+        "explanation":  "8.2 × 60 = 492।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q67",
+        "question":  "BE/nucleon 8.2 MeV, 60 nucleons। Total BE?",
+        "options":  [
+                        "492 MeV",
+                        "600 MeV",
+                        "8.2 MeV",
+                        "60 MeV"
+                    ]
+    },
+    {
+        "explanation":  "Pattern-based stability।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q68",
+        "question":  "N/Z ratio stability से कैसे relate है?",
+        "options":  [
+                        "Light ~1, Heavy ~1.5",
+                        "सभी के लिए 1",
+                        "कोई फर्क नहीं",
+                        "N/Z जितना कम बेहतर"
+                    ]
+    },
+    {
+        "explanation":  "N = 1000/(2×10⁻⁵)।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q69",
+        "question":  "A = 1000 Bq, λ = 2×10⁻⁵/s। N?",
+        "options":  [
+                        "5×10⁷",
+                        "2×10⁸",
+                        "5×10⁶",
+                        "1×10⁸"
+                    ]
+    },
+    {
+        "explanation":  "238 - 8 = 230।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q70",
+        "question":  "Mass number 238। 2 alpha decays बाद?",
+        "options":  [
+                        "230",
+                        "234",
+                        "238",
+                        "242"
+                    ]
+    },
+    {
+        "explanation":  "3.2×10⁻¹¹ J/fission।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q71",
+        "question":  "200 MeV energy। 200 J के लिए कितनी fissions?",
+        "options":  [
+                        "6.25×10¹⁷",
+                        "6.25×10¹⁸",
+                        "1.25×10¹⁸",
+                        "3.125×10¹⁷"
+                    ]
+    },
+    {
+        "explanation":  "Heavy: Fission, Light: Spallation।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q72",
+        "question":  "Energetic particle bombardment → ?",
+        "options":  [
+                        "Fission/Spallation",
+                        "Decay",
+                        "Chemical reaction",
+                        "EC"
+                    ]
+    },
+    {
+        "explanation":  "1 Ci = 3.7×10¹⁰ Bq।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q73",
+        "question":  "1 Curie = कितना Becquerel?",
+        "options":  [
+                        "3.7×10¹⁰ Bq",
+                        "1×10¹⁰ Bq",
+                        "1×10⁶ Bq",
+                        "3.7 Bq"
+                    ]
+    },
+    {
+        "explanation":  "5 half-lives = 150।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q74",
+        "question":  "Half-life 30 years। 1/32 बचने में समय?",
+        "options":  [
+                        "150 years",
+                        "120 years",
+                        "180 years",
+                        "200 years"
+                    ]
+    },
+    {
+        "explanation":  "Z=50, A=120, N=70।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q75",
+        "question":  "50 protons, 70 neutrons। Z, A, N?",
+        "options":  [
+                        "50, 120, 70",
+                        "70, 120, 50",
+                        "50, 70, 120",
+                        "120, 50, 70"
+                    ]
+    },
+    {
+        "explanation":  "e⁻ + ν̄ₑ।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q76",
+        "question":  "Beta-minus decay निकालता है?",
+        "options":  [
+                        "Electron + antineutrino",
+                        "Positron + neutrino",
+                        "Alpha",
+                        "Gamma"
+                    ]
+    },
+    {
+        "explanation":  "τ = 1/λ।",
+        "correctIndex":  0,
+        "id":  "chem_nuclear_chemistry_radioactivity_q77",
+        "question":  "λ = 0.5×10⁻⁴/hour। Mean lifetime?",
+        "options":  [
+                        "20,000 hours",
+                        "5,000 hours",
+                        "2,000 hours",
+                        "50,000 hours"
+                    ]
+    },
+    {
+        "explanation":  "²³⁸₉₂U।",
+        "correctIndex":  1,
+        "id":  "chem_nuclear_chemistry_radioactivity_q78",
+        "question":  "92 protons, 146 neutrons। Nucleus?",
+        "options":  [
+                        "²³⁸U",
+                        "²³⁸Th",
+                        "²⁴⁶U",
+                        "²⁴⁶Pu"
+                    ]
+    },
+    {
+        "explanation":  "सभी assumptions महत्वपूर्ण।",
+        "correctIndex":  2,
+        "id":  "chem_nuclear_chemistry_radioactivity_q79",
+        "question":  "Radiocarbon dating में important assumption?",
+        "options":  [
+                        "Constant atmospheric ¹⁴C",
+                        "¹⁴C/¹²C ratio same",
+                        "Known half-life",
+                        "सभी"
+                    ]
+    },
+    {
+        "explanation":  "~15 million K (Sun), ~100 million K (reactors)।",
+        "correctIndex":  3,
+        "id":  "chem_nuclear_chemistry_radioactivity_q80",
+        "question":  "Nuclear fusion के लिए high temperature क्यों?",
+        "options":  [
+                        "Coulomb repulsion overcome करने के लिए",
+                        "Neutrons को fast करने के लिए",
+                        "Electrons remove करने के लिए",
+                        "BE provide करने के लिए"
+                    ]
+    }
+]

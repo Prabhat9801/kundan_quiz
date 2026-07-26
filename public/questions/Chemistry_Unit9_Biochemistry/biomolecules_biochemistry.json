@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u9",
+  "unitName": "Biomolecules & Biochemistry",
+  "topic": "biomolecules_biochemistry",
+  "topicName": "Biomolecules & Biochemistry",
+  "questions": [
+    {
+      "id": "chem_biomolecules_biochemistry_q1",
+      "question": "Glucose ka molar mass kya hota hai? (C = 12, H = 1, O = 16 amu)",
+      "options": [
+        "180 g/mol",
+        "162 g/mol",
+        "198 g/mol",
+        "144 g/mol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Glucose ka molecular formula C6H12O6 hai. Molar mass = (6 × 12) + (12 × 1) + (6 × 16) = 72 + 12 + 96 = 180 g/mol. Yeh ek monosaccharide hai jo carbohydrates ka basic building block hai. Option B (162) galat calculation se milta hai agar O ko 15 mano. Option C (198) excess add karte hain. Option D (144) sirf carbon aur hydrogen ka mass hai oxygen chod kar."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q2",
+      "question": "Disaccharide banane ke liye do monosaccharides ke beech kaunsa bond banता है?",
+      "options": [
+        "Hydrogen bond",
+        "Glycosidic bond",
+        "Ionic bond",
+        "Metallic bond"
+      ],
+      "correctIndex": 1,
+      "explanation": "Disaccharide banane ke liye do monosaccharides ke beech ek glycosidic bond banता है. Yeh bond ek monosaccharide ke anomeric carbon (C1) par hydroxyl group (-OH) aur dusre monosaccharide ke kisi hydroxyl group (-OH) ke beech eka dehydration reaction se form hota hai (ek H2O molecule lose hota hai). Sucrose, maltose aur lactose glycosidic bonds se connected hain. Hydrogen bond weak hota hai, ionic bond electron transfer ke through hota hai jo yahan nahi hota, metallic bond sirf metals mein hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q3",
+      "question": "Starch aur glycogen dono polysaccharides hain, lekin inme kya fundamental difference hota hai?",
+      "options": [
+        "Starch sirf glucose se banta hai, glycogen sirf fructose se banta hai",
+        "Starch ko animals synthesize karte hain, glycogen ko plants synthesize karte hain",
+        "Starch plants me energy store hota hai, glycogen animals me energy store hota hai",
+        "Starch polar hota hai, glycogen nonpolar hota hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Starch aur glycogen dono glucose polymer hain lekin unke storage locations alag hain. Plants me energy starch ke form me store hota hai (seeds, tubers), jabki animals me energy glycogen ke form me store hota hai (liver aur muscles). Dono ame highly branched structures hain. Option A galat hai kyunki dono glucose se bante hain. Option B ulta hai. Option D technically galat hai kyunki dono polar polysaccharides hain water-soluble nature ke sath."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q4",
+      "question": "Cellulose, starch aur glycogen teeno glucose polymers hain lekin cellulose animals ko digest nahi kar sakte. Kyun?",
+      "options": [
+        "Cellulose me nitrogen atoms hote hain",
+        "Glucose units alpha-1,4-glycosidic bonds se connect hote hain starch/glycogen me, lekin cellulose me beta-1,4-glycosidic bonds hote hain",
+        "Cellulose me triple bonds hote hain",
+        "Animals ke paas cellulose ke liye specific enzyme nahi hote"
+      ],
+      "correctIndex": 3,
+      "explanation": "Animals cellulose ko digest nahi kar sakte kyunki unke paas cellulase enzyme nahi hota jo beta-glycosidic bonds ko break kar sake. Starch aur glycogen me alpha-glycosidic bonds hote hain jo amylase enzymes se easily break hote hain. Ruminant animals (cows, sheep) ke ruminal bacteria cellulose ko digest karte hain cellulose-specific enzymes use karke. Option B partially correct point karta hai lekin 'kyu digest nahi kar sakte' ka proper reason enzyme deficiency hai. Option A aur C false hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q5",
+      "question": "Amino acids ke structure me obligatory functional groups kaun se hote hain?",
+      "options": [
+        "Carboxyl (-COOH), amino (-NH2), aur methyl (-CH3) groups",
+        "Carboxyl (-COOH), amino (-NH2), aur R-group se connected alpha carbon",
+        "Hydroxyl (-OH), amino (-NH2), aur carboxyl (-COOH) groups",
+        "Thiol (-SH), amino (-NH2), aur carboxyl (-COOH) groups"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amino acids ke structure me toh principal functional groups hote hain: (1) carboxyl group (-COOH), (2) amino group (-NH2), (3) R-group (side chain) jo alpha carbon se connected hota hai. Alpha carbon ke 4 valences me se ek hydrogen, ek carboxyl, ek amino, aur ek R-group ko bond karte hain. Option A mein methyl group sirf kuch amino acids (alanine, valine) me hoti hai sab me nahi. Option C hydroxyl sirf some R-groups me hota hai. Option D thiol sirf cysteine me hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q6",
+      "question": "Protein structure me primary structure ke liye kaun responsible hai?",
+      "options": [
+        "Hydrogen bonds between C=O aur N-H groups",
+        "Peptide bonds between carboxyl aur amino groups of amino acids",
+        "Hydrophobic interactions between R-groups",
+        "Disulfide bonds between cysteine residues"
+      ],
+      "correctIndex": 1,
+      "explanation": "Primary structure protein ke amino acids ka linear sequence hota hai joh peptide bonds se connect hote hain. Peptide bond ek carboxyl group (-COOH) aur dusre amino acid ke amino group (-NH2) ke beech ek dehydration reaction se form hota hai (ek H2O molecule lose hota hai). Yeh backbone chain ko define karta hai. Option A (hydrogen bonds) secondary structure ke liye responsible hai (alpha helix aur beta sheet). Option C (hydrophobic interactions) aur Option D (disulfide bonds) tertiary structure ko stabilize karte hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q7",
+      "question": "Alpha helix me amino acids ke beech kaun se interactions hote hain jo structure ko stable rakhte hain?",
+      "options": [
+        "Peptide bonds",
+        "Disulfide bonds",
+        "Hydrogen bonds between C=O of one residue aur N-H of residue 4 positions ahead",
+        "Ionic interactions between R-groups"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alpha helix ek regular secondary structure hota hai jaha hydrogen bonds backbone ke carbonyl (C=O) aur amide (N-H) groups ke beech form hote hain. Specifically, ek amino acid ke C=O group hydrogen bond banata hai next-next-next-next (i+4) position ke N-H group ke saath. Yeh pattern helical shape create karta hai. Option A (peptide bonds) backbone ko form karte hain lekin helix ko stabilize nahi karte. Option B (disulfide bonds) cysteine residues ke liye hote hain. Option D tertiary structure mein hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q8",
+      "question": "Beta sheet protein structure me amino acids ka arrangement kya hota hai?",
+      "options": [
+        "Linear helical structure jaha hydrogen bonds C=O aur N-H ke beech hote hain",
+        "Extended conformation jaha amino acid chains side-by-side align hote hain aur hydrogen bonds backbone C=O aur N-H ke beech form hote hain",
+        "Spherical structure jo disulfide bonds se stabilize hota hai",
+        "Random coil jo kisi hydrogen bonding ke bina hota hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beta sheet ek secondary structure hota hai jaha protein chain extended conformation me hote hain aur multiple chains side-by-side (parallel ya antiparallel) align hote hain. Hydrogen bonds backbone ke C=O aur N-H groups ke beech form hote hain but different geometry se compare alpha helix ke. Yeh pleated sheet-like appearance deta hai. Collagen aur silk fibroin me beta sheet structure hota hai. Option A alpha helix describe karta hai. Option C tertiary structure hai. Option D unstructured protein hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q9",
+      "question": "Protein ka tertiary structure kaunse interactions se stabilize hota hai?",
+      "options": [
+        "Sirf hydrogen bonds",
+        "Sirf disulfide bonds",
+        "Hydrophobic interactions, ionic bonds, hydrogen bonds aur disulfide bonds ka combination",
+        "Sirf peptide bonds"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tertiary structure 3D shape hota hai protein ke jo multiple interactions ke through stabilize hota hai: (1) hydrophobic interactions (nonpolar R-groups molecule ke center mein cluster hote hain), (2) ionic bonds (salt bridges) charged R-groups ke beech, (3) hydrogen bonds backbone aur side chains ke beech, (4) disulfide bonds cysteine residues ke thiol groups ke beech. Yeh sab together ek compact 3D structure create karte hain. Single interaction type sufficient nahi hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q10",
+      "question": "Nucleotides ke components kaun se hote hain?",
+      "options": [
+        "Sirf nitrogen base aur phosphate group",
+        "Pentose sugar, nitrogenous base, aur phosphate group",
+        "Sirf sugar aur nitrogen base",
+        "Fatty acid, glycerol aur nitrogen base"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nucleotide ek biological polymer ke building blocks hote hain jo DNA aur RNA form karte hain. Har nucleotide me toh three components hote hain: (1) pentose sugar (ribose in RNA, 2-deoxyribose in DNA), (2) nitrogenous base (purine: A, G; pyrimidine: C, T/U), (3) phosphate group (PO4). Yeh three components phosphodiester bonds se link hote hain polymer chain banane ke liye. Option A phosphate miss karta hai, Option C sugar-base hi consider karta hai, Option D lipid component hai nucleotide nahi."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q11",
+      "question": "DNA aur RNA ke beech primary structural difference kya hota hai?",
+      "options": [
+        "DNA double-stranded hai, RNA single-stranded hai",
+        "DNA me thymine (T) hota hai, RNA me uracil (U) hota hai, aur DNA 2-deoxyribose sugar use karta hai, RNA ribose sugar use karta hai",
+        "DNA sirf purines contain karta hai, RNA sirf pyrimidines contain karta hai",
+        "DNA histone proteins se attached hota hai, RNA free floating hota hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "DNA aur RNA ke beech key differences: (1) Sugar: DNA me 2-deoxyribose hota hai (5' carbon par hydroxyl ki jagah hydrogen), RNA me ribose hota hai (hydroxyl group present). (2) Bases: DNA me thymine (T) hota hai, RNA me uracil (U) hota hai (aur methyl group miss hota hai uracil me). (3) Structure: DNA usually double-helix hota hai, RNA usually single-stranded hota hai. Option A partially correct hai but sugar/base difference mention nahi karta. Option C false hai kyunki dono purines aur pyrimidines contain karte hain. Option D cellular location/association hai structural difference nahi."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q12",
+      "question": "DNA double helix me complementary base pairing ka pattern kya hota hai?",
+      "options": [
+        "A-A, T-T, G-G, C-C",
+        "A-U, T-A, G-C, C-G",
+        "A-T, T-A, G-C, C-G (A aur T me 2 hydrogen bonds, G aur C me 3 hydrogen bonds)",
+        "A-G, T-C, G-A, C-T"
+      ],
+      "correctIndex": 2,
+      "explanation": "DNA double helix me Chargaff's rules follow hote hain jaha adenine (A) thymine (T) ke saath pair hota hai (2 hydrogen bonds) aur guanine (G) cytosine (C) ke saath pair hota hai (3 hydrogen bonds). Yeh specific base pairing antiparallel strands ko hold karta hai. A-T pair ke 2 bonds hote hain, G-C pair ke 3 bonds hote hain jo G-C pair ko zyada stable banata hai (higher Tm - melting temperature). Option A same base pairing incorrect hai. Option B uracil mention karta hai jo DNA me nahi hota. Option D random pairing hai joh double helix stability nahi denaga."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q13",
+      "question": "Ek DNA sample me adenine (A) ke molecules ka fraction 30% hota hai. Guanine (G) ka fraction kya hoga?",
+      "options": [
+        "30%",
+        "20%",
+        "40%",
+        "Cannot be determined from given information"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chargaff's rules ke according: [A] = [T] aur [G] = [C], aur [A] + [T] + [G] + [C] = 100%. Agar [A] = 30%, to [T] = 30% bhi hota hai. To [A] + [T] = 60%. Remaining [G] + [C] = 40%. Since [G] = [C], each 20% hota hai. Wait, yeh calculation galat hai. Agar A = 30%, to T = 30% (Chargaff's rule se). So A + T = 60%. Remaining for G + C = 40%. Since G = C (Chargaff's rule), G = 20% aur C = 20%. Lekin question sirf adenine 30% deta hai. Agar strands equal hain to T = 30%, A + T = 60%, so G + C = 40%, G = C = 20%. Lekin actual calculation: If A = 30% total, T must equal A for double-stranded DNA, so T = 30%. Then G + C = 40%. Since G = C, G = 20%."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q14",
+      "question": "Lipids ke structure me typical components kaun se hote hain?",
+      "options": [
+        "Nitrogen base aur pentose sugar",
+        "Amino acids aur peptide bonds",
+        "Glycerol aur fatty acids",
+        "Phosphate groups aur amino groups"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lipids (fats aur oils) glycerol aur fatty acids se bante hain. Glycerol ek trihydric alcohol hota hai (3 hydroxyl groups) aur fatty acids long hydrocarbon chains hote hain carboxyl group ke saath. Esterification reaction se 3 fatty acids 1 glycerol ke saath connect hote hain 3 ester bonds banate hue (triglyceride formation). Yeh hydrophobic molecules hote hain jo energy storage, insulation aur membrane structure me important role play karte hain. Option A nucleotide components hain. Option B amino acids aur peptide bonds protein components hain. Option D nucleic acid aur protein components hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q15",
+      "question": "Saturated aur unsaturated fatty acids ke beech kaunsa difference hota hai?",
+      "options": [
+        "Saturated fatty acids me sirf single bonds hote hain hydrocarbon chain me, unsaturated me double bonds hote hain",
+        "Unsaturated fatty acids me sirf single bonds hote hain, saturated me double bonds hote hain",
+        "Dono me same structure hota hai lekin polarity different hota hai",
+        "Saturated fatty acids sirf plants se aate hain, unsaturated sirf animals se aate hain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saturated fatty acids me hydrocarbon chain me sirf C-C single bonds hote hain (poore saturated hydrogen ke saath), jaise stearic acid. Unsaturated fatty acids me ek ya zyada C=C double bonds hote hain, jaise oleic acid (mono-unsaturated) aur linoleic acid (poly-unsaturated). Double bonds kinks introduce karte hain chain me jo packing ko difficult banate hain, yeh unsaturated fats ko liquid banata hai room temperature par (oils) jabki saturated fats solid hote hain (butter, coconut oil). Option B reverse hai. Option C structural difference hai polarity mein nahi sirf. Option D source-based distinction false hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q16",
+      "question": "Enzyme kaunse reactions ko catalyze karte hain?",
+      "options": [
+        "Sirf redox reactions",
+        "Sirf hydrolysis reactions",
+        "Sirf synthesis reactions",
+        "Biological organisms me almost sab types ke chemical reactions"
+      ],
+      "correctIndex": 3,
+      "explanation": "Enzymes zyada specific aur efficient biological catalysts hote hain jo almost sab types ke chemical reactions ko catalyze kar sakte hain: oxidation-reduction (dehydrogenases), hydrolysis (proteases, lipases), condensation/synthesis reactions (ligases), transferases (methyl transfer) etc. Unhe highly specific hote hain substrates ke liye aur very high turnover rates give karte hain. Enzymes reaction activation energy ko lower karte hain lekin equilibrium point change nahi karte. Options A, B, C sirf specific reaction types describe karte hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q17",
+      "question": "Enzyme-substrate complex (ES) formation ke liye kaun se enzyme properties important hote hain?",
+      "options": [
+        "Sirf active site size",
+        "Sirf pH stability",
+        "Specific 3D structure aur complementary active site jo substrate ke saath fit ho sake (lock-and-key model)",
+        "Sirf molecular weight"
+      ],
+      "correctIndex": 2,
+      "explanation": "Enzyme-substrate interaction lock-and-key model follow karta hai jaha enzyme ka active site substrate ke specific shape aur charge distribution ke liye complementary hota hai. ES complex formation ke liye enzyme ka 3D structure jo specific active site create karta hai wo critical hota hai. Induced-fit model bhi suggest karta hai ki enzyme subtly change karte hain conformation tab jab substrate bind hota hai optimal catalysis ke liye. Option A sirf size consider nahi karta. Option B pH important hai lekin sirf size defining nahi karta. Option D molecular weight property nahi relevant hota."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q18",
+      "question": "Michaelis-Menten equation me Km (Michaelis constant) kya represent karta hai?",
+      "options": [
+        "Maximum velocity of enzyme reaction",
+        "Substrate concentration at which enzyme reaction rate half of Vmax hota hai, indicating enzyme affinity for substrate",
+        "Enzyme concentration",
+        "Reaction equilibrium constant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Michaelis-Menten equation: v = (Vmax × [S]) / (Km + [S]). Km ek important parameter hota hai jo enzyme-substrate affinity indicate karta hai. Jab [S] = Km, to v = Vmax/2 (half of maximum velocity). Low Km matlab high affinity (enzyme substrate ko efficiently bind karta hai), high Km matlab low affinity (enzyme ko zyada substrate concentration chahiye saturation ke liye). Km units concentration ke same hote hain (molar). Option A Vmax relate karta hai. Option C enzyme concentration separate parameter hota hai. Option D equilibrium constant different concept hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q19",
+      "question": "Ek enzyme ke liye Km = 2 mM aur Vmax = 100 μmol/min hota hai. Substrate concentration 6 mM hota hai. Reaction velocity kya hoga?",
+      "options": [
+        "50 μmol/min",
+        "75 μmol/min",
+        "100 μmol/min",
+        "25 μmol/min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Michaelis-Menten equation use karte hain: v = (Vmax × [S]) / (Km + [S]). Given: Km = 2 mM, Vmax = 100 μmol/min, [S] = 6 mM. v = (100 × 6) / (2 + 6) = 600 / 8 = 75 μmol/min. Yeh calculation show karta hai ki jab substrate concentration Km se zyada hota hai (6 mM > 2 mM), velocity Vmax ke paas approach karta hai but nahi pohochta until [S] >> Km."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q20",
+      "question": "Glycolysis me ek glucose molecule se kaun sے products form hote hain?",
+      "options": [
+        "2 pyruvate, 2 ATP, 2 NADH",
+        "2 pyruvate, 4 ATP, 2 NADH",
+        "2 pyruvate, 2 NADPH, 2 GTP",
+        "2 acetyl-CoA, 2 ATP, 2 NADH"
+      ],
+      "correctIndex": 0,
+      "explanation": "Glycolysis glucose (6-carbon) ko pyruvate (3-carbon) me convert karta hai. Har ek glucose molecule 2 pyruvate molecules produce karta hai. Energy-wise: 4 ATP generate hote hain (substrate-level phosphorylation) lekin 2 ATP invested hote hain (investment phase), to net = 2 ATP. 2 NAD+ molecules NADH me reduce hote hain. So products: 2 pyruvate + 2 ATP (net) + 2 NADH. Option B ATP count galat hai. Option C GTP aur NADPH citric acid cycle aur pentose phosphate pathway me hote hain. Option D acetyl-CoA pyruvate decarboxylation se form hota hai, glycolysis product nahi."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q21",
+      "question": "Krebs cycle (Citric acid cycle) me kaun se molecule pyruvate ka entry point hota hai?",
+      "options": [
+        "Directly pyruvate hi enter karta hai",
+        "Pyruvate acetyl-CoA me convert hota hai aur acetyl-CoA oxaloacetate ke saath condense kota hai citrate banane ke liye",
+        "Pyruvate malate me convert hota hai pehle",
+        "Pyruvate ATP ke saath directly citrate form karta hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pyruvate Krebs cycle directly enter nahi karta. Ek pyruvate dehydrogenase complex (mitochondrial) via ek complex multi-step oxidative decarboxylation reaction se acetyl-CoA produce karta hai (pyruvate ka carboxyl group CO2 as release hota hai, NAD+ ko NADH mein reduce karta hai, aur CoA ke saath acetyl group form karta hai). Fir acetyl-CoA (2-carbon acetyl unit) oxaloacetate (4-carbon) ke saath citrate synthase enzyme se condense hota hai citrate (6-carbon) banane ke liye. Yeh Krebs cycle ka entry point hota hai. Option A direct entry galat hai. Option C malate pathway Krebs intermediate hai. Option D ATP direct role nahi play karta."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q22",
+      "question": "Krebs cycle me ek acetyl-CoA (2-carbon) se kaun se energy-carrying molecules produce hote hain?",
+      "options": [
+        "1 GTP, 2 NADH, 1 FADH2",
+        "1 ATP, 3 NADH, 2 FADH2",
+        "3 NADH, 1 FADH2, 1 GTP",
+        "2 GTP, 4 NADH, 1 FADH2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Krebs cycle (ek turn) acetyl-CoA ko completely oxidize karta hai CO2 aur H2O mein. Energy production: NADH production ke liye 3 steps hote hain (isocitrate → α-ketoglutarate, α-ketoglutarate → succinyl-CoA, malate → oxaloacetate), so 3 NADH produce hote hain. FADH2 production: 1 step (succinate → fumarate), so 1 FADH2 produce hota hai. GTP/ATP: succinyl-CoA → succinate step mein 1 GTP (or 1 ATP in some organisms) produce hota hai. Total: 3 NADH + 1 FADH2 + 1 GTP. Ye reduced cofactors electron transport chain mein use hoke ATP produce karte hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q23",
+      "question": "Glucose oxidation complete hone pe kitna ATP approximately produce hota hai?",
+      "options": [
+        "30-32 ATP",
+        "2-3 ATP",
+        "50-60 ATP",
+        "10-15 ATP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Glucose complete oxidation (glycolysis + Krebs cycle + electron transport chain) se approximately 30-32 ATP produce hota hai. Glycolysis: 2 ATP (net) + 2 NADH. Krebs cycle (2 turns ek glucose se): 2 GTP + 6 NADH + 2 FADH2. Electron transport chain: NADH zyada electrons give karta hai (ek NADH ~2.5 ATP), FADH2 kam (ek FADH2 ~1.5 ATP). Total: ~30-32 ATP (theoretical maximum). Actual value thodi less hota hai proton leak due to. Option B sirf glycolysis product hai. Option C overestimate hai. Option D underestimate hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q24",
+      "question": "Beta-oxidation kya process hota hai aur yeh kahan hota hai?",
+      "options": [
+        "Amino acids ko proteins mein convert karna, ribosomes me",
+        "Fatty acids ko progressively 2-carbon acetyl-CoA units mein break karna, mitochondrial matrix me",
+        "Glucose ko glucose-6-phosphate mein convert karna, cytoplasm me",
+        "Pyruvate ko lactate mein convert karna, cytoplasm me"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beta-oxidation ek metabolic pathway hota hai jaha long-chain fatty acids progressively 2-carbon acetyl-CoA units produce karte hain. Yeh process mitochondrial matrix me (aur peroxisomes mein long-chain fatty acids ke liye) hota hai. Har cycle mein ek fatty acid chain se 2 carbons remove hote hain acetyl-CoA ke form mein aur FADH2 aur NADH produce hote hain. Energy-rich acetyl-CoA units fir Krebs cycle mein enter kar sakte hain. Yeh fats se energy production ka main pathway hota hai. Option A protein synthesis hota hai. Option C glycolysis initial step hai. Option D fermentation/lactate production hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q25",
+      "question": "Ek 16-carbon saturated fatty acid (palmitate) ke beta-oxidation se kaun se products form hote hain?",
+      "options": [
+        "8 acetyl-CoA, 7 FADH2, 7 NADH",
+        "7 acetyl-CoA, 7 FADH2, 8 NADH",
+        "8 acetyl-CoA, 8 FADH2, 8 NADH",
+        "16 acetyl-CoA, 15 FADH2, 15 NADH"
+      ],
+      "correctIndex": 0,
+      "explanation": "16-carbon fatty acid palmitate ke liye: Beta-oxidation cycles = (chain length / 2) - 1 = (16/2) - 1 = 7 cycles. Har cycle me 1 acetyl-CoA produce hota hai, aur last cycle me 2 acetyl-CoA produce hota hai (chain end pe 2 carbons bach jaate hain). Total acetyl-CoA = 7 + 1 = 8. FADH2 produce = 7 (har cycle mein ek except last). NADH produce = 7 (har cycle mein ek). So 8 acetyl-CoA + 7 FADH2 + 7 NADH. Option B, C, D miscalculations hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q26",
+      "question": "Monosaccharide carbohydrates ka general formula kya hota hai?",
+      "options": [
+        "(CH2O)n",
+        "CnH2nOn",
+        "(CH2O)n jaha n ≥ 3",
+        "CnHnOn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Monosaccharides general formula (CH2O)n follow karte hain jaha n ≥ 3. Glucose: C6H12O6 = (CH2O)6, fructose: C6H12O6 = (CH2O)6, ribose: C5H10O5 = (CH2O)5. Yeh formula suggest karta hai ki ye hydrated carbons hain. Option A technically (CH2O)n sab ke liye correct hai lekin n specify karna important hai. Option B aur D incorrect formulas hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q27",
+      "question": "Anomers kya hote hain?",
+      "options": [
+        "Glucose aur fructose jaise different monosaccharides",
+        "Keto aur aldo sugar forms",
+        "Stereoisomers jo cyclic monosaccharides ke anomeric carbon (C1 glucose mein, C2 fructose mein) par different positions me hydroxyl groups ke kaaran form hote hain",
+        "Chain isomers jo different carbon chain arrangements mein hote hain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Anomers stereoisomers hote hain jo cyclic form ke anomeric carbon (ja chiral center jaha ring close hota hai) par hydroxyl group ke orientation ke kaaran form hote hain. Glucose mein C1 anomeric carbon hota hai, aur alpha-glucose (OH niche pointing) aur beta-glucose (OH above pointing) dono anomers hote hain. Ye dono chemically alag hote hain aur different physical properties rakhte hain (jaise melting point, optical rotation). Option A different sugars hain, anomer nahi. Option B different functional groups describe karta hai. Option D chain isomers describe karta hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q28",
+      "question": "Pentose sugars kaun se hote hain aur inhe kahan important role hota hai?",
+      "options": [
+        "5-carbon sugars; ribose DNA mein aur 2-deoxyribose RNA mein hote hain",
+        "5-carbon sugars; ribose RNA mein aur 2-deoxyribose DNA mein hote hain",
+        "6-carbon sugars; glucose aur fructose dono nucleic acids mein hote hain",
+        "7-carbon sugars; ketoheptose polysaccharides mein hote hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pentose sugars 5-carbon monosaccharides hote hain. Ribose RNA ke nucleotides mein hota hai aur 2-deoxyribose DNA ke nucleotides mein hota hai. Yeh pentoses nucleic acids ke backbone structure form karte hain. Xylose, arabinose, ribose different pentoses hote hain. Option A statement reverse hai (DNA mein 2-deoxy khaniyun, RNA mein regular ribose). Option C hexoses describe karta hai aur nucleic acids mein nahi hote. Option D heptose describe karta hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q29",
+      "question": "Redox reactions biology mein kaun si process ke through electrons transfer hote hain?",
+      "options": [
+        "Sirf photosynthesis mein",
+        "Sirf respiration mein",
+        "Respiration aur photosynthesis dono mein, plus other metabolic pathways",
+        "Sirf fermentation mein"
+      ],
+      "correctIndex": 2,
+      "explanation": "Redox reactions biological systems ke core mein hote hain. Respiration (cellular respiration) mein glucose oxidized hota hai aur O2 reduced hota hai (electron transfer). Photosynthesis mein water oxidized aur CO2 reduced hota hai. Beta-oxidation fatty acids se electrons transfer karta hai NAD+ aur FAD ko. Glycolysis, Krebs cycle, fermentation - sab redox reactions involve karte hain. Option A aur B sirf one process consider karte hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q30",
+      "question": "NAD+ aur FAD electron carriers kaunse molecules ko accept karte hain?",
+      "options": [
+        "Sirf carbon atoms ko",
+        "Hydrogen atoms (protons aur electrons) ko reduce forms NADH aur FADH2 mein convert hote hue",
+        "Sirf oxygen atoms ko",
+        "Phosphate groups ko"
+      ],
+      "correctIndex": 1,
+      "explanation": "NAD+ (nicotinamide adenine dinucleotide) aur FAD (flavin adenine dinucleotide) electron carriers hote hain jo oxidation-reduction reactions mein crucial hote hain. NAD+ hydrogen atoms accept karta hai (ek hydride ion H- jo electron aur proton hota hai) aur NADH form hota hai. FAD ek hydride ya do electrons accept kar sakte hain aur FADH2 form hota hai. Yeh reduced forms electron transport chain mein oxidized hote hain ATP production ke liye. Option A carbon atoms nahi accept karte. Option C oxygen direct electron acceptor hote hain final electron transport mein. Option D phosphorylation pathway hai electron transfer nahi."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q31",
+      "question": "Allosteric enzyme regulation kya hota hai?",
+      "options": [
+        "Substrate competitive inhibition jaha inhibitor substrate ke liye compete karta hai",
+        "Regulatory site (allosteric site) jaha different molecule bind kar sakte hain aur enzyme activity ko modulate kar sakte hain, active site mein bind nahi hote",
+        "Enzyme covalent modification",
+        "Enzyme synthesis control"
+      ],
+      "correctIndex": 1,
+      "explanation": "Allosteric regulation ek mechanism hota hai jaha regulatory molecules (activators ya inhibitors) enzyme ke active site se different site (allosteric site) par bind hote hain. Yeh binding enzyme ke conformation change karta hai jo active site ko affect karta hai substrate binding ya catalysis ke liye. Cooperative binding bhi ho sakte hain jaha ek substrate binding dusre substrate binding ko facilitate ya inhibit karta hai. Phosphofructokinase (PFK) glycolysis mein allosterically regulated hota hai. Option A competitive inhibition describe karta hai. Option C covalent modification (jaise phosphorylation) describe karta hai. Option D gene expression control hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q32",
+      "question": "Feedback inhibition metabolism mein kya role play karta hai?",
+      "options": [
+        "Enzyme activity ko randomly inhibit karna",
+        "End product metabolic pathway ko inhibit karta hai excessive production se prevent karne ke liye",
+        "Initial substrate concentration increase karna",
+        "Enzyme synthesis ko promote karna"
+      ],
+      "correctIndex": 1,
+      "explanation": "Feedback inhibition ek regulatory mechanism hota hai jaha metabolic pathway ke end product pehle enzyme (usually first enzyme, rate-limiting step) ko inhibit karta hai. Example: CTP (cytidine triphosphate) aspartate transcarbamoylase (ATCase) ko inhibit karta hai pyrimidine synthesis pathway mein. Yeh excessive production prevent karta hai aur energy wastage avoid karta hai. Ek intelligent control system hota hai cells keliye. Option A random inhibition nahi hota. Option C substrate increase hota nahi inhibition mein. Option D synthesis promote hota nahi inhibition mein."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q33",
+      "question": "Chiral carbon (asymmetric carbon) protein amino acids mein kaun position par hota hai?",
+      "options": [
+        "Carboxyl carbon par",
+        "Amino carbon par",
+        "Alpha carbon par (jo carboxyl, amino, R-group aur hydrogen ke saath bonded hota hai)",
+        "R-group (side chain) mein"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alpha carbon (α-carbon) amino acids mein chiral center hota hai jo 4 different groups se bonded hote hai: (1) carboxyl group (-COOH), (2) amino group (-NH2), (3) R-group (variable side chain), (4) hydrogen atom. Yeh 4 different groups alpha carbon ko chiral center banate hain. Glycine exception hota hai jaha R-group sirf hydrogen hota hai (2 same groups hote hain), to glycine achiral hota hai. Yeh chirality D- aur L-forms create karta hai amino acids ka. Option A aur B carboxyl ya amino carbon nahi chiral hote. Option D R-group chiral ho sakte hain some amino acids mein (jaise isoleucine, threonine) lekin alpha carbon main chiral center hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q34",
+      "question": "L-amino acids aur D-amino acids mein kya structural difference hota hai?",
+      "options": [
+        "L-amino acids 3 carbon atoms hote hain, D-amino acids 4 carbon atoms hote hain",
+        "Dono same structure hote hain lekin molecular weight different hota hai",
+        "Stereoisomers hote hain jaha alpha carbon par groups ka arrangement mirror images hote hain",
+        "D-amino acids proteins mein nahi milte aur sirf bacteria mein milte hain"
+      ],
+      "correctIndex": 2,
+      "explanation": "L- aur D-amino acids stereoisomers hote hain (enantiomers) jo alpha carbon par groups ke 3D spatial arrangement mein differ karte hain. Yeh mirror images hote hain. Standard proteins mein L-amino acids hote hain (sirf lysine aur proline ke exceptions). D-amino acids kuch bacteria, antibiotics, aur fermented foods mein mil sakte hain. Fischer projection ya Newman projection se stereochemistry analyze karte hain. Option A carbon atoms same hote hain. Option B molecular weight same hota hai. Option D partially true hai lekin L-amino acids proteins mein dominant hote hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q35",
+      "question": "Quaternary structure protein ke liye kya important hota hai?",
+      "options": [
+        "Linear sequence of amino acids",
+        "Alpha helix aur beta sheet formation",
+        "Multiple polypeptide subunits ka assembly aur interaction jo functional protein complex banate hain",
+        "Disulfide bonds between cysteine residues"
+      ],
+      "correctIndex": 2,
+      "explanation": "Quaternary structure multiple polypeptide chains (subunits) ka 3D arrangement hota hai joh together ek functional protein complex form karte hain. Hemoglobin 4 subunits (2 alpha, 2 beta) se bana hota hai. Subunits ke beech interactions hydrophobic, ionic, hydrogen bonding through hote hain. Cooperativity exhibit hote hain subunits jo allostery enable karta hai. Option A primary structure. Option B secondary structure. Option D tertiary structure element hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q36",
+      "question": "Denaturation protein ke liye kya matlab hota hai?",
+      "options": [
+        "Amino acid sequence change",
+        "Loss of tertiary/quaternary structure aur biological activity jabki primary structure intact rehta hai",
+        "Protein completely decomposed hota hai",
+        "Protein DNA se attach hota hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Denaturation protein ke 3D structure ko disrupt karta hai (tertiary aur quaternary) heat, pH, chemical denaturants (urea, guanidinium chloride), detergents ke through. Primary structure (peptide bonds) intact rehta hai lekin hydrogen bonds, disulfide bonds, hydrophobic interactions disrupt hote hain. Denatured protein biological activity lose karta hai. Renaturation bhi possible hote hai kabhi (Anfinsen's experiment). Option A sequence same rehta hai. Option C complete decomposition nahi hota. Option D DNA interaction different concept hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q37",
+      "question": "Hydrophobic amino acids ke side chains kaunse chemical nature ke hote hain?",
+      "options": [
+        "Polar aur charged",
+        "Nonpolar aur uncharged, mostly hydrocarbon chains ya aromatic rings",
+        "Hydroxyl groups containing",
+        "Acidic groups containing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hydrophobic amino acids (alanine, valine, leucine, isoleucine, methionine, phenylalanine, tryptophan, proline) nonpolar side chains rakhte hain jo water-repelling hote hain. Yeh typically hydrocarbon chains (aliphatic) ya aromatic rings hote hain. Proteins mein yeh amino acids usually protein ke interior mein cluster hote hain water-exposed surface se hide hote hue. Yeh hydrophobic effect protein folding ka driving force hota hai. Option A polar aur charged hydrophilic amino acids hote hain. Option C hydroxyl groups serine, threonine, tyrosine mein hote hain. Option D aspartate, glutamate acidic hote hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q38",
+      "question": "Glycosidic linkage glucose aur fructose ke beech banate hue sucrose banata hai. Kaunsa type ka glycosidic bond hota hai?",
+      "options": [
+        "1,4-glycosidic bond",
+        "1,2-glycosidic bond",
+        "1,6-glycosidic bond",
+        "Alpha-1,2-glycosidic bond"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sucrose disaccharide glucose aur fructose ka condensation product hota hai. Glucose ka C1 (anomeric carbon) alpha form mein hota hai aur fructose ke C2 (anomeric carbon) beta form mein hota hai. Yeh dono anomeric carbons directly connect hote hain ek oxygen bridge ke through (1,2-glycosidic linkage). Isee 'non-reducing sugar' banata hai kyunki dono anomeric carbons involved hote hain. Sucrose hydrolysis glucose aur fructose produce karta hai. Option A starch aur glycogen mein hota hai. Option C branching points mein hota hai. Option D mechanism detail nahi clear."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q39",
+      "question": "Zymase enzyme alcoholic fermentation mein kya role play karta hai?",
+      "options": [
+        "Glucose ko glycolysis through break karta hai",
+        "Pyruvate ko ethanol aur CO2 mein convert karta hai",
+        "Lactate ko pyruvate mein convert karta hai",
+        "Acetyl-CoA ko fat mein convert karta hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zymase ek enzyme complex hota hai yeast aur bacteria mein jo pyruvate ko ethanol aur carbon dioxide mein convert karta hai alcoholic fermentation process mein. Yeh anaerobic conditions mein NAD+ regenerate karta hai glycolysis ko continue karne ke liye ATP production keep karte hue. Step: pyruvate → acetaldehyde (CO2 release hote hue) → ethanol (NADH oxidized karke NAD+ regenerate hote hue). Option A pyruvate produce karta hai lekin ethanol nahi. Option C lactic acid fermentation hota hai. Option D fatty acid synthesis hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q40",
+      "question": "Transamination reaction amino acid metabolism mein kya process hota hai?",
+      "options": [
+        "Amino acid ka deamination jo amino group remove karta hai",
+        "Amino group transfer ek amino acid se dusre alpha-keto acid ko via transaminase enzyme",
+        "Amino acids se proteins ka synthesis",
+        "ATP production amino acids se"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transamination ek reversible reaction hota hai jaha amino group (-NH2) ek amino acid se transfer hota hai dusre alpha-keto acid ko transamanase enzymes (ALT, AST) ke through. Example: alanine + alpha-ketoglutarate ⇌ pyruvate + glutamate. Yeh amino acid metabolism aur urea cycle mein important hote hain. Pyridoxal phosphate (vitamin B6) cofactor hota hai. Option A deamination separate process hota hai. Option C protein synthesis hota hai. Option D direct ATP production nahi hota transamination se."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q41",
+      "question": "Lipid bilayer membrane mein kaun se molecules organize hote hain?",
+      "options": [
+        "Triglycerides aur waxes",
+        "Phospholipids aur cholesterol, amphipathic nature se hydrophobic tails water-repelled aur hydrophilic heads water-exposed",
+        "Proteins aur carbohydrates sirf",
+        "DNA aur RNA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lipid bilayer cell membrane ka basic structure hota hai. Phospholipids amphipathic molecules hote hain (hydrophobic tail + hydrophilic head). Water mein spontaneously bilayer structure form hote hain hydrophobic tails inside pointing aur hydrophilic heads outside water ke contact mein. Cholesterol bilayer fluidity regulate karta hai. Proteins bilayer mein embedded hote hain. Yeh lipid bilayer barrier provide karta hai aur selective permeability maintain karta hai. Option A structural lipids nahi, mostly energy storage. Option C proteins aur carbohydrates membrane ke saath hote hain lekin bilayer sirf phospholipid se banta hai. Option D nucleic acids nucleoid/nucleus mein hote hain membrane mein nahi."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q42",
+      "question": "Purine aur pyrimidine bases nucleic acids mein kya difference rakhte hain?",
+      "options": [
+        "Purines 5-membered ring hote hain, pyrimidines 6-membered ring hote hain",
+        "Purines 6-membered ring hote hain, pyrimidines 5-membered ring hote hain",
+        "Purines double ring structure (6+5) rakhte hain, pyrimidines single 6-membered ring rakhte hain",
+        "Purines DNA mein hote hain, pyrimidines RNA mein hote hain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Purines (adenine, guanine) double ring structures rakhte hain - fused 6-membered aur 5-membered rings (total 9 atoms), jbaik pyrimidines (cytosine, thymine, uracil) single 6-membered ring rakhte hain. DNA mein A, G, C, T; RNA mein A, G, C, U. Purine ka molecular weight zyada hota hai pyrimidine se. Dono DNA aur RNA mein purines aur pyrimidines dono present hote hain. Option A, B incorrect ring descriptions hain. Option D dono bases dono nucleic acids mein hote hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q43",
+      "question": "DNA replication semi-conservative model mein kya matlab hota hai?",
+      "options": [
+        "Do original strands remain together intact hote hain aur naye strands separately form hote hain",
+        "Har ek new DNA molecule mein ek original strand aur ek newly synthesized strand hota hai",
+        "Sirf ek strand original hota hai aur dusre दونों नए synthesized होते हैं",
+        "Dono strands completely naye synthesized hote hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Semi-conservative DNA replication model (Meselson-Stahl experiment confirm kiya) mein DNA double helix unwind hota hai aur har ek original strand template kaam karta hai naya complementary strand synthesize karne ke liye. Result: do daughter DNA molecules form hote hain, har ek mein ek original (parental) strand aur ek newly synthesized strand hota hai. Yeh accurate copying ensure karta hai aur genetic information preserve karta hai. Option A conservative model (incorrect, disproven) hota hai. Option C semi-discontinuous describe karta hai (Okazaki fragments). Option D fully conservative (incorrect) hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q44",
+      "question": "DNA polymerase enzyme kaunse direction mein DNA synthesize karta hai?",
+      "options": [
+        "3' to 5' direction",
+        "5' to 3' direction",
+        "Both directions simultaneously",
+        "Random direction"
+      ],
+      "correctIndex": 1,
+      "explanation": "DNA polymerase 5' to 3' direction mein DNA synthesize karta hai - naye nucleotides 3'-OH group ke attached hote hain growing strand ke. Leading strand continuously synthesize hota hai 5' to 3' direction mein. Lagging strand Okazaki fragments mein synthesize hota hai (discontinuous) lekin har ek fragment bhi 5' to 3' hota hai. Template strand 3' to 5' direction mein read hota hai. Option A opposite direction hota hai - exonucleases 3' to 5' direction mein degrade karte hain (proofreading). Option C aur D incorrect hote hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q45",
+      "question": "Amino acids protein synthesis mein kaunse codon karte hain?",
+      "options": [
+        "tRNA anticodon mRNA codon se pair hota hai, amino acid deliver hota hai ribosome ko",
+        "mRNA ribose sugar carry karte hain",
+        "rRNA protein synthesis coordinate karte hain lekin direct nahi",
+        "DNA transcription direct karta hai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Protein synthesis translation process mein tRNA (transfer RNA) key role play karte hain. Har tRNA ek specific amino acid carry karta hai. tRNA ka anticodon mRNA ke codon ke saath base-pair hota hai mRNA strand pe. Codon-anticodon pairing ensure karta hai correct amino acid sequence protein ke. Ribosome tRNA ko position karta hai successive codons read karne ke liye aur peptide bonds form karte hain amino acids ke beech. Option B sugar role nahi hota. Option C rRNA ribosomal assembly karata hai. Option D DNA transcription se mRNA banta hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q46",
+      "question": "START codon aur STOP codons protein synthesis mein kaunse roles play karte hain?",
+      "options": [
+        "Dono same role play karte hain",
+        "START codon (AUG) translation initiate karta hai methionine incorporate karke; STOP codons (UAA, UAG, UGA) translation terminate karte hain",
+        "START codon protein middle mein insert hota hai; STOP codon starting position hota hai",
+        "Dono regulatory sequences sirf transcription mein kaam karte hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "START codon (AUG) mRNA mein ek specific position se translation start karta hai. Yeh usually methionine (met) incorporate karta hai first amino acid ke form mein (formyl-methionine bacteria mein). STOP codons (UAA amber, UAG opal, UGA opal) translation terminate karte hain. Release factors STOP codons recognize karte hain aur completed polypeptide chain ribosome se release hota hai. Yeh signals proper initiation aur termination ensure karte hain. Option A incorrect hain. Option C reverse/confused hota hai. Option D transcription mein different signals hote hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q47",
+      "question": "Genetic code degeneracy/redundancy kya matlab hota hai?",
+      "options": [
+        "Genetic code different species mein different hota hai",
+        "Ek amino acid ke liye multiple codons ho sakte hain (jaise leucine 6 codons le sakte hain)",
+        "Codons random order mein arrange hote hain",
+        "Genetic code proteins ko code nahi karte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genetic code degenerate/redundant hota hai matlab ek amino acid ke liye multiple codons (synonymous codons) exist karte hain. 64 codons total hote hain (4^3) lekin sirf 20 amino acids hote hain, 3 STOP codons, 1 START codon. Jaise leucine 6 codons (UUA, UUG, CUU, CUC, CUA, CUG) se encoded hota hai. Redundancy usually third codon position mein hota hai (wobble position). Yeh mutation protection provide karta hai - jaise 'silent mutations' third position mein same amino acid produce kar sakte hain. Option A universality (mostly) ki bat है redundancy nahi. Option C codons logical order hote hain. Option D genetic code mRNA ke through proteins को encode करता है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q48",
+      "question": "Ek mRNA sequence: 5'-AUG-UCU-GAA-UAA-3' hai. Iska corresponding amino acid sequence kya hoga? (Genetic code use karte hue: AUG-Met, UCU-Ser, GAA-Glu, UAA-STOP)",
+      "options": [
+        "Met-Ser-Glu",
+        "Met-Ser-Glu-Stop",
+        "Ser-Glu-Met",
+        "Met-Glu-Ser"
+      ],
+      "correctIndex": 0,
+      "explanation": "mRNA sequence 5'-AUG-UCU-GAA-UAA-3' को codons में reading: AUG (START, Met), UCU (Ser), GAA (Glu), UAA (STOP). Translation: Met-Ser-Glu sequence produce होगा। STOP codon amino acid add नहीं करता। Option B STOP को amino acid treat करता है। Option C aur D wrong order हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q49",
+      "question": "Photosynthesis ke light-dependent reactions mein kaunse energy carriers produce hote hain?",
+      "options": [
+        "Sirf ATP",
+        "ATP aur NADPH",
+        "Sirf NADPH",
+        "Sirf glucose"
+      ],
+      "correctIndex": 1,
+      "explanation": "Light-dependent reactions (thylakoid membrane photosynthesis ke) photons absorb karte hain chlorophyll aur energy carriers produce karte hain - ATP (electron transport chain via chemiosmosis se) aur NADPH (NADP+ reduction se). Yeh energy carriers light-independent reactions (Calvin cycle) mein use hote hain glucose synthesize karne ke liye. Water molecules split hote hain (photolysis) electron aur oxygen provide karte hue. Option A sirf ATP nahi, NADPH bhi chahiye. Option C sirf NADPH nahi, ATP bhi chahiye. Option D glucose light-independent reactions mein produce hota hai."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q50",
+      "question": "Calvin cycle (light-independent reactions) mein CO2 fixation kaun si compound carry karta hai?",
+      "options": [
+        "Glucose",
+        "Ribulose-1,5-bisphosphate (RuBP, 5-carbon sugar)",
+        "Acetyl-CoA",
+        "Pyruvate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Calvin cycle mein CO2 fixation ribulose-1,5-bisphosphate (RuBP) - ek 5-carbon sugar ke saath start hota hai. RuBisCO enzyme (ribulose-1,5-bisphosphate carboxylase) CO2 aur RuBP ko join karta hai, joh immediately 2 molecules of 3-phosphoglycerate (3-PGA, 3-carbon) banate hain. Yeh 3-carbon compound ATP aur NADPH use karke reduce hota hai glyceraldehyde-3-phosphate (G3P) banane ke liye. Cycling ke through RuBP regenerate hota hai. Option A glucose end product hota hai. Option C aur D cellular respiration mein hote hain."
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q51",
+      "question": "Enzyme inhibition ke types mein competitive inhibition kya hota hai?",
+      "options": [
+        "Inhibitor enzyme active site ke alava anywhere bind karta hai",
+        "Inhibitor substrate ke liye compete karta hai active site ke liye reversibly ka naturally se",
+        "Inhibitor permanently active site ko block karta hai",
+        "Inhibitor enzyme denature karta hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Competitive inhibition jaha inhibitor aur substrate dono enzyme ke active site ke liye compete karte hain. Inhibitor structure substrate ke similar hota hai lekin catalytic product provide nahi karta. Yeh reversible process hota hai - inhibitor ko high substrate concentration से displace kiya जा सकता है। Kinetically: Km increase हो जाता है lekin Vmax unchanged रहता है। Example: statins cholesterol synthesis में HMG-CoA reductase को inhibit करते हैं। Option A allosteric inhibition describe करता है। Option C irreversible/noncompetitive हो सकता है। Option D denaturation अलग concept है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q52",
+      "question": "Competitive inhibition के kinetic parameters पर क्या effect होता है?",
+      "options": [
+        "Km decrease, Vmax increase",
+        "Km increase, Vmax decrease",
+        "Km increase, Vmax unchanged",
+        "Dono same रहते हैं"
+      ],
+      "correctIndex": 2,
+      "explanation": "Competitive inhibition में Lineweaver-Burk plot use करके parameters measure होते हैं। Inhibitor active site के लिए compete करता है, तो higher substrate concentration की जरूरत होती है half-maximal velocity के लिए। Km increase हो जाता है (apparent) लेकिन inhibitor को जरूरी नहीं कि enzyme turnover दर को change करे जब सारे active sites occupied हों। Therefore Vmax unchanged रहता है (saturating substrate concentration पर)। Option A/B/D incorrect हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q53",
+      "question": "Coenzymes aur cofactors enzyme catalysis में क्या role play करते हैं?",
+      "options": [
+        "Sirf substrate को activate करते हैं",
+        "Amino acid residues के साथ work करके non-protein helpers होते हैं जो electron/group transfer में मदद करते हैं",
+        "Direct catalysis करते हैं substrate के बिना",
+        "Enzyme को denature करते हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cofactors (inorganic, जैसे Mg2+, Zn2+, Fe3+) aur coenzymes (organic, जैसे NAD+, FAD, biotin, vitamin derived) enzyme के साथ काम करते हैं। यह non-protein helpers होते हैं जो electrons, atoms, groups को transfer में मदद करते हैं। मुकाबला enzyme self-sufficient नहीं हो सकते बिना इनके। Example: dehydrogenases को NAD+/NADH, oxidases को flavins की जरूरत होती है। Prosthetic groups fixed cofactors होते हैं (heme in cytochromes)। Option A sirf activation nahi, transfer भी करते हैं। Option C substrate without impossible नहीं है लेकिन coenzymes helper होते हैं। Option D enzyme को मदद देते हैं, damage नहीं करते।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q54",
+      "question": "Temperature पर enzyme activity का effect कैसा होता है?",
+      "options": [
+        "Temperature बढ़ने से activity linearly बढ़ता है",
+        "Temperature बढ़ने से पहले activity बढ़ता है (Q10 effect से), लेकिन high temperature पर enzyme denature होता है aur activity गिर जाती है",
+        "Temperature का कोई effect नहीं होता",
+        "Temperature बढ़ने से activity सदा घटता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Enzyme activity temperature sensitive होती है। Moderate temperature बढ़ने से molecular motion बढ़ता है, collision frequency बढ़ता है, इसलिए reaction rate बढ़ता है। Q10 (temperature coefficient) typically 2 होता है (10°C बढ़ने पर activity दोगुनी)। लेकिन high temperature पर enzyme protein denature होता है - hydrogen bonds, disulfide bonds टूट जाते हैं, 3D structure खराब हो जाता है, activity dramatically कम हो जाती है। Optimum temperature per enzyme होता है (human enzymes typically 37°C पर optimal)। Option A linear growth सच नहीं, plateau + decline होता है। Option C/D incorrect हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q55",
+      "question": "pH पर enzyme activity का effect कैसा होता है?",
+      "options": [
+        "pH का कोई effect नहीं होता",
+        "सभी enzymes सभी pH पर same activity रखते हैं",
+        "प्रत्येक enzyme का एक optimal pH होता है जहाँ activity maximum होता है; दूसरे pH पर activity कम होता है (ionization aur denaturation से)",
+        "pH जितना high, enzyme activity उतना ही high"
+      ],
+      "correctIndex": 2,
+      "explanation": "Enzymes pH-sensitive होते हैं। उनके optimal pH होते हैं जहाँ maximum activity रहती है - यह enzyme के ionizable groups के protonation state पर depend करता है। Pepsin (acid protease) optimal pH ~2 में काम करता है, trypsin (serine protease) optimal pH ~8 में काम करता है। Extreme pH पर enzyme denature हो सकता है hydrogen bonding disruption से, या ionizable groups का wrong ionization state हो सकता है catalysis के लिए। Option A/B incorrect। Option D pH increase से हमेशा increase नहीं होता (optimal से beyond तो decrease)।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q56",
+      "question": "Substrate specificity enzyme का एक key property है। यह किससे arise होता है?",
+      "options": [
+        "Random enzyme-substrate binding से",
+        "Active site का specific 3D structure aur chemical environment जो particular substrate के साथ complementary होता है (shape, charge, hydrophobic/hydrophilic regions)",
+        "Enzyme substrate को chemically modify करके सभी substrates को same बना देता है",
+        "Specificity enzyme को नहीं होती"
+      ],
+      "correctIndex": 1,
+      "explanation": "Enzyme specificity enzyme के active site की unique 3D structure aur chemical environment से arise होता है। यह particular substrate के shape, size, charge, polarity को match करते हैं। Lock-and-key model यह describe करता है। Induced-fit model further बताता है कि enzyme subtle conformational changes करता है substrate binding पर optimal catalysis के लिए। यह specificity genetic code के माध्यम से determined होता है amino acid sequence के through। Different enzymes different substrates catalyze करते हैं - lactase sirf lactose, amylase sirf polysaccharides break करते हैं। Option A random होता तो specificity नहीं होती। Option C substrate modification होता है लेकिन यह specificity का mechanism नहीं है। Option D specificity enzyme की defining feature है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q57",
+      "question": "Lactose intolerance का biochemical basis क्या है?",
+      "options": [
+        "Excess lactose consumption से",
+        "Lactase enzyme की deficiency या absence से - जो lactose को glucose aur galactose में break नहीं कर सकता",
+        "Lactose toxic hota hai intestines के लिए",
+        "Milk अलर्जी से related है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lactose intolerance जब व्यक्ति के पास sufficient lactase enzyme नहीं होता। Lactase एक β-galactosidase है जो lactose (disaccharide) को glucose aur galactose (monosaccharides) में hydrolyze करता है। बिना इसके, undigested lactose colon में जाता है, जहाँ bacterial fermentation से gas, bloating, cramping, diarrhea होता है। यह genetic condition है - कुछ populations में lactase persistence (continued lactase production adulthood में) common है, दूसरों में lactase persistence rare है। Option A quantity issue नहीं, enzyme deficiency है। Option C toxicity नहीं, digestive distress है। Option D allergy different है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q58",
+      "question": "Pectinase enzyme कौन सी polysaccharide को break करता है?",
+      "options": [
+        "Cellulose को",
+        "Starch को",
+        "Pectin को (plant cell wall polysaccharide)",
+        "Glycogen को"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pectinase एक enzyme है जो pectin को break करता है - एक polysaccharide जो plant cell walls में abundant होता है। Pectin मुख्यतः galacturonic acid units से बना होता है। Pectinase fruit ripening में role play करते हैं (firmness loss), और juice production में use होते हैं (clarity improve करने के लिए). Fungi aur bacteria pectinases produce करते हैं। Option A (cellulose - cellulase), B (starch - amylase), D (glycogen - phosphorylase) different enzymes के लिए हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q59",
+      "question": "Ek metabolic pathway में step A → B → C → D होता है। यदि D feedback inhibit करता है एनजाइम 1 (A→B convert करने वाला), तो यह क्या effect create करेगा?",
+      "options": [
+        "Pathway faster हो जाएगी",
+        "Pathway slower हो जाएगी या block हो जाएगी - जिससे excessive D का accumulation prevent होगा",
+        "सिर्फ step C affected होगा",
+        "कोई effect नहीं होगा"
+      ],
+      "correctIndex": 1,
+      "explanation": "Feedback inhibition एक negative regulatory mechanism है जहाँ end product (D) pathway के first enzyme को inhibit करता है (A→B)। यह logical है - जब D काफी बना लिया जाता है, तो और production की जरूरत नहीं, तो pathway को slow down किया जाता है। यह efficient energy use ensure करता है aur excessive product accumulation prevent करता है। यह cells में homeostasis maintain करता है। Option A opposite होगा। Option C sirf C affected नहीं, entire upstream pathway slow होगी। Option D regulatory mechanism है तो effect होगा।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q60",
+      "question": "DNA में thymine (T) की जगह RNA में uracil (U) क्यों होता है?",
+      "options": [
+        "कोई specific biochemical reason नहीं है",
+        "Uracil synthesis में DNA से कम energy लगती है",
+        "Cytosine spontaneous deamination से uracil form कर सकता है - DNA में uracil abnormal है तो cell repair कर सकता है; RNA में single-stranded aur temporary होता है तो mutation risk कम है",
+        "RNA में uracil DNA से ज्यादा stable है"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह एक evolutionary adaptation है। Cytosine (DNA का normal base) spontaneously deaminate हो सकता है uracil बनने के लिए - यह गलत base पairng (U-A के बजाय C-G) cause कर सकता है। DNA में यदि uracil दिखता है, तो cell knows यह error है और uracil-DNA glycosylase enzyme द्वारा remove करता है। लेकिन RNA में uracil normal है, तो cell इसे error नहीं समझता। RNA temporary होता है (single-stranded, unstable), तो mutation risk acceptable है। इसलिए DNA में thymine (methylated uracil) use होता है error detection के लिए, RNA में uracil होता है। Option A गलत है - specific reason है। Option B thymine/uracil synthesis cost similar है। Option D opposite है - thymine DNA में use होता है stability के लिए।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q61",
+      "question": "Isozymes क्या होते हैं?",
+      "options": [
+        "Enzymes जो isomers को convert करते हैं",
+        "Different molecular forms of same enzyme जो catalytically similar reaction करते हैं लेकिन different amino acid sequences, kinetic properties, cellular locations, regulatory mechanisms रख सकते हैं",
+        "Enzymes जो DNA में encoded होते हैं",
+        "Inactive enzyme forms"
+      ],
+      "correctIndex": 1,
+      "explanation": "Isozymes (या isoenzymes) एक ही enzyme reaction करते हैं (catalytically same) लेकिन different protein structures रख सकते हैं - different genes से encoded, different tissues में expressed, different kinetic properties (Km, Vmax), different regulation। Example: Lactate dehydrogenase (LDH) के 5 isozymes होते हैं different tissues में - heart में LDH1, liver में LDH5, skeletal muscle में different composition। यह tissue-specific metabolism reflect करता है। Option A isomerization करते हैं लेकिन different forms नहीं। Option C gene encoding है लेकिन सभी enzymes DNA-encoded होते हैं। Option D inactive होने का संबंध नहीं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q62",
+      "question": "Prosthetic group aur coenzyme में क्या difference होता है?",
+      "options": [
+        "कोई difference नहीं है, same चीज है",
+        "Prosthetic group एक permanently/tightly bound non-protein part होता है जो enzyme से separate नहीं हो सकता; coenzyme loosely bound होता है aur separate हो सकता है",
+        "Prosthetic group organic होता है; coenzyme inorganic होता है",
+        "Coenzyme सदा present होता है, prosthetic group optional होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prosthetic groups tightly bound, permanent parts होते हैं enzyme के - बिना इसके enzyme inactive form में होता है। Heme (hemoglobin में), flavins (riboflavin से) prosthetic groups के examples हैं। Coenzymes loosely bound होते हैं, reversibly bind/unbind हो सकते हैं - NAD+, NADP+, ATP, CoA coenzymes के examples हैं। जब coenzyme separate हो, enzyme apoenzyme form में inactive होता है। Holoenzyme = apoenzyme + coenzyme। Option A technically different हैं। Option C both organic ho सकते हैं (metal ions cofactors हैं)। Option D opposite है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q63",
+      "question": "Oxidative decarboxylation क्या process है aur यह कहाँ होता है?",
+      "options": [
+        "Pyruvate को glucose में convert करना, cytoplasm में",
+        "Pyruvate का oxidative removal (CO2 release) with electron transfer to NAD+, mitochondrial matrix में - acetyl-CoA, CO2, NADH produce होते हैं",
+        "Glucose का anaerobic breakdown, cytoplasm में",
+        "Fatty acids का hydrolysis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oxidative decarboxylation pyruvate (या alpha-keto acids) का oxidation है जहाँ carboxyl group को CO2 के रूप में remove किया जाता है while electrons को NAD+ को transfer किया जाता है NADH बनने के लिए। यह pyruvate dehydrogenase complex (PDH complex) द्वारा catalyze होता है mitochondrial matrix में। Products: acetyl-CoA (2-carbon unit), CO2, NADH। यह Krebs cycle का gateway है क्योंकि acetyl-CoA cycle में enter करता है। Option A gluconeogenesis है। Option C anaerobic respiration है। Option D lipid breakdown है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q64",
+      "question": "Electron transport chain में ATP synthesis किस principle पर होता है?",
+      "options": [
+        "Direct electron-to-ATP conversion",
+        "Chemiosmotic hypothesis - electrons के oxidation से energy से protons को pump किया जाता है membrane across, proton gradient create होती है जो ATP synthase को drive करता है ATP synthesis के लिए",
+        "Glucose directly phosphorylated हो जाता है",
+        "Photosynthesis से direct energy transfer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Electron transport chain (inner mitochondrial membrane में) में electron carriers (NADH, FADH2) successively oxidized होते हैं, releasing energy जो protons को pump करता है matrix से inner membrane space में, एक proton gradient (electrochemical gradient) create करता है। यह gradient ATP synthase enzyme को drive करता है जो ADP + Pi को ATP में phosphorylate करता है। यह chemiosmotic hypothesis है (Mitchell, 1961) - energy से gradients बनते हैं जो chemical synthesis drive करते हैं। Option A direct conversion सच नहीं है। Option C substrate-level phosphorylation अलग process है। Option D photosynthesis में होता है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q65",
+      "question": "Rafinose एक trisaccharide है। इसका hydrolysis किस products देता है?",
+      "options": [
+        "Glucose, glucose, glucose",
+        "Glucose, fructose, galactose",
+        "Galactose, glucose, fructose",
+        "Cannot be determined"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rafinose (galactose-glucose-fructose) एक trisaccharide है जो plants में पाया जाता है। Complete hydrolysis (सभी glycosidic bonds को break करके) तीन monosaccharides देता है: galactose, glucose (sucrose portion से), aur fructose। Enzymes का sequential action चलता है - first alpha-galactosidase galactose remove करता है melibiose बनाने के लिए, फिर sucrase glucose aur fructose में break करता है। Option A/B गलत combinations हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q66",
+      "question": "Nitrogenous bases में कौन purines हैं?",
+      "options": [
+        "Thymine, Cytosine, Uracil",
+        "Adenine, Guanine",
+        "Adenine, Guanine, Cytosine",
+        "सभी bases purines हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Purines 6-membered aur 5-membered fused ring structure रखते हैं (total 9 atoms)। DNA/RNA में दो purines होते हैं: adenine (A) aur guanine (G)। Pyrimidines single 6-membered ring रखते हैं (6 atoms) - cytosine (C), thymine (T, DNA में), uracil (U, RNA में)। Option A pyrimidines list करता है। Option C adenine aur guanine सही हैं पर cytosine pyrimidine है। Option D सभी mixed हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q67",
+      "question": "Amino acids को classify करने का एक तरीका उनके side chains के आधार पर होता है। Hydrophobic amino acids में से कौन aromatic ring रखता है?",
+      "options": [
+        "Alanine, Valine",
+        "Leucine, Isoleucine",
+        "Phenylalanine, Tryptophan",
+        "Glycine, Proline"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aromatic hydrophobic amino acids bentzene/indole rings में side chains रखते हैं। Phenylalanine (Phe, F) - benzene ring वाला। Tryptophan (Trp, W) - indole ring वाला (fused benzene-pyrrole)। दोनों hydrophobic होते हैं लेकिन aromatic character से chemical interactions में भी रखते हैं। Option A/B aliphatic (non-aromatic) hydrophobic होते हैं। Option D polar या प्रेषक amino acids हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q68",
+      "question": "Serine aur threonine को कौन सी category में classify किया जाता है?",
+      "options": [
+        "Hydrophobic amino acids",
+        "Aromatic amino acids",
+        "Polar uncharged (hydroxyl containing) amino acids",
+        "Acidic amino acids"
+      ],
+      "correctIndex": 2,
+      "explanation": "Serine aur threonine दोनों hydroxyl (-OH) groups अपने side chains में रखते हैं। ये polar होते हैं लेकिन charged नहीं (pH ~7 पर)। Hydroxyl groups protein folding में hydrogen bonding में participate कर सकते हैं। Phosphorylation common modification है इन amino acids के लिए (protein regulation के लिए)। Option A hydrophobic नहीं होते। Option B aromatic नहीं होते। Option D acidic (negative) charged नहीं होते।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q69",
+      "question": "Ek polypeptide chain 150 amino acids लंबा है। इसमें कितने peptide bonds होंगे?",
+      "options": [
+        "150",
+        "149",
+        "151",
+        "152"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peptide bonds amino acids को link करते हैं। 150 amino acids के लिए: amino acids को connect करने के लिए 149 peptide bonds होंगे। सामान्यतः: n amino acids = (n-1) peptide bonds। First amino acid का amino group aur last amino acid का carboxyl group होता है (N-terminal aur C-terminal unpaired)। Option A aur C/D गलत counts हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q70",
+      "question": "बायोलॉजिकल membranes में phospholipid bilayer की कौन सी property membrane को semi-permeable बनाता है?",
+      "options": [
+        "Hydrophilic heads outward facing होना",
+        "Hydrophobic tails inward directing होना जो water-soluble substances को permeation resist करता है",
+        "Cholesterol molecules को contain करना",
+        "Proteins को embed करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phospholipid bilayer की hydrophobic tails (fatty acid chains) inward direct होती हैं - यह hydrophobic barrier create करती है। Small nonpolar molecules (O2, CO2) आसानी से diffuse कर सकते हैं, लेकिन large polar/ionic molecules (sugars, ions) directly permeate नहीं कर सकते - उन्हें transport proteins चाहिए। यह selectivity semi-permeability देता है। Option A structural feature है। Option C cholesterol fluidity modulate करता है लेकिन primiary barrier nहीं। Option D proteins transport के लिए हैं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q71",
+      "question": "Ascorbic acid (विटामин C) का biochemical role क्या है?",
+      "options": [
+        "Direct energy source (ATP बनाता है)",
+        "Reducing agent - collagen synthesis में cofactor (hydroxylation), antioxidant (free radicals से protect करता है)",
+        "Structural protein (collagen part)",
+        "Enzyme cofactor sirf electron transport chain में"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ascorbic acid (vitamin C) एक essential micronutrient है जो reducing (antioxidant) properties रखता है। Major roles: (1) collagen synthesis में - prolyl hydroxylase aur lysyl hydroxylase के लिए cofactor (proline aur lysine hydroxylate करने के लिए); (2) iron absorption (Fe3+ को Fe2+ में reduce करना); (3) free radical scavenging; (4) immune function। Humans vitamin C synthesize नहीं कर सकते (evolutionary loss of gulonolactone oxidase) तो dietary source जरूरी है (scurvy disease बिना इसके)। Option A direct energy source नहीं। Option C collagen component है न कि vitamin C self। Option D electron transport में नहीं आसानी से involve होता।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q72",
+      "question": "Pantothenic acid (विटामिन B5) कौन से महत्वपूर्ण molecule का precursor है?",
+      "options": [
+        "NAD+",
+        "Coenzyme A (CoA)",
+        "Thiamine pyrophosphate (TPP)",
+        "Biotin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pantothenic acid विटामिन B5 है जो CoA (coenzyme A) का precursor है। CoA acetyl group transfer में essential है - Krebs cycle (acetyl-CoA), fatty acid synthesis, cholesterol synthesis, acetylcholine synthesis - सभी में। हर cell हजारों reactions करता है जिसमें CoA involved होता है। Deficiency rare है क्योंकि widespread distribution है foods में। Option A NAD+ niacin से बनता है। Option C thiamine (B1) से। Option D biotin separate vitamin है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q73",
+      "question": "Glycosylation protein modification क्या है aur यह कहाँ होता है?",
+      "options": [
+        "Amino acids को अलग-अलग करना",
+        "Carbohydrate addition (monosaccharides की chains) protein side chains पर (N-glycosylation: asparagine पर; O-glycosylation: serine/threonine पर), endoplasmic reticulum aur Golgi apparatus में होता है",
+        "Protein का complete degradation",
+        "DNA-protein binding"
+      ],
+      "correctIndex": 1,
+      "explanation": "Glycosylation post-translational protein modification है जहाँ carbohydrate units (sugars) protein के amino acid side chains से attach होते हैं। N-glycosylation asparagine के amide group पर होता है (typically N-X-S/T motif)। O-glycosylation serine ya threonine के hydroxyl group पर होता है। यह ER में शुरू होता है (N-linked oligosaccharides translocation के दौरान), फिर Golgi apparatus में remodeled होता है। Glycoproteins important होते हैं cell recognition, immune response, protein stability के लिए। Option A deglycosylation होगा। Option C degradation है। Option D DNA binding separate process है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q74",
+      "question": "Ubiquitination protein modification क्या है aur उसका purpose क्या है?",
+      "options": [
+        "Protein को RNA से attach करना",
+        "Ubiquitin (small regulatory protein) को target protein के lysine residues से attach करना - proteasomal degradation के लिए marking करता है या cellular localization/signaling modulate करता है",
+        "Protein phosphorylation",
+        "DNA repair"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ubiquitination एक post-translational modification है जहाँ ubiquitin (76 amino acid protein) covalently target protein से attach होता है isopeptide bond के माध्यम से (lysine residues के epsilon-amino groups पर)। E1 (ubiquitin-activating), E2 (ubiquitin-conjugating), E3 (ubiquitin ligase) enzymes की cooperation से होता है। Functions: (1) proteasomal degradation marking (polyubiquitin chains lys48 linkage); (2) cell signaling aur localization (monoubiquitination); (3) DNA damage response। यह हजारों cellular processes में major role play करता है। Option A RNA attachment separate। Option C phosphorylation अलग modification। Option D DNA repair में involved हो सकता है पर sirf यह purpose नहीं।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q75",
+      "question": "पॉलीमरेज चेन रिएक्शन (PCR) biochemistry में कौन सा DNA manipulation करता है?",
+      "options": [
+        "DNA को directly protein में translate करता है",
+        "Specific DNA sequence को exponentially amplify करता है repeated cycles (denaturation, annealing, extension) द्वारा - polymerase, primers, thermal cycling से",
+        "DNA को RNA में convert करता है",
+        "Proteins को synthesize करता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "PCR (Polymerase Chain Reaction) molecular biology में most important technique है जो DNA को amplify करता है। Mechanism: (1) Denaturation (94-95°C) - double strand separate होता है; (2) Annealing (50-65°C) - primers target sequence के complementary single strand से bind होते हैं; (3) Extension (72°C) - DNA polymerase (Taq) primers से नया DNA synthesize करता है। 30-35 cycles के बाद, original DNA copy ~109 गुना amplify होता है (exponential amplification 2^n)। Applications: cloning, mutation detection, pathogen identification, forensics। Option A transcription translation है। Option C reverse transcription है। Option D direct protein synthesis नहीं है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q76",
+      "question": "Nucleoside aur nucleotide में क्या difference है?",
+      "options": [
+        "कोई difference नहीं है, same चीज है",
+        "Nucleoside = nitrogenous base + sugar; nucleotide = nitrogenous base + sugar + phosphate group(s)",
+        "Nucleoside DNA में, nucleotide RNA में है",
+        "Nucleotide sirf purine base, nucleoside sirf pyrimidine base"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nucleosides aur nucleotides में phosphate group की presence/absence से difference है। Nucleoside = nitrogenous base + pentose sugar (ribose/deoxyribose) N-glycosidic bond के through। Nucleotide = nucleoside + phosphate group(s) - एक phosphate (nucleotide monomer), दो phosphates (nucleotide diphosphate), या तीन phosphates (nucleotide triphosphate जैसे ATP)। Nucleotides DNA/RNA polymerization के building blocks होते हैं, nucleosides विटामिन aur metabolic intermediates हो सकते हैं। Option A गलत। Option C दोनों DNA aur RNA में होते हैं। Option D base type independent है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q77",
+      "question": "ATP hydrolysis से कितनी energy release होती है? (Standard conditions)",
+      "options": [
+        "~3.5 kcal/mol",
+        "~7.3 kcal/mol",
+        "~30 kcal/mol",
+        "~0.5 kcal/mol"
+      ],
+      "correctIndex": 1,
+      "explanation": "ATP hydrolysis (ATP → ADP + Pi) standard conditions (25°C, pH 7, 1 M concentrations) में ~7.3 kcal/mol (~30.5 kJ/mol) energy release करता है। यह 'high-energy' phosphate bond होता है क्योंकि hydrolysis बहुत exergonic होता है। Cellular conditions में actual ΔG ज्यादा negative होता है (concentrations different होते हैं)। यह energy cellular work drive करता है - mechanical (muscle contraction), osmotic (ion pumping), synthetic (biosynthesis)। Option A underestimate है। Option C overestimate है। Option D बहुत कम है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q78",
+      "question": "Citrate synthase reaction citric acid cycle का first step है। इसमें कौन सी एनजाइम cofactor जरूरी है?",
+      "options": [
+        "NAD+",
+        "FAD",
+        "Coenzyme A (CoA)",
+        "ATP"
+      ],
+      "correctIndex": 2,
+      "explanation": "Citrate synthase acetyl-CoA (from pyruvate या fatty acid oxidation) को oxaloacetate (4-carbon Krebs intermediate) से condense करता है citrate (6-carbon) बनने के लिए। CoA एक cofactor नहीं है बल्कि acetyl group को carry करता है acetyl-CoA में। Reaction: acetyl-CoA + oxaloacetate + H2O → citrate + CoA + H+। NAD+ aur FAD oxidized coenzymes हैं जो electron transfer में रोल करते हैं (later Krebs steps में), ATP यहाँ direct role नहीं। Option C सही है क्योंकि CoA युक्त है acetyl-CoA substrates में।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q79",
+      "question": "संभव का मतलब है बहुत बड़ी संख्या में। Permutations में 20 amino acids से protein की कितनी variations संभव हैं?",
+      "options": [
+        "20 × 20 = 400",
+        "20^100 (100 amino acid protein के लिए)",
+        "20! only",
+        "Cannot be calculated"
+      ],
+      "correctIndex": 1,
+      "explanation": "Protein diversity 20 amino acids की permutations से आता है। n लंबाई वाला protein के लिए, possible sequences = 20^n। 100 amino acid protein के लिए: 20^100 ≈ 10^130 - यह astronomical number है (universe में atoms की संख्या ~10^80 है)। यह mathematical diversity बताता है कि कितने different proteins possible हैं। लेकिन natural proteins sirf fraction हैं यह space का (evolutionary constraints, functional selection, thermodynamic stability से)। Option A sirf 2 position होगा। Option C permutation subset है। Option D calculation possible है।"
+    },
+    {
+      "id": "chem_biomolecules_biochemistry_q80",
+      "question": "Metabolic rate temperature पर कैसे depend करता है? Q10 coefficient क्या मतलब देता है?",
+      "options": [
+        "Temperature change से rate नहीं बदलता",
+        "Q10 = (rate at T+10°C) / (rate at T°C) - typically 2-3, मतलब हर 10°C वृद्धि पर metabolic rate 2-3 गुना बढ़ता है",
+        "Q10 sirf freezing point पर applicable है",
+        "Temperature बढ़ाने से metabolism हमेशा कम होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Q10 (temperature quotient) एक measure है कि कैसे metabolic rate (या किसी भी biological rate) temperature से affect होता है। Definition: Q10 = (reaction rate at T+10°C) / (reaction rate at T°C)। Typically Q10 = 2-3 होता है जीवन के ज्यादातर processes के लिए, मतलब हर 10°C temperature बढ़ाने पर rate 2-3 गुना बढ़ता है। यह enzymatic catalysis aur molecular collision frequency पर depend करता है। Cold-blooded animals (reptiles, fish) lower body temperature पर lower metabolic rates रखते हैं warm-blooded animals (mammals) से। Option A temperature effect है। Option C freezing-specific नहीं है। Option D high temperature पर denaturation से rate कम होता है।"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ This file is auto-loaded by Claude Code whenever work happens in this directory.
 
 ## What this is
 
-A quiz/practice-test system for **ITI Electronic Mechanic / Mechanic Radio & TV** trade syllabus (see `docs/syllabus.txt`). Fully client-side (no backend, no login) — built to deploy as a static site on Render.
+A quiz/practice-test system for **Lab Assistant (Science)** exam syllabus (Chemistry / Physics / Mathematics; see `docs/syllabus.txt`). Fully client-side (no backend, no login) — built to deploy as a static site on Render.
 
 ## Tech stack
 
@@ -18,35 +18,47 @@ No server, no database service, no user accounts. Everything (question bank + hi
 
 ## Data: the question bank
 
-- `public/questions/manifest.json` — master index: 19 subject/unit groups (16 trade units + Mathematics + Physics + Chemistry), each with a list of topics (`{id, name, file}`).
-- `public/questions/<UnitFolder>/<topic>.json` — one file per topic, each containing **exactly 30 questions**. Schema per question:
+- `public/questions/manifest.json` — master index: 3 subjects (Chemistry / Physics / Mathematics) × 27 units (12 Chem + 7 Phys + 8 Math) × ~100 topics total, each with a list of topics (`{id, name, file}`).
+- `public/questions/<SubjectFolder>/<unit>.json` — one file per topic, each containing **exactly 80 questions**. Schema per question:
   ```json
-  { "id": "...", "question": "...", "options": ["...", "...", "...", "..."], "correctIndex": 0, "explanation": "..." }
+  { "id": "...", "question": "...", "options": ["...", "...", "...", "..."], "correctIndex": 0, "explanation": "... (step-by-step for numericals)" }
   ```
-- `public/questions/all-questions.json` — a generated, flattened merge of every topic file (all questions tagged with unit/topic metadata), used for whole-syllabus / Practice Set sampling so the app doesn't need 170 separate fetches. **Regenerate this whenever a topic file changes** by running:
+- Each question tagged with: `subject` (Chemistry/Physics/Mathematics), `unitId`, `unitName`, `topicId`, `topicName`.
+- `public/questions/all-questions.json` — a generated, flattened merge of every topic file (all questions tagged with unit/topic/subject metadata), used for whole-syllabus / Practice Set sampling. **Regenerate this whenever a topic file changes** by running:
   ```
   node scripts/merge-questions.mjs
   ```
-- Total: **170 topics × 30 questions = 5,100 questions**.
-- `docs/GENERATION_SPEC.md` — the exact rules used to generate every question (format, difficulty, language). If more questions are ever added by hand or by an agent, follow this spec.
+- Total: **100 topics × 80 questions = 8,000 questions** (60% Chemistry 4800, 20% Physics 1600, 20% Maths 1600).
+- `docs/GENERATION_SPEC.md` — the exact rules used to generate every question (format, difficulty, language, numerical solution style, PYQ research approach). If more questions are ever added by hand or by an agent, follow this spec.
 
 ### CRITICAL language rule
 
-Every question, option, and explanation is written in **Devanagari Hindi**, with **technical terms kept in English** embedded inside the Hindi sentence (e.g. Transistor, forward bias, op-amp, IGBT, RTD, selling price). Do NOT translate technical terms into Hindi — the target user learned them only in English. Chemistry element/compound names stay in English with standard symbols/formulas (Sodium (Na), H2SO4). This is a hard requirement carried over from the design conversation — see `docs/PROJECT_HISTORY.md` for why.
+Every question, option, and explanation is written in **Devanagari Hindi**, with **technical terms kept in English** embedded inside the Hindi sentence (e.g. hybridization, Nernst equation, Reynolds number, eigenvalue). Do NOT translate technical terms into Hindi — the target user learned them only in English. Chemistry element/compound names stay in English with standard symbols/formulas (Sodium (Na), H2SO4). This is a hard requirement — see `docs/PROJECT_HISTORY.md` for why.
+
+### Difficulty and numerical explanations (NEW)
+
+Every topic file contains a **mixed difficulty spread** across the 80 questions:
+- ~40% at **11th/12th board level (NCERT+)** — standard board exam difficulty.
+- ~40% at **GATE exam level** — multi-concept, applied, numerical-heavy.
+- ~20% at **JEE Mains style** — sharper single-concept numericals (NOT JEE Advanced).
+
+All **numerical questions (physics numericals, math problems, chemistry pH/colligative-property calculations, rate-law derivations, etc.) must include full step-by-step worked solutions in the explanation** — formula, substitution, intermediate steps, final answer. This is essential for learning from mistakes.
+
+All questions were calibrated by web-searching authentic **GATE / JEE Mains previous-year questions** on each topic to match authentic style and difficulty. No questions were copied verbatim; all are original.
 
 ## Finalized product spec (build against this)
 
-**Modes:** Topic-wise, Unit-wise, Multi-Unit, Custom (topic-level tree picker), Practice Sets (1–30), History.
+**Modes:** Topic-wise, Unit-wise, Multi-Unit, Custom (topic-level tree picker), Practice Sets (1–50), History.
 
 **Two behavior modes:**
 - **Learning Mode** (Topic / Unit / Multi-Unit / Custom): pick an option → immediate correct/wrong feedback + explanation shown → answer locks. Previous/Next both navigate freely.
-- **Exam Mode** (Practice Sets 1–30): no feedback until final Submit. Previous/Next can freely change answers before submitting. Full result + review only appears after Submit.
+- **Exam Mode** (Practice Sets 1–50): no feedback until final Submit. Previous/Next can freely change answers before submitting. Full result + review only appears after Submit.
 
 **Timer:** user sets it (or "No Timer") in every mode, including Practice Sets. When it hits zero: **show a warning only** — do NOT auto-submit. User must submit manually.
 
-**Practice Sets (1–30):** these are **not** pre-baked fixed content — each is just a labeled entry point. Every time one is played (first time or retry), it draws **100 fresh random questions from the full 5,100-question pool**. All 30 sets are functionally identical; only the label differs (for history/tracking purposes).
+**Practice Sets (1–50):** these are **not** pre-baked fixed content — each is just a labeled entry point. Every time one is played (first time or retry), it draws **100 fresh random questions from the full 8,000-question pool with fixed subject composition: 60 Chemistry + 20 Physics + 20 Mathematics**. All 50 sets are functionally identical; only the label differs (for history/tracking purposes).
 
-**Question count logic:** every topic has exactly 30 questions, so max-available for any selection = `30 × number of selected topics`. No need to fetch files just to compute a max.
+**Question count logic:** every topic has exactly 80 questions, so max-available for any selection = `80 × number of selected topics`. No need to fetch files just to compute a max.
 
 **History:** every attempt (any mode) is saved to the sql.js database with a full snapshot (each question + user's answer + correct answer + explanation) plus a `retry_config_json` describing how to regenerate the same scope with fresh random questions. History is **read-only for review**; the **Retry** button re-runs the same mode/scope/question-count/timer but with a brand-new random draw (never replays the literal same questions) and creates a new history entry — old entries are never deleted by Retry.
 
@@ -57,20 +69,20 @@ Every question, option, and explanation is written in **Devanagari Hindi**, with
 ```
 quiz-app/
   docs/
-    syllabus.txt            # original trade syllabus (source of truth for topics)
-    GENERATION_SPEC.md       # exact spec used to generate the question bank
-    PROJECT_HISTORY.md       # full narrative of the project's design conversation — keep updated
+    syllabus.txt              # Lab Assistant (Science) syllabus (source of truth for topics)
+    GENERATION_SPEC.md         # exact spec used to generate the question bank
+    PROJECT_HISTORY.md         # full narrative of the project's design conversation — keep updated
   public/
     sql-wasm.wasm
     questions/
       manifest.json
-      all-questions.json     # generated — see scripts/merge-questions.mjs
-      Unit1_.../*.json ... Unit16_.../*.json
-      General_Mathematics/*.json
-      General_Physics/*.json
-      General_Chemistry/*.json
+      all-questions.json       # generated — see scripts/merge-questions.mjs
+      Chemistry_Unit1_*/*.json ... Chemistry_Unit12_*/*.json
+      Physics_Unit1_*/*.json ... Physics_Unit7_*/*.json
+      Maths_Unit1_*/*.json ... Maths_Unit8_*/*.json
   scripts/
-    merge-questions.mjs       # rebuilds all-questions.json from manifest + topic files
+    merge-questions.mjs        # rebuilds all-questions.json from manifest + topic files
+    copy-sqljs-wasm.mjs        # copies sql.js wasm variants for cross-platform builds
   src/
     db/          # sql.js init + persistence, history CRUD
     data/        # question bank loading/sampling helpers

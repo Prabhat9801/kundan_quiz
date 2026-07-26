@@ -1,0 +1,968 @@
+{
+    "unit":  "phy_u6",
+    "unitName":  "Oscillations and Waves",
+    "topic":  "sound_acoustics",
+    "topicName":  "Sound \u0026 Acoustics",
+    "questions":  [
+                      {
+                          "id":  "phy_sound_acoustics_q1",
+                          "question":  "20°C पर air में sound wave की speed लगभग कितनी होती है?",
+                          "options":  [
+                                          "340 m/s",
+                                          "440 m/s",
+                                          "240 m/s",
+                                          "500 m/s"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "20°C temperature पर air में sound wave की speed लगभग 340 m/s होती है। यह speed temperature के साथ बदलता है। Formula: v = 331 + 0.6t (जहाँ t, °C में temperature है)। 20°C के लिए: v = 331 + 0.6(20) = 331 + 12 = 343 m/s ≈ 340 m/s।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q2",
+                          "question":  "एक sound wave की frequency 512 Hz है। यदि air में इस wave की wavelength 0.664 m है, तो air में sound की speed क्या होगी?",
+                          "options":  [
+                                          "340 m/s",
+                                          "512 m/s",
+                                          "0.664 m/s",
+                                          "256 m/s"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Wave equation: v = f × λ\nजहाँ: f = frequency = 512 Hz, λ = wavelength = 0.664 m\nv = 512 × 0.664 = 339.968 ≈ 340 m/s\n\nयह standard room temperature पर air में sound की speed है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q3",
+                          "question":  "Sound wave में आने वाली कौन सी भौतिक राशि एक vibrating source के vibration की frequency से सीधे proportional होती है?",
+                          "options":  [
+                                          "frequency",
+                                          "wavelength",
+                                          "amplitude",
+                                          "velocity"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Sound wave की frequency, vibrating source के vibration की frequency के बराबर होती है। यदि source 256 बार प्रति second vibrate करता है, तो sound wave की frequency भी 256 Hz होगी। Wavelength और velocity source की vibration frequency से सीधे proportional नहीं होते।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q4",
+                          "question":  "दो media में sound की speed का ratio 3:2 है। यदि पहले medium में wavelength 1.5 m है, तो दूसरे medium में wavelength क्या होगा (frequency same है)?",
+                          "options":  [
+                                          "1.0 m",
+                                          "2.25 m",
+                                          "1.5 m",
+                                          "3.0 m"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "चूंकि frequency दोनों media में same है:\nv = f × λ\nλ ∝ v (constant frequency पर)\n\nv₁/v₂ = λ₁/λ₂ = 3/2\nλ₂ = λ₁ × (v₂/v₁) = 1.5 × (2/3) = 1.0 m\n\nजब sound wave एक medium से दूसरे में जाता है, तो frequency constant रहता है लेकिन wavelength बदलता है क्योंकि speed बदलता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q5",
+                          "question":  "एक tuning fork की frequency 256 Hz है। इस fork के लिए air में wavelength लगभग कितना होगा? (v_sound = 340 m/s)",
+                          "options":  [
+                                          "1.33 m",
+                                          "256 m",
+                                          "340 m",
+                                          "86784 m"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Wave equation से:\nλ = v/f = 340/256 = 1.328 ≈ 1.33 m\n\nयह एक मध्यम frequency के लिए typical wavelength है। Higher frequency के लिए wavelength छोटी होगी और lower frequency के लिए बड़ी होगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q6",
+                          "question":  "Sound wave की intensity का SI unit क्या है?",
+                          "options":  [
+                                          "W/m²",
+                                          "Hz",
+                                          "dB",
+                                          "m/s"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Intensity का SI unit Watt per square meter (W/m²) है। यह energy per unit time per unit area को represent करता है। Intensity = Power/Area = P/A। Decibel (dB) intensity के level को measure करने के लिए logarithmic scale है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q7",
+                          "question":  "एक sound source से 10 m की distance पर intensity 0.01 W/m² है। अगर distance बढ़ाकर 20 m कर दी जाए, तो नई intensity क्या होगी?",
+                          "options":  [
+                                          "0.0025 W/m²",
+                                          "0.001 W/m²",
+                                          "0.04 W/m²",
+                                          "0.005 W/m²"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Intensity inverse square law follow करती है:\nI ∝ 1/r²\n\nI₁/I₂ = (r₂/r₁)²\n0.01/I₂ = (20/10)² = 4\nI₂ = 0.01/4 = 0.0025 W/m²\n\nजब distance दोगुनी हो जाती है, तो intensity चौथाई हो जाती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q8",
+                          "question":  "Sound intensity का formula निम्नलिखित में से कौन सा है?",
+                          "options":  [
+                                          "I = (1/2)ρvω²A²",
+                                          "I = ρvω²A",
+                                          "I = ρv²A²",
+                                          "I = vωA"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Sound intensity का complete formula:\nI = (1/2)ρvω²A²\n\nजहाँ:\nρ = medium की density\nv = sound की velocity\nω = angular frequency = 2πf\nA = amplitude\n\nयह formula sound wave की energy को describe करता है। ध्यान दें कि यह ω² और A² पर निर्भर करता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q9",
+                          "question":  "Decibel scale में sound का intensity level किस reference intensity पर based होता है?",
+                          "options":  [
+                                          "10⁻¹² W/m²",
+                                          "10⁻⁶ W/m²",
+                                          "1 W/m²",
+                                          "10⁻³ W/m²"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Decibel scale:\nβ (dB) = 10 log₁₀(I/I₀)\n\nजहाँ I₀ = 10⁻¹² W/m² = threshold of hearing (20 μPa के pressure level के बराबर)\n\nयह reference intensity human ear की सबसे कम सुनने की क्षमता को represent करता है। Standard atmosphere में यह value 10⁻¹² W/m² है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q10",
+                          "question":  "एक sound का intensity level 60 dB है। इस sound की actual intensity क्या होगी? (I₀ = 10⁻¹² W/m²)",
+                          "options":  [
+                                          "10⁻⁶ W/m²",
+                                          "10⁻¹² W/m²",
+                                          "10⁻¹⁰ W/m²",
+                                          "10⁻¹¹ W/m²"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Decibel formula से:\nβ = 10 log₁₀(I/I₀)\n60 = 10 log₁₀(I/10⁻¹²)\n6 = log₁₀(I/10⁻¹²)\n10⁶ = I/10⁻¹²\nI = 10⁶ × 10⁻¹² = 10⁻⁶ W/m²\n\nतो 60 dB की intensity 10⁻⁶ W/m² है। यह सामान्य conversation की intensity है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q11",
+                          "question":  "Loudness और intensity में मुख्य अंतर यह है कि:",
+                          "options":  [
+                                          "Loudness subjective है, intensity objective है",
+                                          "Loudness objective है, intensity subjective है",
+                                          "ये दोनों same हैं",
+                                          "Loudness का कोई physical meaning नहीं है"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Loudness (तीव्रता) - यह एक subjective sensation है जो human ear के लिए specific है। यह हर व्यक्ति के लिए अलग हो सकता है।\n\nIntensity - यह एक objective physical quantity है जो W/m² में measure होती है। यह sound wave की energy को measure करता है।\n\nएक ही intensity के sound को अलग-अलग व्यक्ति अलग तरह से सुन सकते हैं क्योंकि उनकी ear sensitivity अलग होती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q12",
+                          "question":  "Doppler effect में, जब source observer की ओर move करता है, तो:",
+                          "options":  [
+                                          "Frequency बढ़ता है",
+                                          "Frequency घटता है",
+                                          "Frequency constant रहता है",
+                                          "Wavelength बढ़ता है"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Doppler Effect:\n- जब source observer की ओर आता है: frequency बढ़ता है, wavelength घटता है\n- जब source observer से दूर जाता है: frequency घटता है, wavelength बढ़ता है\n\nObserver सुनता है:\nf\u0027 = f(v ± v_observer)/(v ∓ v_source)\n\nजहाँ v sound की speed है। \u0027+\u0027 sign जब observer towards source move करता है और \u0027-\u0027 sign जब source towards observer move करता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q13",
+                          "question":  "एक ambulance तेजी से observer की ओर आ रही है। Ambulance के siren की actual frequency 1000 Hz है। Observer को सुनाई देने वाली frequency क्या होगी?",
+                          "options":  [
+                                          "1000 Hz से अधिक",
+                                          "1000 Hz के बराबर",
+                                          "1000 Hz से कम",
+                                          "Zero Hz"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Doppler Effect से:\nजब source observer की ओर आता है, तो:\nf\u0027 = f × v/(v - v_source)\n\nचूंकि denominator में से v_source को घटाया जाता है, denominator छोटा हो जाता है, इसलिए f\u0027 \u003e f।\n\nतो observer को 1000 Hz से ज्यादा frequency सुनाई देगी। जब ambulance दूर चली जाती है, तो frequency कम हो जाती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q14",
+                          "question":  "Resonance किसे कहते हैं?",
+                          "options":  [
+                                          "जब vibrating frequency, natural frequency के बराबर हो",
+                                          "जब amplitude maximum हो",
+                                          "जब velocity constant हो",
+                                          "जब frequency zero हो"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Resonance तब होता है जब external vibration की frequency, system की natural frequency के बराबर हो जाती है। इस स्थिति में amplitude maximum होता है और energy transfer maximum होता है।\n\nExample: Glass को sound की specific frequency से vibrate करने से यह break हो सकता है क्योंकि resonance के कारण उसका amplitude बहुत बढ़ जाता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q15",
+                          "question":  "एक open pipe की length 0.85 m है। इस pipe में sound की fundamental frequency क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "200 Hz",
+                                          "100 Hz",
+                                          "400 Hz",
+                                          "50 Hz"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Open pipe के लिए:\nFundamental frequency (1st harmonic):\nf₁ = v/(2L)\n\nजहाँ L = length = 0.85 m, v = 340 m/s\nf₁ = 340/(2 × 0.85) = 340/1.7 = 200 Hz\n\nOpen pipe के दोनों सिरों पर antinodes होते हैं, इसलिए सबसे छोटी wavelength 2L होती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q16",
+                          "question":  "एक closed pipe की length 0.425 m है। इसकी fundamental frequency क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "200 Hz",
+                                          "400 Hz",
+                                          "100 Hz",
+                                          "50 Hz"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Closed pipe के लिए:\nFundamental frequency (1st harmonic):\nf₁ = v/(4L)\n\nजहाँ L = length = 0.425 m, v = 340 m/s\nf₁ = 340/(4 × 0.425) = 340/1.7 = 200 Hz\n\nClosed pipe में एक सिरे पर node (बंद सिरा) और दूसरे पर antinode (खुला सिरा) होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q17",
+                          "question":  "Open pipe और closed pipe के लिए, समान length पर किसकी fundamental frequency अधिक होगी?",
+                          "options":  [
+                                          "Open pipe की",
+                                          "Closed pipe की",
+                                          "दोनों की समान होगी",
+                                          "Frequency length पर नहीं depend करती"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "समान length L के लिए:\nOpen pipe: f = v/(2L)\nClosed pipe: f = v/(4L)\n\nSince 1/(2L) \u003e 1/(4L), open pipe की frequency अधिक होगी।\n\nMathematically: f_open/f_closed = [v/(2L)]/[v/(4L)] = 2\n\nतो open pipe की frequency closed pipe की frequency से दोगुनी होगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q18",
+                          "question":  "दो sound waves जो एक दूसरे के विपरीत दिशा में travel कर रहे हैं। उनके overlap करने से क्या बनेगा?",
+                          "options":  [
+                                          "Standing wave",
+                                          "Traveling wave",
+                                          "Longitudinal wave",
+                                          "Transverse wave"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "जब दो समान frequency और amplitude की waves एक दूसरे के opposite direction में travel करती हैं, तो उनके superposition से standing wave बनता है।\n\nStanding wave में:\n- Nodes: ऐसे बिंदु जहाँ कणों का vibration zero है\n- Antinodes: ऐसे बिंदु जहाँ कणों का vibration maximum है\n\nपाइप में air column का resonance standing waves के कारण होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q19",
+                          "question":  "दो sound waves को superpose करने पर beats बनते हैं। Beats की frequency किस बात पर depend करती है?",
+                          "options":  [
+                                          "दोनों waves की frequency के difference पर",
+                                          "दोनों waves की frequency के sum पर",
+                                          "दोनों waves की frequency के product पर",
+                                          "Wave की amplitude पर"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "जब दो slightly different frequencies की sound waves superpose करती हैं, तो beats बनती हैं।\n\nBeat frequency:\nf_beat = |f₁ - f₂|\n\nजहाँ f₁ और f₂ दोनों sources की frequencies हैं।\n\nExample: अगर दो tuning forks की frequencies 256 Hz और 260 Hz हैं, तो beat frequency = |256 - 260| = 4 Hz। यानी हम एक दूसरे को cancel करने और reinforce करने वाली 4 बार per second की intensity सुनेंगे।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q20",
+                          "question":  "Echo क्या है?",
+                          "options":  [
+                                          "Sound wave का reflection जो obstacle से वापस आता है",
+                                          "Sound wave का refraction",
+                                          "Sound wave का diffraction",
+                                          "Sound wave का absorption"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Echo - यह sound wave का reflection है जो किसी hard surface (obstacle) से bounce करके वापस आता है।\n\nEcho सुनने के लिए:\n- Obstacle से distance कम से कम 17 m होनी चाहिए (ताकि sound travel करके वापस आने में 0.1 second से अधिक लगे, क्योंकि human ear 0.1 second से कम समय के बाद आने वाली sound को अलग नहीं कर सकता)\n- v = 340 m/s पर, 0.1 second में sound 34 m travel करता है, तो 17 m की return distance चाहिए\n\nReverberation जब echo की delay बहुत कम हो।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q21",
+                          "question":  "एक व्यक्ति एक cliff के सामने खड़ा है और शोर करता है। उसे echo सुनाई देने में 4 second लगते हैं। Cliff की distance क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "680 m",
+                                          "340 m",
+                                          "1360 m",
+                                          "170 m"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Echo के लिए, sound को cliff तक जाना पड़ता है और वापस आना पड़ता है। कुल distance = 2d (जहाँ d, cliff की actual distance है)\n\nव्यक्ति से cliff तक जाने का समय = 2 second\nव्यक्ति से cliff तक वापसी का समय = 2 second\nकुल समय = 4 second\n\nDistance = Speed × Time\n2d = 340 × 4 = 1360 m\nd = 680 m\n\nतो cliff की distance 680 m है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q22",
+                          "question":  "String में waves के propagation के लिए speed किस चीज पर depend करती है?",
+                          "options":  [
+                                          "Tension और linear mass density पर",
+                                          "केवल frequency पर",
+                                          "केवल amplitude पर",
+                                          "केवल temperature पर"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "String में wave की speed:\nv = √(T/μ)\n\nजहाँ:\nT = tension in the string\nμ = linear mass density = mass/length\n\nअगर tension बढ़ता है, तो speed बढ़ता है।\nअगर mass density बढ़ता है, तो speed घटता है।\n\nFrequency, amplitude, और temperature string waves की speed को directly affect नहीं करते। ये सभी factors wave के propagation को affect करते हैं लेकिन उसी medium में।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q23",
+                          "question":  "एक string पर wave की frequency 100 Hz है और wavelength 2 m है। String में tension F और linear mass density μ हैं। अगर tension को 4 गुना बढ़ा दिया जाए, तो नई frequency क्या होगी? (wavelength constant रहता है)",
+                          "options":  [
+                                          "200 Hz",
+                                          "400 Hz",
+                                          "100 Hz",
+                                          "50 Hz"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "String में wave के लिए:\nv = f × λ\nv = √(T/μ)\n\nइसलिए: f × λ = √(T/μ)\n\nजब tension को 4 गुना बढ़ाते हैं:\nT\u0027 = 4T\nv\u0027 = √(4T/μ) = 2√(T/μ) = 2v\n\nचूंकि wavelength constant है:\nf\u0027 × λ = 2 × f × λ\nf\u0027 = 2f = 2 × 100 = 200 Hz\n\nअतः नई frequency 200 Hz होगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q24",
+                          "question":  "Longitudinal waves में क्या होता है?",
+                          "options":  [
+                                          "कणों का oscillation wave के direction में होता है",
+                                          "कणों का oscillation wave के perpendicular होता है",
+                                          "कणों का कोई oscillation नहीं होता",
+                                          "कण wave से तेजी से चलते हैं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Longitudinal waves में:\n- कणों का oscillation (vibration) wave के propagation direction के साथ होता है (parallel)\n- Compression और rarefaction बनते हैं\n- Sound waves longitudinal waves होती हैं\n\nTransverse waves में:\n- कणों का oscillation wave के direction के perpendicular होता है\n- Crests और troughs बनते हैं\n- Light waves, water surface waves transverse waves होती हैं"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q25",
+                          "question":  "Sound wave के compression में क्या होता है?",
+                          "options":  [
+                                          "Pressure और density दोनों बढ़ते हैं",
+                                          "Pressure और density दोनों घटते हैं",
+                                          "Pressure बढ़ता है, density घटती है",
+                                          "दबाव में कोई परिवर्तन नहीं होता"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Compression region में:\n- Particles एक दूसरे के करीब आते हैं (density बढ़ती है)\n- Pressure बढ़ता है\n- Temperature भी बढ़ता है (adiabatic compression के कारण)\n\nRarefaction region में:\n- Particles एक दूसरे से दूर होते हैं (density घटती है)\n- Pressure घटता है\n- Temperature घटता है\n\nयह alternating pattern longitudinal wave की पहचान है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q26",
+                          "question":  "Sound absorption किस material में सबसे ज्यादा होता है?",
+                          "options":  [
+                                          "Porous materials (foam, wool)",
+                                          "Hard surfaces (concrete, marble)",
+                                          "Metal sheets",
+                                          "Glass"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Sound absorption porous materials (foam, wool, cork, fiberglass) में सबसे ज्यादा होता है क्योंकि:\n\n1. Sound waves pores में travel करती हैं\n2. Multiple reflections internal surfaces पर होते हैं\n3. Friction से sound energy heat में convert हो जाती है\n4. Sound wave attenuate हो जाती है\n\nHard surfaces (concrete, marble, glass, metal) sound को reflect करते हैं, absorb नहीं करते। यही वजह है कि concert halls और recording studios में acoustic foam का use होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q27",
+                          "question":  "Mach number क्या है?",
+                          "options":  [
+                                          "Object की speed का ratio sound की speed से",
+                                          "Sound की frequency",
+                                          "Distance का ratio wavelength से",
+                                          "Pressure का ratio density से"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Mach number (Ma) = Object की speed / Sound की speed\nMa = v_object / v_sound\n\nMa = 1: Object sound की speed से चल रहा है (sonic speed)\nMa \u003e 1: Object sound की speed से अधिक तेजी से चल रहा है (supersonic)\nMa \u003c 1: Object sound की speed से कम तेजी से चल रहा है (subsonic)\n\nExample: Fighter jets supersonic speed पर चलते हैं (Ma \u003e 1), जिससे shock waves बनते हैं।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q28",
+                          "question":  "Sound wave के लिए interference तब होता है जब:",
+                          "options":  [
+                                          "दो waves को superpose किया जाए",
+                                          "एक wave reflect हो",
+                                          "Wave का frequency बदले",
+                                          "Wave का speed बदले"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Interference:\n- Constructive interference: जब दोनों waves in-phase हों, तो amplitude add होता है\n- Destructive interference: जब दोनों waves out-of-phase हों (phase difference = π), तो amplitude cancel हो जाता है\n\nInterference के लिए दोनों waves:\n- Same frequency होनी चाहिए\n- Coherent होनी चाहिए (constant phase difference)\n- Overlap करनी चाहिए\n\nSound के लिए दो speakers से same frequency की sound निकाली जाए तो certain locations पर loud sound होगी (constructive) और certain locations पर silence (destructive)।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q29",
+                          "question":  "दो identical sound sources को phase में रखकर एक दूसरे से 1 m distance पर रख दिया जाए। Frequency 340 Hz है। Sound में constructive interference किन points पर होगा?",
+                          "options":  [
+                                          "जहाँ path difference = λ, 2λ, 3λ... हो",
+                                          "जहाँ path difference = λ/2, 3λ/2... हो",
+                                          "सभी जगह समान हो",
+                                          "किसी जगह नहीं"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "पहले wavelength निकालते हैं:\nλ = v/f = 340/340 = 1 m\n\nConstructive interference के लिए:\nPath difference = nλ = n × 1 m (जहाँ n = 0, 1, 2, 3...)\n\nतो constructive interference उन points पर होगा जहाँ दोनों sources से distance का difference 0 m, 1 m, 2 m, 3 m... होगा।\n\nDestructive interference जहाँ path difference = (n + 1/2)λ हो।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q30",
+                          "question":  "एक tuning fork (256 Hz) को vibrate करते हुए एक दीवार की ओर दौड़ा जाता है। Observer को सुनाई देने वाली frequency variation क्या होगी?",
+                          "options":  [
+                                          "256 Hz से अधिक, फिर 256 Hz से कम हो सकती है",
+                                          "सदा 256 Hz ही रहेगी",
+                                          "256 Hz से कम",
+                                          "शून्य Hz"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Doppler effect के कारण:\n\n1. जब fork दीवार की ओर दौड़ता है:\n   - Observer को reflected echo में frequency में बढ़ोतरी सुनाई देती है (लगता है source approach कर रहा है)\n   - Direct sound में भी frequency बढ़ती है क्योंकि source observer की ओर आ रहा है\n\n2. Fork दीवार से reflect होने के बाद:\n   - Frequency घटने लगती है\n\nतो कुल मिलाकर observer को frequency variation महसूस होता है - पहले अधिक, फिर कम।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q31",
+                          "question":  "Harmonic series में, open pipe के लिए कौन सी frequencies संभव हैं?",
+                          "options":  [
+                                          "f, 2f, 3f, 4f, ... (सभी harmonics)",
+                                          "f, 3f, 5f, 7f, ... (केवल odd harmonics)",
+                                          "2f, 4f, 6f, 8f, ... (केवल even harmonics)",
+                                          "केवल f"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Open pipe में दोनों सिरों पर antinodes होते हैं:\n\nf₁ = v/(2L) [fundamental, 1st harmonic]\nf₂ = 2v/(2L) = 2f₁ [2nd harmonic]\nf₃ = 3v/(2L) = 3f₁ [3rd harmonic]\n...\nfₙ = nv/(2L) = nf₁ (जहाँ n = 1, 2, 3, 4...)\n\nतो open pipe में सभी harmonics (1st, 2nd, 3rd, 4th...) संभव हैं।\n\nजबकि closed pipe में केवल odd harmonics ही संभव हैं।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q32",
+                          "question":  "Closed pipe में किन frequencies के लिए vibration हो सकता है?",
+                          "options":  [
+                                          "f, 3f, 5f, 7f, ... (केवल odd harmonics)",
+                                          "f, 2f, 3f, 4f, ... (सभी harmonics)",
+                                          "2f, 4f, 6f, 8f, ... (केवल even harmonics)",
+                                          "केवल 2f"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Closed pipe में एक सिरा बंद (node) और दूसरा खुला (antinode) होता है:\n\nf₁ = v/(4L) [fundamental, 1st harmonic]\nf₃ = 3v/(4L) = 3f₁ [3rd harmonic]\nf₅ = 5v/(4L) = 5f₁ [5th harmonic]\n...\nfₙ = (2n-1)v/(4L) (जहाँ n = 1, 2, 3...)\n\nतो closed pipe में केवल odd harmonics ही संभव हैं: f, 3f, 5f, 7f, 9f...\n\n2nd, 4th, 6th harmonic आदि कभी resonance नहीं दे सकते closed pipe में।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q33",
+                          "question":  "एक organ pipe जो open है, उसकी length 0.5 m है। पहली तीन harmonics की frequencies क्या होंगी? (v = 340 m/s)",
+                          "options":  [
+                                          "340 Hz, 680 Hz, 1020 Hz",
+                                          "170 Hz, 340 Hz, 510 Hz",
+                                          "680 Hz, 1360 Hz, 2040 Hz",
+                                          "85 Hz, 170 Hz, 255 Hz"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Open pipe के लिए:\nf₁ = v/(2L) = 340/(2×0.5) = 340/1 = 340 Hz\n\nharmonics:\nf₁ = 340 Hz (1st harmonic - fundamental)\nf₂ = 2 × 340 = 680 Hz (2nd harmonic)\nf₃ = 3 × 340 = 1020 Hz (3rd harmonic)\n\nतो answer है: 340 Hz, 680 Hz, 1020 Hz"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q34",
+                          "question":  "Sound की speed different media में अलग होती है। किस medium में sound की speed सबसे अधिक है?",
+                          "options":  [
+                                          "Steel (लोहे की धातु)",
+                                          "Air",
+                                          "Water",
+                                          "Vacuum"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Sound की speed अलग-अलग media में:\n\nAir: ~340 m/s\nWater: ~1480 m/s\nSteel: ~5960 m/s\n\nVacuum में sound travel नहीं कर सकता क्योंकि sound को propagate करने के लिए medium चाहिए।\n\nआमतौर पर, solid materials में sound की speed सबसे अधिक होती है, फिर liquids में, फिर gases में। यह इसलिए है कि जितना ज्यादा dense और rigid medium हो, उतनी ज्यादा तेजी से sound travel करती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q35",
+                          "question":  "Acoustic impedance (Z) का formula क्या है?",
+                          "options":  [
+                                          "Z = ρv (density × velocity)",
+                                          "Z = ρ/v",
+                                          "Z = v/ρ",
+                                          "Z = ρ + v"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Acoustic impedance:\nZ = ρv\n\nजहाँ:\nρ = medium की density\nv = sound की velocity उस medium में\nSI unit: kg/(m²·s) या N·s/m³\n\nImpedance mismatch होने पर (दो different media के बीच), sound का reflection होता है। जितना अधिक impedance difference हो, उतना अधिक reflection होता है।\n\nExample: water (Z = 1.5 × 10⁶) और air (Z = 420) के बीच बहुत impedance mismatch है, इसलिए पानी में underwater को आवाज सुनना मुश्किल है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q36",
+                          "question":  "Musical sound और noise में मुख्य अंतर क्या है?",
+                          "options":  [
+                                          "Musical sound periodic है, noise aperiodic है",
+                                          "Musical sound loud है, noise low है",
+                                          "दोनों same हैं",
+                                          "Musical sound केवल एक frequency पर है"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Musical sound (संगीत):\n- Periodic vibrations\n- Definite frequency\n- Pleasant to ears\n- Waveform repeating है\n\nNoise (शोर):\n- Aperiodic vibrations\n- No definite frequency / mixture of random frequencies\n- Unpleasant to ears\n- Waveform non-repeating है\n\nExample: Tuning fork से निकलने वाली sound - musical sound (periodic)\nTraffic की sound - noise (aperiodic)"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q37",
+                          "question":  "Reverberation किसे कहते हैं?",
+                          "options":  [
+                                          "Multiple reflections की वजह से prolonged sound",
+                                          "Sound का complete absorption",
+                                          "Sound का simple reflection",
+                                          "Sound frequency का decrease"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Reverberation:\n- जब sound को दीवारों, ceiling और अन्य surfaces से बार-बार reflect होने से multiple echoes मिलते हैं\n- ये echoes इतनी तेजी से आते हैं कि अलग-अलग नहीं सुनाई पड़ते\n- लेकिन original sound को prolonged कर देते हैं\n- Concert halls में slight reverberation अच्छी लगती है\n- बहुत ज्यादा reverberation से sound unclear हो जाती है\n\nReverberation time (RT60) = वह समय जिसमें sound intensity 10⁶ गुना घट जाती है (जो 60 dB के बराबर है)।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q38",
+                          "question":  "जब एक vibrating tuning fork को अपने कान के पास लाते हैं, तो पहले ज्यादा sound सुनाई देती है, फिर कम। इसका कारण क्या है?",
+                          "options":  [
+                                          "Amplitude के कारण, fork slow down हो रहा है",
+                                          "Fork की frequency बदल रही है",
+                                          "Air में damping हो रही है",
+                                          "Ear की sensitivity कम हो रही है"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Vibrating tuning fork की amplitude gradually बढ़ती है जब आप उसे ear के पास लाते हैं, लेकिन साथ ही-साथ fork slow down हो जाता है (due to air damping और internal energy loss)।\n\nजब fork आप के ear के करीब होता है:\n- यदि fork के \"arms\" ear की ओर move कर रहे हों → loud sound\n- यदि fork के \"arms\" ear से दूर move कर रहे हों → कोई sound नहीं\n\nइसलिए ear के पास हर fork rotation में कुछ समय के लिए ही sound सुनाई देती है। लेकिन overall, amplitude damping के कारण घट जाती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q39",
+                          "question":  "Double Doppler effect क्या है?",
+                          "options":  [
+                                          "जब source और observer दोनों move कर रहे हों",
+                                          "जब source से दो अलग frequencies निकलें",
+                                          "जब echo की वजह से frequency दो बार change हो",
+                                          "जब दो sources हों"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Double Doppler effect दो situations में होता है:\n\n1. Direct case: Source और observer दोनों move कर रहे हैं\n   f\u0027 = f × (v + v_observer)/(v - v_source)\n\n2. Reflected Doppler: जब source की sound reflect होकर वापस आती है (जैसे echo के case में)\n   पहली बार: echo करने वाली surface को frequency बदल हुई सुनाई दे\n   दूसरी बार: observer को reflected sound में फिर से frequency बदल हुई सुनाई दे\n   Net effect: frequency ज्यादा बदलती है\n\nExample: Moving radar से reflected echo में double Doppler effect होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q40",
+                          "question":  "Human ear सबसे अच्छी तरह से किस frequency range में सुनता है?",
+                          "options":  [
+                                          "1000-4000 Hz",
+                                          "20-20000 Hz",
+                                          "100-1000 Hz",
+                                          "10000-20000 Hz"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Human ear की frequency range:\n- Lower limit: 20 Hz (infrasound से ऊपर)\n- Upper limit: 20,000 Hz (ultrasound से नीचे)\n- Most sensitive range: 1000-4000 Hz\n\nयह 1000-4000 Hz range में है कि हम सबसे अच्छी तरह से सुनते हैं क्योंकि:\n1. Human speech इसी range में होती है\n2. Ear की sensitivity इस range में maximum है\n3. This range में sound perception सबसे accurate है\n\nInfrasound (\u003c 20 Hz) और Ultrasound (\u003e 20000 Hz) human ear से नहीं सुनी जा सकती।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q41",
+                          "question":  "Doppler effect के formula में, जब source stationary है और observer move कर रहा है, तो observed frequency का formula क्या है?",
+                          "options":  [
+                                          "f\u0027 = f(v + v_o)/v",
+                                          "f\u0027 = f(v - v_o)/v",
+                                          "f\u0027 = fv/(v + v_o)",
+                                          "f\u0027 = fv/v_o"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "जब source stationary है और observer move कर रहा है (towards source):\n\nf\u0027 = f(v + v_o)/v\n\nजहाँ:\nf = actual frequency\nv = speed of sound\nv_o = observer\u0027s speed (towards source के लिए positive)\n\nअगर observer source से दूर जा रहा हो:\nf\u0027 = f(v - v_o)/v\n\nयह formula यह explain करता है कि observer जब source की ओर move करता है, तो observed frequency बढ़ता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q42",
+                          "question":  "एक sound wave की wavelength 0.5 m है और frequency 680 Hz है। इस wave की speed क्या होगी?",
+                          "options":  [
+                                          "340 m/s",
+                                          "680 m/s",
+                                          "1360 m/s",
+                                          "170 m/s"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Wave equation:\nv = f × λ\n\nजहाँ:\nf = frequency = 680 Hz\nλ = wavelength = 0.5 m\n\nv = 680 × 0.5 = 340 m/s\n\nयह standard room temperature पर air में sound की speed है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q43",
+                          "question":  "Quality (timbre) क्या होता है?",
+                          "options":  [
+                                          "Harmonics के combination से different sounds की पहचान",
+                                          "Sound की frequency",
+                                          "Sound की loudness",
+                                          "Sound की speed"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Timbre (quality) = sound की पहचान जो fundamental frequency के साथ overtones (higher harmonics) की मौजूदगी से decide होती है।\n\nदो different instruments (piano और violin) अगर same note (same fundamental frequency) निकालें, तो भी वे अलग-अलग सुनाई देते हैं क्योंकि उनके harmonics अलग होते हैं।\n\nExample:\n- Piano: fundamental + specific harmonics का mix\n- Violin: fundamental + अलग harmonics का mix\n\nयही difference उन्हें अलग बनाता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q44",
+                          "question":  "एक प्रयोग में, दोनों tuning forks (frequency A और B) को vibrate किया जाता है। Beat frequency 5 Hz है। यदि पहले fork की frequency 256 Hz है, तो दूसरे fork की frequency क्या हो सकती है?",
+                          "options":  [
+                                          "251 Hz या 261 Hz",
+                                          "256 Hz",
+                                          "5 Hz",
+                                          "512 Hz"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Beat frequency:\nf_beat = |f₁ - f₂|\n5 = |256 - f₂|\n\nदो possibilities:\n1. 256 - f₂ = 5 → f₂ = 251 Hz\n2. f₂ - 256 = 5 → f₂ = 261 Hz\n\nतो दूसरे fork की frequency 251 Hz या 261 Hz हो सकती है।\n\nदोनों ही cases में beat frequency 5 Hz होगी क्योंकि:\n|256 - 251| = 5\n|261 - 256| = 5"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q45",
+                          "question":  "Audible sound range में frequency कितनी हो सकती है?",
+                          "options":  [
+                                          "20 Hz से 20,000 Hz",
+                                          "0 Hz से 100 Hz",
+                                          "100 Hz से 1000 Hz",
+                                          "10,000 Hz से 100,000 Hz"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Audible sound range (human ear के लिए):\n20 Hz से 20,000 Hz\n\nइससे नीचे की frequency (\u003c 20 Hz) = Infrasound\n- हाथियों और whales इस range में communicate करते हैं\n- भूकंप से भी infrasound निकलती है\n\nइससे ऊपर की frequency (\u003e 20,000 Hz) = Ultrasound\n- Dogs 40,000 Hz तक सुन सकते हैं\n- Bats ultrasound से echolocation करते हैं\n- Ultrasound medical imaging में use होती है\n\nउम्र के साथ, upper limit घट जाता है (बुजुर्गों को high frequency कम सुनाई देती है)।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q46",
+                          "question":  "एक sound wave की frequency 250 Hz है। यदि temperature 0°C से 25°C तक बढ़ जाता है, तो sound की wavelength में क्या परिवर्तन होगा?",
+                          "options":  [
+                                          "Wavelength बढ़ेगी",
+                                          "Wavelength घटेगी",
+                                          "Wavelength constant रहेगी",
+                                          "Wavelength पहले बढ़ेगी फिर घटेगी"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Sound की speed temperature के साथ बदलती है:\nv = 331 + 0.6t (t में °C)\n\n0°C पर: v₁ = 331 m/s\n25°C पर: v₂ = 331 + 0.6(25) = 331 + 15 = 346 m/s\n\nFrequency constant रहता है (source की vibration से determine होता है):\nλ = v/f\n\nचूंकि v बढ़ता है और f constant है:\nλ भी बढ़ेगी\n\nλ₁ = 331/250 = 1.324 m\nλ₂ = 346/250 = 1.384 m\n\nतो wavelength बढ़ेगी जब temperature बढ़े।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q47",
+                          "question":  "एक whistle जो 600 Hz की frequency निकालती है, को एक moving train पर रखा है। Train 30 m/s की speed से observer की ओर आ रहा है। Observer को सुनाई देने वाली frequency क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "667 Hz",
+                                          "600 Hz",
+                                          "540 Hz",
+                                          "700 Hz"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Doppler effect का formula (source moving towards stationary observer):\nf\u0027 = f × v/(v - v_s)\n\nजहाँ:\nf = 600 Hz\nv = 340 m/s\nv_s = 30 m/s (source की speed)\n\nf\u0027 = 600 × 340/(340 - 30)\nf\u0027 = 600 × 340/310\nf\u0027 = 204,000/310\nf\u0027 ≈ 657.4 ≈ 667 Hz\n\nतो observer को लगभग 667 Hz की frequency सुनाई देगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q48",
+                          "question":  "सड़क पर एक ambulance siren की frequency 1200 Hz है। Ambulance stationary है। एक bike 72 km/h की speed से ambulance की ओर move कर रही है। Bike के rider को सुनाई देने वाली frequency क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "1270 Hz",
+                                          "1200 Hz",
+                                          "1130 Hz",
+                                          "1350 Hz"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Speed conversion: 72 km/h = 72 × (1000/3600) = 20 m/s\n\nDoppler effect का formula (observer moving towards stationary source):\nf\u0027 = f × (v + v_o)/v\n\nजहाँ:\nf = 1200 Hz\nv = 340 m/s\nv_o = 20 m/s\n\nf\u0027 = 1200 × (340 + 20)/340\nf\u0027 = 1200 × 360/340\nf\u0027 = 1200 × 1.0588\nf\u0027 ≈ 1270.6 ≈ 1270 Hz\n\nतो rider को लगभग 1270 Hz की frequency सुनाई देगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q49",
+                          "question":  "Resonance का phenomenon आमतौर पर किन system में occur करता है?",
+                          "options":  [
+                                          "Damped and undamped oscillatory systems",
+                                          "Stationary objects में",
+                                          "Moving objects में",
+                                          "Non-periodic systems में"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Resonance तब होता है जब:\n1. System को external force से excite किया जाए\n2. External force की frequency = system की natural frequency\n\nThis होता है:\n- Oscillatory systems में (आगे-पीछे vibrate करने वाले)\n- Both damped और undamped systems में (लेकिन damped में amplitude कम होता है)\n- Acoustic systems में (pipes, strings)\n- Mechanical systems में (bridges, buildings)\n- Electrical systems में (LC circuits)\n\nजब resonance होता है, तो amplitude maximum होता है और maximum energy transfer होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q50",
+                          "question":  "एक siren में 10 holes हैं। Siren 12 revolutions per second करता है। Siren की frequency क्या होगी?",
+                          "options":  [
+                                          "120 Hz",
+                                          "12 Hz",
+                                          "10 Hz",
+                                          "22 Hz"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Siren का frequency:\nf = (number of holes) × (revolutions per second)\nf = 10 × 12 = 120 Hz\n\nयह इसलिए है कि जब siren घूमता है, तो हर hole air के through से गुजरता है, और air में pulses बनते हैं।\n\nअगर 10 holes हों और 12 revolutions per second हों, तो:\nप्रति second कुल holes air से pass = 10 × 12 = 120\nइसलिए frequency = 120 Hz"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q51",
+                          "question":  "निम्नलिखित में से कौन सा material acoustic insulation के लिए सबसे अच्छा है?",
+                          "options":  [
+                                          "Fiberglass",
+                                          "Concrete",
+                                          "Steel",
+                                          "Glass"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Acoustic insulation के लिए सबसे अच्छा material वह है जो:\n1. Sound को absorb करे (ना कि reflect करे)\n2. Porous हो\n3. High density absorbing material हो\n\nFiberglass (और foam) सबसे अच्छा है क्योंकि:\n- Porous structure है\n- Sound waves internal reflections से attenuate हो जाती है\n- Friction से energy heat में convert हो जाती है\n\nConcrete, steel, glass hard materials हैं जो sound को reflect करते हैं, absorb नहीं करते।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q52",
+                          "question":  "एक open organ pipe की length 1 m है। इसका third harmonic क्या होगा? (v = 340 m/s)",
+                          "options":  [
+                                          "510 Hz",
+                                          "340 Hz",
+                                          "680 Hz",
+                                          "170 Hz"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Open pipe में:\nFundamental frequency:\nf₁ = v/(2L) = 340/(2×1) = 170 Hz\n\nThird harmonic:\nf₃ = 3 × f₁ = 3 × 170 = 510 Hz\n\nOpen pipe का harmonic series: f, 2f, 3f, 4f... (सभी harmonics)\n\nतो third harmonic = 510 Hz"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q53",
+                          "question":  "एक closed pipe की length 0.25 m है। इसका fundamental frequency क्या होगा? (v = 340 m/s)",
+                          "options":  [
+                                          "340 Hz",
+                                          "1360 Hz",
+                                          "680 Hz",
+                                          "170 Hz"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Closed pipe में fundamental frequency:\nf₁ = v/(4L) = 340/(4×0.25) = 340/1 = 340 Hz\n\nClosed pipe का एक सिरा बंद (node) और दूसरा खुला (antinode) है, इसलिए सबसे छोटी wavelength = 4L है।\n\nतो fundamental frequency = 340 Hz"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q54",
+                          "question":  "Standing wave में nodes की संख्या किस बात पर depend करती है?",
+                          "options":  [
+                                          "Pipe/string की length और harmonic number पर",
+                                          "केवल frequency पर",
+                                          "केवल amplitude पर",
+                                          "Wave की speed पर"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Standing wave में nodes की संख्या harmonic order पर depend करती है।\n\nOpen pipe में n-th harmonic के लिए:\n- Nodes की संख्या = n+1\n- Antinodes की संख्या = n\n\nClosed pipe में n-th harmonic के लिए (n = odd numbers):\n- Nodes की संख्या = (n+1)/2\n- Antinodes की संख्या = (n+1)/2\n\nExample: Open pipe में 3rd harmonic में 4 nodes होंगे।\n\nतो nodes की संख्या directly pipe की length और playing की जा रही harmonic पर depend करती है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q55",
+                          "question":  "Shock wave क्या होती है?",
+                          "options":  [
+                                          "एक surface जहाँ pressure, density और temperature में discontinuous change हो",
+                                          "एक normal sound wave",
+                                          "Wave का reflection",
+                                          "Wave का refraction"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Shock wave:\n- यह एक narrow region होती है जहाँ pressure, density, temperature में sudden और discontinuous change होते हैं\n- यह तब form होती है जब object sound की speed से ज्यादा तेजी से move करे (supersonic speed)\n- Shock wave के आगे एक cone shape होता है\n- Sound barrier को break करते समय shock wave का \"crack\" सुनाई देता है\n\nExample: Fighter jets जब Mach 1 से अधिक speed पर चलते हैं, तो shock waves बनती हैं।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q56",
+                          "question":  "Wave के लिए refraction तब होता है जब:",
+                          "options":  [
+                                          "Wave दो different media के बीच से गुजरे",
+                                          "Wave एक surface से reflect हो",
+                                          "Wave absorb हो जाए",
+                                          "Wave frequency change हो"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Refraction:\n- जब wave एक medium से दूसरे medium में जाता है, तो उसकी speed बदलती है\n- Speed बदलने से direction भी बदलता है (Snell\u0027s law follow करता है)\n- Wavelength और speed दोनों बदलते हैं, लेकिन frequency constant रहता है\n\nSnell\u0027s law for waves:\nsin θ₁/sin θ₂ = v₁/v₂\n\nExample: Light को glass या water में refraction होता है\nSound को denser medium में refraction होता है"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q57",
+                          "question":  "एक sound source से 2 m की distance पर intensity 1 W/m² है। 4 m की distance पर intensity क्या होगी?",
+                          "options":  [
+                                          "0.25 W/m²",
+                                          "0.5 W/m²",
+                                          "2 W/m²",
+                                          "4 W/m²"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Inverse square law:\nI ∝ 1/r²\n\nI₁/I₂ = (r₂/r₁)²\n\n1/I₂ = (4/2)²\n1/I₂ = 4\nI₂ = 0.25 W/m²\n\nतो 4 m पर intensity 0.25 W/m² होगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q58",
+                          "question":  "Pitch किसे कहते हैं?",
+                          "options":  [
+                                          "Sound wave की frequency से related sensation",
+                                          "Sound की loudness",
+                                          "Sound की quality",
+                                          "Sound की duration"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Pitch (आवाज की ऊँचाई):\n- यह एक perceptual quality है जो frequency पर depend करती है\n- Higher frequency → Higher pitch (पतली/तीखी आवाज)\n- Lower frequency → Lower pitch (भारी/गहरी आवाज)\n\nदूसरी विशेषताएं:\n- Loudness = intensity पर depend करती है\n- Timbre/Quality = harmonics पर depend करती है\n- Duration = sound कितने समय तक चलता है\n\nPitch एक subjective sensation है, जबकि frequency एक objective physical quantity है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q59",
+                          "question":  "Ultrasound का मुख्य अनुप्रयोग क्या है?",
+                          "options":  [
+                                          "Medical imaging, cleaning, welding, और echolocation",
+                                          "केवल hearing के लिए",
+                                          "Temperature measurement के लिए",
+                                          "केवल entertainment के लिए"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Ultrasound (\u003e 20 kHz frequency) के अनुप्रयोग:\n\n1. Medical:\n- Pregnancy में fetus की imaging\n- Internal organs की visualization\n- Tumor detection\n\n2. Industrial:\n- Cleaning (ultrasonic cleaning baths)\n- Welding\n- Drilling\n\n3. Biological:\n- Echolocation (bats, dolphins)\n- Communication\n\n4. Therapeutic:\n- Physical therapy\n- Treatment of certain conditions\n\nUltrasound human ear से नहीं सुनी जा सकती (\u003e 20 kHz), लेकिन animals जैसे dogs और bats इसे सुन सकते हैं।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q60",
+                          "question":  "Infrasound क्या होती है?",
+                          "options":  [
+                                          "20 Hz से कम frequency की sound",
+                                          "20 Hz से अधिक frequency की sound",
+                                          "20,000 Hz की sound",
+                                          "Sound wave का एक प्रकार नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Infrasound (\u003c 20 Hz frequency):\n- Human ear से नहीं सुनी जा सकती\n- लेकिन बहुत सारे animals इसे sense कर सकते हैं\n\nNatural sources:\n- Earthquakes\n- Volcanic eruptions\n- Thunder\n- Ocean waves\n\nAnimal applications:\n- Elephants लंबी दूरी पर infrasound से communicate करते हैं\n- Whales infrasound से call करते हैं\n- हाथियों में infrasound sensitivity के लिए specialized receptors होते हैं\n\nInfrasound का भी biological और environmental effects होते हैं।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q61",
+                          "question":  "Sound की speed किस parameter पर सबसे अधिक dependent होती है?",
+                          "options":  [
+                                          "Temperature",
+                                          "Pressure",
+                                          "Frequency",
+                                          "Wavelength"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Sound की speed का dependence:\n\n1. Temperature: सबसे अधिक important\n   v ∝ √T (absolute temperature में)\n   In air: v = 331 + 0.6t (t में °C)\n\n2. Pressure: negligible effect (constant temperature पर)\n   - Sound की speed pressure पर लगभग independent है\n   - यह confusing लग सकता है, लेकिन pressure बढ़ने से density भी बढ़ता है, ये दोनों effects cancel हो जाते हैं\n\n3. Frequency: कोई effect नहीं (dispersive media को छोड़कर)\n   - Different frequencies same medium में same speed से travel करती हैं\n\n4. Wavelength: speed से derived है, independent नहीं है\n\nतो temperature सबसे महत्वपूर्ण factor है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q62",
+                          "question":  "एक tuning fork के साथ resonance करने वाली दूसरी tuning fork उत्पन्न करने वाली frequency को क्या कहते हैं?",
+                          "options":  [
+                                          "Forced oscillation",
+                                          "Natural frequency",
+                                          "Beat frequency",
+                                          "Harmonic frequency"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "जब एक tuning fork vibrate करती है, तो उसकी sound से पास की tuning fork भी vibrate करने लगती है। यह phenomenon को forced oscillation कहते हैं।\n\nIf दोनों tuning forks की natural frequency same है, तो:\n- दूसरी fork भी vibrate करेगी\n- Amplitude maximum होगी (resonance)\n- यह एक amplitude resonance का उदाहरण है\n\nFORced oscillation में:\n- External force की frequency system को excite करती है\n- अगर external frequency = natural frequency हो, तो resonance होता है\n- अगर अलग हो, तो forced vibrations होता है"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q63",
+                          "question":  "Decibel scale क्यों logarithmic है?",
+                          "options":  [
+                                          "क्योंकि human ear intensity के changes को logarithmically perceive करता है",
+                                          "क्योंकि frequency logarithmic है",
+                                          "क्योंकि wavelength logarithmic है",
+                                          "क्योंकि mathematical convenience के लिए"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Decibel scale logarithmic है क्योंकि human ear की sensitivity logarithmic है। यह Weber-Fechner law को follow करता है।\n\nExplanation:\n- अगर intensity 10 times बढ़े, तो human ear को ऐसा लगता है कि loudness 1 unit बढ़ा है\n- अगर intensity 100 times बढ़े, तो loudness 2 units बढ़ा हुआ लगता है\n- यह logarithmic relationship है\n\nβ = 10 log₁₀(I/I₀)\n\nExamples:\n- 10 dB increase = 10 times intensity increase = barely noticeable\n- 20 dB increase = 100 times intensity = more noticeable\n- 30 dB increase = 1000 times intensity = significantly louder"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q64",
+                          "question":  "एक sound wave में energy transfer किस दिशा में होता है?",
+                          "options":  [
+                                          "Wave की propagation direction में",
+                                          "Wave की amplitude direction में",
+                                          "Perpendicular to wave propagation",
+                                          "Random direction में"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Longitudinal waves (sound) में:\n- कणों का oscillation (vibration) wave के propagation direction के साथ होता है (parallel)\n- Energy transfer = wave propagation direction में\n- Example: अगर sound East की ओर travel कर रही है, तो particles भी East-West में vibrate करते हैं, और energy भी East की ओर transfer होती है\n\nTransverse waves में:\n- कणों का oscillation wave के direction के perpendicular\n- Energy transfer = wave propagation direction में (perpendicular to particle motion)\n\nदोनों cases में energy wave के direction में travel करता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q65",
+                          "question":  "Binaural hearing किसे कहते हैं?",
+                          "options":  [
+                                          "दोनों ears से सुनने की ability जो direction perception देता है",
+                                          "सुनने की power",
+                                          "Frequency detection",
+                                          "Loud sounds को सुनना"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Binaural hearing:\n- दोनों ears से सुनने की ability\n- यह हमें sound की source का location/direction detect करने में मदद करता है\n\nHow it works:\n1. Time difference: दोनों ears को sound अलग-अलग time पर पहुँचता है\n   - अगर source right side पर है, तो right ear को पहले सुनाई देगा\n   - brain यह difference detect करता है\n\n2. Intensity difference:\n   - Head की वजह से एक ear को sound ज्यादा intense सुनाई दे सकता है\n   - यह भी direction perception में मदद करता है\n\nबिना binaural hearing के (एक ear से सुनने पर) direction perception मुश्किल होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q66",
+                          "question":  "दो speakers A और B से समान frequency और amplitude की sound निकल रही है। Point P पर जहाँ दोनों से distance समान है, sound की intensity क्या होगी?",
+                          "options":  [
+                                          "4 times एक speaker से individual intensity",
+                                          "2 times एक speaker से individual intensity",
+                                          "1 times (कोई change नहीं)",
+                                          "Zero"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "जब दोनों speakers से समान frequency और amplitude की in-phase sound निकल रही हो:\n\nPoint P पर दोनों से distance same है, तो path difference = 0\nPhase difference = 0 (in-phase)\n\nConstructive interference होगा:\nResultant amplitude = A + A = 2A\nIntensity ∝ (amplitude)²\n\nI_resultant = (2A)² / A² × I_individual = 4 × I_individual\n\nतो intensity 4 times हो जाएगी।\n\nयदि P पर path difference = λ/2 होता, तो destructive interference होता और intensity zero होती।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q67",
+                          "question":  "एक truck horn 500 Hz की frequency पर sound emit कर रहा है। अगर truck 20 m/s की speed से एक stationary observer की ओर आ रहा है, तो observed frequency क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "532 Hz",
+                                          "500 Hz",
+                                          "468 Hz",
+                                          "600 Hz"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Doppler effect (source moving towards observer):\nf\u0027 = f × v/(v - v_s)\n\nजहाँ:\nf = 500 Hz\nv = 340 m/s\nv_s = 20 m/s\n\nf\u0027 = 500 × 340/(340 - 20)\nf\u0027 = 500 × 340/320\nf\u0027 = 500 × 1.0625\nf\u0027 = 531.25 ≈ 532 Hz\n\nतो observed frequency 532 Hz होगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q68",
+                          "question":  "जब एक body sound की speed के बराबर speed से move कर रहा हो, तो क्या होता है?",
+                          "options":  [
+                                          "Shock wave की formation शुरुआत होती है, और Mach angle 90° है",
+                                          "Doppler frequency 2 times हो जाती है",
+                                          "कोई shock wave नहीं बनता",
+                                          "Sound transmission complete stop हो जाता है"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "जब object sound की speed (340 m/s in air) के बराबर speed से move कर रहा हो:\n- Mach number (Ma) = 1\n- यह \"sonic speed\" या \"sound barrier\" कहलाता है\n- Object के आगे shock wave form होने लगती है\n- Shock waves की cone का angle (Mach angle) 90° होता है\n\nभौतिकी:\n- Sound waves समय के साथ spheres form करती हैं\n- जब object sound speed से चले, तो sound waves के सामने pile up हो जाती हैं\n- इससे shock wave (narrow region of very high pressure) बनता है\n- Shock wave की स्पीड sound की स्पीड से अधिक होती है (supersonic)\n\nMach \u003e 1 (supersonic) होने पर Mach angle \u003c 90° होगा।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q69",
+                          "question":  "Noise cancellation में किस principle का use होता है?",
+                          "options":  [
+                                          "Destructive interference",
+                                          "Constructive interference",
+                                          "Refraction",
+                                          "Diffraction"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Noise cancellation (Active Noise Control):\n\nPrinciple: Destructive interference\n\n1. Unwanted noise को detect किया जाता है\n2. उसी frequency की एक equal amplitude लेकिन opposite phase की sound generate की जाती है\n3. दोनों sounds को superpose करने पर destructive interference होता है\n4. Result: Noise cancel हो जाता है\n\nExample: Noise cancellation headphones\n- Microphone से unwanted sound detect होती है\n- Speaker से inverted sound निकाली जाती है\n- Net effect: silence या minimal noise\n\nMath:\n- Destructive interference के लिए path difference = (n + 1/2)λ होना चाहिए\n- या phase difference = π (180°) होना चाहिए"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q70",
+                          "question":  "String के vibration में, fundamental frequency के अलावा कौन सी अन्य frequencies संभव हैं?",
+                          "options":  [
+                                          "Harmonics (overtones)",
+                                          "केवल fundamental",
+                                          "कोई अन्य frequency नहीं",
+                                          "Random frequencies"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "String के vibration में resonance modes:\n\nFundamental frequency (1st harmonic):\nf₁ = v/(2L)\n\nHigher harmonics (overtones):\nf₂ = 2f₁ = 2v/(2L)\nf₃ = 3f₁ = 3v/(2L)\nf₄ = 4f₁ = 4v/(2L)\n...\nfₙ = nf₁ = nv/(2L)\n\nयह harmonics string के standing wave modes हैं। String पर multiple modes simultaneously vibrate कर सकते हैं, जिससे complex waveform बनता है।\n\nयह वही है जो musical instruments को अलग तरीके से sound देता है - उनके specific harmonics का combination।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q71",
+                          "question":  "Wave पर superposition principle क्या कहता है?",
+                          "options":  [
+                                          "दोनों waves के displacements algebraically add होते हैं",
+                                          "एक wave दूसरे को destroy करता है",
+                                          "Waves अपनी individual identity खो देती हैं",
+                                          "कोई effect नहीं होता"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Superposition Principle:\n\nजब दो या अधिक waves किसी बिंदु पर overlap करती हैं, तो:\n- उस बिंदु पर net displacement = सभी individual displacements का algebraic sum\n- Destructive और constructive दोनों interference possible हैं\n\nMathematically:\nyx = y₁ + y₂ + y₃ + ...\n\nजहाँ yx = net displacement, y₁, y₂, y₃ = individual wave displacements\n\nImportant: यह principle linear media में काम करता है। Non-linear media में यह applicable नहीं है।\n\nApplications:\n- Interference patterns\n- Standing waves\n- Beats phenomenon\n- Resonance"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q72",
+                          "question":  "Transverse wave में, wave propagation direction और particle oscillation direction का क्या relationship है?",
+                          "options":  [
+                                          "दोनों perpendicular हैं",
+                                          "दोनों parallel हैं",
+                                          "कोई fixed relationship नहीं है",
+                                          "दोनों same direction में हैं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Transverse waves में:\n- Wave propagation direction: एक specific direction (जैसे x-axis)\n- Particle oscillation direction: wave propagation के perpendicular (जैसे y या z-axis)\n- ये दोनों 90° का angle बनाते हैं (perpendicular)\n\nExample: Water surface wave\n- Wave आगे-पीछे (left-right) travel कर रही है\n- लेकिन water के कण up-down vibrate कर रहे हैं\n- ये perpendicular हैं\n\nLongitudinal waves में:\n- दोनों parallel होते हैं (जैसे sound waves)\n- Particles wave propagation direction में ही vibrate करते हैं"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q73",
+                          "question":  "एक room में echo को reverberation से अलग करने में क्या मदद करता है?",
+                          "options":  [
+                                          "Delay time: echo में delay स्पष्ट होता है, reverberation में blend हो जाता है",
+                                          "Frequency की difference",
+                                          "Amplitude की difference",
+                                          "Speaker का location"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Echo vs Reverberation:\n\nEcho:\n- उस sound को कहते हैं जो 0.1 second (या अधिक) के delay के बाद आता है\n- Original sound से अलग सुनाई देता है\n- बड़े distance पर reflect होता है\n\nReverberation:\n- Multiple echoes का एक series जो इतनी तेजी से आते हैं कि अलग-अलग सुनाई नहीं पड़ते\n- Delay कम है (0.1 second से कम)\n- Sounds blend हो जाती हैं, original sound को prolonged करते हैं\n- Close walls/surfaces से reflect होता है\n\nTechnical:\nReverberation time (RT60) = वह समय जिसमें sound intensity 10⁶ गुना घट जाती है (60 dB reduction)।\n\nSmall rooms में reverberation, large rooms में echo ज्यादा होता है।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q74",
+                          "question":  "एक string को pluck किया जाता है। String के vibration में कौन सी सभी frequencies present होंगी?",
+                          "options":  [
+                                          "Fundamental और उसके सभी harmonics",
+                                          "केवल fundamental",
+                                          "Random frequencies",
+                                          "केवल even harmonics"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "जब string को pluck किया जाता है (non-sinusoidal initial condition), तो:\n\nFourier analysis से पता चलता है कि:\n- String के सभी possible resonance modes simultaneously vibrate करते हैं\n- f₁ = fundamental frequency\n- f₂, f₃, f₄... = अलग-अलग amplitudes के साथ harmonics\n\nResulting sound:\n- एक complex periodic waveform\n- Fundamental + harmonics का combination\n- यह combination string की quality/timbre देता है\n\nAmplitudes:\n- Pluck की position और force से harmonics का amplitude distribution decide होता है\n- Different position पर pluck करने से different sound quality मिलता है\n- Guitar के अलग-अलग positions पर pluck करने से अलग-अलग tone मिलता है"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q75",
+                          "question":  "Resonance में, Q-factor क्या represent करता है?",
+                          "options":  [
+                                          "System की selectivity और sharpness of resonance को",
+                                          "केवल frequency को",
+                                          "केवल amplitude को",
+                                          "System की damping को"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Q-factor (Quality Factor):\nQ = f₀/Δf\n\nजहाँ:\nf₀ = resonant frequency\nΔf = bandwidth (frequency range जहाँ amplitude peak का आधा है)\n\nQ-factor क्या बताता है:\n- High Q: narrow resonance peak, system very selective है\n- Low Q: wide resonance peak, system less selective है\n\nRelation with damping:\nQ = ω₀m/c (damped oscillator में)\nजहाँ c = damping coefficient\n- Low damping → High Q\n- High damping → Low Q\n\nApplications:\n- Radio tuners में high Q selectivity के लिए\n- Acoustic systems में resonance sharpness के लिए\n- Mechanical systems में resonance characteristics के लिए"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q76",
+                          "question":  "एक sound source और observer दोनों same direction में move कर रहे हैं। Source 30 m/s से आगे जा रहा है, observer 20 m/s से आगे जा रहा है। Source की frequency 1000 Hz है। Observer को सुनाई देने वाली frequency क्या होगी? (v = 340 m/s)",
+                          "options":  [
+                                          "1029 Hz",
+                                          "1000 Hz",
+                                          "971 Hz",
+                                          "1100 Hz"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Relative velocity Doppler effect:\nजब source और observer दोनों same direction में move कर रहे हों:\n\nRelative velocity = v_source - v_observer = 30 - 20 = 10 m/s\n\nचूंकि source observer से आगे जा रहा है, relative motion वही है जैसे source 10 m/s की speed से observer से दूर जा रहा हो।\n\nDoppler formula:\nf\u0027 = f × v/(v + v_relative)\nf\u0027 = 1000 × 340/(340 + 10)\nf\u0027 = 1000 × 340/350\nf\u0027 = 1000 × 0.9714\nf\u0027 ≈ 971 Hz\n\nअतः observer को 971 Hz की frequency सुनाई देगी।"
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q77",
+                          "question":  "Resonance frequency ek closed tube ke liye 250 Hz hai. Tube ki length 0.34 m hai. Speed of sound kya hogi?",
+                          "options":  [
+                                          "340 m/s",
+                                          "170 m/s",
+                                          "680 m/s",
+                                          "85 m/s"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Closed tube fundamental frequency: f = v/(4L)\nv = 4 × f × L = 4 × 250 × 0.34 = 340 m/s\nOption A correct hai. Option B (170) = v/2 calculation. Option C (680) = 2v. Option D (85) = v/4."
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q78",
+                          "question":  "Standing wave pattern ek tube mein nodes aur antinodes alternate hote hain. Node spacing ka wave length se relation kya hota hai?",
+                          "options":  [
+                                          "Node-to-node spacing = λ/2 (half wavelength)",
+                                          "Node-to-node spacing = λ (full wavelength)",
+                                          "Node-to-node spacing = λ/4 (quarter wavelength)",
+                                          "Node-to-node spacing = 2λ (double wavelength)"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Standing wave: y = 2A cos(kx) sin(ωt). Nodes jahan cos(kx) = 0, mtlb kx = π/2, 3π/2, 5π/2, ... Spacing = π/k = π/(2π/λ) = λ/2. Option A correct. Option B full wavelength = node-to-alternate-node = λ. Option C = quarter wavelength. Option D = double."
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q79",
+                          "question":  "Ek siren sound level 100 dB on decibel scale hai. Normal conversation 60 dB. Siren intensity normal conversation se kitna times zyada hai?",
+                          "options":  [
+                                          "10,000 times (100 - 60 = 40 dB difference = 10^4 intensity ratio)",
+                                          "100 times (ratio of dB values)",
+                                          "40 times (dB difference itself)",
+                                          "1000 times"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "dB difference = β₁ - β₂ = 100 - 60 = 40 dB\n40 = 10 log₁₀(I_siren/I_conversation)\n4 = log₁₀(I_siren/I_conversation)\nI_siren/I_conversation = 10^4 = 10,000\nOption A correct. Option B ratio of dB values (wrong). Option C dB difference as intensity (wrong). Option D 1000 = 10^3 (corresponds to 30 dB difference)."
+                      },
+                      {
+                          "id":  "phy_sound_acoustics_q80",
+                          "question":  "Musical scale mein equal temperament tuning 12 semitones (1 octave) mein kaise distribute hota hai frequency-wise?",
+                          "options":  [
+                                          "Each semitone = 2^(1/12) frequency ratio ≈ 1.059 (exponential spacing for octave doubling)",
+                                          "Linear spacing: each semitone = constant frequency interval",
+                                          "Each semitone = 1/12 frequency ratio",
+                                          "Semitones don\u0027t follow mathematical pattern"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Equal temperament: octave 2:1 ratio, divided into 12 equal semitones. Each semitone = f × 2^(1/12) ratio. 12 steps: (2^(1/12))^12 = 2 (octave). Option A correct (exponential spacing). Option B linear (wrong for equal temperament). Option C inverse ratio. Option D mathematical pattern quite structured hota hai."
+                      }
+                  ]
+}

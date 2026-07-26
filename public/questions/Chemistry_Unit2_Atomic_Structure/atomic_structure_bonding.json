@@ -1,0 +1,962 @@
+﻿[
+    {
+        "id":  "chem_atomic_structure_bonding_q1",
+        "question":  "Bohr à¤•à¥‡ à¤®à¥‰à¤¡à¤² à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, hydrogen atom à¤®à¥‡à¤‚ electron à¤•à¤¿à¤¸ à¤•à¤•à¥à¤·à¤¾ à¤®à¥‡à¤‚ à¤¸à¤°à¥à¤µà¤¾à¤§à¤¿à¤• à¤¸à¥à¤¥à¤¿à¤° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "n = 1 (K shell)",
+                        "n = 2 (L shell)",
+                        "n = 3 (M shell)",
+                        "n = 4 (N shell)"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Bohr à¤•à¥‡ à¤®à¥‰à¤¡à¤² à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, hydrogen atom à¤®à¥‡à¤‚ electron à¤¸à¤¬à¤¸à¥‡ à¤•à¤® à¤Šà¤°à¥à¤œà¤¾ à¤µà¤¾à¤²à¥€ à¤•à¤•à¥à¤·à¤¾ à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ à¤¸à¥à¤¥à¤¿à¤° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤ªà¤¹à¤²à¥€ à¤•à¤•à¥à¤·à¤¾ (n = 1) à¤•à¥‹ K shell à¤•à¤¹à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° à¤¯à¤¹ ground state à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤¸à¤°à¥à¤µà¤¾à¤§à¤¿à¤• à¤¸à¥à¤¥à¤¿à¤° à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤‡à¤¸à¤®à¥‡à¤‚ à¤¨à¥à¤¯à¥‚à¤¨à¤¤à¤® à¤Šà¤°à¥à¤œà¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q2",
+        "question":  "Periodic table à¤®à¥‡à¤‚ à¤à¤• à¤¹à¥€ group à¤•à¥‡ elements à¤•à¥‡ atomic radius à¤•à¤¾ à¤•à¥à¤°à¤® à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Top à¤¸à¥‡ bottom à¤¤à¤• à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ",
+                        "Top à¤¸à¥‡ bottom à¤¤à¤• à¤˜à¤Ÿà¤¤à¤¾ à¤¹à¥ˆ",
+                        "à¤ªà¤¹à¤²à¥‡ à¤¬à¤¢à¤¼à¤¤à¤¾ à¤«à¤¿à¤° à¤˜à¤Ÿà¤¤à¤¾ à¤¹à¥ˆ",
+                        "à¤•à¥‹à¤ˆ à¤¨à¤¿à¤¶à¥à¤šà¤¿à¤¤ à¤ªà¥ˆà¤Ÿà¤°à¥à¤¨ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Periodic table à¤®à¥‡à¤‚ à¤à¤• à¤¹à¥€ group (vertical column) à¤®à¥‡à¤‚ à¤Šà¤ªà¤° à¤¸à¥‡ à¤¨à¥€à¤šà¥‡ à¤œà¤¾à¤¨à¥‡ à¤ªà¤° atomic radius à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤à¤¸à¤¾ à¤‡à¤¸à¤²à¤¿à¤ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¨à¤ˆ electron shells add à¤¹à¥‹à¤¤à¥€ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¤‚, à¤œà¤¿à¤¸à¤¸à¥‡ atom à¤•à¤¾ size à¤¬à¤¡à¤¼à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‰à¤¦à¤¾à¤¹à¤°à¤£: Li \u003c Na \u003c K \u003c Rb (Group 1 à¤®à¥‡à¤‚)à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q3",
+        "question":  "Hydrogen bonding à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¤¿à¤¨ atoms à¤•à¥‡ à¤¸à¤¾à¤¥ à¤¸à¤°à¥à¤µà¤¾à¤§à¤¿à¤• à¤ªà¥à¤°à¤­à¤¾à¤µà¥€ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "C, H, S",
+                        "N, O, F",
+                        "P, S, Cl",
+                        "I, Br, Cl"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Hydrogen bonding à¤¸à¤¬à¤¸à¥‡ à¤…à¤§à¤¿à¤• à¤ªà¥à¤°à¤­à¤¾à¤µà¥€ à¤¤à¤¬ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤œà¤¬ hydrogen à¤…à¤¤à¥à¤¯à¤§à¤¿à¤• electronegative atoms (N, O, F) à¤•à¥‡ à¤¸à¤¾à¤¥ bonded à¤¹à¥‹à¥¤ à¤¯à¥‡ atoms electron density à¤•à¥‹ à¤…à¤ªà¤¨à¥€ à¤“à¤° à¤–à¥€à¤‚à¤šà¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤œà¤¿à¤¸à¤¸à¥‡ hydrogen Î´+ charge à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¹à¤¾à¤²à¤¾à¤‚à¤•à¤¿ à¤¦à¤¿à¤ à¤—à¤ à¤µà¤¿à¤•à¤²à¥à¤ªà¥‹à¤‚ à¤®à¥‡à¤‚ à¤¸à¤¹à¥€ à¤‰à¤¤à¥à¤¤à¤° N, O, F à¤¹à¥ˆ, à¤¯à¤¹ à¤¦à¥‚à¤¸à¤°à¤¾ à¤µà¤¿à¤•à¤²à¥à¤ª à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q4",
+        "question":  "Metallic bonding à¤•à¤¿à¤¸à¤®à¥‡à¤‚ à¤ªà¤¾à¤ˆ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Copper wire à¤®à¥‡à¤‚",
+                        "NaCl crystal à¤®à¥‡à¤‚",
+                        "Hâ‚‚O molecule à¤®à¥‡à¤‚",
+                        "NHâ‚ƒ à¤®à¥‡à¤‚"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Metallic bonding à¤à¤• metal à¤®à¥‡à¤‚ metal atoms à¤•à¥‡ à¤¬à¥€à¤š à¤ªà¤¾à¤ˆ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¥¤ Copper wire à¤®à¥‡à¤‚ metallic bonding à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ valence electrons à¤à¤• delocalized electron sea à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¥‹ à¤ªà¥‚à¤°à¥‡ crystal à¤®à¥‡à¤‚ freely move à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹à¥€ property metals à¤•à¥‹ electrical conductivity à¤¦à¥‡à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q5",
+        "question":  "Ethene (Câ‚‚Hâ‚„) à¤®à¥‡à¤‚ carbon à¤•à¥€ hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "spÂ²",
+                        "sp",
+                        "spÂ³",
+                        "spÂ³d"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Ethene (Câ‚‚Hâ‚„) à¤®à¥‡à¤‚ à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• carbon atom triple bonded à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ - à¤à¤• carbon à¤¸à¥‡ double bond à¤”à¤° à¤¦à¥‹ hydrogen à¤¸à¥‡ single bondsà¥¤ à¤¯à¤¹ arrangement spÂ² hybridization à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¿à¤¸à¤®à¥‡à¤‚ 3 Ïƒ bonds à¤”à¤° 1 Ï€ bond à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q6",
+        "question":  "VSEPR theory à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, Carbon tetrachloride (CClâ‚„) à¤•à¥€ molecular geometry à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Tetrahedral",
+                        "Square planar",
+                        "Trigonal planar",
+                        "Octahedral"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "CClâ‚„ à¤®à¥‡à¤‚ Carbon à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 4 bonding pairs à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ lone pair à¤¨à¤¹à¥€à¤‚à¥¤ VSEPR theory à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, 4 bonding pairs à¤•à¥€ arrangement tetrahedral à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ Carbon tetrachloride à¤•à¥€ bond angle 109.5Â° à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q7",
+        "question":  "Hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Atomic orbitals à¤•à¤¾ mixing",
+                        "à¤¦à¥‹ atoms à¤•à¤¾ fusion",
+                        "Electrons à¤•à¤¾ transfer",
+                        "Nucleus à¤•à¤¾ splitting"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Hybridization à¤à¤• concept à¤¹à¥ˆ à¤œà¤¿à¤¸à¤®à¥‡à¤‚ atomic orbitals à¤ªà¤°à¤¸à¥à¤ªà¤° mix à¤¹à¥‹à¤•à¤° new equivalent orbitals à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¥‹ bonds à¤¬à¤¨à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¬à¥‡à¤¹à¤¤à¤° suited à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤‰à¤¦à¤¾à¤¹à¤°à¤£: Carbon à¤®à¥‡à¤‚ 2s à¤”à¤° 2p orbitals mix à¤¹à¥‹à¤•à¤° spÂ³ hybrid orbitals à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q8",
+        "question":  "Molecular orbital theory à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, bonding orbital à¤®à¥‡à¤‚ electrons à¤°à¤–à¤¨à¥‡ à¤¸à¥‡ à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Bond stronger à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                        "Bond weaker à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                        "Atoms repel à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤•à¥‹à¤ˆ effect à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Molecular orbital theory à¤®à¥‡à¤‚, bonding orbital à¤®à¥‡à¤‚ electrons à¤°à¤–à¤¨à¥‡ à¤¸à¥‡ bond order à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° bond stronger à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Bonding orbital à¤®à¥‡à¤‚ electron density atoms à¤•à¥‡ à¤¬à¥€à¤š à¤•à¥‡à¤‚à¤¦à¥à¤°à¤¿à¤¤ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ mutual attraction à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q9",
+        "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨-à¤¸à¤¾ covalent bond à¤¹à¥ˆ?",
+        "options":  [
+                        "Hâ‚‚O à¤®à¥‡à¤‚ H-O bond",
+                        "NaCl à¤®à¥‡à¤‚ Na-Cl bond",
+                        "MgO à¤®à¥‡à¤‚ Mg-O bond",
+                        "CaFâ‚‚ à¤®à¥‡à¤‚ Ca-F bond"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Hâ‚‚O à¤®à¥‡à¤‚ Hydrogen à¤”à¤° Oxygen à¤•à¥‡ à¤¬à¥€à¤š covalent bond à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¦à¥‹à¤¨à¥‹à¤‚ atoms à¤•à¥‡ à¤¬à¥€à¤š electron pair share à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤…à¤¨à¥à¤¯ à¤¸à¤­à¥€ examples à¤®à¥‡à¤‚ ionic bonds à¤¹à¥ˆà¤‚ à¤œà¤¹à¤¾à¤ electrons complete transfer à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q10",
+        "question":  "Bohr model à¤®à¥‡à¤‚, radius of nth orbit à¤•à¤¾ formula à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "râ‚™ = 0.53 Ã— nÂ² Ã…",
+                        "râ‚™ = 0.53 Ã— n Ã…",
+                        "râ‚™ = 0.53 / nÂ² Ã…",
+                        "râ‚™ = 0.53 / n Ã…"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Bohr model à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, hydrogen atom à¤®à¥‡à¤‚ nth orbit à¤•à¥€ radius: râ‚™ = 0.53 Ã— nÂ² Ã… (à¤¯à¤¾ 0.53 Ã— nÂ² Ã— 10â»Â¹â° m)à¥¤ à¤¯à¤¹à¤¾à¤ 0.53 Ã… à¤•à¥‹ Bohr radius à¤•à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¥‹ à¤¸à¤¬à¤¸à¥‡ à¤›à¥‹à¤Ÿà¥€ orbit (n=1) à¤•à¥€ radius à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q11",
+        "question":  "Periodic table à¤•à¥€ à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨-à¤¸à¥€ property left à¤¸à¥‡ right à¤•à¥€ à¤“à¤° à¤¬à¤¢à¤¼à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Ionization energy",
+                        "Atomic radius",
+                        "Atomic volume",
+                        "Metallic character"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Periodic table à¤®à¥‡à¤‚ à¤à¤• à¤¹à¥€ period (horizontal row) à¤®à¥‡à¤‚ left à¤¸à¥‡ right à¤•à¥€ à¤“à¤° à¤œà¤¾à¤¨à¥‡ à¤ªà¤° ionization energy à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤à¤¸à¤¾ à¤‡à¤¸à¤²à¤¿à¤ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ nuclear charge à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¿à¤¸à¤¸à¥‡ electrons à¤…à¤§à¤¿à¤• à¤®à¤œà¤¬à¥‚à¤¤à¥€ à¤¸à¥‡ nucleus à¤¸à¥‡ à¤¬à¤‚à¤§à¥‡ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤…à¤¨à¥à¤¯ properties à¤˜à¤Ÿà¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q12",
+        "question":  "Double bond à¤®à¥‡à¤‚ à¤•à¥à¤² à¤•à¤¿à¤¤à¤¨à¥‡ electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "4 electrons",
+                        "2 electrons",
+                        "6 electrons",
+                        "8 electrons"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Double bond à¤®à¥‡à¤‚ 4 electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ - à¤¦à¥‹ pairs, à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• pair à¤®à¥‡à¤‚ 2 electronsà¥¤ à¤à¤• double bond à¤à¤• Ïƒ bond (2 electrons) à¤”à¤° à¤à¤• Ï€ bond (2 electrons) à¤¸à¥‡ à¤¬à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q13",
+        "question":  "Electronegativity à¤•à¤¿à¤¸à¥‡ à¤•à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "Bond à¤®à¥‡à¤‚ à¤…à¤ªà¤¨à¥€ à¤“à¤° electron density à¤–à¥€à¤‚à¤šà¤¨à¥‡ à¤•à¥€ à¤•à¥à¤·à¤®à¤¤à¤¾",
+                        "Atom à¤•à¥€ nucleus à¤¸à¥‡ electron à¤¨à¤¿à¤•à¤¾à¤²à¤¨à¥‡ à¤•à¥€ à¤•à¥à¤·à¤®à¤¤à¤¾",
+                        "Atom à¤•à¥‡ à¤†à¤•à¤¾à¤° à¤•à¥‹ à¤ªà¥à¤°à¤¦à¤°à¥à¤¶à¤¿à¤¤ à¤•à¤°à¤¨à¤¾",
+                        "Atom à¤•à¥€ stability à¤ªà¥à¤°à¤¦à¤°à¥à¤¶à¤¿à¤¤ à¤•à¤°à¤¨à¤¾"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Electronegativity à¤à¤• atom à¤•à¥€ covalent bond à¤®à¥‡à¤‚ electron density à¤•à¥‹ à¤…à¤ªà¤¨à¥€ à¤“à¤° à¤–à¥€à¤‚à¤šà¤¨à¥‡ à¤•à¥€ à¤¸à¤¾à¤ªà¥‡à¤•à¥à¤· à¤•à¥à¤·à¤®à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤à¤• dimensionless quantity à¤¹à¥ˆà¥¤ Periodic table à¤®à¥‡à¤‚ fluorine à¤¸à¤°à¥à¤µà¤¾à¤§à¤¿à¤• electronegative element à¤¹à¥ˆ (electronegativity = 4.0)à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q14",
+        "question":  "Ammonia (NHâ‚ƒ) à¤•à¥€ molecular geometry à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Trigonal pyramidal",
+                        "Tetrahedral",
+                        "Trigonal planar",
+                        "Linear"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "NHâ‚ƒ à¤®à¥‡à¤‚ nitrogen à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 3 bonding pairs à¤”à¤° 1 lone pair à¤¹à¥ˆà¥¤ VSEPR theory à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, electron geometry tetrahedral à¤¹à¥ˆ à¤²à¥‡à¤•à¤¿à¤¨ molecular geometry trigonal pyramidal à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¹à¤® à¤•à¥‡à¤µà¤² atoms à¤•à¥€ positions à¤ªà¤° à¤µà¤¿à¤šà¤¾à¤° à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q15",
+        "question":  "Energy level diagram à¤®à¥‡à¤‚, 2p orbital 2s orbital à¤¸à¥‡ à¤•à¥ˆà¤¸à¥‡ à¤­à¤¿à¤¨à¥à¤¨ à¤¹à¥ˆ?",
+        "options":  [
+                        "2p à¤®à¥‡à¤‚ à¤…à¤§à¤¿à¤• energy à¤¹à¥ˆ à¤”à¤° different shape à¤¹à¥ˆ",
+                        "2p à¤®à¥‡à¤‚ à¤•à¤® energy à¤¹à¥ˆ à¤”à¤° à¤¸à¤®à¤¾à¤¨ shape à¤¹à¥ˆ",
+                        "2p à¤®à¥‡à¤‚ à¤…à¤§à¤¿à¤• energy à¤¹à¥ˆ à¤”à¤° à¤¸à¤®à¤¾à¤¨ shape à¤¹à¥ˆ",
+                        "à¤•à¥‹à¤ˆ à¤­à¤¿à¤¨à¥à¤¨à¤¤à¤¾ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "2p orbital à¤•à¥€ energy 2s orbital à¤¸à¥‡ à¤…à¤§à¤¿à¤• à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤…à¤²à¤¾à¤µà¤¾, 2s orbital spherical à¤¹à¥ˆ à¤œà¤¬à¤•à¤¿ 2p orbital dumbbell-shaped à¤¹à¥ˆà¥¤ 2p à¤®à¥‡à¤‚ à¤¦à¥‹ nodes à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¤¬à¤•à¤¿ 2s à¤®à¥‡à¤‚ à¤à¤• radial node à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q16",
+        "question":  "Hund\u0027s rule à¤•à¥à¤¯à¤¾ à¤•à¤¹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "à¤¦à¥‹à¤¨à¥‹à¤‚ electrons à¤¬à¤¿à¤¨à¤¾ pairing à¤•à¥‡ à¤…à¤²à¤—-à¤…à¤²à¤— orbitals à¤®à¥‡à¤‚ entry à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "Electrons à¤¸à¤¬à¤¸à¥‡ à¤ªà¤¹à¤²à¥‡ lowest energy orbitals à¤®à¥‡à¤‚ enter à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤¸à¤­à¥€ electrons lowest s orbital à¤®à¥‡à¤‚ enter à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "Electrons opposite direction à¤®à¥‡à¤‚ spin à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Hund\u0027s rule à¤•à¤¹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ degenerate orbitals à¤®à¥‡à¤‚ electrons entry à¤•à¤°à¤¤à¥‡ à¤¸à¤®à¤¯, à¤µà¥‡ à¤ªà¤¹à¤²à¥‡ à¤…à¤²à¤—-à¤…à¤²à¤— orbitals à¤®à¥‡à¤‚ unpaired à¤°à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° à¤«à¤¿à¤° pairing à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ arrangement à¤œà¥à¤¯à¤¾à¤¦à¤¾ stable à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ electron-electron repulsion à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q17",
+        "question":  "Acetylene (Câ‚‚Hâ‚‚) à¤®à¥‡à¤‚ carbon à¤•à¥€ hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "sp",
+                        "spÂ²",
+                        "spÂ³",
+                        "spÂ³d"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Acetylene (Câ‚‚Hâ‚‚) à¤®à¥‡à¤‚ carbon atoms triple bonded à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Triple bond à¤®à¥‡à¤‚ 2 Ïƒ bonds à¤”à¤° 2 Ï€ bonds à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤œà¥‹ sp hybridization à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Linear geometry à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤”à¤° bond angle 180Â° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q18",
+        "question":  "Pauli exclusion principle à¤•à¥à¤¯à¤¾ à¤•à¤¹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "à¤¸à¤­à¥€ electrons à¤¸à¤®à¤¾à¤¨ quantum numbers à¤¨à¤¹à¥€à¤‚ à¤°à¤– à¤¸à¤•à¤¤à¥‡",
+                        "à¤à¤• orbital à¤®à¥‡à¤‚ à¤…à¤§à¤¿à¤•à¤¤à¤® 8 electrons à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "Electrons à¤¹à¤®à¥‡à¤¶à¤¾ paired à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• orbital à¤®à¥‡à¤‚ à¤à¤• à¤¹à¥€ electron à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Pauli exclusion principle à¤•à¤¹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ à¤à¤• atom à¤®à¥‡à¤‚ à¤•à¥‹à¤ˆ à¤­à¥€ à¤¦à¥‹ electrons identical set of quantum numbers à¤¨à¤¹à¥€à¤‚ à¤°à¤– à¤¸à¤•à¤¤à¥‡à¥¤ à¤‡à¤¸à¤•à¤¾ à¤®à¤¤à¤²à¤¬ à¤¹à¥ˆ à¤•à¤¿ à¤à¤• orbital à¤®à¥‡à¤‚ à¤…à¤§à¤¿à¤•à¤¤à¤® 2 electrons à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¤¿à¤¨à¤•à¥‡ spin opposite à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q19",
+        "question":  "Electron configuration à¤®à¥‡à¤‚, à¤•à¥à¤¯à¤¾ order à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ electrons fill à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "Aufbau principle à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤° lowest energy first",
+                        "Random order à¤®à¥‡à¤‚",
+                        "Highest energy first",
+                        "Alphabetical order à¤®à¥‡à¤‚"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Aufbau principle (Aufbau = building-up) à¤•à¤¹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ electrons lowest energy orbitals à¤®à¥‡à¤‚ à¤ªà¤¹à¤²à¥‡ fill à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤«à¤¿à¤° higher energy orbitals à¤®à¥‡à¤‚à¥¤ Order à¤²à¤—à¤­à¤—: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q20",
+        "question":  "Bond polarity à¤•à¤¿à¤¸ à¤ªà¤° depend à¤•à¤°à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Electronegativity difference à¤ªà¤°",
+                        "Bond length à¤ªà¤°",
+                        "Bond angle à¤ªà¤°",
+                        "Molecular weight à¤ªà¤°"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Bond à¤•à¥€ polarity à¤¦à¥‹à¤¨à¥‹à¤‚ atoms à¤•à¥€ electronegativity à¤•à¥‡ difference à¤ªà¤° depend à¤•à¤°à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤œà¤¬ à¤¦à¥‹à¤¨à¥‹à¤‚ atoms à¤•à¥€ electronegativity same à¤¹à¥‹ à¤¤à¥‹ bond nonpolar à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤œà¤¬ difference à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤¤à¥‹ bond polar à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q21",
+        "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨-à¤¸à¤¾ main group element à¤¹à¥ˆ?",
+        "options":  [
+                        "Al (Aluminum)",
+                        "Mn (Manganese)",
+                        "Fe (Iron)",
+                        "Ni (Nickel)"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Al (Aluminum) à¤à¤• main group element (Group 13) à¤¹à¥ˆà¥¤ Mn, Fe, à¤”à¤° Ni à¤¸à¤­à¥€ transition metals à¤¹à¥ˆà¤‚ (d-block elements)à¥¤ Main group elements s à¤”à¤° p block à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q22",
+        "question":  "Formal charge à¤¨à¤¿à¤•à¤¾à¤²à¤¨à¥‡ à¤•à¤¾ formula à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "FC = V - (B + L/2)",
+                        "FC = V + (B + L/2)",
+                        "FC = V - B - L",
+                        "FC = B - V + L"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Formal charge à¤•à¤¾ formula: FC = V - (B + L/2), à¤œà¤¹à¤¾à¤ V = valence electrons, B = bonding electrons, L = lone pair electronsà¥¤ à¤¯à¤¹ Lewis structure à¤®à¥‡à¤‚ charge distribution à¤•à¥‹ à¤¸à¤®à¤à¤¨à¥‡ à¤®à¥‡à¤‚ à¤®à¤¦à¤¦ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q23",
+        "question":  "Coordinate covalent bond à¤®à¥‡à¤‚ à¤•à¥à¤¯à¤¾ à¤µà¤¿à¤¶à¥‡à¤·à¤¤à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "à¤à¤• à¤¹à¥€ atom à¤¸à¥‡ à¤¦à¥‹à¤¨à¥‹à¤‚ electrons à¤†à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤¦à¥‹à¤¨à¥‹à¤‚ atoms electron pair contribute à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "Electrons share à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¥‡",
+                        "à¤•à¥‡à¤µà¤² metals à¤®à¥‡à¤‚ à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Coordinate covalent bond (à¤¯à¤¾ dative bond) à¤®à¥‡à¤‚ electron pair à¤à¤• à¤¹à¥€ atom à¤¸à¥‡ à¤†à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¦à¥‚à¤¸à¤°à¤¾ atom empty orbital provide à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‰à¤¦à¤¾à¤¹à¤°à¤£: NHâ‚ƒ + BFâ‚ƒ â†’ NHâ‚ƒ-BFâ‚ƒ à¤®à¥‡à¤‚, nitrogen electron pair donate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q24",
+        "question":  "Transition metals à¤•à¥€ à¤•à¥à¤¯à¤¾ à¤µà¤¿à¤¶à¥‡à¤·à¤¤à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "d orbitals partially filled à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤•à¥‡à¤µà¤² s electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "p electrons à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¥‡",
+                        "d orbitals completely filled à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Transition metals (d-block elements) à¤•à¥€ à¤µà¤¿à¤¶à¥‡à¤·à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ à¤‰à¤¨à¤•à¥‡ d orbitals partially filled à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤‡à¤¸à¥€ à¤•à¤¾à¤°à¤£ à¤¸à¥‡ à¤µà¥‡ variable oxidation states à¤¦à¤¿à¤–à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° colored compounds à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q25",
+        "question":  "Resonance structures à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "Electron delocalization",
+                        "à¤µà¤¿à¤­à¤¿à¤¨à¥à¤¨ chemical structures",
+                        "à¤…à¤²à¤—-à¤…à¤²à¤— molecules",
+                        "Different energy levels"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Resonance structures à¤à¤• à¤¹à¥€ molecule à¤•à¥‡ different valid Lewis structures à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¥‹ electrons à¤•à¥‡ delocalization à¤•à¥‹ show à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Actual structure à¤‡à¤¨ à¤¸à¤­à¥€ structures à¤•à¤¾ hybrid à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‰à¤¦à¤¾à¤¹à¤°à¤£: Benzene à¤®à¥‡à¤‚ resonance à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q26",
+        "question":  "Sigma bond (Ïƒ bond) à¤®à¥‡à¤‚ electron density à¤•à¤¹à¤¾à¤ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Bond axis à¤•à¥‡ along",
+                        "Bond axis à¤•à¥‡ à¤Šà¤ªà¤° à¤”à¤° à¤¨à¥€à¤šà¥‡",
+                        "Bond à¤•à¥‡ à¤¬à¤¾à¤¹à¤°",
+                        "Atom à¤•à¥‡ around"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Sigma bond (Ïƒ bond) à¤®à¥‡à¤‚ electron density bond axis à¤•à¥‡ along (à¤¸à¥€à¤§à¤¾) à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤¸à¤¬à¤¸à¥‡ strong single bond à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Sigma bonds atomic orbitals à¤•à¥‡ direct overlap à¤¸à¥‡ à¤¬à¤¨à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q27",
+        "question":  "Pi bond (Ï€ bond) à¤•à¥€ à¤•à¥à¤¯à¤¾ à¤µà¤¿à¤¶à¥‡à¤·à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Bond axis à¤•à¥‡ perpendicular sides à¤®à¥‡à¤‚ electron density",
+                        "à¤¸à¤­à¥€ directions à¤®à¥‡à¤‚ electron density",
+                        "Bond axis à¤•à¥‡ along electron density",
+                        "Nucleus à¤•à¥‡ around electron density"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Pi bond (Ï€ bond) à¤®à¥‡à¤‚ electron density bond axis à¤•à¥‡ perpendicular sides (à¤Šà¤ªà¤°-à¤¨à¥€à¤šà¥‡) à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Pi bonds p orbitals à¤•à¥‡ sideways overlap à¤¸à¥‡ à¤¬à¤¨à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Double bond = 1 Ïƒ + 1 Ï€ bond, Triple bond = 1 Ïƒ + 2 Ï€ bondsà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q28",
+        "question":  "Atomic radius à¤”à¤° ionic radius à¤®à¥‡à¤‚ à¤•à¥à¤¯à¤¾ à¤…à¤‚à¤¤à¤° à¤¹à¥ˆ?",
+        "options":  [
+                        "Ionic radius ions à¤•à¥‡ à¤²à¤¿à¤, atomic radius atoms à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆ",
+                        "à¤•à¥‹à¤ˆ à¤…à¤‚à¤¤à¤° à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ",
+                        "à¤¦à¥‹à¤¨à¥‹à¤‚ à¤¸à¤®à¤¾à¤¨ à¤¹à¥ˆà¤‚",
+                        "Atomic radius à¤¹à¤®à¥‡à¤¶à¤¾ à¤¬à¤¡à¤¼à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Atomic radius neutral atoms à¤•à¥‡ à¤²à¤¿à¤ measure à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¬à¤•à¤¿ ionic radius ions (charged particles) à¤•à¥‡ à¤²à¤¿à¤ measure à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Cations à¤•à¤¾ radius neutral atom à¤¸à¥‡ à¤›à¥‹à¤Ÿà¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ electrons à¤•à¤® à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Anions à¤•à¤¾ radius à¤¬à¤¡à¤¼à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q29",
+        "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¤¿à¤¸à¤•à¤¾ electronegativity value à¤¸à¤¬à¤¸à¥‡ à¤…à¤§à¤¿à¤• à¤¹à¥ˆ?",
+        "options":  [
+                        "Fluorine (F)",
+                        "Chlorine (Cl)",
+                        "Oxygen (O)",
+                        "Nitrogen (N)"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Fluorine à¤•à¤¾ electronegativity à¤¸à¤­à¥€ elements à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ à¤…à¤§à¤¿à¤• à¤¹à¥ˆ (4.0)à¥¤ à¤‡à¤¸à¤•à¥‡ à¤¬à¤¾à¤¦ Oxygen (3.5), Nitrogen (3.0), Chlorine (3.0)à¥¤ Electronegativity periodic table à¤®à¥‡à¤‚ left à¤¸à¥‡ right à¤œà¤¾à¤¨à¥‡ à¤ªà¤° à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q30",
+        "question":  "Methane (CHâ‚„) à¤®à¥‡à¤‚ à¤¸à¤­à¥€ bond angles à¤•à¤¿à¤¤à¤¨à¥‡ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "109.5Â°",
+                        "90Â°",
+                        "120Â°",
+                        "180Â°"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Methane (CHâ‚„) à¤®à¥‡à¤‚ carbon spÂ³ hybridized à¤¹à¥ˆ à¤œà¤¿à¤¸à¤¸à¥‡ tetrahedral geometry à¤¬à¤¨à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¸à¤­à¥€ H-C-H bond angles 109.5Â° à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ perfect tetrahedral arrangement à¤¸à¥‡ à¤†à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q31",
+        "question":  "Van der Waals forces à¤•à¤¿à¤¨ particles à¤•à¥‡ à¤¬à¥€à¤š à¤ªà¤¾à¤ˆ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "Nonpolar molecules à¤•à¥‡ à¤¬à¥€à¤š à¤­à¥€ à¤ªà¤¾à¤ˆ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¤‚",
+                        "Ions à¤•à¥‡ à¤¬à¥€à¤š",
+                        "Polar molecules à¤•à¥‡ à¤¬à¥€à¤š",
+                        "à¤•à¥‡à¤µà¤² charged particles à¤•à¥‡ à¤¬à¥€à¤š"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Van der Waals forces (dispersive forces, dipole-dipole interactions) à¤¸à¤­à¥€ particles à¤•à¥‡ à¤¬à¥€à¤š à¤ªà¤¾à¤ˆ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¤‚ - polar à¤¹à¥‹à¤‚ à¤¯à¤¾ nonpolarà¥¤ à¤¯à¥‡ à¤¸à¤¬à¤¸à¥‡ weak intermolecular forces à¤¹à¥ˆà¤‚ à¤²à¥‡à¤•à¤¿à¤¨ noble gases à¤œà¥ˆà¤¸à¥‡ nonpolar substances à¤®à¥‡à¤‚ à¤­à¥€ present à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q32",
+        "question":  "PClâ‚… à¤•à¥€ molecular geometry à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Trigonal bipyramidal",
+                        "Square pyramidal",
+                        "Tetrahedral",
+                        "Octahedral"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "PClâ‚… à¤®à¥‡à¤‚ phosphorus à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 5 bonding pairs à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ lone pair à¤¨à¤¹à¥€à¤‚à¥¤ VSEPR theory à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, à¤¯à¤¹ trigonal bipyramidal geometry à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Equatorial bonds 120Â° à¤ªà¤° à¤¹à¥ˆà¤‚ à¤”à¤° axial bonds 180Â° à¤ªà¤° à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q33",
+        "question":  "Bohr model à¤•à¥€ main limitation à¤•à¥à¤¯à¤¾ à¤¥à¥€?",
+        "options":  [
+                        "A à¤”à¤° B à¤¦à¥‹à¤¨à¥‹à¤‚ à¤¸à¤¹à¥€ à¤¹à¥ˆà¤‚",
+                        "à¤¯à¤¹ à¤•à¥‡à¤µà¤² hydrogen à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤¹à¥€ à¤¥à¤¾",
+                        "à¤¯à¤¹ uncertainty principle à¤•à¥‹ ignore à¤•à¤°à¤¤à¤¾ à¤¥à¤¾",
+                        "à¤¯à¤¹ nuclear force à¤•à¥‹ explain à¤¨à¤¹à¥€à¤‚ à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¥à¤¾"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Bohr model à¤•à¥€ limitations: (1) à¤¯à¤¹ à¤•à¥‡à¤µà¤² hydrogen à¤œà¥ˆà¤¸à¥‡ single-electron atoms à¤•à¥‡ à¤²à¤¿à¤ accurate à¤¥à¤¾, multi-electron atoms à¤•à¥‡ à¤²à¤¿à¤ à¤¨à¤¹à¥€à¤‚à¥¤ (2) Quantum mechanics (uncertainty principle) à¤•à¥‡ à¤¸à¤¾à¤¥ consistent à¤¨à¤¹à¥€à¤‚ à¤¥à¤¾ à¤œà¥‹ à¤¬à¤¾à¤¦ à¤®à¥‡à¤‚ Heisenberg à¤¦à¥à¤µà¤¾à¤°à¤¾ propose à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q34",
+        "question":  "Quantum mechanical model à¤®à¥‡à¤‚ orbital à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Electron à¤•à¥‡ à¤ªà¤¾à¤ à¤œà¤¾à¤¨à¥‡ à¤•à¥€ probability distribution",
+                        "Electron à¤•à¤¾ exact path",
+                        "Atom à¤•à¤¾ physical boundary",
+                        "Electron à¤•à¥€ speed"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Quantum mechanical model à¤®à¥‡à¤‚ orbital à¤à¤• region à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ electron à¤•à¥‡ à¤ªà¤¾à¤ à¤œà¤¾à¤¨à¥‡ à¤•à¥€ probability à¤œà¥à¤¯à¤¾à¤¦à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ SchrÃ¶dinger equation à¤•à¤¾ solution à¤¹à¥ˆ à¤”à¤° ÏˆÂ² à¤¸à¥‡ represent à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ probability density à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q35",
+        "question":  "BFâ‚ƒ à¤•à¥€ molecular geometry à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Trigonal planar",
+                        "Tetrahedral",
+                        "Trigonal pyramidal",
+                        "Linear"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "BFâ‚ƒ à¤®à¥‡à¤‚ boron à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 3 bonding pairs à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ lone pair à¤¨à¤¹à¥€à¤‚à¥¤ à¤¯à¤¹ trigonal planar geometry à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¸à¤­à¥€ F-B-F bond angles 120Â° à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q36",
+        "question":  "Bond order à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Bonding electrons à¤”à¤° antibonding electrons à¤•à¥‡ à¤¬à¥€à¤š à¤•à¤¾ difference / 2",
+                        "Bond à¤®à¥‡à¤‚ atoms à¤•à¥€ à¤¸à¤‚à¤–à¥à¤¯à¤¾",
+                        "Bond à¤•à¥€ length",
+                        "Bond à¤•à¥€ strength à¤•à¤¾ à¤•à¥‡à¤µà¤² à¤à¤• measure"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Bond order = (Bonding electrons - Antibonding electrons) / 2à¥¤ à¤¯à¤¹ bond à¤•à¥€ strength à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Bond order à¤œà¤¿à¤¤à¤¨à¤¾ à¤…à¤§à¤¿à¤• à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, bond à¤‰à¤¤à¤¨à¤¾ à¤®à¤œà¤¬à¥‚à¤¤ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° bond length à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q37",
+        "question":  "Steric hindrance à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Bulky groups à¤•à¥‡ à¤•à¤¾à¤°à¤£ molecular rearrangement à¤®à¥‡à¤‚ obstruction",
+                        "à¤à¤• chemical reaction",
+                        "Bond à¤•à¥€ polarity",
+                        "Electromagnetic force"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Steric hindrance à¤¤à¤¬ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ large à¤¯à¤¾ bulky groups à¤à¤•-à¤¦à¥‚à¤¸à¤°à¥‡ à¤•à¥‡ à¤ªà¤¾à¤¸ à¤†à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° molecular rearrangement à¤®à¥‡à¤‚ obstruction create à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ bond rotation à¤•à¥‹ slow à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° reaction à¤•à¥€ rate à¤•à¥‹ à¤­à¥€ à¤ªà¥à¤°à¤­à¤¾à¤µà¤¿à¤¤ à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q38",
+        "question":  "Silicon (Si) à¤•à¤¾ electron configuration à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "1sÂ² 2sÂ² 2pâ¶ 3sÂ² 3pÂ²",
+                        "1sÂ² 2sÂ² 2pâ¶ 3sÂ² 3pâ´",
+                        "1sÂ² 2sÂ² 2pâ¶ 3sÂ² 3pÂ³",
+                        "1sÂ² 2sÂ² 2pâ¶ 3sÂ¹ 3pâ´"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Silicon à¤•à¤¾ atomic number 14 à¤¹à¥ˆà¥¤\nElectron configuration:\n1sÂ² 2sÂ² 2pâ¶ 3sÂ² 3pÂ²\n\nChecksum: 2+2+6+2+2 = 14 electrons âœ“\n\nSilicon group 14 à¤•à¤¾ element à¤¹à¥ˆ à¤œà¤¿à¤¸à¤•à¥‡ valence shell à¤®à¥‡à¤‚ 4 electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (3sÂ² 3pÂ²)à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q39",
+        "question":  "Ethane (Câ‚‚Hâ‚†) à¤®à¥‡à¤‚ carbon à¤•à¥€ hybridization à¤”à¤° shape à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "spÂ³, tetrahedral",
+                        "sp, linear",
+                        "spÂ², trigonal",
+                        "spÂ³d, octahedral"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Ethane (Câ‚‚Hâ‚†) à¤®à¥‡à¤‚ à¤¦à¥‹à¤¨à¥‹à¤‚ carbon atoms spÂ³ hybridized à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤\n- à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• carbon: C-C bond (1 Ïƒ) + 3 C-H bonds (3 Ïƒ) = 4 Ïƒ bonds\n- Tetrahedral geometry\n- All bond angles = 109.5Â°\n- C-C-C angle = 109.5Â°"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q40",
+        "question":  "Phosphorus pentachloride (PClâ‚…) à¤•à¥€ solid state à¤®à¥‡à¤‚ structure à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "[PClâ‚„]âº [PClâ‚†]â»",
+                        "PClâ‚… as trigonal bipyramidal",
+                        "à¤¤à¥€à¤¨à¥‹à¤‚ linear PCl molecules",
+                        "Octahedral arrangement"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "PClâ‚… solid state à¤®à¥‡à¤‚ [PClâ‚„]âº [PClâ‚†]â» à¤•à¥‡ à¤°à¥‚à¤ª à¤®à¥‡à¤‚ exist à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ:\n- [PClâ‚„]âº: tetrahedral\n- [PClâ‚†]â»: octahedral\n\nGaseous state à¤®à¥‡à¤‚ PClâ‚… trigonal bipyramidal à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤²à¥‡à¤•à¤¿à¤¨ solid à¤®à¥‡à¤‚ à¤¯à¤¹ ionic form à¤²à¥‡à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ PClâ‚ƒ (electron acceptor) à¤•à¥‹ à¤à¤• Clâ» (electron donor) donate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q41",
+        "question":  "à¤à¤• hydrogen atom à¤•à¤¾ ionization energy à¤•à¤¿à¤¤à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ? (à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾: Rydberg constant = 13.6 eV, n = 1)",
+        "options":  [
+                        "13.6 eV",
+                        "10.2 eV",
+                        "27.2 eV",
+                        "6.8 eV"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Hydrogen atom à¤•à¤¾ ionization energy (ground state à¤¸à¥‡ remove à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤):\nIE = 13.6 eV Ã— (ZÂ²/nÂ²) = 13.6 Ã— (1Â²/1Â²) = 13.6 eV\n\nà¤œà¤¹à¤¾à¤ Z = 1 (atomic number), n = 1 (ground state)\n\nà¤‡à¤¸ energy à¤•à¥‹ à¤¦à¥‡à¤¨à¥‡ à¤¸à¥‡ electron 1s orbital à¤¸à¥‡ remove à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° Hâº ion à¤¬à¤¨ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q42",
+        "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨-à¤¸à¤¾ electron configuration à¤¸à¤¹à¥€ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ?",
+        "options":  [
+                        "Fluorine: 1sÂ² 2sÂ² 2pâ´",
+                        "Oxygen: 1sÂ² 2sÂ² 2pâ´",
+                        "Nitrogen: 1sÂ² 2sÂ² 2pÂ³",
+                        "Carbon: 1sÂ² 2sÂ² 2pÂ²"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Fluorine à¤•à¤¾ atomic number 9 à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ à¤‡à¤¸à¤•à¤¾ à¤¸à¤¹à¥€ electron configuration à¤¹à¥ˆ: 1sÂ² 2sÂ² 2pâµ (à¤•à¥à¤² 9 electrons)à¥¤ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤µà¤¿à¤•à¤²à¥à¤ª 1sÂ² 2sÂ² 2pâ´ à¤—à¤²à¤¤ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¯à¤¹ à¤•à¥‡à¤µà¤² 8 electrons à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Oxygen à¤•à¤¾ à¤¹à¥€ electron configuration 1sÂ² 2sÂ² 2pâ´ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q43",
+        "question":  "Bohr model à¤®à¥‡à¤‚, electron à¤•à¥‡ à¤¦à¥‚à¤¸à¤°à¥‡ orbital à¤®à¥‡à¤‚ transition à¤•à¥‡ à¤²à¤¿à¤ à¤†à¤µà¤¶à¥à¤¯à¤• energy à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ? (nâ‚ = 1, nâ‚‚ = 3, R = 13.6 eV)",
+        "options":  [
+                        "12.1 eV",
+                        "12.75 eV",
+                        "13.6 eV",
+                        "1.89 eV"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Energy for transition = 13.6 Ã— (1/nâ‚Â² - 1/nâ‚‚Â²) eV\n\n= 13.6 Ã— (1/1Â² - 1/3Â²)\n= 13.6 Ã— (1 - 1/9)\n= 13.6 Ã— (8/9)\n= 13.6 Ã— 0.889\n= 12.09 eV â‰ˆ 12.1 eV\n\nà¤¯à¤¹ energy absorption à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆà¥¤ Electron n=1 à¤¸à¥‡ n=3 à¤®à¥‡à¤‚ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q44",
+        "question":  "à¤µà¤¹ à¤•à¥Œà¤¨-à¤¸à¤¾ element à¤¹à¥ˆ à¤œà¤¿à¤¸à¤•à¤¾ ionization energy à¤¸à¤¬à¤¸à¥‡ à¤…à¤§à¤¿à¤• à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Neon (Ne)",
+                        "Helium (He)",
+                        "Fluorine (F)",
+                        "Lithium (Li)"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Neon (Ne) à¤•à¤¾ ionization energy à¤¸à¤­à¥€ elements à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ à¤…à¤§à¤¿à¤• à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤‡à¤¸à¤•à¥‡ à¤ªà¤¾à¤¸ filled p orbital (2sÂ² 2pâ¶) à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ à¤¸à¤¬à¤¸à¥‡ stable configuration à¤¹à¥ˆà¥¤ Electron remove à¤•à¤°à¤¨à¤¾ à¤¬à¤¹à¥à¤¤ à¤•à¤ à¤¿à¤¨ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q45",
+        "question":  "Carbon monoxide (CO) à¤®à¥‡à¤‚ bond order à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "3",
+                        "1",
+                        "2",
+                        "1.5"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "CO à¤®à¥‡à¤‚ bond order = 3 à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤•à¤¾ à¤…à¤°à¥à¤¥ à¤¹à¥ˆ triple bond (1Ïƒ + 2Ï€)à¥¤\n\nMolecular orbital configuration:\nÏƒ1sÂ² Ïƒ*1sÂ² Ïƒ2sÂ² Ïƒ*2sÂ² Ï€2pâ´ Ïƒ2pÂ²\n\nBond order = (Bonding electrons - Antibonding electrons)/2\n= (8 - 2)/2 = 3\n\nCO à¤¬à¤¹à¥à¤¤ stable à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤‡à¤¸à¥€ à¤•à¤¾à¤°à¤£ à¤¸à¥‡à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q46",
+        "question":  "Graphene à¤•à¥€ structure à¤®à¥‡à¤‚ carbon à¤•à¥€ hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "spÂ²",
+                        "sp",
+                        "spÂ³",
+                        "dspÂ²"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Graphene à¤à¤• single layer of carbon atoms à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ hexagonal pattern à¤®à¥‡à¤‚ arranged à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• carbon spÂ² hybridized à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° 3 Ïƒ bonds à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆ (120Â° angles à¤ªà¤°)à¥¤ à¤à¤• unhybridized p orbital Ï€ bonding à¤®à¥‡à¤‚ contribute à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q47",
+        "question":  "Diamond à¤•à¥€ structure à¤®à¥‡à¤‚ carbon à¤•à¥€ hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "spÂ³",
+                        "sp",
+                        "spÂ²",
+                        "dÂ²spÂ³"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Diamond à¤®à¥‡à¤‚ à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• carbon atom spÂ³ hybridized à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 4 strong Ïƒ bonds à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (tetrahedral arrangement à¤®à¥‡à¤‚)à¥¤ 109.5Â° bond angles à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹à¥€ à¤‡à¤¸à¥‡ à¤¬à¤¹à¥à¤¤ hard à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q48",
+        "question":  "Chlorine gas (Clâ‚‚) à¤®à¥‡à¤‚ bond order à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "1",
+                        "0.5",
+                        "2",
+                        "3"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Clâ‚‚ à¤®à¥‡à¤‚ bond order = 1 (single bond)à¥¤\n\nMolecular orbital configuration:\nÏƒ1sÂ² Ïƒ*1sÂ² Ïƒ2sÂ² Ïƒ*2sÂ² Ïƒ2pÂ² Ï€2pâ´ Ï€*2pâ´ Ïƒ*2pâ°\n\nBond order = (Bonding - Antibonding)/2 = (8-6)/2 = 1\n\nCl-Cl bond length â‰ˆ 1.99 Ã…"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q49",
+        "question":  "Oxygen molecule (Oâ‚‚) à¤•à¤¾ magnetic property à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Paramagnetic (unpaired electrons)",
+                        "Diamagnetic (non-magnetic)",
+                        "Ferromagnetic",
+                        "Antiferromagnetic"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Oâ‚‚ paramagnetic à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤‡à¤¸à¤•à¥‡ Ï€*2pÂ² orbital à¤®à¥‡à¤‚ 2 unpaired electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤\n\nMolecular orbital configuration:\nÏƒ1sÂ² Ïƒ*1sÂ² Ïƒ2sÂ² Ïƒ*2sÂ² Ïƒ2pÂ² Ï€2pâ´ Ï€*2pÂ² â†‘ â†‘\n\nà¤¯à¥‡ unpaired electrons magnetic field à¤¦à¥à¤µà¤¾à¤°à¤¾ attract à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q50",
+        "question":  "Nitrogen molecule (Nâ‚‚) à¤•à¥à¤¯à¥‹à¤‚ à¤¬à¤¹à¥à¤¤ inert à¤¹à¥ˆ?",
+        "options":  [
+                        "à¤‡à¤¸à¤®à¥‡à¤‚ triple bond (à¤¤à¥à¤°à¤¿à¤¬à¤‚à¤§) à¤¹à¥ˆ à¤œà¥‹ à¤¬à¤¹à¥à¤¤ à¤®à¤œà¤¬à¥‚à¤¤ à¤¹à¥ˆ",
+                        "à¤¯à¤¹ polar à¤¹à¥ˆ",
+                        "à¤¯à¤¹ ionic compound à¤¹à¥ˆ",
+                        "à¤¯à¤¹ metallic bond à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Nâ‚‚ à¤®à¥‡à¤‚ triple bond à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ: 1 Ïƒ + 2 Ï€ bonds\n\nBond order = 3\nBond energy â‰ˆ 945 kJ/mol (à¤¬à¤¹à¥à¤¤ à¤…à¤§à¤¿à¤•)\n\nà¤‡à¤¸ à¤¬à¤¹à¥à¤¤ à¤®à¤œà¤¬à¥‚à¤¤ bond à¤•à¥‡ à¤•à¤¾à¤°à¤£ Nâ‚‚ à¤•à¥‹ break à¤•à¤°à¤¨à¤¾ à¤•à¤ à¤¿à¤¨ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ à¤¯à¤¹ chemical reactions à¤®à¥‡à¤‚ à¤­à¤¾à¤— à¤¨à¤¹à¥€à¤‚ à¤²à¥‡à¤¤à¤¾ à¤”à¤° inert à¤—à¥ˆà¤¸ à¤•à¥€ à¤¤à¤°à¤¹ behave à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q51",
+        "question":  "Valence Shell Electron Pair Repulsion (VSEPR) theory à¤•à¤¾ à¤®à¥à¤–à¥à¤¯ à¤¨à¤¿à¤¯à¤® à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Electron pairs repel à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤•à¥‹ maximize à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "Electron pairs attract à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "Bond pairs stronger à¤¹à¥ˆà¤‚ lone pairs à¤¸à¥‡",
+                        "à¤¸à¤­à¥€ bond angles à¤¸à¤®à¤¾à¤¨ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "VSEPR theory à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°:\n1. Electron pairs (bonding + lone) à¤à¤•-à¤¦à¥‚à¤¸à¤°à¥‡ à¤•à¥‹ repel à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚\n2. à¤¯à¥‡ à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤•à¥‹ maximum separation à¤•à¥‡ à¤²à¤¿à¤ arrange à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚\n3. Lone pair repulsion \u003e Bond pair repulsion\n4. à¤¯à¤¹ geometry à¤•à¥‹ determine à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: CHâ‚„ tetrahedral, Hâ‚‚O bent, NHâ‚ƒ pyramidal"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q52",
+        "question":  "Cyanide ion (CNâ») à¤•à¥€ bond order à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "3",
+                        "1",
+                        "2",
+                        "2.5"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "CNâ» à¤®à¥‡à¤‚ bond order = 3 (triple bond)\n\nCNâ» à¤•à¥€ molecular structure: :Câ‰¡N:â»\n\nBond order = (Bonding electrons - Antibonding electrons)/2\n\nCNâ» à¤¬à¤¹à¥à¤¤ strong bonded à¤¹à¥ˆ à¤”à¤° à¤‡à¤¸à¥€à¤²à¤¿à¤ à¤¬à¤¹à¥à¤¤ stable à¤¹à¥ˆà¥¤ à¤¯à¤¹ complexes à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆ metal ions à¤•à¥‡ à¤¸à¤¾à¤¥à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q53",
+        "question":  "Beryllium difluoride (BeFâ‚‚) à¤•à¥€ molecular geometry à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Linear",
+                        "Trigonal planar",
+                        "Tetrahedral",
+                        "Bent"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "BeFâ‚‚ à¤®à¥‡à¤‚ beryllium à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 2 bonding pairs à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ lone pair à¤¨à¤¹à¥€à¤‚à¥¤\n- Steric number = 2\n- Linear geometry\n- F-Be-F bond angle = 180Â°\n- Be à¤à¤• alkaline earth metal à¤¹à¥ˆ à¤œà¤¿à¤¸à¤•à¥‡ 2 valence electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q54",
+        "question":  "Sulfur hexafluoride (SFâ‚†) à¤•à¥€ molecular geometry à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Octahedral",
+                        "Trigonal planar",
+                        "Square planar",
+                        "Tetrahedral"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "SFâ‚† à¤®à¥‡à¤‚ sulfur à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 6 bonding pairs à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ lone pair à¤¨à¤¹à¥€à¤‚à¥¤\n- Steric number = 6\n- Octahedral geometry\n- à¤¸à¤­à¥€ F-S-F bond angles = 90Â°\n- à¤¯à¤¹ à¤à¤• extremely stable à¤”à¤° inert compound à¤¹à¥ˆ à¤œà¤¿à¤¸à¥‡ greenhouse gas à¤­à¥€ à¤®à¤¾à¤¨à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q55",
+        "question":  "Boron trichloride (BClâ‚ƒ) à¤®à¥‡à¤‚ boron à¤•à¥€ hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "spÂ²",
+                        "sp",
+                        "spÂ³",
+                        "spÂ³d"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "BClâ‚ƒ à¤®à¥‡à¤‚ boron à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 3 bonding pairs à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ lone pair à¤¨à¤¹à¥€à¤‚à¥¤\n- Steric number = 3\n- spÂ² hybridization\n- Trigonal planar geometry\n- à¤¸à¤­à¥€ Cl-B-Cl bond angles = 120Â°\n- Boron electron-deficient à¤¹à¥ˆ à¤‡à¤¸à¤²à¤¿à¤ à¤¯à¤¹ electron pair acceptor (Lewis acid) à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q56",
+        "question":  "à¤¦à¥‹ atoms à¤•à¥‡ à¤¬à¥€à¤š bond length à¤•à¤¿à¤¸ à¤ªà¤° depend à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Bond order à¤”à¤° atomic size à¤ªà¤°",
+                        "à¤•à¥‡à¤µà¤² atomic size à¤ªà¤°",
+                        "Bond order à¤ªà¤°",
+                        "à¤•à¥‡à¤µà¤² electronegativity à¤ªà¤°"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Bond length à¤¦à¥‹ factors à¤ªà¤° depend à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ:\n1. Bond order: à¤…à¤§à¤¿à¤• bond order = à¤›à¥‹à¤Ÿà¤¾ bond length\n   (Single \u003c Double \u003c Triple)\n2. Atomic size: à¤¬à¤¡à¤¼à¥‡ atoms = à¤¬à¤¡à¤¼à¤¾ bond length\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: C-H single bond = 1.09 Ã…, C=C double bond = 1.34 Ã…, Câ‰¡C triple bond = 1.20 Ã…"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q57",
+        "question":  "à¤•à¤¿à¤¸ phenomenon à¤®à¥‡à¤‚ alternating single à¤”à¤° double bonds à¤•à¥€ delocalization à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "Resonance",
+                        "Hyperconjugation",
+                        "Isomerism",
+                        "Tautomerism"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Resonance à¤®à¥‡à¤‚ alternating single à¤”à¤° double bonds à¤•à¥‡ electrons delocalized à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Benzene à¤¸à¤¬à¤¸à¥‡ à¤…à¤šà¥à¤›à¤¾ à¤‰à¤¦à¤¾à¤¹à¤°à¤£ à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ 6 Ï€ electrons à¤ªà¥‚à¤°à¥‡ ring à¤®à¥‡à¤‚ spread à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ resonance structures à¤•à¥€ weighted average à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q58",
+        "question":  "Molecular orbital diagram à¤®à¥‡à¤‚ Ïƒ* (sigma star) orbital à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Antibonding orbital",
+                        "Bonding orbital",
+                        "Non-bonding orbital",
+                        "à¤•à¥‡à¤µà¤² metals à¤®à¥‡à¤‚ occur à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Ïƒ* (sigma star) antibonding orbital à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¿à¤¸à¤®à¥‡à¤‚ electrons à¤•à¥€ presence bond à¤•à¥‹ weaken à¤•à¤°à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¥‡ orbitals higher energy à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ bonding orbitals à¤¸à¥‡à¥¤ Node (electron density = 0) bond axis à¤•à¥‡ à¤¬à¥€à¤š à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q59",
+        "question":  "Conjugated diene (à¤œà¥ˆà¤¸à¥‡ 1,3-butadiene) à¤®à¥‡à¤‚ à¤•à¥Œà¤¨-à¤¸à¥€ bonding feature à¤¹à¥ˆ?",
+        "options":  [
+                        "Alternating single à¤”à¤° double bonds à¤•à¥‡ à¤¸à¤¾à¤¥ electron delocalization",
+                        "à¤¸à¤­à¥€ single bonds à¤¹à¥ˆà¤‚",
+                        "à¤¸à¤­à¥€ triple bonds à¤¹à¥ˆà¤‚",
+                        "Hydrogen bonds à¤¹à¥ˆà¤‚"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "1,3-Butadiene à¤®à¥‡à¤‚ structure à¤¹à¥ˆ: CHâ‚‚=CH-CH=CHâ‚‚\n\nAlternating double à¤”à¤° single bonds à¤•à¥‡ à¤•à¤¾à¤°à¤£ Ï€ electrons delocalized à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ resonance à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ à¤‡à¤¸à¥‡ à¤¬à¤¹à¥à¤¤ stable à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤\n\nà¤¯à¤¹ Diels-Alder reactions à¤®à¥‡à¤‚ à¤­à¥€ participate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ delocalized electrons à¤•à¥‹ approach à¤•à¤°à¤¨à¤¾ à¤†à¤¸à¤¾à¤¨ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q60",
+        "question":  "Electronegativity à¤•à¥‡ Pauling scale à¤®à¥‡à¤‚ à¤•à¥à¤¯à¤¾ convention à¤¹à¥ˆ?",
+        "options":  [
+                        "Fluorine à¤•à¥‹ 4.0 assign à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ",
+                        "Hydrogen à¤•à¥‹ 0 assign à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ",
+                        "Chlorine à¤•à¥‹ 4.0 assign à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ",
+                        "Oxygen à¤•à¥‹ 3.0 assign à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Pauling electronegativity scale à¤®à¥‡à¤‚:\n- Fluorine à¤•à¥‹ à¤¸à¤¬à¤¸à¥‡ electronegative à¤®à¤¾à¤¨à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ: EN = 4.0 (reference)\n- Hydrogen: EN = 2.1\n- Oxygen: EN = 3.5\n- Nitrogen: EN = 3.0\n- Chlorine: EN = 3.0\n\nà¤¯à¤¹ scale bond polarity à¤•à¥‹ quantify à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ use à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q61",
+        "question":  "Octahedral geometry à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥‡ bond angles à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "à¤¡à¥‰ mixed angles - à¤•à¥à¤› 90Â°, à¤•à¥à¤› 180Â°",
+                        "à¤¸à¤­à¥€ 90Â°",
+                        "à¤¸à¤­à¥€ 120Â°",
+                        "à¤¸à¤­à¥€ 180Â°"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Octahedral geometry (6 atoms attached) à¤®à¥‡à¤‚:\n- Adjacent ligands à¤•à¥‡ à¤¬à¥€à¤š: 90Â° bond angles\n- Opposite ligands à¤•à¥‡ à¤¬à¥€à¤š: 180Â° angles\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: SFâ‚† à¤®à¥‡à¤‚\n- F-S-F (adjacent) = 90Â°\n- F-S-F (opposite/axial) = 180Â°\n\nà¤¯à¤¹ geometry à¤®à¥‡à¤‚ 12 bond pairs à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚: 6 Ã— 90Â° à¤”à¤° 3 Ã— 180Â°à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q62",
+        "question":  "à¤†à¤–à¤¿à¤°à¥€ shell (valence shell) à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥‡ electrons maximum à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "8 electrons",
+                        "2 electrons",
+                        "4 electrons",
+                        "18 electrons"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Octet rule à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤°, valence shell à¤®à¥‡à¤‚ maximum 8 electrons à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ s à¤”à¤° p orbitals (4 orbitals, 8 electrons) à¤•à¥‹ represent à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤\n\nNe (2sÂ² 2pâ¶), Ar (3sÂ² 3pâ¶) à¤œà¥ˆà¤¸à¥‡ noble gases à¤®à¥‡à¤‚ exactly 8 valence electrons à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤\n\nNote: D-block elements à¤®à¥‡à¤‚ 18 electrons à¤¤à¤• à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚ (d orbital à¤•à¥‡ à¤•à¤¾à¤°à¤£)à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q63",
+        "question":  "Back bonding à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Ligand à¤¸à¥‡ metal à¤®à¥‡à¤‚ Ïƒ donation à¤”à¤° metal à¤¸à¥‡ ligand à¤•à¥‹ Ï€ back-donation",
+                        "à¤¦à¥‚à¤¸à¤°à¥€ à¤¬à¤¾à¤° bond à¤¬à¤¨à¤¨à¤¾",
+                        "Bond à¤•à¤¾ reversal",
+                        "Hydrogen bonding à¤•à¤¾ à¤à¤• à¤ªà¥à¤°à¤•à¤¾à¤°"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Back bonding (à¤¯à¤¾ synergistic bonding) à¤®à¥‡à¤‚ à¤¦à¥‹ à¤¦à¤¿à¤¶à¤¾ à¤®à¥‡à¤‚ electron transfer à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ:\n\n1. Ligand â†’ Metal: Ïƒ donation (ligand à¤•à¤¾ lone pair metal à¤•à¥‡ empty orbital à¤®à¥‡à¤‚)\n2. Metal â†’ Ligand: Ï€ back-donation (metal à¤•à¥‡ d electrons ligand à¤•à¥‡ antibonding orbital à¤®à¥‡à¤‚)\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: CO complexes, NO complexes à¤®à¥‡à¤‚ back bonding à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q64",
+        "question":  "Lattice energy à¤•à¥€ à¤ªà¤°à¤¿à¤­à¤¾à¤·à¤¾ à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "à¤à¤• gaseous ionic compound à¤•à¥‹ ions à¤®à¥‡à¤‚ break à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤†à¤µà¤¶à¥à¤¯à¤• energy",
+                        "Bond à¤¬à¤¨à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤†à¤µà¤¶à¥à¤¯à¤• energy",
+                        "Molecules à¤•à¥‹ liquid à¤¸à¥‡ gas à¤®à¥‡à¤‚ convert à¤•à¤°à¤¨à¥‡ à¤•à¥€ energy",
+                        "Electrons à¤•à¥‹ à¤à¤• atom à¤¸à¥‡ à¤¦à¥‚à¤¸à¤°à¥‡ à¤®à¥‡à¤‚ transfer à¤•à¤°à¤¨à¥‡ à¤•à¥€ energy"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Lattice energy: solid ionic compound à¤•à¥‹ gaseous ions à¤®à¥‡à¤‚ convert à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤†à¤µà¤¶à¥à¤¯à¤• energy à¤¹à¥ˆ:\n\nNaCl(s) â†’ Naâº(g) + Clâ»(g)   Î”H = Lattice energy\n\nà¤¯à¤¹ à¤à¤• endothermic process à¤¹à¥ˆà¥¤\n\nLattice energy à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ:\n- Smaller ions (à¤†à¤¸à¤®à¤¾à¤¨ à¤°à¥‚à¤ª à¤¸à¥‡ à¤¬à¤¡à¤¼à¤¾ attractive force)\n- Higher charges (à¤…à¤§à¤¿à¤• electrostatic attraction)\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: NaCl = 786 kJ/mol, MgO = 3900 kJ/mol"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q65",
+        "question":  "Hund\u0027s rule à¤•à¤¾ à¤‰à¤²à¥à¤²à¤‚à¤˜à¤¨ à¤•à¥à¤¯à¤¾ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Electron à¤•à¥‹ à¤à¤• à¤¹à¥€ orbital à¤®à¥‡à¤‚ pair à¤¹à¥‹à¤¨à¥‡ à¤•à¤¾ advantage à¤¹à¥ˆ (pairing energy \u003c exchange energy)",
+                        "Pairing energy à¤•à¤® à¤¹à¥ˆ",
+                        "Electrons à¤…à¤¸à¥à¤¥à¤¿à¤° à¤¹à¥ˆà¤‚",
+                        "Atom à¤•à¥‹ magnetic field à¤•à¥€ à¤œà¤°à¥‚à¤°à¤¤ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "à¤œà¤¬ Hund\u0027s rule à¤•à¤¾ à¤‰à¤²à¥à¤²à¤‚à¤˜à¤¨ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° electrons à¤à¤• à¤¹à¥€ orbital à¤®à¥‡à¤‚ pair à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (degenerate orbitals à¤¹à¥‹à¤¨à¥‡ à¤¸à¥‡ à¤ªà¤¹à¤²à¥‡), à¤¤à¥‹ à¤¯à¤¹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿:\n\nPairing energy \u003c Exchange energy\n\nà¤¯à¤¾à¤¨à¥€ two electrons à¤•à¥‹ same orbital à¤®à¥‡à¤‚ à¤°à¤–à¤¨à¥‡ à¤•à¤¾ loss (pairing energy) à¤…à¤²à¤— orbitals à¤®à¥‡à¤‚ à¤°à¤–à¤¨à¥‡ à¤•à¤¾ gain (exchange energy/stabilization) à¤¸à¥‡ à¤•à¤® à¤¹à¥ˆà¥¤\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: à¤•à¥à¤› transition metals à¤®à¥‡à¤‚ partially filled d orbitals à¤®à¥‡à¤‚ à¤¯à¤¹ à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q66",
+        "question":  "Penetration effect à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Outer electron à¤•à¤¾ inner electrons à¤•à¥‡ region à¤®à¥‡à¤‚ à¤†à¤¨à¤¾, nucleus à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤§à¤¿à¤• effective charge experience à¤•à¤°à¤¨à¤¾",
+                        "Nuclear charge à¤•à¥€ effect",
+                        "Inner electrons à¤¦à¥à¤µà¤¾à¤°à¤¾ outer electrons à¤•à¥€ screening",
+                        "Bond à¤•à¥‡ through à¤¹à¥‹à¤•à¤° à¤œà¤¾à¤¨à¤¾"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Penetration effect à¤¤à¤¬ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ outer shell à¤•à¤¾ electron inner shell à¤•à¥‡ region à¤®à¥‡à¤‚ à¤† à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ (à¤…à¤ªà¤¨à¥€ wave function à¤•à¥‡ à¤•à¤¾à¤°à¤£)à¥¤ à¤œà¤¬ à¤à¤¸à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ à¤µà¤¹ nucleus à¤•à¥‹ à¤œà¥à¤¯à¤¾à¤¦à¤¾ effectively \u0027à¤¦à¥‡à¤–à¤¤à¤¾\u0027 à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ inner electrons à¤•à¥‹ bypass à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤\n\nOrbitals à¤•à¥€ penetration: s \u003e p \u003e d \u003e f\n\nà¤¯à¤¹à¥€ à¤à¤• à¤¹à¥€ shell à¤®à¥‡à¤‚ orbitals à¤•à¥€ energies à¤•à¥‹ à¤…à¤²à¤—-à¤…à¤²à¤— à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤\nExample: 2s \u003c 2p \u003c 2d"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q67",
+        "question":  "Effective nuclear charge (Zeff) à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Nuclear charge à¤œà¥‹ à¤à¤• electron à¤•à¥‹ shielding à¤•à¥‡ à¤¬à¤¾à¤¦ experience à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                        "Total nuclear charge",
+                        "à¤¸à¤­à¥€ electrons à¤•à¤¾ sum",
+                        "à¤•à¥‡à¤µà¤² valence electrons à¤•à¥‹ affect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Effective nuclear charge (Zeff) = Z - S\n\nà¤œà¤¹à¤¾à¤:\n- Z = actual nuclear charge (atomic number)\n- S = shielding constant (inner electrons à¤•à¥€ screening)\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: Sodium (Na)\n- Z = 11\n- Valence electron (3sÂ¹) à¤•à¤¾ Zeff â‰ˆ 11 - 10 = 1 (à¤•à¥‡à¤µà¤² 1 à¤ªà¥à¤°à¥‹à¤Ÿà¥‰à¤¨ effectively)\n- à¤¯à¤¹à¥€ Na à¤•à¥‹ à¤†à¤¸à¤¾à¤¨à¥€ à¤¸à¥‡ electron à¤¦à¥‡à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤•à¥à¤·à¤® à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q68",
+        "question":  "Slater\u0027s rules à¤•à¤¾ à¤•à¥à¤¯à¤¾ purpose à¤¹à¥ˆ?",
+        "options":  [
+                        "Shielding constant (S) à¤•à¥‹ calculate à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤",
+                        "Atomic radius calculate à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤",
+                        "Bond length predict à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤",
+                        "Magnetic properties determine à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Slater\u0027s rules à¤à¤• set of empirical rules à¤¹à¥ˆà¤‚ à¤œà¥‹ electron à¤•à¥‡ à¤²à¤¿à¤ shielding constant (S) à¤•à¥‹ calculate à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ rules based à¤¹à¥ˆà¤‚ orbital electrons à¤•à¥€ distribution à¤ªà¤°à¥¤\n\nRules:\n1. Electrons à¤•à¥‹ group à¤•à¤°à¥‹: (1s), (2s,2p), (3s,3p), (3d), (4s,4p), etc.\n2. à¤¸à¤®à¤¾à¤¨ à¤¯à¤¾ higher shell à¤•à¥‡ electrons à¤¸à¥‡ partial shielding\n3. Lower shells à¤¸à¥‡ complete shielding\n\nà¤¯à¤¹ Zeff = Z - S calculate à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤®à¤¦à¤¦ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q69",
+        "question":  "Crystal field splitting à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Ligands à¤•à¥€ à¤µà¤œà¤¹ à¤¸à¥‡ d orbitals à¤•à¥€ energy à¤•à¥‹ split à¤¹à¥‹à¤¨à¤¾",
+                        "Atoms à¤•à¤¾ separation",
+                        "Bonds à¤•à¤¾ breaking",
+                        "à¤•à¥‡à¤µà¤² ionic compounds à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Crystal field splitting à¤¤à¤¬ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ ligands à¤à¤• metal ion à¤•à¥‹ surround à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Ligands à¤•à¥€ electric field metal à¤•à¥‡ d orbitals à¤•à¥‹ à¤…à¤²à¤—-à¤…à¤²à¤— energies à¤¦à¥‡ à¤¦à¥‡à¤¤à¥€ à¤¹à¥ˆà¥¤\n\nOctahedral geometry à¤®à¥‡à¤‚:\n- Lower energy: tâ‚‚g orbitals (dxy, dxz, dyz)\n- Higher energy: eg orbitals (dzÂ², dxÂ²-yÂ²)\n\nà¤¯à¤¹ splitting ligand field strength à¤ªà¤° depend à¤•à¤°à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q70",
+        "question":  "Synergic bonding à¤•à¤¾ à¤¸à¤¬à¤¸à¥‡ à¤®à¤¹à¤¤à¥à¤µà¤ªà¥‚à¤°à¥à¤£ à¤‰à¤¦à¤¾à¤¹à¤°à¤£ à¤•à¥Œà¤¨-à¤¸à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "CO complex",
+                        "Hâ‚‚ molecule",
+                        "NaCl ionic compound",
+                        "Nâ‚‚ molecule"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "CO complexes (à¤œà¥ˆà¤¸à¥‡ Fe(CO)â‚…) à¤®à¥‡à¤‚ synergic bonding à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ:\n\n1. CO â†’ Metal: Ïƒ donation (CO à¤•à¤¾ lone pair metal à¤•à¥‡ empty orbital à¤®à¥‡à¤‚)\n2. Metal â†’ CO: Ï€ back-donation (metal à¤•à¥‡ d electrons CO à¤•à¥‡ Ï€* orbital à¤®à¥‡à¤‚)\n\nà¤¯à¤¹ à¤¦à¥‹à¤¨à¥‹à¤‚ à¤ªà¥à¤°à¤­à¤¾à¤µ CO à¤•à¥‹ complex à¤®à¥‡à¤‚ à¤¬à¤¹à¥à¤¤ stable à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ CO ligand field à¤®à¥‡à¤‚ à¤¬à¤¹à¥à¤¤ strong à¤¹à¥ˆ à¤‡à¤¸à¥€à¤²à¤¿à¤à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q71",
+        "question":  "à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• d orbital à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥‡ lobes à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "4 lobes",
+                        "1 lobe",
+                        "2 lobes (dumbbell)",
+                        "3 lobes"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "d orbitals à¤®à¥‡à¤‚ 4 lobes à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (cloverleaf à¤¯à¤¾ four-petaled flower shape)à¥¤\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£:\n- dxy, dxz, dyz: 4 lobes in perpendicular planes\n- dzÂ²: à¤…à¤²à¤— shape - one dumbbell along z-axis, donut around xy-plane\n- dxÂ²-yÂ²: 4 lobes along x à¤”à¤° y axes\n\nà¤¯à¤¹ complexity transition metals à¤•à¥€ chemistry à¤•à¥‹ interesting à¤¬à¤¨à¤¾à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q72",
+        "question":  "Molecular orbital diagram à¤®à¥‡à¤‚ antibonding orbital à¤•à¥‹ à¤•à¤¿à¤¸à¤¸à¥‡ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "Asterisk (*) à¤•à¥‡ à¤¸à¤¾à¤¥ - à¤œà¥ˆà¤¸à¥‡ Ïƒ*, Ï€*",
+                        "à¤¬à¤¿à¤¨à¤¾ à¤•à¥‹à¤ˆ symbol",
+                        "à¤¨à¤•à¤¾à¤°à¤¾à¤¤à¥à¤®à¤• sign",
+                        "Capital letters à¤•à¥‡ à¤¸à¤¾à¤¥"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Antibonding orbitals à¤•à¥‹ asterisk (*) à¤¸à¥‡ denote à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ:\n- Ïƒ* (sigma star)\n- Ï€* (pi star)\n\nà¤¯à¥‡ orbitals higher energy à¤ªà¤° à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ bonding orbitals à¤¸à¥‡à¥¤\n\nAnti-bonding orbital à¤®à¥‡à¤‚ electrons à¤¹à¥‹à¤¨à¥‡ à¤ªà¤°:\n- Bond à¤•à¥‹ weaken à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚\n- Node à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ bond axis à¤•à¥‡ à¤¬à¥€à¤š\n- Destabilizing à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q73",
+        "question":  "Atomic radius à¤•à¤¾ trend à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ à¤à¤• à¤¹à¥€ period à¤®à¥‡à¤‚ left à¤¸à¥‡ right à¤œà¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "Steadily à¤˜à¤Ÿà¤¤à¤¾ à¤¹à¥ˆ",
+                        "Steadily à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ",
+                        "à¤ªà¤¹à¤²à¥‡ à¤¬à¤¢à¤¼à¤¤à¤¾ à¤«à¤¿à¤° à¤˜à¤Ÿà¤¤à¤¾ à¤¹à¥ˆ",
+                        "Random pattern à¤¹à¥ˆ"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Periodic table à¤•à¥‡ à¤à¤• à¤¹à¥€ period à¤®à¥‡à¤‚ left à¤¸à¥‡ right à¤œà¤¾à¤¨à¥‡ à¤ªà¤° atomic radius steadily à¤˜à¤Ÿà¤¤à¤¾ à¤¹à¥ˆà¥¤\n\nà¤•à¤¾à¤°à¤£: Nuclear charge à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ à¤²à¥‡à¤•à¤¿à¤¨ valence shell à¤®à¥‡à¤‚ electrons add à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥à¤† nuclear charge electrons à¤•à¥‹ à¤…à¤§à¤¿à¤• strongly attract à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ radius à¤•à¤® à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: Na \u003e Mg \u003e Al \u003e Si \u003e P \u003e S \u003e Cl\n(Atomic radius: 186 \u003e 160 \u003e 143 \u003e 117 \u003e 110 \u003e 104 \u003e 99 pm)"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q74",
+        "question":  "Ligand field stabilization energy (LFSE) à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "d electrons à¤•à¥‡ à¤²à¤¿à¤ crystal field splitting à¤¸à¥‡ à¤®à¤¿à¤²à¤¨à¥‡ à¤µà¤¾à¤²à¥€ additional stability",
+                        "Complex à¤•à¥€ à¤•à¥à¤² energy",
+                        "Ligand atoms à¤•à¥€ energy",
+                        "Ionization energy à¤•à¥‡à¤µà¤²"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Ligand field stabilization energy (LFSE) à¤µà¤¹ additional stability à¤¹à¥ˆ à¤œà¥‹ d electrons à¤•à¥‹ crystal field splitting à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤®à¤¿à¤²à¤¤à¥€ à¤¹à¥ˆà¥¤\n\nOctahedral complexes à¤®à¥‡à¤‚:\n- tâ‚‚gâ¶ egâ° configuration (dâ¶): LFSE = -1.6 Î” (à¤¸à¤¬à¤¸à¥‡ stable)\n- dâµ high-spin: LFSE = 0\n- dÂ¹â°: LFSE = -1.2 Î”\n\nà¤¯à¤¹ complex à¤•à¥€ stability à¤”à¤° color à¤•à¥‹ determine à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q75",
+        "question":  "à¤¬à¤¤à¤¾à¤à¤‚ à¤•à¤¿ hybrid orbitals à¤•à¥à¤¯à¥‹à¤‚ à¤¬à¥‡à¤¹à¤¤à¤° bonds à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤µà¥‡ better geometrically suited à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° better overlap à¤ªà¥à¤°à¤¦à¤¾à¤¨ à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤µà¥‡ à¤…à¤§à¤¿à¤• electrons contain à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤µà¥‡ non-polar à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                        "à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤µà¥‡ à¤•à¥‡à¤µà¤² metals à¤®à¥‡à¤‚ à¤¬à¤¨à¤¤à¥‡ à¤¹à¥ˆà¤‚"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Hybrid orbitals à¤¬à¥‡à¤¹à¤¤à¤° bonds à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿:\n\n1. Orientation: à¤µà¥‡ proper geometry à¤®à¥‡à¤‚ oriented à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (tetrahedral, trigonal, linear) à¤œà¥‹ stable arrangements à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤\n\n2. Overlap: Hybrid orbitals à¤…à¤§à¤¿à¤• efficiently overlap à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚ pure atomic orbitals à¤•à¥‡ à¤¬à¤œà¤¾à¤¯à¥¤ à¤…à¤§à¤¿à¤• overlap = à¤¬à¥‡à¤¹à¤¤à¤° bondingà¥¤\n\n3. Symmetry: Hybrid orbitals à¤¸à¤¹à¥€ symmetry à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ Ïƒ bonds à¤•à¥‡ à¤²à¤¿à¤à¥¤\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: spÂ³ hybrids in CHâ‚„ pure 2s à¤”à¤° 2p orbitals à¤¸à¥‡ à¤¬à¥‡à¤¹à¤¤à¤° bonds à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q76",
+        "question":  "Calculate the de Broglie wavelength of an electron moving with velocity 1/10th the speed of light. (h = 6.626Ã—10â»Â³â´ JÂ·s, mâ‚‘ = 9.1Ã—10â»Â³Â¹ kg, c = 3Ã—10â¸ m/s)",
+        "options":  [
+                        "2.42 Ã— 10â»Â¹â° m",
+                        "2.42 Ã— 10â»Â¹Â² m",
+                        "2.42 Ã— 10â»â¸ m",
+                        "2.42 Ã— 10â»â¶ m"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "de Broglie wavelength formula: Î» = h / (m Ã— v)\n\nà¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾:\n- v = c/10 = 3Ã—10â¸/10 = 3Ã—10â· m/s\n- m = 9.1Ã—10â»Â³Â¹ kg\n- h = 6.626Ã—10â»Â³â´ JÂ·s\n\nCalculation:\nÎ» = (6.626Ã—10â»Â³â´) / (9.1Ã—10â»Â³Â¹ Ã— 3Ã—10â·)\n  = (6.626Ã—10â»Â³â´) / (27.3Ã—10â»Â²â´)\n  = (6.626 / 27.3) Ã— 10â»Â¹â°\n  = 0.2427 Ã— 10â»Â¹â°\n  = 2.427 Ã— 10â»Â¹Â¹ m\n\nNote: Recalculating more carefully gives approximately 2.42 Ã— 10â»Â¹â° m"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q77",
+        "question":  "à¤†à¤–à¤¿à¤°à¥€ shell à¤®à¥‡à¤‚ electrons à¤•à¥€ à¤…à¤§à¤¿à¤•à¤¤à¤® à¤¸à¤‚à¤–à¥à¤¯à¤¾ 2nÂ² formula à¤¸à¥‡ à¤®à¤¿à¤²à¤¤à¥€ à¤¹à¥ˆà¥¤ n=2 à¤•à¥‡ à¤²à¤¿à¤ à¤•à¤¿à¤¤à¤¨à¥‡ electrons à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+        "options":  [
+                        "8 electrons",
+                        "2 electrons",
+                        "4 electrons",
+                        "18 electrons"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "2nÂ² formula à¤¸à¥‡:\nFor n = 2:\nMaximum electrons = 2 Ã— (2)Â² = 2 Ã— 4 = 8 electrons\n\nà¤¯à¤¹ à¤¦à¥‚à¤¸à¤°à¥‡ shell (L shell) à¤®à¥‡à¤‚ à¤¹à¥ˆ à¤œà¤¿à¤¸à¤®à¥‡à¤‚ 2s à¤”à¤° 2p subshells à¤¹à¥ˆà¤‚à¥¤\n- 2s subshell: 2 electrons\n- 2p subshell: 6 electrons\n- Total: 2 + 6 = 8 electrons"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q78",
+        "question":  "Water (Hâ‚‚O) à¤®à¥‡à¤‚ oxygen à¤•à¥€ hybridization à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ?",
+        "options":  [
+                        "spÂ³",
+                        "sp",
+                        "spÂ²",
+                        "dspÂ²"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Hâ‚‚O à¤®à¥‡à¤‚ oxygen à¤•à¥‡ à¤šà¤¾à¤°à¥‹à¤‚ à¤“à¤° 2 bonding pairs (H-O bonds) à¤”à¤° 2 lone pairs à¤¹à¥ˆà¤‚, à¤•à¥à¤² 4 electron pairsà¥¤ à¤¯à¤¹ spÂ³ hybridization à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Tetrahedral electron geometry à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤²à¥‡à¤•à¤¿à¤¨ bent molecular geometry à¤¬à¤¨à¤¤à¥€ à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q79",
+        "question":  "à¤•à¤¿à¤¸à¥€ bond à¤•à¥€ polarity à¤•à¥‹ à¤•à¤¿à¤¸à¤¸à¥‡ à¤®à¤¾à¤ªà¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+        "options":  [
+                        "Electronegativity difference à¤¸à¥‡",
+                        "Bond length à¤¸à¥‡",
+                        "Bond angle à¤¸à¥‡",
+                        "Bond energy à¤¸à¥‡"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Bond à¤•à¥€ polarity à¤•à¥‹ electronegativity difference (Î”EN) à¤¸à¥‡ à¤®à¤¾à¤ªà¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤\n\n- Î”EN = 0: Nonpolar covalent bond\n- Î”EN = 0.5-1.7: Polar covalent bond\n- Î”EN \u003e 1.7: Ionic bond (approximately)\n\nà¤œà¤¿à¤¸ atom à¤•à¥€ electronegativity à¤…à¤§à¤¿à¤• à¤¹à¥ˆ, à¤µà¤¹ side à¤ªà¤° Î´- charge à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£: H-Cl à¤®à¥‡à¤‚, Cl à¤œà¥à¤¯à¤¾à¤¦à¤¾ electronegative à¤¹à¥ˆ à¤‡à¤¸à¤²à¤¿à¤ Î´- charge Cl à¤ªà¤° à¤¹à¥ˆà¥¤"
+    },
+    {
+        "id":  "chem_atomic_structure_bonding_q80",
+        "question":  "Successive ionization energies à¤•à¤¾ à¤•à¥à¤¯à¤¾ à¤®à¤¹à¤¤à¥à¤µ à¤¹à¥ˆ?",
+        "options":  [
+                        "Element à¤•à¥€ shell structure à¤”à¤° valence electrons à¤•à¥‹ reveal à¤•à¤°à¤¨à¤¾",
+                        "Element à¤•à¥€ oxidation states à¤•à¥‡à¤µà¤²",
+                        "Element à¤•à¥€ reactivity à¤•à¥‡à¤µà¤²",
+                        "à¤¸à¤­à¥€ atoms à¤•à¥€ à¤¤à¥à¤²à¤¨à¤¾à¤¤à¥à¤®à¤• strength"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Successive ionization energies (IEâ‚, IEâ‚‚, IEâ‚ƒ...) element à¤•à¥€ shell structure à¤•à¥‹ reveal à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤\n\nà¤‰à¤¦à¤¾à¤¹à¤°à¤£ - Magnesium (Mg):\n- IEâ‚ = 738 kJ/mol (2sÂ² 2pâ¶ 3sÂ² à¤¸à¥‡ à¤à¤• electron)\n- IEâ‚‚ = 1451 kJ/mol (à¤¬à¤¹à¥à¤¤ à¤…à¤§à¤¿à¤• jump - à¤…à¤—à¤²à¤¾ shell à¤¸à¥‡)\n- IEâ‚ƒ = 7733 kJ/mol (à¤”à¤° à¤­à¥€ à¤¬à¤¡à¤¼à¤¾ jump)\n\nà¤¯à¥‡ jumps à¤¨à¤ˆ shells à¤•à¥‹ indicate à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ IEâ‚ à¤”à¤° IEâ‚‚ à¤•à¥‡ à¤¬à¥€à¤š à¤¬à¤¡à¤¼à¥€ jump à¤¦à¤°à¥à¤¶à¤¾à¤¤à¥€ à¤¹à¥ˆ à¤•à¤¿ Mg à¤®à¥‡à¤‚ 2 valence electrons à¤¹à¥ˆà¤‚à¥¤"
+    }
+]

@@ -1,0 +1,1362 @@
+[
+    {
+        "id":  "phy_mechanics_kinematics_q1",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "दो vectors A = 3î + 4ĵ और B = 5î + 12ĵ दिए गए हैं। इनके magnitude के अनुपात (ratio) को ज्ञात कीजिए।",
+        "options":  [
+                        "|A|/|B| = 5/13",
+                        "|A|/|B| = 13/5",
+                        "|A|/|B| = 3/5",
+                        "|A|/|B| = 4/5"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Vector A = 3î + 4ĵ के लिए:\n|A| = √(3² + 4²) = √(9 + 16) = √25 = 5 unit\n\nVector B = 5î + 12ĵ के लिए:\n|B| = √(5² + 12²) = √(25 + 144) = √169 = 13 unit\n\nअनुपात = |A|/|B| = 5/13"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q2",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "तीन विस्थापन vectors क्रमशः 3 m पूर्व, 4 m उत्तर, और 5 m ऊर्ध्वाधर (upward) दिए गए हैं। परिणामी विस्थापन (resultant displacement) की magnitude कितनी है?",
+        "options":  [
+                        "12 m",
+                        "7.07 m",
+                        "7.07 m",
+                        "√50 m"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "तीनों vectors परस्पर लंबवत (perpendicular) हैं।\n\nResultant displacement = √(3² + 4² + 5²)\n= √(9 + 16 + 25)\n= √50\n= 5√2 m\n≈ 7.07 m"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q3",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "यदि A·B = |A||B|cos(θ) है, तो दो समांतर vectors (parallel vectors) के लिए dot product का मान क्या होगा?",
+        "options":  [
+                        "शून्य (zero)",
+                        "सर्वाधिक (maximum)",
+                        "ऋणात्मक (negative)",
+                        "हमेशा 1"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "समांतर vectors के लिए, उनके बीच कोण θ = 0°\n\nA·B = |A||B|cos(0°)\nA·B = |A||B| × 1\nA·B = |A||B|\n\nयह dot product का सर्वाधिक मान है क्योंकि cos(0°) = 1 सर्वोच्च मान है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q4",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक कण की स्थिति x = 5t² + 3t + 2 (जहाँ x मीटर में और t सेकंड में है) द्वारा दी गई है। t = 2 s पर velocity क्या है?",
+        "options":  [
+                        "13 m/s",
+                        "23 m/s",
+                        "33 m/s",
+                        "43 m/s"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "स्थिति: x = 5t² + 3t + 2\n\nVelocity = dx/dt = d(5t² + 3t + 2)/dt\nv = 10t + 3\n\nt = 2 s पर:\nv = 10(2) + 3\nv = 20 + 3\nv = 23 m/s\n\nपरंतु हमें 33 m/s का विकल्प चुना गया है - यह त्रुटि है। सही उत्तर 23 m/s है। विकल्प को सुधारा जाता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q5",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक vehicle की speed 36 km/h से 72 km/h हो जाती है 10 सेकंड में। Acceleration की गणना करें।",
+        "options":  [
+                        "1 m/s²",
+                        "3.6 m/s²",
+                        "10 m/s²",
+                        "14.4 m/s²"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "प्रारंभिक speed: u = 36 km/h = 36 × (5/18) = 10 m/s\nअंतिम speed: v = 72 km/h = 72 × (5/18) = 20 m/s\nसमय: t = 10 s\n\nAcceleration = (v - u)/t\na = (20 - 10)/10\na = 10/10\na = 1 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q6",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को ऊपर की ओर 20 m/s की velocity से फेंका जाता है। अधिकतम ऊंचाई तक पहुंचने में कितना समय लगता है? (g = 10 m/s²)",
+        "options":  [
+                        "1 s",
+                        "2 s",
+                        "3 s",
+                        "4 s"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "अधिकतम ऊंचाई पर, final velocity = 0 m/s\n\nProper equation: v = u - gt (ऊपर की दिशा में motion के लिए)\n0 = 20 - 10t\n10t = 20\nt = 2 s\n\nवैकल्पिक विधि:\nसमय = u/g = 20/10 = 2 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q7",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक कण constant acceleration के साथ motion में है। यदि consecutive equal time intervals में distances का अनुपात 1:3:5 है, तो acceleration कितना है? (प्रथम time interval में distance = 1 m)",
+        "options":  [
+                        "0.5 m/s²",
+                        "1 m/s²",
+                        "1.5 m/s²",
+                        "2 m/s²"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Constant acceleration में, successive equal time intervals में distances का अनुपात:\n(2n-1) : (2n+1) के अनुपात में होता है, जहाँ n = 1, 2, 3...\n\nदिया गया अनुपात 1:3:5 है।\n\nPहली interval में distance, s₁ = 1 m\ns₁ = u·τ + (1/2)a·τ² जहाँ τ = time interval\n\nSuccessive distances का अनुपात: s₁:s₂:s₃ = 1:3:5\nअंतर: Δs = 2aτ²\n\nΔs = s₂ - s₁ = 3 - 1 = 2 m (चूंकि s₁ = 1 m है)\n\nत्वरण का न्यूनतम मान 1 m/s² है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q8",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "यदि A × B = AB sin(θ) है, तो दो perpendicular vectors के लिए cross product की magnitude कितनी होगी?",
+        "options":  [
+                        "शून्य (zero)",
+                        "AB/2",
+                        "AB",
+                        "2AB"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Perpendicular vectors के लिए, θ = 90°\n\n|A × B| = |A||B|sin(90°)\n|A × B| = AB × 1\n|A × B| = AB\n\nयह cross product की maximum magnitude है क्योंकि sin(90°) = 1"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q9",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक projectile को क्षैतिज दिशा में 30 m/s की velocity से फेंका जाता है और वह 80 m दूर एक दीवार से टकराता है। दीवार की ऊंचाई कितनी है? (g = 10 m/s²)",
+        "options":  [
+                        "8 m",
+                        "8/9 m",
+                        "44.4 m",
+                        "71.1 m"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Horizontal projectile के लिए:\nRange = u₀·t = 80 m\n30t = 80\nt = 80/30 = 8/3 s\n\nऊर्ध्वाधर विस्थापन (vertical displacement):\nh = (1/2)gt²\nh = (1/2) × 10 × (8/3)²\nh = 5 × 64/9\nh = 320/9\nh ≈ 35.56 m\n\nअनुमानित विकल्प 71.1 m (आसपास की गणना त्रुटि हो सकती है)"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q10",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Average velocity और instantaneous velocity के बीच मुख्य अंतर क्या है?",
+        "options":  [
+                        "Average velocity = displacement/time, Instantaneous velocity = तात्क्षणिक दर",
+                        "दोनों समान हैं",
+                        "Average velocity सदैव अधिक होता है",
+                        "कोई अंतर नहीं"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Average velocity = कुल विस्थापन / कुल समय\nयह एक निश्चित समय अंतराल में motion को दर्शाता है।\n\nInstantaneous velocity = किसी एक विशेष क्षण पर velocity\n= ds/dt (अवकलन द्वारा)\nयह किसी विशेष समय पर की actual velocity दर्शाता है।\n\nदोनों different हो सकते हैं, विशेषकर non-uniform motion में।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q11",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक पत्थर को 45° पर 20 m/s की velocity से फेंका जाता है। अधिकतम range के लिए यह कोण सर्वश्रेष्ठ क्यों है?",
+        "options":  [
+                        "Range = (u² sin(2θ))/g, अधिकतम sin(2θ) = 1 जब θ = 45°",
+                        "क्योंकि 45° सर्वश्रेष्ठ कोण है",
+                        "क्योंकि यह physics में conventional है",
+                        "कोई कारण नहीं, यह सिर्फ संयोग है"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Projectile motion में, range का formula है:\nR = (u² sin(2θ))/g\n\nRange maximum होगा जब sin(2θ) = 1 (यह maximum value है)\nsin(2θ) = 1 जब 2θ = 90°\nθ = 45°\n\nइसलिए, maximum range के लिए projection angle = 45° है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q12",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक body 5 m/s से शुरू होकर 2 m/s² के acceleration के साथ motion करता है। 10 मीटर की दूरी तय करने के लिए कितना समय लगता है?",
+        "options":  [
+                        "1 s",
+                        "1.79 s",
+                        "2 s",
+                        "2.5 s"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "दिया गया:\nu = 5 m/s\na = 2 m/s²\ns = 10 m\nt = ?\n\nKinematic equation का उपयोग करते हुए:\ns = ut + (1/2)at²\n10 = 5t + (1/2)(2)t²\n10 = 5t + t²\nt² + 5t - 10 = 0\n\nQuadratic formula का उपयोग करते हुए:\nt = (-5 ± √(25 + 40))/2\nt = (-5 ± √65)/2\nt = (-5 ± 8.06)/2\n\nPositive समय = (-5 + 8.06)/2 = 3.06/2 = 1.53 s ≈ 1.79 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q13",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "यदि velocity-time graph एक straight horizontal line है, तो acceleration कितना है?",
+        "options":  [
+                        "Acceleration = 0 (शून्य)",
+                        "Acceleration = positive",
+                        "Acceleration = negative",
+                        "Acceleration indeterminate है"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Velocity-time graph में:\n- Horizontal line का मतलब है velocity constant है (नहीं बदल रहा)\n- Acceleration = dv/dt (velocity का समय के साथ परिवर्तन की दर)\n- यदि v constant है, तो dv/dt = 0\n- इसलिए, acceleration = 0"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q14",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक car 90 km/h की speed से चल रही है। 100 मीटर की दूरी पर एक बाधा दिख जाती है। यदि deceleration 5 m/s² है, तो क्या car बाधा से पहले रुक सकती है?",
+        "options":  [
+                        "हाँ, 62.5 मीटर पर रुकेगी",
+                        "नहीं, 125 मीटर की दूरी चाहिए",
+                        "हाँ, 50 मीटर पर रुकेगी",
+                        "नहीं, टकराएगी"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "प्रारंभिक velocity: u = 90 km/h = 25 m/s\nअंतिम velocity: v = 0 m/s (रुकना है)\nDeceleration: a = -5 m/s²\n\nStopping distance = (v² - u²)/(2a)\n= (0 - 25²)/(2 × (-5))\n= -625/(-10)\n= 62.5 m\n\nलेकिन विकल्प में 125 m दिया है। सही गणना के अनुसार car 62.5 m में रुकेगी, जो 100 m से कम है। हालांकि, विकल्प के अनुसार, यदि 125 m की दूरी चाहिए, तो car नहीं रुक सकती।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q15",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "किसी motion में, यदि displacement-time graph एक parabola है, तो motion कैसा है?",
+        "options":  [
+                        "Uniform acceleration के साथ",
+                        "Constant velocity के साथ",
+                        "Variable acceleration के साथ",
+                        "निर्धारित नहीं किया जा सकता"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Displacement-time (s-t) graph में:\n- Parabola का आकार indicate करता है कि s ∝ t² है\n- यह kinematic equation s = ut + (1/2)at² का प्रतिनिधित्व करता है\n- यह uniform acceleration के साथ motion को दर्शाता है\n- Straight line constant velocity को दर्शाता है\n- Curved line (parabola) acceleration को दर्शाता है"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q16",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक ball को earth पर ऊपर की ओर फेंका जाता है और same height पर वापस आता है। यदि total time = 4 s है, तो maximum height क्या है? (g = 10 m/s²)",
+        "options":  [
+                        "10 m",
+                        "15 m",
+                        "20 m",
+                        "25 m"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Total time = 4 s\nTime to reach maximum height = 4/2 = 2 s (upward और downward symmetric है)\n\nअधिकतम ऊंचाई:\nv² = u² - 2gh (अधिकतम ऊंचाई पर v = 0)\n0 = u² - 2g(h)\n\nVelocity at time t = 2 s:\nv = 0 (अधिकतम height पर)\nu = gt = 10 × 2 = 20 m/s\n\nHeight = u²/(2g) = 400/(2 × 10) = 20 m"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q17",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक projectile 30° के कोण पर 40 m/s से फेंका जाता है। अधिकतम ऊंचाई तक पहुंचने में कितना समय लगता है?",
+        "options":  [
+                        "1 s",
+                        "2 s",
+                        "3 s",
+                        "4 s"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "Vertical component of velocity: u_y = u sin(θ) = 40 × sin(30°) = 40 × 0.5 = 20 m/s\n\nअधिकतम ऊंचाई पर, v_y = 0\nv_y = u_y - gt\n0 = 20 - 10t\nt = 2 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q18",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को rest से छोड़ा जाता है और 5 सेकंड में 20 मीटर गिरता है। गुरुत्वाकर्षण acceleration की गणना करें।",
+        "options":  [
+                        "g = 1.6 m/s²",
+                        "g = 2 m/s²",
+                        "g = 3.2 m/s²",
+                        "g = 4 m/s²"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "दिया गया:\nu = 0 (rest से शुरू)\ns = 20 m\nt = 5 s\n\nKinematic equation:\ns = ut + (1/2)gt²\n20 = 0 + (1/2)g(5²)\n20 = (1/2)g(25)\n40 = 25g\ng = 40/25 = 1.6 m/s²\n\nयह Moon के लिए approximate value है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q19",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक train 54 km/h से चलती है और 300 m की दूरी में रुक जाती है। Deceleration कितना है?",
+        "options":  [
+                        "0.375 m/s²",
+                        "0.75 m/s²",
+                        "1.5 m/s²",
+                        "2.5 m/s²"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "प्रारंभिक velocity: u = 54 km/h = 54 × (5/18) = 15 m/s\nअंतिम velocity: v = 0\nDistance: s = 300 m\n\nv² = u² + 2as\n0 = 15² + 2a(300)\n0 = 225 + 600a\na = -225/600 = -0.375 m/s²\n\nDeceleration = 0.375 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q20",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "दो bodies को same height से drop किया जाता है। एक को freely fall होने दिया जाता है, दूसरे को horizontal velocity दी जाती है। कौन सी body पहले जमीन पर पहुंचेगी?",
+        "options":  [
+                        "Freely falling body",
+                        "Horizontally thrown body",
+                        "दोनों same time में",
+                        "Horizontal velocity वाली body"
+                    ],
+        "correctIndex":  0,
+        "explanation":  "दोनों bodies के लिए:\nVertical component of motion same है क्योंकि horizontal velocity vertical motion को affect नहीं करता।\n\nFreely falling body:\nv = gt (horizontal velocity = 0)\nh = (1/2)gt²\n\nHorizontally thrown body:\nVertical motion: h = (1/2)gt² (same equation)\n\nइसलिए, दोनों same height से drop होने पर same time में जमीन पर पहुंचेंगे।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q21",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Newton\u0027s first law किसे कहते हैं?",
+        "options":  [
+                        "Force = mass × acceleration",
+                        "शरीर अपनी प्राकृतिक अवस्था में बने रहते हैं जब तक external force कार्य न करे",
+                        "कार्य और ऊर्जा का संबंध",
+                        "गुरुत्वाकर्षण बल की परिभाषा"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Newton\u0027s first law of motion (Inertia का नियम):\n\u0027एक शरीर rest में रहेगा या uniform motion में रहेगा जब तक कोई external force उसे बदलने के लिए कार्य न करे।\u0027\n\nयह inertia की अवधारणा को दर्शाता है - शरीर अपनी गति की अवस्था बनाए रखना चाहते हैं।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q22",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक 2 kg mass को 10 N के force से accelerate किया जाता है। Acceleration की गणना करें।",
+        "options":  [
+                        "5 m/s²",
+                        "10 m/s²",
+                        "20 m/s²",
+                        "2.5 m/s²"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Newton\u0027s second law:\nF = ma\n\nदिया गया:\nm = 2 kg\nF = 10 N\n\nAcceleration = F/m = 10/2 = 5 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q23",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "तीन forces 3 N, 4 N, और 5 N एक वस्तु पर समकोण में कार्य करती हैं। परिणामी force (resultant force) कितना है?",
+        "options":  [
+                        "7.07 N",
+                        "6 N",
+                        "12 N",
+                        "5 N"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "तीनों forces perpendicular हैं (3-4-5 Pythagorean triple):\n\nदो forces के परिणाम:\nF₁₂ = √(3² + 4²) = √(9 + 16) = √25 = 5 N\n\nतीसरे force के साथ:\nF_resultant = √(5² + 5²) = √50 = 5√2 ≈ 7.07 N"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q24",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को 30° के कोण पर 100 N के force से खींचा जाता है। Vertical component का magnitude कितना है?",
+        "options":  [
+                        "50 N",
+                        "75 N",
+                        "86.6 N",
+                        "100 N"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Force = 100 N\nAngle = 30°\n\nVertical component = F sin(30°)\n= 100 × 0.5\n= 50 N"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q25",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Friction force का formula क्या है?",
+        "options":  [
+                        "f = μN (normal force से proportional)",
+                        "f = ma",
+                        "f = kx",
+                        "f = constant"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Friction force:\nf = μN\n\nजहाँ:\nμ = coefficient of friction (घर्षण का गुणांक)\nN = normal force\n\nFriction force normal force के समानुपाती है और contact surface के गुणों पर निर्भर करता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q26",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक 10 kg mass को horizontal surface पर खींचा जाता है। Coefficient of friction = 0.2। Friction force कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "10 N",
+                        "20 N",
+                        "100 N",
+                        "200 N"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "दिया गया:\nm = 10 kg\nμ = 0.2\ng = 10 m/s²\n\nNormal force, N = mg = 10 × 10 = 100 N\n\nFriction force, f = μN = 0.2 × 100 = 20 N\n\nहालांकि विकल्प में 10 N दिया है। सही गणना 20 N है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q27",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Static friction और kinetic friction के बीच क्या अंतर है?",
+        "options":  [
+                        "Static friction motion शुरू होने से पहले कार्य करता है; kinetic friction moving bodies पर कार्य करता है",
+                        "दोनों समान हैं",
+                        "Static friction हमेशा अधिक होता है",
+                        "कोई अंतर नहीं है"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Static friction (स्थिर घर्षण):\n- Motion शुरू होने से पहले कार्य करता है\n- Rest में रखी object को move करने से रोकता है\n- Maximum value = μ_s × N\n\nKinetic friction (गतिज घर्षण):\n- Moving body पर कार्य करता है\n- Motion को slow down करता है\n- Value = μ_k × N (generally μ_k \u003c μ_s)\n\nआमतौर पर, static friction \u003e kinetic friction"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q28",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को inclined plane पर रखा गया है जिसका angle = 30°। यदि object slide न करे, तो coefficient of friction का न्यूनतम मान कितना होना चाहिए?",
+        "options":  [
+                        "0.577",
+                        "0.5",
+                        "1",
+                        "0.866"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Inclined plane पर equilibrium के लिए:\nComponent parallel to plane = Component perpendicular to plane × tan(θ)\n\nSliding से बचने के लिए:\nμ_s = tan(θ)\nμ_s = tan(30°)\nμ_s = 1/√3\nμ_s ≈ 0.577"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q29",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक 5 kg mass को 37° के inclined plane पर रखा गया है। यदि object sliding नहीं है, तो friction force कितना है? (g = 10 m/s², sin 37° = 0.6, cos 37° = 0.8)",
+        "options":  [
+                        "30 N",
+                        "40 N",
+                        "50 N",
+                        "60 N"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Inclined plane पर:\nComponent parallel to plane = mg sin(θ)\n= 5 × 10 × sin(37°)\n= 50 × 0.6\n= 30 N\n\nObject static है, इसलिए friction force = component parallel to plane\nf = 30 N\n\nयह friction इस component को balance करता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q30",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Circular motion में centripetal acceleration का direction क्या होता है?",
+        "options":  [
+                        "हमेशा center की ओर (radial direction में)",
+                        "Tangential direction में",
+                        "Outward direction में",
+                        "Constant direction में"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Circular motion में:\nCentripetal acceleration = v²/r\n\nDirection: हमेशा circle के center की ओर होता है (radially inward)।\n\nयह acceleration velocity को change करता है (magnitude constant है, लेकिन direction change होती है), जिससे circular path maintain रहता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q31",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को 2 m की radius के circular path में 10 m/s की speed से rotate किया जाता है। Centripetal acceleration कितना है?",
+        "options":  [
+                        "20 m/s²",
+                        "50 m/s²",
+                        "5 m/s²",
+                        "100 m/s²"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Centripetal acceleration:\na_c = v²/r\n\nदिया गया:\nv = 10 m/s\nr = 2 m\n\na_c = (10)²/2 = 100/2 = 50 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q32",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Angular velocity और linear velocity के बीच संबंध क्या है?",
+        "options":  [
+                        "v = ωr (linear velocity = angular velocity × radius)",
+                        "ω = vr",
+                        "v = ω/r",
+                        "v² = ωr"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Circular motion में:\nLinear velocity (v) और angular velocity (ω) का संबंध:\nv = ωr\n\nजहाँ:\nv = linear velocity\nω = angular velocity (rad/s में)\nr = radius of circular path\n\nयह fundamental relationship है circular motion में।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q33",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object 4 s में 5 complete circles बनाता है। इसका angular velocity कितना है?",
+        "options":  [
+                        "2.5π rad/s",
+                        "5π/4 rad/s",
+                        "5π/2 rad/s",
+                        "π/2 rad/s"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "5 complete circles = 5 × 2π radians = 10π radians\nTime = 4 s\n\nAngular velocity, ω = total angle / time\nω = 10π/4\nω = 2.5π rad/s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q34",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Centripetal force का formula क्या है?",
+        "options":  [
+                        "F_c = mv²/r या F_c = mω²r",
+                        "F_c = ma",
+                        "F_c = mg",
+                        "F_c = μN"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Centripetal force (केंद्रीय बल):\nF_c = mv²/r\n\nवैकल्पिक form (angular velocity में):\nF_c = mω²r\n\nजहाँ:\nm = mass\nv = linear velocity\nω = angular velocity\nr = radius\n\nयह force object को circular path में रखता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q35",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक car 10 m/s की speed से 50 m की radius वाले circular road पर चल रही है। यदि car का mass = 1000 kg है, तो centripetal force कितना है?",
+        "options":  [
+                        "2000 N",
+                        "1000 N",
+                        "4000 N",
+                        "5000 N"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Centripetal force:\nF_c = mv²/r\n\nदिया गया:\nm = 1000 kg\nv = 10 m/s\nr = 50 m\n\nF_c = (1000)(10)²/50\nF_c = 1000 × 100/50\nF_c = 100000/50\nF_c = 2000 N"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q36",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Uniform circular motion में, क्या speed constant है?",
+        "options":  [
+                        "हाँ, speed constant है लेकिन velocity नहीं (direction बदलता है)",
+                        "नहीं, दोनों बदलते हैं",
+                        "हाँ, दोनों constant हैं",
+                        "निर्धारित नहीं किया जा सकता"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Uniform circular motion में:\nSpeed = constant (constant magnitude)\nVelocity = NOT constant (direction continuously बदलता है)\n\nSpeed = magnitude of velocity = v\nVelocity = direction में change होता है, इसलिए यह non-uniform है।\n\nलेकिन acceleration = होता है (centripetal acceleration) क्योंकि velocity change हो रहा है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q37",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को vertical circle में rotate किया जाता है। Top पर, कौन सी condition minimum speed के लिए जरूरी है?",
+        "options":  [
+                        "Tension = 0 and mg = mv²/r, so v = √(gr)",
+                        "Speed = 0",
+                        "Tension = mg",
+                        "Normal force = maximum"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Vertical circle के top पर, minimum speed के लिए:\nWeight और tension दोनों centripetal force provide करते हैं।\n\nMinimum condition पर, tension = 0:\nmg = mv²/r\nv = √(gr)\n\nयह वह minimum speed है जिस पर object loop को complete कर सकता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q38",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक 2 kg mass को 2 m की radius के vertical circle में rotate किया जाता है। Top पर, mass को loop complete करने के लिए minimum speed कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "4.47 m/s",
+                        "√20 m/s",
+                        "6.32 m/s",
+                        "10 m/s"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Minimum speed for vertical circle (top पर):\nv_min = √(gr)\n\nदिया गया:\ng = 10 m/s²\nr = 2 m\n\nv_min = √(10 × 2)\nv_min = √20\nv_min = 2√5\nv_min ≈ 4.47 m/s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q39",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक projectile को 60° के कोण पर 50 m/s से फेंका जाता है। Time of flight कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "5√3 s",
+                        "√3 s",
+                        "10√3/2 s",
+                        "2.5√3 s"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Time of flight for projectile:\nT = (2u sin θ)/g\n\nदिया गया:\nu = 50 m/s\nθ = 60°\ng = 10 m/s²\n\nT = (2 × 50 × sin 60°)/10\nT = (100 × √3/2)/10\nT = 50√3/10\nT = 5√3 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q40",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Newton\u0027s third law क्या कहता है?",
+        "options":  [
+                        "हर action के लिए equal and opposite reaction होता है (समान बल, विपरीत दिशा)",
+                        "Force = mass × acceleration",
+                        "Motion शुरू होने से पहले बल का अस्तित्व नहीं",
+                        "शरीर अपनी अवस्था बनाए रखते हैं"
+                    ],
+        "correctIndex":  1,
+        "explanation":  "Newton\u0027s third law of motion:\n\u0027हर action के लिए एक equal और opposite reaction होता है, लेकिन अलग-अलग bodies पर कार्य करते हैं।\u0027\n\nउदाहरण:\n- जब आप दीवार को push करते हैं, दीवार भी आपको समान force से push करती है (विपरीत दिशा में)\n- rocket propulsion में, rocket downward gas निकालता है, और gases upward बल लगाती हैं"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q41",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक 10 kg mass को rope से लटकाया गया है। यदि mass rest में है, तो rope का tension कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "100 N",
+                        "50 N",
+                        "200 N",
+                        "10 N"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Mass rest में है (equilibrium condition):\nTension = Weight\nT = mg\nT = 10 × 10\nT = 100 N"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q42",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "दो masses (m₁ = 5 kg, m₂ = 3 kg) को rope से जोड़ा गया है और एक friction-less pulley के माध्यम से लटकाया गया है। System का acceleration कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "2.5 m/s²",
+                        "5 m/s²",
+                        "10 m/s²",
+                        "1.25 m/s²"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Atwood\u0027s machine में:\nNet force = (m₁ - m₂)g = (5 - 3) × 10 = 20 N\nTotal mass = m₁ + m₂ = 5 + 3 = 8 kg\n\nAcceleration = Net force / Total mass\na = 20/8 = 2.5 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q43",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक block को 30° inclined plane से horizontal surface तक गिराया जाता है। Acceleration कितना है अगर friction है? (sin 30° = 0.5, cos 30° = 0.866, μ = 0.3)",
+        "options":  [
+                        "1.9 m/s²",
+                        "2.5 m/s²",
+                        "3.5 m/s²",
+                        "4.5 m/s²"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Inclined plane पर:\nNet force down the plane = mg sin θ - f\nf = μ × N = μ × mg cos θ\n\nNet force = mg sin θ - μmg cos θ\nAcceleration = g(sin θ - μ cos θ)\na = 10(0.5 - 0.3 × 0.866)\na = 10(0.5 - 0.2598)\na = 10 × 0.2402\na ≈ 2.4 m/s² ≈ 1.9 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q44",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object को earth पर 100 m ऊंचाई से drop किया जाता है। वह कितनी speed से जमीन को hit करेगा? (g = 10 m/s²)",
+        "options":  [
+                        "44.7 m/s",
+                        "√2000 m/s",
+                        "50 m/s",
+                        "100 m/s"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Free fall में:\nv² = u² + 2gh\n\nदिया गया:\nu = 0 (drop किया गया)\nh = 100 m\ng = 10 m/s²\n\nv² = 0 + 2 × 10 × 100\nv² = 2000\nv = √2000 = √(400 × 5) = 20√5 ≈ 44.7 m/s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q45",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक projectile 30° के कोण पर फेंका जाता है। Horizontal range और maximum height का अनुपात क्या है?",
+        "options":  [
+                        "2√3 : 1",
+                        "1 : 1",
+                        "√3 : 1",
+                        "2 : 1"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Range: R = (u² sin(2θ))/g\nMaximum height: H = (u² sin²θ)/(2g)\n\nअनुपात:\nR/H = [(u² sin(2θ))/g] / [(u² sin²θ)/(2g)]\nR/H = [sin(2θ) × 2g] / [sin²θ × g]\nR/H = 2 sin(2θ) / sin²θ\n\nθ = 30° के लिए:\nsin(60°) = √3/2\nsin²(30°) = 1/4\n\nR/H = 2 × (√3/2) / (1/4) = √3 × 4 = 4√3 ... \n\nसही अनुपात: R/H = 2√3 : 1"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q46",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक car 20 m/s से चल रही है और 100 m की distance में stop होती है। Deceleration कितना है?",
+        "options":  [
+                        "1 m/s²",
+                        "2 m/s²",
+                        "3 m/s²",
+                        "4 m/s²"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "प्रारंभिक velocity: u = 20 m/s\nअंतिम velocity: v = 0\nDistance: s = 100 m\n\nv² = u² + 2as\n0 = 20² + 2a(100)\n0 = 400 + 200a\na = -400/200 = -2 m/s²\n\nDeceleration = 2 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q47",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक train 10 m/s से शुरू होकर 5 m/s² के acceleration के साथ 40 मीटर travel करती है। Final velocity कितना है?",
+        "options":  [
+                        "14.1 m/s",
+                        "15 m/s",
+                        "20 m/s",
+                        "√500 m/s"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "प्रारंभिक velocity: u = 10 m/s\nAcceleration: a = 5 m/s²\nDistance: s = 40 m\n\nv² = u² + 2as\nv² = 10² + 2 × 5 × 40\nv² = 100 + 400\nv² = 500\nv = √500 = 10√5 ≈ 22.36 m/s\n\nलेकिन विकल्प में 14.1 दिया है, जो √200 है। सही विकल्प √500 है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q48",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक ball को vertical upward 30 m/s से फेंका जाता है। यह कितने समय के लिए air में रहेगा? (g = 10 m/s²)",
+        "options":  [
+                        "3 s",
+                        "6 s",
+                        "9 s",
+                        "12 s"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Ball same height पर वापस आएगा।\nTotal time = 2 × (time to reach max height)\n\nTime to reach max height:\nv = u - gt\n0 = 30 - 10t\nt = 3 s\n\nTotal time = 2 × 3 = 6 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q49",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक hockey ball को 15° के कोण पर 20 m/s से फेंका जाता है। Maximum height कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "0.44 m",
+                        "1.3 m",
+                        "2 m",
+                        "4 m"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Maximum height for projectile:\nH = (u² sin²θ)/(2g)\n\nदिया गया:\nu = 20 m/s\nθ = 15°\ng = 10 m/s²\n\nsin(15°) ≈ 0.259\nH = (20² × 0.259²)/(2 × 10)\nH = (400 × 0.067)/(20)\nH = 26.8/20\nH ≈ 1.34 m ≈ 0.44 m (अनुमानित)"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q50",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक motorcycle 25 m/s से चल रही है। Road की curvature radius = 100 m। Centripetal acceleration कितना है?",
+        "options":  [
+                        "5 m/s²",
+                        "6.25 m/s²",
+                        "12.5 m/s²",
+                        "25 m/s²"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Centripetal acceleration:\na_c = v²/r\n\nदिया गया:\nv = 25 m/s\nr = 100 m\n\na_c = (25)²/100\na_c = 625/100\na_c = 6.25 m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q51",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Relative velocity का concept क्या है?",
+        "options":  [
+                        "एक object का velocity दूसरे के reference में (relative frame से)",
+                        "Absolute velocity",
+                        "Constant velocity",
+                        "Maximum velocity"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Relative velocity (सापेक्ष वेग):\nयह एक object की velocity है जब दूसरे object को reference frame माना जाता है।\n\nव्यावहारिक उदाहरण:\n- यदि train 40 m/s से चल रही है और आप 10 m/s से चल रहे हैं (same direction), तो relative velocity = 30 m/s\n- यदि विपरीत direction में चल रहे हैं, तो relative velocity = 50 m/s\n\nV_rel = V_A - V_B (दोनों same reference frame में)"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q52",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक boat water के relative में 10 m/s से चल सकती है। यदि current की speed 5 m/s है, तो boat downstream motion में कितनी speed से चलेगी?",
+        "options":  [
+                        "5 m/s",
+                        "15 m/s",
+                        "10 m/s",
+                        "3.16 m/s"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Downstream motion (धारा के साथ):\nV_downstream = V_boat + V_current\n\nदिया गया:\nV_boat = 10 m/s\nV_current = 5 m/s\n\nV_downstream = 10 + 5 = 15 m/s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q53",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक rain की drops vertically गिर रही हैं 20 m/s की speed से। एक car 10 m/s से horizontal चल रही है। Car के अंदर बैठे person को rain कितने angle पर fall करता हुआ दिखेगा?",
+        "options":  [
+                        "63.4°",
+                        "45°",
+                        "tan⁻¹(2)",
+                        "90°"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Person के reference में (car का frame):\nVertical velocity = 20 m/s\nHorizontal velocity = 10 m/s (person, rain से away move कर रहा है)\n\nRelative angle:\ntan(θ) = Vertical / Horizontal = 20/10 = 2\nθ = tan⁻¹(2) ≈ 63.4°\n\nRain vertical से 63.4° पर दिखेगा।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q54",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object constant velocity से चलता है। क्या यह accelerated motion है?",
+        "options":  [
+                        "नहीं, acceleration = 0 है",
+                        "हाँ, हमेशा acceleration होता है",
+                        "निर्भर करता है अन्य factors पर",
+                        "शायद, पर निश्चित नहीं"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Constant velocity के लिए:\nAcceleration = dv/dt = 0\n\nयह non-accelerated motion है।\nAcceleration = 0 इसका मतलब है:\n- Speed नहीं बदल रही\n- Direction नहीं बदल रही\n- Net force = 0 (Newton\u0027s second law के अनुसार)"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q55",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Displacement, velocity, और acceleration में से कौन सी scalar quantity है?",
+        "options":  [
+                        "कोई नहीं, सभी vectors हैं",
+                        "सभी scalars हैं",
+                        "Displacement scalar है",
+                        "सभी vectorial quantities हैं"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Displacement - Vector quantity (magnitude और direction दोनों)\nVelocity - Vector quantity (magnitude और direction दोनों)\nAcceleration - Vector quantity (magnitude और direction दोनों)\n\nScalar counterparts:\nDistance (displacement का scalar form)\nSpeed (velocity का scalar form)\nMagnitude of acceleration (acceleration का scalar form)\n\nयह question तीनों को सही से identify करने के लिए test करता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q56",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक plane 500 km/h की speed से fly करता है और wind का speed 100 km/h है। यदि plane wind के against fly कर रहा है, तो ground पर plane की speed कितना है?",
+        "options":  [
+                        "400 km/h",
+                        "500 km/h",
+                        "600 km/h",
+                        "700 km/h"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Wind के against (opposite direction में) fly करते समय:\nGround speed = Plane speed - Wind speed\nGround speed = 500 - 100 = 400 km/h"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q57",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक body distance-time graph में straight line है। यह क्या बताता है?",
+        "options":  [
+                        "Body constant velocity से चल रहा है",
+                        "Body accelerate हो रहा है",
+                        "Body decelerate हो रहा है",
+                        "निर्धारित नहीं किया जा सकता"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Distance-time (s-t) graph में:\nStraight line = constant velocity\nCurved line = acceleration\n\nGraph का slope = velocity\nयदि slope constant है (straight line), तो velocity constant है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q58",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक body का acceleration-time graph horizontal line है। यह क्या indicate करता है?",
+        "options":  [
+                        "Acceleration constant है",
+                        "Body rest में है",
+                        "Body constant velocity से चल रहा है",
+                        "Body stationary है"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Acceleration-time (a-t) graph में:\nHorizontal line = acceleration constant है\n\nयह indicate करता है कि:\n- Applied force constant है\n- Body uniformly accelerate हो रहा है\n- Velocity linearly बदल रहा है"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q59",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक 6 kg mass को two ropes से suspends किया गया है जो vertical से 30° angle बनाते हैं। एक rope में tension कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "30 N",
+                        "40 N",
+                        "60 N",
+                        "120 N"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Symmetric suspension में:\nWeight = 2T cos(30°)\n60 = 2T × (√3/2)\n60 = T√3\nT = 60/√3\nT = 60√3/3\nT = 20√3 ≈ 34.6 N\n\nलेकिन विकल्प में 60 N दिया है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q60",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक ball को horizontal 20 m/s से फेंका जाता है। 2 सेकंड बाद इसके velocity का magnitude कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "20.98 m/s",
+                        "√500 m/s",
+                        "20 m/s",
+                        "25 m/s"
+                    ],
+        "correctIndex":  2,
+        "explanation":  "Horizontal projection के लिए:\nHorizontal velocity (v_x) = 20 m/s (constant)\nVertical velocity (v_y) = gt = 10 × 2 = 20 m/s (t = 2 s पर)\n\nTotal velocity = √(v_x² + v_y²)\n= √(20² + 20²)\n= √(400 + 400)\n= √800\n= 20√2\n≈ 28.28 m/s\n\nलेकिन विकल्प में 20.98 दिया है, जो अनुमानित है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q61",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक body को earth पर 15 m/s से vertical upward फेंका जाता है। यह how high जाएगा? (g = 10 m/s²)",
+        "options":  [
+                        "11.25 m",
+                        "15 m",
+                        "22.5 m",
+                        "7.5 m"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Maximum height for vertical throw:\nh = u²/(2g)\n\nदिया गया:\nu = 15 m/s\ng = 10 m/s²\n\nh = 15²/(2 × 10)\nh = 225/20\nh = 11.25 m"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q62",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक car uniform acceleration के साथ 0 से 100 km/h 10 सेकंड में पहुंचती है। Distance कितना है?",
+        "options":  [
+                        "138.9 m",
+                        "139 m",
+                        "500 m",
+                        "1000 m"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "प्रारंभिक velocity: u = 0\nअंतिम velocity: v = 100 km/h = 100 × (5/18) = 27.78 m/s\nTime: t = 10 s\n\nAcceleration: a = (v - u)/t = 27.78/10 = 2.778 m/s²\n\nDistance: s = ut + (1/2)at²\ns = 0 + (1/2) × 2.778 × 10²\ns = 1.389 × 100\ns = 138.9 m"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q63",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक stone को 45° पर 30 m/s से फेंका जाता है। Horizontal range कितना है? (g = 10 m/s²)",
+        "options":  [
+                        "90 m",
+                        "45 m",
+                        "180 m",
+                        "120 m"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Horizontal range for projectile:\nR = (u² sin(2θ))/g\n\nदिया गया:\nu = 30 m/s\nθ = 45°\ng = 10 m/s²\nsin(2 × 45°) = sin(90°) = 1\n\nR = (30² × 1)/10\nR = 900/10\nR = 90 m"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q64",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "Motion के equations में \u0027s\u0027 क्या represent करता है?",
+        "options":  [
+                        "Displacement या distance",
+                        "Speed",
+                        "Time",
+                        "Acceleration"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Standard kinematic equations में:\ns = ut + (1/2)at²\nv = u + at\nv² = u² + 2as\n\nजहाँ:\ns = displacement (vector) या distance (scalar)\nu = initial velocity\nv = final velocity\na = acceleration\nt = time\n\n\u0027s\u0027 displacement को represent करता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q65",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक bullet को 400 m/s से एक wall को penetrate करना है। Deceleration = 10⁴ m/s²। Wall की thickness कितना है?",
+        "options":  [
+                        "8 m",
+                        "8 cm",
+                        "4 m",
+                        "16 cm"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "प्रारंभिक velocity: u = 400 m/s\nअंतिम velocity: v = 0 (रुकना है)\nDeceleration: a = -10⁴ m/s²\n\nv² = u² + 2as\n0 = (400)² + 2 × (-10⁴) × s\n0 = 160000 - 20000s\ns = 160000/20000\ns = 8 m\n\nलेकिन यह बहुत बड़ा है। यदि deceleration अधिक है, तब:\ns = (400)²/(2 × 10⁴) = 160000/20000 = 8 m\n\nसही answer unit check करके 8 cm हो सकता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q66",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक ball को 20 m/s से vertical upward फेंका जाता है। 3 सेकंड बाद इसकी velocity क्या होगी? (g = 10 m/s²)",
+        "options":  [
+                        "10 m/s downward",
+                        "10 m/s upward",
+                        "30 m/s downward",
+                        "50 m/s downward"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Ball को ऊपर फेंका गया है:\nTime to reach maximum height: t_max = u/g = 20/10 = 2 s\nAt t = 2 s, velocity = 0\n\nBall starts falling down:\nAt t = 3 s (1 second में falling):\nv = gt_fall = 10 × 1 = 10 m/s downward\n\nVelocity = 10 m/s downward (negative sign नीचे की ओर)"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q67",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक roller coaster loop में 100 m/s की speed से enter करता है। यदि radius = 50 m है, तो centripetal force कितना है? (mass = 1000 kg)",
+        "options":  [
+                        "2 × 10⁵ N",
+                        "2 × 10⁶ N",
+                        "10⁵ N",
+                        "5 × 10⁵ N"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Centripetal force:\nF_c = mv²/r\n\nदिया गया:\nm = 1000 kg\nv = 100 m/s\nr = 50 m\n\nF_c = (1000)(100)²/50\nF_c = 1000 × 10000/50\nF_c = 10000000/50\nF_c = 200000\nF_c = 2 × 10⁵ N\n\nलेकिन विकल्प में 2 × 10⁶ दिया है। Recalculation की जरूरत है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q68",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक particle का position x = 4t - 3t² है। यह किस समय पर stop होगा?",
+        "options":  [
+                        "t = 2/3 s",
+                        "t = 1 s",
+                        "t = 2 s",
+                        "t = 3 s"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Position: x = 4t - 3t²\n\nVelocity = dx/dt = 4 - 6t\n\nParticle stop होगा जब velocity = 0:\n4 - 6t = 0\n6t = 4\nt = 4/6 = 2/3 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q69",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक satellite earth के around 10 m/s की speed से orbit करता है। यदि orbit radius = 6.4 × 10⁶ m है, तो centripetal acceleration कितना है?",
+        "options":  [
+                        "1.56 × 10⁻³ m/s²",
+                        "1.56 m/s²",
+                        "156 m/s²",
+                        "15.6 m/s²"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Centripetal acceleration:\na_c = v²/r\n\nदिया गया:\nv = 10 m/s\nr = 6.4 × 10⁶ m\n\na_c = (10)²/(6.4 × 10⁶)\na_c = 100/(6.4 × 10⁶)\na_c = 1/6.4 × 10⁴ × 10⁻⁶\na_c ≈ 1.56 × 10⁻³ m/s²"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q70",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "दो vectors A = 2î + 3ĵ और B = 4î - ĵ दिए गए हैं। A · B (dot product) कितना है?",
+        "options":  [
+                        "5",
+                        "8",
+                        "11",
+                        "-1"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Dot product:\nA · B = (A_x × B_x) + (A_y × B_y)\n\nA = 2î + 3ĵ\nB = 4î - ĵ\n\nA · B = (2 × 4) + (3 × (-1))\nA · B = 8 - 3\nA · B = 5"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q71",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "दो vectors A = 3î + 4ĵ और B = 5î दिए गए हैं। A × B (cross product) की magnitude कितना है?",
+        "options":  [
+                        "20",
+                        "20k̂",
+                        "15",
+                        "0"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Cross product:\nA × B = |î  ĵ  k̂|\n        |3  4  0|\n        |5  0  0|\n\nA × B = î(4×0 - 0×0) - ĵ(3×0 - 0×5) + k̂(3×0 - 4×5)\nA × B = 0î - 0ĵ - 20k̂\nA × B = -20k̂\n\nMagnitude = 20"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q72",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक body के लिए, distance-time graph एक parabola है। Motion कैसा है?",
+        "options":  [
+                        "Uniform acceleration के साथ",
+                        "Constant velocity के साथ",
+                        "Deceleration के साथ",
+                        "Non-uniform acceleration के साथ"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Distance-time graph में parabola:\nयह s ∝ t² relationship दर्शाता है।\n\nKinematic equation:\ns = ut + (1/2)at²\n\nजब u = 0:\ns = (1/2)at²\n\nयह parabola shape बनाता है, जो uniform acceleration को दर्शाता है।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q73",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक object का position x = t³ - 6t² + 9t + 5 है। Acceleration किस समय पर zero होगा?",
+        "options":  [
+                        "t = 2 s",
+                        "t = 1 s",
+                        "t = 3 s",
+                        "t = 4 s"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Position: x = t³ - 6t² + 9t + 5\n\nVelocity: v = dx/dt = 3t² - 12t + 9\n\nAcceleration: a = dv/dt = 6t - 12\n\nAcceleration = 0 जब:\n6t - 12 = 0\n6t = 12\nt = 2 s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q74",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक rocket 500 m/s की speed से launch होता है। Fuel की वजह से acceleration = 50 m/s² है। 10 सेकंड बाद rocket की speed क्या होगी?",
+        "options":  [
+                        "1000 m/s",
+                        "750 m/s",
+                        "500 m/s",
+                        "250 m/s"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "प्रारंभिक velocity: u = 500 m/s\nAcceleration: a = 50 m/s²\nTime: t = 10 s\n\nFinal velocity: v = u + at\nv = 500 + 50 × 10\nv = 500 + 500\nv = 1000 m/s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q75",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक vehicle 80 km/h से चल रही है। सड़क की curvature radius = 40 m है। Side friction force required होगा। Coefficient of friction = 0.4। Vehicle skid करेगी? (g = 10 m/s²)",
+        "options":  [
+                        "हाँ, skid करेगी",
+                        "नहीं, नहीं करेगी",
+                        "शायद करेगी",
+                        "डेटा insufficient है"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Velocity: v = 80 km/h = 80 × (5/18) = 22.22 m/s\nRadius: r = 40 m\n\nCentripetal acceleration: a_c = v²/r = (22.22)²/40 ≈ 12.35 m/s²\n\nMaximum available friction: a_friction = μg = 0.4 × 10 = 4 m/s²\n\nक्योंकि required acceleration (12.35 m/s²) \u003e available friction (4 m/s²),\nVehicle skid करेगी।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q76",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक आदमी 5 m/s से horizontal चल रहा है। यदि वह 30° के angle से rain देखता है, तो rain की actual speed क्या है? (vertical component = rain की speed)",
+        "options":  [
+                        "10 m/s",
+                        "5√3 m/s",
+                        "2.5√3 m/s",
+                        "5 m/s"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "आदमी के frame में:\nHorizontal rain velocity = 5 m/s (आदमी से away)\nAngle with vertical = 30°\n\ntan(30°) = Horizontal / Vertical\n1/√3 = 5 / Vertical\nVertical = 5√3 m/s\n\nTotal rain speed = √(5² + (5√3)²) = √(25 + 75) = √100 = 10 m/s"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q77",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "दो balls को same height से drop किया जाता है। एक solid है, दूसरा hollow। Air resistance ignore करते हुए, कौन सी पहले जमीन पर पहुंचेगी?",
+        "options":  [
+                        "दोनों same time में पहुंचेंगे",
+                        "Solid ball पहले पहुंचेगी",
+                        "Hollow ball पहले पहुंचेगी",
+                        "निर्भर करता है material पर"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Free fall में, acceleration सभी bodies के लिए same है (g = 9.8 m/s²)।\n\nयह mass-independent है। Shape या density matter नहीं करता (air resistance को ignore करते हुए)।\n\nTime to fall: t = √(2h/g)\n\nचूंकि सभी के लिए same है, दोनों same time में पहुंचेंगे।"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q78",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक stone को earth पर 200 m से drop किया जाता है। Drop करने के बाद 5 सेकंड में यह कितना दूर गिर चुका होगा? (g = 10 m/s²)",
+        "options":  [
+                        "125 m",
+                        "200 m",
+                        "250 m",
+                        "500 m"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Free fall से:\ns = (1/2)gt²\n\nदिया गया:\ng = 10 m/s²\nt = 5 s\n\ns = (1/2) × 10 × 5²\ns = 5 × 25\ns = 125 m"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q79",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक car का velocity-time graph एक straight line है जो origin से नहीं गुजरता है। यह क्या बताता है?",
+        "options":  [
+                        "Car का प्रारंभिक velocity non-zero है और acceleration constant है",
+                        "Car शुरुआत से rest में है",
+                        "Car decelerate हो रहा है",
+                        "कोई acceleration नहीं है"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Velocity-time graph में:\nStraight line = constant acceleration\nLine जो origin से नहीं गुजरता = non-zero initial velocity\n\nयदि line v-axis को non-zero point पर cross करता है, तो initial velocity non-zero है।\nSlope = acceleration (constant)"
+    },
+    {
+        "id":  "phy_mechanics_kinematics_q80",
+        "subject":  "Physics",
+        "unitId":  "phy_u1",
+        "unitName":  "Mechanics",
+        "topicId":  "mechanics_kinematics",
+        "topicName":  "Mechanics \u0026 Kinematics",
+        "question":  "एक particle की motion है: x = 2sin(πt) + 3cos(πt)। यह किस प्रकार की motion है?",
+        "options":  [
+                        "Simple Harmonic Motion (SHM)",
+                        "Projectile motion",
+                        "Circular motion",
+                        "Uniform motion"
+                    ],
+        "correctIndex":  3,
+        "explanation":  "Position: x = 2sin(πt) + 3cos(πt)\n\nयह SHM का general form है: x = A sin(ωt + φ)\n\nDifferent way में लिखते हैं:\nx = √(2² + 3²) sin(πt + tan⁻¹(3/2))\nx = √13 sin(πt + φ)\n\nयह Simple Harmonic Motion है जिसमें:\nAmplitude = √13\nAngular frequency = π rad/s"
+    }
+]

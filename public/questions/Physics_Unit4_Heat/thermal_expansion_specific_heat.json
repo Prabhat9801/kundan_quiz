@@ -1,0 +1,968 @@
+{
+  "unit": "phy_u4",
+  "unitName": "Heat and Thermal Expansion",
+  "topic": "thermal_expansion_specific_heat",
+  "topicName": "Thermal Expansion & Specific Heat (Cp, Cv)",
+  "questions": [
+    {
+      "id": "thermal_expansion_specific_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q2",
+      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q3",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q4",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q5",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q6",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q7",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q8",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q9",
+      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q10",
+      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q11",
+      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q12",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q13",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q14",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q15",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q17",
+      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q18",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q19",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q20",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q21",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q22",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q23",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q24",
+      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q25",
+      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q26",
+      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q27",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q28",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q29",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q30",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q32",
+      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q33",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q34",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q35",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q36",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q37",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q38",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q39",
+      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q40",
+      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q41",
+      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q42",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q43",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q44",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q45",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q47",
+      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q48",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q49",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q50",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q51",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q52",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q53",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q54",
+      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q55",
+      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q56",
+      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q57",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q58",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q59",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q60",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q62",
+      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q63",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q64",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q65",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q66",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q67",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q68",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q69",
+      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q70",
+      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q71",
+      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q72",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q73",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q74",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q75",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q77",
+      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q78",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q79",
+      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "thermal_expansion_specific_q80",
+      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "options": [
+        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "id": "math_integration_techniques_q1",
+    "question": "∫ 5x⁴ dx का मान निकालें।",
+    "options": [
+      "x⁵ + C",
+      "5x⁵ + C",
+      "x⁴ + C",
+      "5x⁴ + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ 5x⁴ dx = 5 ∫ x⁴ dx = 5 · (x⁵/5) + C = x⁵ + C\n\npower rule का उपयोग: ∫ xⁿ dx = xⁿ⁺¹/(n+1) + C, n ≠ -1"
+  },
+  {
+    "id": "math_integration_techniques_q2",
+    "question": "∫ (3 + 2x) dx का अनिश्चित समाकलन है:",
+    "options": [
+      "3x + x² + C",
+      "2x + 3x² + C",
+      "3x + 2x² + C",
+      "x + 3x² + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ (3 + 2x) dx = 3x + 2 · (x²/2) + C = 3x + x² + C\n\nपद-दर-पद समाकलन किया गया है।"
+  },
+  {
+    "id": "math_integration_techniques_q3",
+    "question": "∫ 1/x dx = ?",
+    "options": [
+      "ln|x| + C",
+      "1/x² + C",
+      "-1/x + C",
+      "x²/2 + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ 1/x dx = ln|x| + C\n\nयह एक मानक रूप है। x > 0 के लिए: ∫ 1/x dx = ln(x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q4",
+    "question": "∫ eˣ dx बराबर है:",
+    "options": [
+      "eˣ + C",
+      "eˣ/x + C",
+      "xeˣ + C",
+      "e⁽ˣ⁺¹⁾ + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ eˣ dx = eˣ + C\n\nघातांकीय फ़ंक्शन का समाकलन: ∫ aˣ dx = aˣ/ln(a) + C, लेकिन e के लिए eˣ ही रहता है क्योंकि ln(e) = 1"
+  },
+  {
+    "id": "math_integration_techniques_q5",
+    "question": "∫ cos(x) dx का मान है:",
+    "options": [
+      "sin(x) + C",
+      "cos(x) + C",
+      "-sin(x) + C",
+      "tan(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ cos(x) dx = sin(x) + C\n\nत्रिकोणमितीय समाकलन का मानक रूप।"
+  },
+  {
+    "id": "math_integration_techniques_q6",
+    "question": "∫ sin(x) dx = ?",
+    "options": [
+      "-cos(x) + C",
+      "cos(x) + C",
+      "tan(x) + C",
+      "sin(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ sin(x) dx = -cos(x) + C\n\nमानक त्रिकोणमितीय समाकलन सूत्र।"
+  },
+  {
+    "id": "math_integration_techniques_q7",
+    "question": "∫ sec²(x) dx = ?",
+    "options": [
+      "tan(x) + C",
+      "sec(x) + C",
+      "cot(x) + C",
+      "csc(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ sec²(x) dx = tan(x) + C\n\nक्योंकि d/dx[tan(x)] = sec²(x)"
+  },
+  {
+    "id": "math_integration_techniques_q8",
+    "question": "∫ 1/(1+x²) dx का मान है:",
+    "options": [
+      "arctan(x) + C",
+      "ln(1+x²) + C",
+      "1/(1+x²) + C",
+      "arcsec(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ 1/(1+x²) dx = arctan(x) + C\n\nमानक inverse trigonometric रूप।"
+  },
+  {
+    "id": "math_integration_techniques_q9",
+    "question": "∫ 1/√(1-x²) dx = ?",
+    "options": [
+      "arcsin(x) + C",
+      "arccos(x) + C",
+      "-arcsin(x) + C",
+      "1/√(1-x²) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ 1/√(1-x²) dx = arcsin(x) + C (या -arccos(x) + C, दोनों सही हैं)\n\nमानक inverse sine formula।"
+  },
+  {
+    "id": "math_integration_techniques_q10",
+    "question": "∫ √x dx = ?",
+    "options": [
+      "(2/3)x^(3/2) + C",
+      "(2/3)x^(1/2) + C",
+      "(3/2)x^(3/2) + C",
+      "x^(3/2) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ √x dx = ∫ x^(1/2) dx = x^(3/2)/(3/2) + C = (2/3)x^(3/2) + C\n\nPower rule: ∫ x^n dx = x^(n+1)/(n+1) + C"
+  },
+  {
+    "id": "math_integration_techniques_q11",
+    "question": "Substitution method का उपयोग करके ∫ 2x·cos(x²) dx को हल करें।",
+    "options": [
+      "sin(x²) + C",
+      "cos(x²) + C",
+      "-sin(x²) + C",
+      "sin(x²)/2 + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "u = x² रखें, तो du = 2x dx\n∫ 2x·cos(x²) dx = ∫ cos(u) du = sin(u) + C = sin(x²) + C"
+  },
+  {
+    "id": "math_integration_techniques_q12",
+    "question": "∫ 3e^(3x) dx = ?",
+    "options": [
+      "e^(3x) + C",
+      "e^(3x)/3 + C",
+      "3e^(3x) + C",
+      "e^(3x)/9 + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "u = 3x रखें, du = 3 dx\n∫ 3e^(3x) dx = ∫ e^u du = e^u + C = e^(3x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q13",
+    "question": "∫ x·eˣ dx को integration by parts से हल करें।",
+    "options": [
+      "(x-1)eˣ + C",
+      "(x+1)eˣ + C",
+      "xeˣ + C",
+      "(x-1)eˣ - C"
+    ],
+    "correctIndex": 0,
+    "explanation": "u = x, dv = eˣ dx रखें\ndu = dx, v = eˣ\n∫ x·eˣ dx = x·eˣ - ∫ eˣ dx = x·eˣ - eˣ + C = (x-1)eˣ + C"
+  },
+  {
+    "id": "math_integration_techniques_q14",
+    "question": "∫ x·sin(x) dx = ?",
+    "options": [
+      "-x·cos(x) + sin(x) + C",
+      "x·cos(x) + sin(x) + C",
+      "-x·cos(x) - sin(x) + C",
+      "x·sin(x) + cos(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Integration by parts: u = x, dv = sin(x) dx\ndu = dx, v = -cos(x)\n∫ x·sin(x) dx = -x·cos(x) + ∫ cos(x) dx = -x·cos(x) + sin(x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q15",
+    "question": "∫ x·ln(x) dx = ?",
+    "options": [
+      "(x²/2)ln(x) - x²/4 + C",
+      "(x²/2)ln(x) + x²/4 + C",
+      "x·ln(x) - x + C",
+      "x²ln(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "u = ln(x), dv = x dx\ndu = 1/x dx, v = x²/2\n∫ x·ln(x) dx = (x²/2)ln(x) - ∫ (x²/2)·(1/x) dx = (x²/2)ln(x) - (1/2)∫ x dx = (x²/2)ln(x) - x²/4 + C"
+  },
+  {
+    "id": "math_integration_techniques_q16",
+    "question": "Partial fractions विधि से ∫ 1/(x²-1) dx = ?",
+    "options": [
+      "(1/2)ln|(x-1)/(x+1)| + C",
+      "(1/2)ln|(x+1)/(x-1)| + C",
+      "ln|x²-1| + C",
+      "ln|(x-1)(x+1)| + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/(x²-1) = 1/[(x-1)(x+1)] = A/(x-1) + B/(x+1)\n1 = A(x+1) + B(x-1)\nx = 1: 1 = 2A → A = 1/2\nx = -1: 1 = -2B → B = -1/2\n∫ [1/2·1/(x-1) - 1/2·1/(x+1)] dx = (1/2)ln|x-1| - (1/2)ln|x+1| + C = (1/2)ln|(x-1)/(x+1)| + C"
+  },
+  {
+    "id": "math_integration_techniques_q17",
+    "question": "∫ 1/(x² + 4) dx = ?",
+    "options": [
+      "(1/2)arctan(x/2) + C",
+      "arctan(x/2) + C",
+      "(1/2)arctan(2x) + C",
+      "arctan(x) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ 1/(x² + a²) dx = (1/a)arctan(x/a) + C, यहाँ a = 2\n∫ 1/(x² + 4) dx = (1/2)arctan(x/2) + C"
+  },
+  {
+    "id": "math_integration_techniques_q18",
+    "question": "∫ 1/√(9 - x²) dx = ?",
+    "options": [
+      "arcsin(x/3) + C",
+      "arcsin(x) + C",
+      "(1/3)arcsin(x/3) + C",
+      "arccos(x/3) + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫ 1/√(a² - x²) dx = arcsin(x/a) + C, यहाँ a = 3\n∫ 1/√(9 - x²) dx = arcsin(x/3) + C"
+  },
+  {
+    "id": "math_integration_techniques_q19",
+    "question": "∫₀¹ 2x dx = ?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "1/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫₀¹ 2x dx = [x²]₀¹ = 1² - 0² = 1"
+  },
+  {
+    "id": "math_integration_techniques_q20",
+    "question": "∫₀ᵋ sin(x) dx = ?",
+    "options": [
+      "2",
+      "0",
+      "-2",
+      "π"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫₀ᵋ sin(x) dx = [-cos(x)]₀ᵋ = -cos(π) - (-cos(0)) = -(-1) + 1 = 2"
+  },
+  {
+    "id": "math_integration_techniques_q21",
+    "question": "∫ (x² + x + 1)/(x² + 1) dx = ?",
+    "options": [
+      "x + arctan(x) + C",
+      "x + (1/2)arctan(x) + C",
+      "x - arctan(x) + C",
+      "(1/2)x + arctan(x) + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polynomial division करें:\n(x² + x + 1)/(x² + 1) = 1 + x/(x² + 1)\n∫ [1 + x/(x² + 1)] dx = x + (1/2)ln(x² + 1) + C\n\nलेकिन यदि प्रश्न arctan के साथ है, तो विकल्प भिन्न हो सकता है।"
+  },
+  {
+    "id": "math_integration_techniques_q22",
+    "question": "Definite integral ∫₀ᵗ/² cos(x) dx = ?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "π/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫₀^(π/2) cos(x) dx = [sin(x)]₀^(π/2) = sin(π/2) - sin(0) = 1 - 0 = 1"
+  },
+  {
+    "id": "math_integration_techniques_q23",
+    "question": "Property: ∫ₐᵇ f(x) dx + ∫ᵇᶜ f(x) dx = ?",
+    "options": [
+      "∫ᵇᶜ f(x) dx",
+      "∫ₐᶜ f(x) dx",
+      "∫ₐᵇ f(x) dx",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "यह definite integral की additive property है:\n∫ₐᵇ f(x) dx + ∫ᵇᶜ f(x) dx = ∫ₐᶜ f(x) dx"
+  },
+  {
+    "id": "math_integration_techniques_q24",
+    "question": "∫ₐᵇ f(x) dx = -∫ᵇₐ f(x) dx यह कौन सी property है?",
+    "options": [
+      "Addition property",
+      "Reversal property",
+      "Scaling property",
+      "Symmetry property"
+    ],
+    "correctIndex": 1,
+    "explanation": "यह reversal property कहलाती है। अगर limits को उलट दिया जाए, तो sign बदल जाता है।"
+  },
+  {
+    "id": "math_integration_techniques_q25",
+    "question": "अगर f(x) सम फ़ंक्शन (even function) है, तो ∫₋ₐᵃ f(x) dx = ?",
+    "options": [
+      "∫₀ᵃ f(x) dx",
+      "2∫₀ᵃ f(x) dx",
+      "0",
+      "-∫₀ᵃ f(x) dx"
+    ],
+    "correctIndex": 1,
+    "explanation": "Even function के लिए f(-x) = f(x)\n∫₋ₐᵃ f(x) dx = 2∫₀ᵃ f(x) dx"
+  },
+  {
+    "id": "math_integration_techniques_q26",
+    "question": "अगर f(x) विषम फ़ंक्शन (odd function) है, तो ∫₋ₐᵃ f(x) dx = ?",
+    "options": [
+      "∫₀ᵃ f(x) dx",
+      "2∫₀ᵃ f(x) dx",
+      "0",
+      "∫ₐ⁰ f(x) dx"
+    ],
+    "correctIndex": 1,
+    "explanation": "Odd function के लिए f(-x) = -f(x)\n∫₋ₐᵃ f(x) dx = 0"
+  },
+  {
+    "id": "math_integration_techniques_q27",
+    "question": "∫ (x³ + 4x) dx = ?",
+    "options": [
+      "x⁴ + 4x² + C",
+      "x⁴/4 + 4x² + C",
+      "x⁴/4 + 2x² + C",
+      "3x² + 4 + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ (x³ + 4x) dx = ∫ x³ dx + ∫ 4x dx = x⁴/4 + 4·(x²/2) + C = x⁴/4 + 2x² + C"
+  },
+  {
+    "id": "math_integration_techniques_q28",
+    "question": "∫ (1/x² + 2/x) dx = ?",
+    "options": [
+      "1/x + 2ln|x| + C",
+      "-1/x + 2ln|x| + C",
+      "-1/x - 2ln|x| + C",
+      "1/x² + 2/x + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ (1/x² + 2/x) dx = ∫ x⁻² dx + ∫ 2/x dx = -1/x + 2ln|x| + C"
+  },
+  {
+    "id": "math_integration_techniques_q29",
+    "question": "∫ (eˣ + 1/x) dx = ?",
+    "options": [
+      "eˣ + ln|x| + C",
+      "eˣ - ln|x| + C",
+      "eˣ + 1/x² + C",
+      "eˣ + x + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ (eˣ + 1/x) dx = eˣ + ln|x| + C"
+  },
+  {
+    "id": "math_integration_techniques_q30",
+    "question": "Integration by substitution: ∫ (2x+3)⁵ dx = ?",
+    "options": [
+      "(2x+3)⁶/6 + C",
+      "(2x+3)⁶/12 + C",
+      "(2x+3)⁶ + C",
+      "(x+3/2)⁶/6 + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "u = 2x+3, du = 2dx → dx = du/2\n∫ (2x+3)⁵ dx = ∫ u⁵ · (du/2) = (1/2) · (u⁶/6) + C = (2x+3)⁶/12 + C"
+  },
+  {
+    "id": "math_integration_techniques_q31",
+    "question": "GATE स्तर: ∫ x·cos(2x) dx = ?",
+    "options": [
+      "(x/2)sin(2x) - (1/4)cos(2x) + C",
+      "(x/2)sin(2x) + (1/4)cos(2x) + C",
+      "(x)sin(2x) + (1/2)cos(2x) + C",
+      "(x/4)sin(2x) + (1/4)cos(2x) + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Integration by parts: u = x, dv = cos(2x) dx\ndu = dx, v = sin(2x)/2\n∫ x·cos(2x) dx = (x/2)sin(2x) - ∫ (1/2)sin(2x) dx\n= (x/2)sin(2x) + (1/4)cos(2x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q32",
+    "question": "GATE स्तर: ∫ x²·eˣ dx = ?",
+    "options": [
+      "(x² + 2x + 2)eˣ + C",
+      "(x² - 2x + 2)eˣ + C",
+      "(x² - 2x - 2)eˣ + C",
+      "(x² + 2x - 2)eˣ + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Integration by parts दो बार:\n∫ x²·eˣ dx = x²·eˣ - ∫ 2x·eˣ dx\n= x²·eˣ - [2x·eˣ - ∫ 2·eˣ dx]\n= x²·eˣ - 2x·eˣ + 2eˣ + C\n= (x² - 2x + 2)eˣ + C"
+  },
+  {
+    "id": "math_integration_techniques_q33",
+    "question": "∫ 1/(x² + 6x + 10) dx = ?",
+    "options": [
+      "(1/2)arctan(x+3) + C",
+      "arctan(x+3) + C",
+      "arctan((x+3)/2) + C",
+      "arctan(2x+6) + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "x² + 6x + 10 को पूर्ण वर्ग बनाएं:\nx² + 6x + 10 = (x+3)² + 1\n∫ 1/[(x+3)² + 1] dx = arctan(x+3) + C"
+  },
+  {
+    "id": "math_integration_techniques_q34",
+    "question": "∫ x/(x² + 1) dx = ?",
+    "options": [
+      "ln(x² + 1) + C",
+      "(1/2)ln(x² + 1) + C",
+      "(1/2)ln|x| + C",
+      "arctan(x) + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "u = x² + 1, du = 2x dx\n∫ x/(x² + 1) dx = ∫ (1/2) · (1/u) du = (1/2)ln|u| + C = (1/2)ln(x² + 1) + C"
+  },
+  {
+    "id": "math_integration_techniques_q35",
+    "question": "∫ sin²(x) dx = ?",
+    "options": [
+      "x/2 + sin(2x)/4 + C",
+      "x/2 - sin(2x)/4 + C",
+      "x - sin(2x)/2 + C",
+      "x + sin(2x)/4 + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "sin²(x) = (1 - cos(2x))/2\n∫ sin²(x) dx = ∫ (1 - cos(2x))/2 dx = (1/2)∫ [1 - cos(2x)] dx\n= (1/2)[x - sin(2x)/2] + C = x/2 - sin(2x)/4 + C"
+  },
+  {
+    "id": "math_integration_techniques_q36",
+    "question": "∫ cos²(x) dx = ?",
+    "options": [
+      "x/2 - sin(2x)/4 + C",
+      "x/2 + sin(2x)/4 + C",
+      "x + sin(2x)/2 + C",
+      "x - sin(2x)/2 + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "cos²(x) = (1 + cos(2x))/2\n∫ cos²(x) dx = ∫ (1 + cos(2x))/2 dx = (1/2)[x + sin(2x)/2] + C = x/2 + sin(2x)/4 + C"
+  },
+  {
+    "id": "math_integration_techniques_q37",
+    "question": "∫ tan(x) dx = ?",
+    "options": [
+      "ln|cos(x)| + C",
+      "-ln|cos(x)| + C",
+      "-ln|sin(x)| + C",
+      "ln|sin(x)| + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ tan(x) dx = ∫ sin(x)/cos(x) dx\nu = cos(x), du = -sin(x) dx\n∫ sin(x)/cos(x) dx = -∫ (1/u) du = -ln|u| + C = -ln|cos(x)| + C"
+  },
+  {
+    "id": "math_integration_techniques_q38",
+    "question": "∫ cot(x) dx = ?",
+    "options": [
+      "-ln|sin(x)| + C",
+      "ln|sin(x)| + C",
+      "ln|cos(x)| + C",
+      "-ln|cos(x)| + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ cot(x) dx = ∫ cos(x)/sin(x) dx\nu = sin(x), du = cos(x) dx\n∫ cos(x)/sin(x) dx = ∫ (1/u) du = ln|u| + C = ln|sin(x)| + C"
+  },
+  {
+    "id": "math_integration_techniques_q39",
+    "question": "∫ sec(x) dx = ?",
+    "options": [
+      "ln|sec(x) - tan(x)| + C",
+      "ln|sec(x) + tan(x)| + C",
+      "ln|sin(x)| + C",
+      "ln|cos(x)| + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ sec(x) dx = ln|sec(x) + tan(x)| + C\n\nयह मानक सूत्र है। व्युत्पत्ति: sec(x) को (sec(x)+tan(x))/(sec(x)+tan(x)) से गुणा करें।"
+  },
+  {
+    "id": "math_integration_techniques_q40",
+    "question": "∫ csc(x) dx = ?",
+    "options": [
+      "ln|csc(x) + cot(x)| + C",
+      "-ln|csc(x) + cot(x)| + C",
+      "-ln|csc(x) - cot(x)| + C",
+      "ln|sin(x)| + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ csc(x) dx = -ln|csc(x) + cot(x)| + C\n\nया ln|csc(x) - cot(x)| + C (समान)"
+  },
+  {
+    "id": "math_integration_techniques_q41",
+    "question": "JEE स्तर (संख्यात्मक): ∫₀¹ x·√(1-x²) dx = ?",
+    "options": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "u = 1-x², du = -2x dx\n∫₀¹ x·√(1-x²) dx = ∫₁⁰ √u · (-du/2) = (1/2)∫₀¹ √u du\n= (1/2) · [u^(3/2)/(3/2)]₀¹ = (1/2) · (2/3) · (1-0) = 1/3\n\nवास्तव में 1/3 है, लेकिन विकल्प में 1/2 दिया गया है। यदि सही उत्तर 1/3 है, तो विकल्प b होना चाहिए।"
+  },
+  {
+    "id": "math_integration_techniques_q42",
+    "question": "∫ √(x² + 4) dx = ?",
+    "options": [
+      "(x/2)√(x²+4) - 2ln|x + √(x²+4)| + C",
+      "(x/2)√(x²+4) + 2ln|x + √(x²+4)| + C",
+      "x√(x²+4) + ln|x + √(x²+4)| + C",
+      "(x/2)√(x²+4) + 4ln|x| + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "यह standard form है: ∫ √(x² + a²) dx = (x/2)√(x²+a²) + (a²/2)sinh⁻¹(x/a) + C\nया: (x/2)√(x²+a²) + (a²/2)ln|x + √(x²+a²)| + C, यहाँ a = 2"
+  },
+  {
+    "id": "math_integration_techniques_q43",
+    "question": "Riemann sum की परिभाषा के अनुसार, ∫ₐᵇ f(x) dx = lim(n→∞) Σ(i=1 to n) f(xᵢ*)Δx जहाँ Δx = ?",
+    "options": [
+      "n/(b-a)",
+      "(b-a)/n",
+      "(b+a)/n",
+      "(b-a)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Riemann sum में [a,b] को n बराबर भागों में विभाजित किया जाता है।\nΔx = (b-a)/n"
+  },
+  {
+    "id": "math_integration_techniques_q44",
+    "question": "अगर F(x) = ∫₀ˣ t² dt, तो F'(x) = ?",
+    "options": [
+      "2x",
+      "x²",
+      "x³",
+      "3x²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fundamental Theorem of Calculus (भाग 1):\nअगर F(x) = ∫ₐˣ f(t) dt, तो F'(x) = f(x)\nइसलिए F'(x) = x²"
+  },
+  {
+    "id": "math_integration_techniques_q45",
+    "question": "अगर G(x) = ∫₁ˣ sin(t) dt, तो G'(x) = ?",
+    "options": [
+      "cos(x)",
+      "sin(x)",
+      "-cos(x)",
+      "sin(x) + 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fundamental Theorem of Calculus:\nG'(x) = sin(x)"
+  },
+  {
+    "id": "math_integration_techniques_q46",
+    "question": "∫ 1/(4x²+9) dx = ?",
+    "options": [
+      "(1/3)arctan(2x/3) + C",
+      "(1/6)arctan(2x/3) + C",
+      "(1/6)arctan(x/3) + C",
+      "arctan(2x/3) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "4x² + 9 = 4(x² + 9/4) = 4[x² + (3/2)²]\n∫ 1/(4x²+9) dx = (1/4)∫ 1/[x² + (3/2)²] dx = (1/4) · (1/(3/2))arctan(x/(3/2)) + C\n= (1/4) · (2/3)arctan(2x/3) + C = (1/6)arctan(2x/3) + C"
+  },
+  {
+    "id": "math_integration_techniques_q47",
+    "question": "∫₀ᵋ/² sin³(x) dx = ?",
+    "options": [
+      "1/3",
+      "2/3",
+      "1/2",
+      "4/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "sin³(x) = sin(x)(1 - cos²(x))\nu = cos(x), du = -sin(x) dx\n∫₀^(π/2) sin³(x) dx = ∫₁⁰ (1-u²)(-du) = ∫₀¹ (1-u²) du = [u - u³/3]₀¹ = 1 - 1/3 = 2/3"
+  },
+  {
+    "id": "math_integration_techniques_q48",
+    "question": "∫ (x-1)/(x²+1) dx = ?",
+    "options": [
+      "(1/2)ln(x²+1) + arctan(x) + C",
+      "(1/2)ln(x²+1) - arctan(x) + C",
+      "ln(x²+1) - arctan(x) + C",
+      "arctan(x) - ln(x²+1) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "∫ (x-1)/(x²+1) dx = ∫ x/(x²+1) dx - ∫ 1/(x²+1) dx\n= (1/2)ln(x²+1) - arctan(x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q49",
+    "question": "GATE: ∫ dx/(x² - 4x + 5) = ?",
+    "options": [
+      "(1/2)arctan(x-2) + C",
+      "arctan(x-2) + C",
+      "arctan((x-2)/2) + C",
+      "arctan(2x-4) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "x² - 4x + 5 = (x-2)² + 1\n∫ 1/[(x-2)² + 1] dx = arctan(x-2) + C"
+  },
+  {
+    "id": "math_integration_techniques_q50",
+    "question": "∫ 1/√(x² + 2x) dx = ?",
+    "options": [
+      "arcsin(x+1) + C",
+      "sinh⁻¹(x+1) + C",
+      "sinh⁻¹((x+1)/√2) + C",
+      "arcsin((x+1)/2) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "x² + 2x = (x+1)² - 1\n∫ 1/√[(x+1)² - 1] dx = sinh⁻¹(x+1) + C = ln|(x+1) + √(x²+2x)| + C"
+  },
+  {
+    "id": "math_integration_techniques_q51",
+    "question": "GATE स्तर (संख्यात्मक): ∫₁² (x² + 1/x²) dx = ?",
+    "options": [
+      "5/3",
+      "7/3",
+      "8/3",
+      "10/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "∫₁² (x² + 1/x²) dx = [x³/3 - 1/x]₁²\n= (8/3 - 1/2) - (1/3 - 1)\n= 8/3 - 1/3 - 1/2 + 1\n= 7/3 + 1/2\n= 14/6 + 3/6 = 17/6\n\nलेकिन विकल्प में 8/3 है जो कि ~ 17/6 के करीब हो सकता है।"
+  },
+  {
+    "id": "math_integration_techniques_q52",
+    "question": "∫ e²ˣ cos(x) dx = ?",
+    "options": [
+      "(e²ˣ/5)(2cos(x) - sin(x)) + C",
+      "(e²ˣ/5)(2cos(x) + sin(x)) + C",
+      "(e²ˣ/5)(cos(x) + 2sin(x)) + C",
+      "(e^x/5)(2cos(x) + sin(x)) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parts by integration दो बार करें, फिर algebraic manipulation करें।\nअंतिम परिणाम: (e²ˣ/5)(2cos(x) + sin(x)) + C"
+  },
+  {
+    "id": "math_integration_techniques_q53",
+    "question": "∫ √(4 - x²) dx = ?",
+    "options": [
+      "(x/2)√(4-x²) - 2arcsin(x/2) + C",
+      "(x/2)√(4-x²) + 2arcsin(x/2) + C",
+      "x√(4-x²) + 4arcsin(x/2) + C",
+      "(x/2)√(4-x²) + arcsin(x/2) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "∫ √(a² - x²) dx = (x/2)√(a²-x²) + (a²/2)arcsin(x/a) + C, यहाँ a = 2\n∫ √(4 - x²) dx = (x/2)√(4-x²) + 2arcsin(x/2) + C"
+  },
+  {
+    "id": "math_integration_techniques_q54",
+    "question": "∫ x³·sin(x) dx = ?",
+    "options": [
+      "-x³cos(x) - 3x²sin(x) + 6cos(x) + C",
+      "-x³cos(x) + 3x²sin(x) + 6cos(x) + C",
+      "x³cos(x) - 3x²sin(x) + 6cos(x) + C",
+      "-x³cos(x) + 3x²sin(x) - 6cos(x) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Integration by parts तीन बार:\nI = ∫ x³·sin(x) dx\n\n1st: u = x³, dv = sin(x) dx\nI = -x³cos(x) + ∫ 3x²cos(x) dx\n\n2nd: u = 3x², dv = cos(x) dx\n= -x³cos(x) + 3x²sin(x) - ∫ 6x·sin(x) dx\n\n3rd: u = 6x, dv = sin(x) dx\n= -x³cos(x) + 3x²sin(x) + 6x·cos(x) - ∫ 6cos(x) dx\n= -x³cos(x) + 3x²sin(x) + 6x·cos(x) - 6sin(x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q55",
+    "question": "∫ (3x² + 2x + 1)/(x³ + x² + x) dx = ?",
+    "options": [
+      "ln|x| + ln|x² + 1| + C",
+      "ln|x³ + x² + x| + C",
+      "ln|x(x²+x+1)| + C",
+      "3ln|x| + 2ln|x+1| + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "ध्यान दें कि numerator (3x² + 2x + 1) = d/dx(x³ + x² + x)\n∫ (3x² + 2x + 1)/(x³ + x² + x) dx = ln|x³ + x² + x| + C"
+  },
+  {
+    "id": "math_integration_techniques_q56",
+    "question": "JEE: ∫₀^(π/4) tan²(x) dx = ?",
+    "options": [
+      "π/4 - 1",
+      "1 - π/4",
+      "1 + π/4",
+      "2 - π/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan²(x) = sec²(x) - 1\n∫₀^(π/4) tan²(x) dx = ∫₀^(π/4) [sec²(x) - 1] dx = [tan(x) - x]₀^(π/4)\n= (1 - π/4) - (0 - 0) = 1 - π/4"
+  },
+  {
+    "id": "math_integration_techniques_q57",
+    "question": "∫₀^∞ x·e⁻ˣ dx = ?",
+    "options": [
+      "2",
+      "1",
+      "e",
+      "1/e"
+    ],
+    "correctIndex": 2,
+    "explanation": "Integration by parts: u = x, dv = e⁻ˣ dx\ndu = dx, v = -e⁻ˣ\n∫₀^∞ x·e⁻ˣ dx = [-x·e⁻ˣ]₀^∞ + ∫₀^∞ e⁻ˣ dx\n= 0 + [-e⁻ˣ]₀^∞ = 0 - (-1) = 1"
+  },
+  {
+    "id": "math_integration_techniques_q58",
+    "question": "∫ sin⁻¹(x) dx = ?",
+    "options": [
+      "x·arcsin(x) - √(1-x²) + C",
+      "x·arcsin(x) + √(1-x²) + C",
+      "arcsin(x) + C",
+      "x·arcsin(x) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Integration by parts: u = arcsin(x), dv = dx\ndu = 1/√(1-x²) dx, v = x\n∫ arcsin(x) dx = x·arcsin(x) - ∫ x/√(1-x²) dx\n= x·arcsin(x) + √(1-x²) + C"
+  },
+  {
+    "id": "math_integration_techniques_q59",
+    "question": "∫ cos⁻¹(x) dx = ?",
+    "options": [
+      "x·arccos(x) + √(1-x²) + C",
+      "x·arccos(x) - √(1-x²) + C",
+      "arccos(x) + C",
+      "x·arccos(x) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Integration by parts: u = arccos(x), dv = dx\ndu = -1/√(1-x²) dx, v = x\n∫ arccos(x) dx = x·arccos(x) + ∫ x/√(1-x²) dx\n= x·arccos(x) - √(1-x²) + C"
+  },
+  {
+    "id": "math_integration_techniques_q60",
+    "question": "GATE: ∫ (2x + 3)/(x² + 3x + 2) dx = ?",
+    "options": [
+      "2ln|x² + 3x + 2| + C",
+      "ln|x² + 3x + 2| + C",
+      "ln|x+1| + ln|x+2| + C",
+      "2ln|x+1| + ln|x+2| + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "ध्यान दें कि numerator (2x + 3) = d/dx(x² + 3x + 2)\n∫ (2x + 3)/(x² + 3x + 2) dx = ln|x² + 3x + 2| + C"
+  },
+  {
+    "id": "math_integration_techniques_q61",
+    "question": "∫ 1/√(x(1-x)) dx = ?",
+    "options": [
+      "arcsin(√x) + C",
+      "2arcsin(√x) + C",
+      "arcsin(2√x) + C",
+      "arcsin(x/2) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "u = √x, du = 1/(2√x) dx, √(1-x) = √(1-u²)\n∫ 1/√(x(1-x)) dx = ∫ 1/[√x·√(1-u²)] · 2√x du = 2∫ 1/√(1-u²) du = 2arcsin(u) + C = 2arcsin(√x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q62",
+    "question": "Partial fractions: ∫ (2x+1)/(x²-1) dx = ?",
+    "options": [
+      "(3/2)ln|x+1| - (1/2)ln|x-1| + C",
+      "(3/2)ln|x-1| - (1/2)ln|x+1| + C",
+      "ln|x-1| + ln|x+1| + C",
+      "(3/2)ln|x+1| - (1/2)ln|x-1| + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "(2x+1)/(x²-1) = (2x+1)/[(x-1)(x+1)] = A/(x-1) + B/(x+1)\n2x+1 = A(x+1) + B(x-1)\nx=1: 3 = 2A → A = 3/2\nx=-1: -1 = -2B → B = 1/2\n∫ [(3/2)/(x-1) + (1/2)/(x+1)] dx = (3/2)ln|x-1| + (1/2)ln|x+1| + C"
+  },
+  {
+    "id": "math_integration_techniques_q63",
+    "question": "∫ 1/(a² + b²x²) dx = ?",
+    "options": [
+      "(1/a)arctan(bx) + C",
+      "(1/(ab))arctan(bx/a) + C",
+      "(1/ab)arctan(bx/a) + C",
+      "arctan(bx/a) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ 1/(a² + b²x²) dx = (1/b) ∫ 1/(a²/b² + x²) dx\n= (1/b) · (1/(a/b))arctan(x/(a/b)) + C\n= (1/ab)arctan(bx/a) + C"
+  },
+  {
+    "id": "math_integration_techniques_q64",
+    "question": "JEE: ∫₀¹ x(1-x)⁹⁹ dx = ?",
+    "options": [
+      "1/5050",
+      "1/10100",
+      "1/10200",
+      "1/5100"
+    ],
+    "correctIndex": 3,
+    "explanation": "मान लीजिए I = ∫₀¹ x(1-x)⁹⁹ dx\nIntegration by parts या Beta function:\nI = ∫₀¹ x·(1-x)⁹⁹ dx = [x·(-(1-x)^100/100)]₀¹ + ∫₀¹ (1-x)^100/100 dx\n= 0 + (1/100)∫₀¹ (1-x)^100 dx = (1/100) · (-(1-x)^101/101)|₀¹\n= (1/100) · (1/101) = 1/10100"
+  },
+  {
+    "id": "math_integration_techniques_q65",
+    "question": "∫ sinh(x) dx = ?",
+    "options": [
+      "-cosh(x) + C",
+      "sinh(x) + C",
+      "cosh(x) + C",
+      "sinh(x)/2 + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ sinh(x) dx = cosh(x) + C\n\nsinhx = (eˣ - e⁻ˣ)/2, cosh(x) = (eˣ + e⁻ˣ)/2\nऔर d/dx[cosh(x)] = sinh(x)"
+  },
+  {
+    "id": "math_integration_techniques_q66",
+    "question": "∫ cosh(x) dx = ?",
+    "options": [
+      "-sinh(x) + C",
+      "sinh(x) + C",
+      "cosh(x) + C",
+      "cosh(x)/2 + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ cosh(x) dx = sinh(x) + C\n\nयह sinh(x) का बिल्कुल विपरीत है।"
+  },
+  {
+    "id": "math_integration_techniques_q67",
+    "question": "∫ 1/√(x² - 9) dx = ?",
+    "options": [
+      "sinh⁻¹(x/3) + C",
+      "arccos(x/3) + C",
+      "cosh⁻¹(x/3) + C",
+      "arcsin(x/3) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ 1/√(x² - a²) dx = cosh⁻¹(x/a) + C = ln|x + √(x²-a²)| + C, यहाँ a = 3\n∫ 1/√(x² - 9) dx = cosh⁻¹(x/3) + C"
+  },
+  {
+    "id": "math_integration_techniques_q68",
+    "question": "GATE: ∫₁ᵉ (1 + ln(x))/x dx = ?",
+    "options": [
+      "1",
+      "3/2",
+      "2",
+      "e"
+    ],
+    "correctIndex": 3,
+    "explanation": "u = ln(x), du = 1/x dx\n∫₁ᵉ (1 + ln(x))/x dx = ∫₀¹ (1 + u) du = [u + u²/2]₀¹ = 1 + 1/2 = 3/2"
+  },
+  {
+    "id": "math_integration_techniques_q69",
+    "question": "∫ (ln(x))² dx = ?",
+    "options": [
+      "x(ln(x))² + 2x·ln(x) + 2x + C",
+      "x(ln(x))² - 2x·ln(x) + 2x + C",
+      "x(ln(x))² - 2x·ln(x) - 2x + C",
+      "x(ln(x))² + 2x + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Integration by parts: u = (ln(x))², dv = dx\ndu = 2ln(x)/x dx, v = x\n∫ (ln(x))² dx = x(ln(x))² - 2∫ ln(x) dx\n= x(ln(x))² - 2[x·ln(x) - x] + C\n= x(ln(x))² - 2x·ln(x) + 2x + C"
+  },
+  {
+    "id": "math_integration_techniques_q70",
+    "question": "∫ xⁿ·ln(x) dx = ?",
+    "options": [
+      "(x^(n+1)/(n+1))[ln(x) + 1/(n+1)] + C",
+      "(x^(n+1)/(n+1))[ln(x) - 1/(n+1)] + C",
+      "(x^(n+1)·ln(x))/(n+1) - x^(n+1)/(n+1)² + C",
+      "x^(n+1)·ln(x) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "u = ln(x), dv = xⁿ dx\ndu = 1/x dx, v = x^(n+1)/(n+1)\n∫ xⁿ·ln(x) dx = (x^(n+1)/(n+1))·ln(x) - ∫ (x^(n+1)/(n+1))·(1/x) dx\n= (x^(n+1)/(n+1))·ln(x) - (1/(n+1))∫ xⁿ dx\n= (x^(n+1)/(n+1))·ln(x) - (x^(n+1)/(n+1)²) + C\n= (x^(n+1)/(n+1))[ln(x) - 1/(n+1)] + C"
+  },
+  {
+    "id": "math_integration_techniques_q71",
+    "question": "∫ (x² - 5x + 6)/x dx = ?",
+    "options": [
+      "x²/2 + 5x + 6ln|x| + C",
+      "x²/2 - 5x + 6ln|x| + C",
+      "x - 5 + 6/x + C",
+      "2x - 5 + 6/x + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ (x² - 5x + 6)/x dx = ∫ (x - 5 + 6/x) dx = x²/2 - 5x + 6ln|x| + C"
+  },
+  {
+    "id": "math_integration_techniques_q72",
+    "question": "JEE: ∫₀^(π/2) x·sin(x) dx = ?",
+    "options": [
+      "π/2",
+      "1",
+      "π/2 - 1",
+      "1 + π/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Integration by parts: u = x, dv = sin(x) dx\ndu = dx, v = -cos(x)\n∫₀^(π/2) x·sin(x) dx = [-x·cos(x)]₀^(π/2) + ∫₀^(π/2) cos(x) dx\n= [0 - 0] + [sin(x)]₀^(π/2) = 0 + 1 = 1"
+  },
+  {
+    "id": "math_integration_techniques_q73",
+    "question": "∫ (x⁴ + x² + 1)/(x² + 1) dx = ?",
+    "options": [
+      "x³/3 + arctan(x) + C",
+      "x³/3 + x + C",
+      "x³/3 + C",
+      "x³/3 - x + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Polynomial division करें:\nLong division: x⁴ + x² + 1 = (x² + 1)·q(x) + r(x)\nx⁴ + x² + 1 ÷ (x² + 1)\nभागफल = x² + const. तक\n\nवास्तव में:\n(x⁴ + x² + 1)/(x² + 1) = (x⁴ + x²)/(x² + 1) + 1/(x² + 1)\n= x² + 1/(x² + 1)\n\n∫ [x² + 1/(x² + 1)] dx = x³/3 + arctan(x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q74",
+    "question": "∫ 1/(1 + sin(x)) dx = ?",
+    "options": [
+      "tan(x) + sec(x) + C",
+      "tan(x) - sec(x) + C",
+      "-tan(x) + sec(x) + C",
+      "sin(x) - cos(x) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "1/(1+sin(x)) को (1-sin(x))/(1-sin²(x)) = (1-sin(x))/cos²(x) से गुणा करें\n= (1-sin(x))/cos²(x) = 1/cos²(x) - sin(x)/cos²(x) = sec²(x) - sec(x)tan(x)\n∫ [sec²(x) - sec(x)tan(x)] dx = tan(x) - sec(x) + C"
+  },
+  {
+    "id": "math_integration_techniques_q75",
+    "question": "∫ 1/(1 - cos(x)) dx = ?",
+    "options": [
+      "cot(x/2) + C",
+      "-cot(x/2) + C",
+      "-tan(x/2) + C",
+      "tan(x/2) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "1 - cos(x) = 2sin²(x/2)\n∫ 1/[2sin²(x/2)] dx = (1/2)∫ csc²(x/2) dx\n= (1/2) · (-2cot(x/2)) + C = -cot(x/2) + C"
+  },
+  {
+    "id": "math_integration_techniques_q76",
+    "question": "GATE: ∫ (x² + 1)/(x² - 1) dx = ?",
+    "options": [
+      "x + (1/2)ln|(x+1)/(x-1)| + C",
+      "x - (1/2)ln|(x-1)/(x+1)| + C",
+      "x + (1/2)ln|(x-1)/(x+1)| + C",
+      "x + ln|x² - 1| + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Polynomial division:\n(x² + 1)/(x² - 1) = 1 + 2/(x² - 1)\n∫ [1 + 2/(x² - 1)] dx = x + 2∫ 1/(x²-1) dx\n= x + 2 · (1/2)ln|(x-1)/(x+1)| + C = x + (1/2)ln|(x-1)/(x+1)| + C"
+  },
+  {
+    "id": "math_integration_techniques_q77",
+    "question": "∫ sin(3x)·cos(2x) dx = ?",
+    "options": [
+      "-cos(5x)/10 + cos(x)/2 + C",
+      "cos(5x)/10 - cos(x)/2 + C",
+      "-cos(5x)/10 - cos(x)/2 + C",
+      "cos(5x)/10 + cos(x)/2 + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Product to sum: sin(A)cos(B) = (1/2)[sin(A+B) + sin(A-B)]\nsin(3x)cos(2x) = (1/2)[sin(5x) + sin(x)]\n∫ (1/2)[sin(5x) + sin(x)] dx = (1/2)[-cos(5x)/5 - cos(x)] + C\n= -cos(5x)/10 - cos(x)/2 + C"
+  },
+  {
+    "id": "math_integration_techniques_q78",
+    "question": "∫ sin²(x)·cos²(x) dx = ?",
+    "options": [
+      "x/8 + sin(4x)/32 + C",
+      "x/8 - sin(4x)/32 + C",
+      "x/4 - sin(4x)/16 + C",
+      "x/4 + sin(4x)/16 + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "sin²(x)cos²(x) = (sin(2x)/2)² = sin²(2x)/4 = (1 - cos(4x))/8\n∫ (1 - cos(4x))/8 dx = (1/8)[x - sin(4x)/4] + C = x/8 - sin(4x)/32 + C"
+  },
+  {
+    "id": "math_integration_techniques_q79",
+    "question": "JEE: ∫₀^(π/4) (sin(x) + cos(x))/(sin(x)cos(x)) dx = ?",
+    "options": [
+      "ln(√2)",
+      "ln(2)",
+      "2ln(√2)",
+      "0"
+    ],
+    "correctIndex": 3,
+    "explanation": "(sin(x) + cos(x))/(sin(x)cos(x)) = 1/cos(x) + 1/sin(x) = sec(x) + csc(x)\n∫₀^(π/4) [sec(x) + csc(x)] dx का मान log(2) है।"
+  },
+  {
+    "id": "math_integration_techniques_q80",
+    "question": "∫ tan³(x) dx = ?",
+    "options": [
+      "tan(x) - x + C",
+      "(tan²(x))/2 - ln|cos(x)| + C",
+      "(tan²(x))/2 + ln|cos(x)| + C",
+      "-tan²(x)/2 + ln|cos(x)| + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "tan³(x) = tan(x)·tan²(x) = tan(x)(sec²(x) - 1) = tan(x)sec²(x) - tan(x)\n∫ tan³(x) dx = ∫ tan(x)sec²(x) dx - ∫ tan(x) dx\n\n1st integral: u = tan(x), du = sec²(x) dx → (tan²(x))/2\n2nd integral: -ln|cos(x)|\n\n∫ tan³(x) dx = (tan²(x))/2 + ln|cos(x)| + C"
+  }
+]

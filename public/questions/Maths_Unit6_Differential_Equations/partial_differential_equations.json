@@ -1,0 +1,962 @@
+﻿[
+    {
+        "explanation":  "Wave equation। A = -c², B = 0, C = 1। Discriminant \u003e 0, hyperbolic है।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q1",
+        "question":  "निम्नलिखित partial differential equation को classify करें: ∂²u/∂t² = c² ∂²u/∂x²",
+        "options":  [
+                        "hyperbolic equation",
+                        "parabolic equation",
+                        "elliptic equation",
+                        "non-linear equation"
+                    ]
+    },
+    {
+        "explanation":  "Discriminant = 0, parabolic है। Diffusion process model करता है।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q2",
+        "question":  "heat equation ∂u/∂t = k∂²u/∂x² किस प्रकार का है?",
+        "options":  [
+                        "parabolic",
+                        "hyperbolic",
+                        "elliptic",
+                        "mixed type"
+                    ]
+    },
+    {
+        "explanation":  "A=1, B=0, C=1। Discriminant \u003c 0, elliptic है।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q3",
+        "question":  "Laplace equation ∇²u = 0 किस वर्ग का है?",
+        "options":  [
+                        "elliptic",
+                        "parabolic",
+                        "hyperbolic",
+                        "non-classical"
+                    ]
+    },
+    {
+        "explanation":  "Dirichlet: u = f(x,y,z) on boundary।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q4",
+        "question":  "Boundary value problem में Dirichlet condition क्या है?",
+        "options":  [
+                        "Boundary पर u का मान दिया होता है",
+                        "Normal derivative दिया होता है",
+                        "Flux specify होता है",
+                        "Mixed condition"
+                    ]
+    },
+    {
+        "explanation":  "दोनों पक्ष को -λ के बराबर रखते हैं।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q5",
+        "question":  "Separation of variables में u(x,t) = X(x)T(t) से क्या होता है?",
+        "options":  [
+                        "(1/X)d²X/dx² = (1/T)d²T/dt²",
+                        "(1/X)dX/dx = (1/T)dT/dt",
+                        "d²X/dx² = d²T/dt²",
+                        "X/T = const"
+                    ]
+    },
+    {
+        "explanation":  "dT/dt + kλT = 0, exponential decay।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q6",
+        "question":  "Heat equation से separation में T(t) का solution?",
+        "options":  [
+                        "T = e^(-kλt)",
+                        "T = e^(kλt)",
+                        "T = sin(λt)",
+                        "T = cos(λt)"
+                    ]
+    },
+    {
+        "explanation":  "Wave equation का explicit solution।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q7",
+        "question":  "d\u0027Alembert formula wave equation का solution है?",
+        "options":  [
+                        "u = (1/2)[f(x+ct) + f(x-ct)] + (1/2c)∫g ds",
+                        "u = f(x+ct) + g(x-ct)",
+                        "u = e^(-c²t)f(x)",
+                        "Fourier series"
+                    ]
+    },
+    {
+        "explanation":  "Period 2L में complete series।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q8",
+        "question":  "Fourier series में periodic function के expansion में कितने terms?",
+        "options":  [
+                        "Infinite series Σ[aₙcos + bₙsin]",
+                        "Finite terms",
+                        "केवल cosines",
+                        "केवल sines"
+                    ]
+    },
+    {
+        "explanation":  "Dirichlet BC से odd extension, sine only।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q9",
+        "question":  "Semi-infinite domain heat equation में जहाँ u(0,t)=0 से solution form?",
+        "options":  [
+                        "Pure sine series e^(-kn²π²t)sin(nπx/L)",
+                        "Cosine series",
+                        "Both sine and cosine",
+                        "Exponential"
+                    ]
+    },
+    {
+        "explanation":  "Fixed: displacement = 0।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q10",
+        "question":  "Fixed string के ends पर boundary conditions?",
+        "options":  [
+                        "u(0,t)=0 और u(L,t)=0",
+                        "u_x(0,t)=0 और u_x(L,t)=0",
+                        "u_t(0,t)=0",
+                        "Mixed conditions"
+                    ]
+    },
+    {
+        "explanation":  "Green\u0027s function method।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q11",
+        "question":  "Poisson equation ∇²u=f को Green\u0027s function से solve करने में?",
+        "options":  [
+                        "u = ∫∫Gf dξdη + BC terms",
+                        "u = f/∇²f",
+                        "Direct integration",
+                        "No Green\u0027s needed"
+                    ]
+    },
+    {
+        "explanation":  "Initial displacement और velocity दोनों।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q12",
+        "question":  "Wave equation Cauchy problem में initial conditions क्या होती हैं?",
+        "options":  [
+                        "u(x,0)=f(x) और u_t(x,0)=g(x)",
+                        "u(x,0)=f(x) only",
+                        "u_t(x,0)=g(x) only",
+                        "u_tt=c²u_xx + BC"
+                    ]
+    },
+    {
+        "explanation":  "Heat equation में heat flux निर्दिष्ट।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q13",
+        "question":  "Neumann boundary condition में क्या specify होता है?",
+        "options":  [
+                        "Normal derivative ∂u/∂n पर boundary",
+                        "Function value u on boundary",
+                        "Time derivative",
+                        "Mixed term"
+                    ]
+    },
+    {
+        "explanation":  "Dirichlet + Neumann combine।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q14",
+        "question":  "Robin (mixed) boundary condition क्या है?",
+        "options":  [
+                        "αu + β∂u/∂n = γ on boundary",
+                        "u = 0 on boundary",
+                        "∂u/∂n = 0 everywhere",
+                        "Non-linear condition"
+                    ]
+    },
+    {
+        "explanation":  "Hadamard\u0027s definition।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q15",
+        "question":  "Well-posed problem के लिए तीन conditions कौन हैं?",
+        "options":  [
+                        "Existence, uniqueness, continuous dependence",
+                        "Only existence required",
+                        "Linear equation होना चाहिए",
+                        "Domain connected होना चाहिए"
+                    ]
+    },
+    {
+        "explanation":  "Parabolic equations के लिए fundamental।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q16",
+        "question":  "Heat equation maximum principle क्या कहती है?",
+        "options":  [
+                        "Max boundary या t=0 पर occur होता है",
+                        "Max interior में भी हो सकता है",
+                        "Min केवल boundary पर",
+                        "No extremum"
+                    ]
+    },
+    {
+        "explanation":  "2D Laplacian में।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q17",
+        "question":  "2D vibrating membrane का wave equation?",
+        "options":  [
+                        "u_tt = c²(u_xx + u_yy)",
+                        "u_t = k(u_xx + u_yy)",
+                        "u_xx + u_yy = 0",
+                        "u_tt + u_xx = c²u_yy"
+                    ]
+    },
+    {
+        "explanation":  "Time independent case।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q18",
+        "question":  "Steady-state heat conduction (no source) का equation?",
+        "options":  [
+                        "∇²u = 0 (Laplace)",
+                        "∂u/∂t = k∇²u",
+                        "∇²u = f",
+                        "∂u/∂t = 0"
+                    ]
+    },
+    {
+        "explanation":  "First-order accurate।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q19",
+        "question":  "Finite difference में ∂u/∂t का forward approximation?",
+        "options":  [
+                        "[u(t+Δt) - u(t)]/Δt",
+                        "[u(t) - u(t-Δt)]/Δt",
+                        "[u(t+Δt) - u(t-Δt)]/(2Δt)",
+                        "[u_tt - u_xx]/Δt"
+                    ]
+    },
+    {
+        "explanation":  "Stability के लिए आवश्यक।",
+        "correctIndex":  0,
+        "id":  "math_partial_differential_equations_q20",
+        "question":  "Heat equation FTCS scheme stability में Courant condition?",
+        "options":  [
+                        "r = kΔt/(Δx)² ≤ 1/2",
+                        "r ≤ 1",
+                        "r ≤ cΔt/Δx",
+                        "No condition"
+                    ]
+    },
+    {
+        "explanation":  "Linear distribution: u(x) = 100 - 10x।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q21",
+        "question":  "1D steady heat rod: 100C एक end, 0C दूसरे, 10cm। PDE?",
+        "options":  [
+                        "d²u/dx² = 0 with BC u(0)=100, u(10)=0",
+                        "∂u/∂t = k∂²u/∂x²",
+                        "d²u/dx² = f(x)",
+                        "u = const"
+                    ]
+    },
+    {
+        "explanation":  "Characteristics से wave speed ज्ञात होती है।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q22",
+        "question":  "Wave equation में characteristic curves क्या represent करते हैं?",
+        "options":  [
+                        "Information propagation path (dx/dt=±c)",
+                        "Energy distribution",
+                        "Amplitude profile",
+                        "Time evolution only"
+                    ]
+    },
+    {
+        "explanation":  "Symmetric wave packet propagation।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q23",
+        "question":  "d\u0027Alembert for f(x)=e^(-x²), g(x)=0 तो solution?",
+        "options":  [
+                        "u = (1/2)[e^(-(x+ct)²) + e^(-(x-ct)²)]",
+                        "u = e^(-x²)e^(-c²t)",
+                        "u = e^(-x²)cos(ct)",
+                        "Gaussian spread"
+                    ]
+    },
+    {
+        "explanation":  "विशेष domain structure की जरूरत।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q24",
+        "question":  "Heat equation में similarity solution कब लागू?",
+        "options":  [
+                        "Semi-infinite domain 0\u003cx\u003c∞",
+                        "Finite domain [0,L]",
+                        "Periodic domain",
+                        "Nowhere"
+                    ]
+    },
+    {
+        "explanation":  "Self-similar transformation।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q25",
+        "question":  "Similarity variable η = x/√(kt) से heat ODE?",
+        "options":  [
+                        "(η/2)f\u0027 + f\u0027\u0027 = 0",
+                        "ηf\u0027 + f\u0027\u0027 = 0",
+                        "f\u0027\u0027 - ηf = 0",
+                        "f\u0027 + f = 0"
+                    ]
+    },
+    {
+        "explanation":  "Unbounded domain में useful।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q26",
+        "question":  "Fourier transform PDE में क्या transformation देता है?",
+        "options":  [
+                        "Spatial u को k-space में, ODE बनाता है",
+                        "Direct solution",
+                        "Numerical grid बनाता है",
+                        "No effect"
+                    ]
+    },
+    {
+        "explanation":  "Appropriate kernel से फ़ायदा।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q27",
+        "question":  "Integral transform में kernel function का role?",
+        "options":  [
+                        "PDE को simpler form में convert करता है",
+                        "Only normalization",
+                        "Domain shifting",
+                        "Time stepping"
+                    ]
+    },
+    {
+        "explanation":  "Initial conditions automatically included।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q28",
+        "question":  "Laplace transform किस problem के लिए best?",
+        "options":  [
+                        "Initial conditions के साथ time-dependent",
+                        "Steady-state (no time)",
+                        "Non-linear equations",
+                        "Nonlocal BC"
+                    ]
+    },
+    {
+        "explanation":  "Derivative order कम होता है।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q29",
+        "question":  "Finite element weak formulation क्यों use करते हैं?",
+        "options":  [
+                        "Lower regularity requirement से wider solutions",
+                        "Easier computation",
+                        "Better accuracy",
+                        "No reason"
+                    ]
+    },
+    {
+        "explanation":  "Conservative system।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q30",
+        "question":  "Wave equation में total energy conserved होती है?",
+        "options":  [
+                        "E(t) = const (dissipationless)",
+                        "E decreases",
+                        "E increases linearly",
+                        "E oscillates"
+                    ]
+    },
+    {
+        "explanation":  "Pure n=1 mode।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q31",
+        "question":  "Rod initial u(x,0)=sin(πx/L), BC: u(0,t)=u(L,t)=0 से b_n?",
+        "options":  [
+                        "b_n=1 for n=1, else 0",
+                        "b_n=1/n",
+                        "b_n=2/L",
+                        "All equal"
+                    ]
+    },
+    {
+        "explanation":  "Separation से Bessel J_n।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q32",
+        "question":  "Circular drum में radial equation Bessel?",
+        "options":  [
+                        "r²R\u0027\u0027 + rR\u0027 + (λr² - n²)R = 0",
+                        "r²R\u0027\u0027 + rR\u0027 + λR = 0",
+                        "R\u0027\u0027 + λR = 0",
+                        "rR\u0027\u0027 + R = 0"
+                    ]
+    },
+    {
+        "explanation":  "Linear gradient से constant flux।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q33",
+        "question":  "Infinite plate steady: 0C-100C, 1cm, k=1से flux?",
+        "options":  [
+                        "100 W/cm²",
+                        "10 W/cm²",
+                        "1 W/cm²",
+                        "0.1 W/cm²"
+                    ]
+    },
+    {
+        "explanation":  "Quantum mechanics में।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q34",
+        "question":  "Schrodinger equation iψ_t = -ψ_xx + Vψ किस प्रकार?",
+        "options":  [
+                        "Parabolic structure, imaginary coefficient से wave-like",
+                        "Pure hyperbolic",
+                        "Pure elliptic",
+                        "Non-classical"
+                    ]
+    },
+    {
+        "explanation":  "Mass conservation।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q35",
+        "question":  "Incompressible flow continuity equation?",
+        "options":  [
+                        "∇·u = 0 (divergence-free)",
+                        "∂ρ/∂t = 0",
+                        "ρ = const everywhere",
+                        "u_t = 0"
+                    ]
+    },
+    {
+        "explanation":  "Reaction-diffusion।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q36",
+        "question":  "Absorbing medium में diffusion-absorption equation?",
+        "options":  [
+                        "∂u/∂t = k∇²u - αu (decay term)",
+                        "∂u/∂t = k∇²u",
+                        "∂u/∂t = -α∇²u",
+                        "u_tt = k∇²u"
+                    ]
+    },
+    {
+        "explanation":  "General solution form।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q37",
+        "question":  "Travelling wave u(x,t)=f(x-ct) wave equation में?",
+        "options":  [
+                        "Identically satisfied (any f works)",
+                        "Only specific f",
+                        "Linear f",
+                        "f=0 only"
+                    ]
+    },
+    {
+        "explanation":  "Fluid mechanics fundamental।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q38",
+        "question":  "Mass conservation की continuity equation?",
+        "options":  [
+                        "∂ρ/∂t + ∇·(ρu) = 0",
+                        "∇·u = 0",
+                        "ρ_t = 0",
+                        "No equation"
+                    ]
+    },
+    {
+        "explanation":  "Bending stiffness से EI term।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q39",
+        "question":  "Beam vibration fourth-order PDE?",
+        "options":  [
+                        "u_tt + (EI/ρA)u_xxxx = 0",
+                        "u_tt = c²u_xx",
+                        "u_t = ku_xx",
+                        "u_xxxx = 0"
+                    ]
+    },
+    {
+        "explanation":  "Fourth-order method।",
+        "correctIndex":  1,
+        "id":  "math_partial_differential_equations_q40",
+        "question":  "Adams-Bashforth 4-step multi-step scheme में past points?",
+        "options":  [
+                        "4 previous (u_n, u_{n-1}, u_{n-2}, u_{n-3})",
+                        "1 point",
+                        "2 points",
+                        "3 points"
+                    ]
+    },
+    {
+        "explanation":  "Interior में regular होना चाहिए।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q41",
+        "question":  "Solid sphere radial symmetry Laplace solution?",
+        "options":  [
+                        "u = A + B/r (no singularity at r=0)",
+                        "u = Ar",
+                        "u = Ae^r",
+                        "u = Acos(r)"
+                    ]
+    },
+    {
+        "explanation":  "Cylindrical Laplacian का radial part।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q42",
+        "question":  "Cylindrical coordinates में heat equation radial?",
+        "options":  [
+                        "(1/r)∂(r∂u/∂r)/∂r = (1/k)∂u/∂t",
+                        "∂²u/∂r² = (1/k)∂u/∂t",
+                        "∂u/∂r = 0",
+                        "∂u/∂t = 0"
+                    ]
+    },
+    {
+        "explanation":  "Remarkable non-linear transformation।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q43",
+        "question":  "Burgers equation को Cole-Hopf से linearize?",
+        "options":  [
+                        "u = -2ν(∂ln φ/∂x), φ satisfies heat equation",
+                        "Galilean transform",
+                        "Fourier series",
+                        "Numerical method"
+                    ]
+    },
+    {
+        "explanation":  "Nonlinear + dispersive।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q44",
+        "question":  "KdV equation u_t + uu_x + u_xxx = 0 model करता है?",
+        "options":  [
+                        "Shallow water long waves (solitons)",
+                        "Sound waves",
+                        "Electromagnetic waves",
+                        "Diffusion"
+                    ]
+    },
+    {
+        "explanation":  "Transient तेजी से decay होता है।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q45",
+        "question":  "Rod 1m, k=0.1, u(x,0)=100x, BC: u(0,t)=0, u(1,t)=100, t=1hr, x=0.5 पर temp?",
+        "options":  [
+                        "~50C (steady-state dominates)",
+                        "100C",
+                        "25C",
+                        "0C"
+                    ]
+    },
+    {
+        "explanation":  "Initial distribution entire domain में।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q46",
+        "question":  "String L=5m, c=2m/s, u(x,0)=x(5-x), u_t(x,0)=0, x=2.5 को disturbance कब?",
+        "options":  [
+                        "t=0 (already in IC)",
+                        "t=1.25s",
+                        "t=2.5s",
+                        "Never"
+                    ]
+    },
+    {
+        "explanation":  "Bessel J_0 का first zero।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q47",
+        "question":  "Cylinder surface 100C, Laplace interior first eigenvalue?",
+        "options":  [
+                        "λ₁ = (2.405/R)² (Bessel zero j_01)",
+                        "λ₁ = π²/R²",
+                        "λ₁ = (1/R)²",
+                        "λ₁ = 0"
+                    ]
+    },
+    {
+        "explanation":  "Implicit second-order scheme।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q48",
+        "question":  "Crank-Nicolson scheme advantage क्या है?",
+        "options":  [
+                        "Unconditionally stable (any Δt)",
+                        "Explicit से faster",
+                        "Lower order accurate",
+                        "Direct solve नहीं"
+                    ]
+    },
+    {
+        "explanation":  "Far-field modeling।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q49",
+        "question":  "Semi-infinite domain में artificial BC?",
+        "options":  [
+                        "Sommerfeld radiation u→0 as x→∞",
+                        "u = const",
+                        "u_x = 0",
+                        "u = initial"
+                    ]
+    },
+    {
+        "explanation":  "Transport dynamics।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q50",
+        "question":  "Peclet number Pe = vL/k का meaning?",
+        "options":  [
+                        "Advection/diffusion ratio (Pe\u003e\u003e1: advection)",
+                        "Temperature ratio",
+                        "Only time scale",
+                        "No meaning"
+                    ]
+    },
+    {
+        "explanation":  "Linear system output = input freq।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q51",
+        "question":  "Rod heat u(0,t)=sin(ωt), u(L,t)=0 में frequencies?",
+        "options":  [
+                        "Primarily forcing frequency ω",
+                        "All frequencies",
+                        "Zero",
+                        "Random"
+                    ]
+    },
+    {
+        "explanation":  "Diffusion-driven instability।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q52",
+        "question":  "Turing instability pattern formation का condition?",
+        "options":  [
+                        "D_u f_v + D_v f_u \u003c 0 and (f_u + f_v) \u003c 0",
+                        "D_u \u003e D_v",
+                        "f_u + f_v \u003e 0",
+                        "Never"
+                    ]
+    },
+    {
+        "explanation":  "Perfect absorption।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q53",
+        "question":  "Absorbing wall boundary condition?",
+        "options":  [
+                        "u = 0 (Dirichlet)",
+                        "u_x = 0 (Neumann)",
+                        "u + u_x = 0",
+                        "Complex BC"
+                    ]
+    },
+    {
+        "explanation":  "Explicit 3D solution।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q54",
+        "question":  "3D wave equation Kirchhoff formula?",
+        "options":  [
+                        "u = (1/4πc²t)∫∫_{Σ(ct)} [f/ct + g]dS",
+                        "u = f(x-ct)",
+                        "u = const",
+                        "Linear form"
+                    ]
+    },
+    {
+        "explanation":  "Homogeneous Poisson।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q55",
+        "question":  "Poisson ∇²u=f में f=0 से?",
+        "options":  [
+                        "Laplace equation ∇²u=0",
+                        "Heat equation",
+                        "Wave equation",
+                        "Helmholtz"
+                    ]
+    },
+    {
+        "explanation":  "Radiation condition।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q56",
+        "question":  "3D Helmholtz ∇²u + k²u = 0 Green\u0027s function?",
+        "options":  [
+                        "G = e^(ikr)/(4πr) (outgoing wave)",
+                        "G = -1/(4πr)",
+                        "G = r",
+                        "G = const"
+                    ]
+    },
+    {
+        "explanation":  "No heat flux at boundary।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q57",
+        "question":  "Rod दोनों ends insulated के लिए BC?",
+        "options":  [
+                        "u_x(0,t)=0 और u_x(L,t)=0",
+                        "u(0,t)=u(L,t)=0",
+                        "u(0,t)=0, u_x(L,t)=0",
+                        "u_t = 0"
+                    ]
+    },
+    {
+        "explanation":  "Restoring force।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q58",
+        "question":  "String spring attachment से BC?",
+        "options":  [
+                        "Elastic: u_x ± αu = 0 (spring force)",
+                        "Fixed: u=0",
+                        "Free: u_x=0",
+                        "Periodic"
+                    ]
+    },
+    {
+        "explanation":  "Both from same space।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q59",
+        "question":  "Least-squares FEM में test/trial functions?",
+        "options":  [
+                        "Same space से",
+                        "Different spaces",
+                        "Mixed selection",
+                        "Problem dependent"
+                    ]
+    },
+    {
+        "explanation":  "Method of characteristics।",
+        "correctIndex":  2,
+        "id":  "math_partial_differential_equations_q60",
+        "question":  "Transport equation ∂u/∂t + a∂u/∂x = 0 characteristic?",
+        "options":  [
+                        "dx/dt = a (speed a)",
+                        "dx/dt = -a",
+                        "dx/dt = 0",
+                        "Elliptic"
+                    ]
+    },
+    {
+        "explanation":  "Variation of constants principle।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q61",
+        "question":  "Non-homogeneous heat ∂u/∂t = k∇²u + f को Duhamel से solve?",
+        "options":  [
+                        "u = ∫G(·,t-τ)f(·,τ)dτ + homogeneous part",
+                        "Homogeneous solution केवल",
+                        "Particular solution केवल",
+                        "All eigenmodes"
+                    ]
+    },
+    {
+        "explanation":  "2D Laplace equation।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q62",
+        "question":  "2D rectangular steady-state all sides fixed temp से Fourier?",
+        "options":  [
+                        "Double series ΣΣA_mn sin(mπx/a)sin(nπy/b)",
+                        "Single series ΣA_n",
+                        "Product form",
+                        "No series"
+                    ]
+    },
+    {
+        "explanation":  "Interior smoothness।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q63",
+        "question":  "Solid sphere Laplace r=0 पर regularity?",
+        "options":  [
+                        "Regular (finite, single-valued), no 1/r terms",
+                        "Can have singularity",
+                        "Must be zero",
+                        "Linear"
+                    ]
+    },
+    {
+        "explanation":  "Quadratic convergence।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q64",
+        "question":  "Elliptic O(h²) convergence में 10x finer से error?",
+        "options":  [
+                        "100x smaller (h² dependence)",
+                        "10x smaller",
+                        "√10x smaller",
+                        "No change"
+                    ]
+    },
+    {
+        "explanation":  "Integration by parts से।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q65",
+        "question":  "Wave equation weak form में natural BC source?",
+        "options":  [
+                        "∫_boundary u_x·v ds term (flux)",
+                        "∫_domain u·v dx",
+                        "∫_domain u_xx·v dx",
+                        "No boundary"
+                    ]
+    },
+    {
+        "explanation":  "Dominance ratio।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q66",
+        "question":  "Power iteration eigenvalue convergence ratio?",
+        "options":  [
+                        "|λ₂/λ₁|^k (geometric)",
+                        "Linear convergence",
+                        "Super-linear",
+                        "No convergence"
+                    ]
+    },
+    {
+        "explanation":  "2D periodicity।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q67",
+        "question":  "Doubly-periodic 2D Fourier coefficient?",
+        "options":  [
+                        "a_mn = (4/ab)∫∫f cos(mπx/a)cos(nπy/b) dxdy",
+                        "Single index",
+                        "Only sin",
+                        "Only cos"
+                    ]
+    },
+    {
+        "explanation":  "Stream function automatic satisfaction।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q68",
+        "question":  "Laminar flow stream function Laplace ∇²ψ=0?",
+        "options":  [
+                        "Continuity ∇·u=0 से (u=∂ψ/∂y, v=-∂ψ/∂x)",
+                        "Energy conservation",
+                        "No-slip BC",
+                        "Vorticity"
+                    ]
+    },
+    {
+        "explanation":  "Vibration pattern।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q69",
+        "question":  "Clamped square membrane mode 1,1 nodes?",
+        "options":  [
+                        "0 (केवल center oscillates)",
+                        "4 corners",
+                        "1 center",
+                        "2"
+                    ]
+    },
+    {
+        "explanation":  "Memory effects।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q70",
+        "question":  "Fractional diffusion ∂^α u/∂t^α = k∇²u (0\u003cα\u003c1)?",
+        "options":  [
+                        "Anomalous/subdiffusive (slower)",
+                        "Faster diffusion",
+                        "Wave-like",
+                        "Normal diffusion"
+                    ]
+    },
+    {
+        "explanation":  "Variable coefficient।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q71",
+        "question":  "Inhomogeneous rod k(x) में divergence form PDE?",
+        "options":  [
+                        "∂u/∂t = ∂(k∂u/∂x)/∂x (general)",
+                        "∂u/∂t = k∂²u/∂x²",
+                        "∂u/∂t = k\u0027u_x + ku_xx",
+                        "Constant k"
+                    ]
+    },
+    {
+        "explanation":  "Physical continuity।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q72",
+        "question":  "Interface BC multiple materials में?",
+        "options":  [
+                        "u continuous और flux k∂u/∂n continuous",
+                        "केवल u",
+                        "केवल flux",
+                        "No condition"
+                    ]
+    },
+    {
+        "explanation":  "Periodic extension।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q73",
+        "question":  "Periodic domain wave equation modes?",
+        "options":  [
+                        "All integer n: Σ_{n=-∞}^∞",
+                        "n = 0,1,2,...",
+                        "केवल positive",
+                        "No modes"
+                    ]
+    },
+    {
+        "explanation":  "Physical foundation।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q74",
+        "question":  "Variational formulation basis?",
+        "options":  [
+                        "Hamilton\u0027s principle (minimal action)",
+                        "Maximum principle",
+                        "Uniqueness theorem",
+                        "Computational trick"
+                    ]
+    },
+    {
+        "explanation":  "Discretization scaling।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q75",
+        "question":  "1D elliptic mesh h→h/2 से system size?",
+        "options":  [
+                        "4x larger (O(1/h²) unknowns)",
+                        "2x",
+                        "Same",
+                        "Smaller"
+                    ]
+    },
+    {
+        "explanation":  "Hierarchy efficiency।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q76",
+        "question":  "Multigrid method low-frequency error handling?",
+        "options":  [
+                        "Coarse grid पर effectively smooth होते हैं",
+                        "Fine grid पर",
+                        "Direct solver",
+                        "No improvement"
+                    ]
+    },
+    {
+        "explanation":  "Weak solution।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q77",
+        "question":  "Shock wave conservation law jump condition?",
+        "options":  [
+                        "Rankine-Hugoniot: [f]=s[u] (speed s)",
+                        "No conservation",
+                        "u केवल",
+                        "f केवल"
+                    ]
+    },
+    {
+        "explanation":  "Physical selection।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q78",
+        "question":  "Entropy condition shock uniqueness?",
+        "options":  [
+                        "Selects unique admissible solution (non-increasing)",
+                        "Multiple valid",
+                        "No constraint",
+                        "Increasing entropy"
+                    ]
+    },
+    {
+        "explanation":  "Unconditional stability।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q79",
+        "question":  "Implicit scheme Δt 10x बड़ा से cost?",
+        "options":  [
+                        "~10x less (fewer steps, stable)",
+                        "Same",
+                        "100x",
+                        "10x more"
+                    ]
+    },
+    {
+        "explanation":  "Reaction-diffusion systems।",
+        "correctIndex":  3,
+        "id":  "math_partial_differential_equations_q80",
+        "question":  "Coupled reaction-diffusion u_t = k∇²u + αf(u)?",
+        "options":  [
+                        "Parabolic with reaction/source term",
+                        "Pure wave",
+                        "Pure elliptic",
+                        "Transport"
+                    ]
+    }
+]

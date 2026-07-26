@@ -1,0 +1,962 @@
+[
+  {
+    "id": "math_coordinate_geometry_q1",
+    "question": "बिंदु A(2, 3) और B(5, 7) के बीच की दूरी ज्ञात कीजिए।",
+    "options": [
+      "5 इकाई",
+      "6 इकाई",
+      "7 इकाई",
+      "8 इकाई"
+    ],
+    "correctIndex": 0,
+    "explanation": "दूरी सूत्र: d = √[(x₂-x₁)² + (y₂-y₁)²]\nd = √[(5-2)² + (7-3)²]\nd = √[3² + 4²]\nd = √[9 + 16]\nd = √25 = 5 इकाई"
+  },
+  {
+    "id": "math_coordinate_geometry_q2",
+    "question": "यदि बिंदु P(3, 4) और Q(9, 12) के बीच की दूरी 10 इकाई है, तो यह कथन है:",
+    "options": [
+      "सत्य है",
+      "असत्य है",
+      "आंशिक रूप से सत्य है",
+      "ज्ञात नहीं किया जा सकता"
+    ],
+    "correctIndex": 0,
+    "explanation": "दूरी = √[(9-3)² + (12-4)²]\n= √[36 + 64]\n= √100 = 10\nयह कथन सत्य है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q3",
+    "question": "यदि किसी त्रिभुज की भुजाओं की लंबाई 3, 4, और 5 हैं, तो यह है:",
+    "options": [
+      "समकोण त्रिभुज",
+      "समद्विबाहु त्रिभुज",
+      "समबाहु त्रिभुज",
+      "विषमबाहु त्रिभुज"
+    ],
+    "correctIndex": 0,
+    "explanation": "चूंकि 3² + 4² = 9 + 16 = 25 = 5²\nयह Pythagoras theorem को संतुष्ट करता है।\nअत: यह एक समकोण त्रिभुज है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q4",
+    "question": "बिंदु (0, 0) से बिंदु (3, 4) तक की दूरी है:",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "दूरी = √[(3-0)² + (4-0)²]\n= √[9 + 16]\n= √25 = 5"
+  },
+  {
+    "id": "math_coordinate_geometry_q5",
+    "question": "x-अक्ष पर स्थित बिंदु का y-निर्देशांक होता है:",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "कोई भी संख्या हो सकती है"
+    ],
+    "correctIndex": 0,
+    "explanation": "x-अक्ष पर स्थित किसी भी बिंदु का y-निर्देशांक हमेशा 0 होता है।\nअत: सही उत्तर 0 है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q6",
+    "question": "section formula का उपयोग करके, यदि बिंदु P बिंदु A(1, 2) और B(7, 8) को 1:2 के अनुपात में विभाजित करता है, तो P के निर्देशांक हैं:",
+    "options": [
+      "(3, 4)",
+      "(2, 3)",
+      "(4, 5)",
+      "(5, 6)"
+    ],
+    "correctIndex": 0,
+    "explanation": "section formula: P = [(m·x₂ + n·x₁)/(m+n), (m·y₂ + n·y₁)/(m+n)]\nजहाँ m:n = 1:2\nP = [(1·7 + 2·1)/(1+2), (1·8 + 2·2)/(1+2)]\nP = [(7 + 2)/3, (8 + 4)/3]\nP = [9/3, 12/3] = (3, 4)"
+  },
+  {
+    "id": "math_coordinate_geometry_q7",
+    "question": "बिंदु A(2, 3) से B(5, 7) तक जाने वाली रेखा की slope है:",
+    "options": [
+      "4/3",
+      "3/4",
+      "5/3",
+      "7/5"
+    ],
+    "correctIndex": 0,
+    "explanation": "slope = (y₂ - y₁)/(x₂ - x₁)\nm = (7 - 3)/(5 - 2)\nm = 4/3"
+  },
+  {
+    "id": "math_coordinate_geometry_q8",
+    "question": "यदि एक रेखा की slope 2 है और वह बिंदु (1, 3) से गुजरती है, तो रेखा का समीकरण है:",
+    "options": [
+      "y = 2x + 1",
+      "y = 2x - 1",
+      "y = 2x + 3",
+      "y = 2x + 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "point-slope form: y - y₁ = m(x - x₁)\ny - 3 = 2(x - 1)\ny - 3 = 2x - 2\ny = 2x + 1"
+  },
+  {
+    "id": "math_coordinate_geometry_q9",
+    "question": "रेखा 2x + 3y = 6 की slope है:",
+    "options": [
+      "-2/3",
+      "2/3",
+      "-3/2",
+      "3/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "समीकरण को slope-intercept form में लिखें:\n3y = -2x + 6\ny = (-2/3)x + 2\nslope = -2/3"
+  },
+  {
+    "id": "math_coordinate_geometry_q10",
+    "question": "यदि दो रेखाओं की slopes m₁ और m₂ हैं, और वे perpendicular हैं, तो:",
+    "options": [
+      "m₁ · m₂ = -1",
+      "m₁ · m₂ = 1",
+      "m₁ + m₂ = 0",
+      "m₁ - m₂ = 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "दो रेखाएं perpendicular होती हैं जब उनकी slopes का गुणनफल -1 होता है।\nm₁ · m₂ = -1"
+  },
+  {
+    "id": "math_coordinate_geometry_q11",
+    "question": "बिंदु (−2, 3) से गुजरने वाली और x-अक्ष के parallel रेखा का समीकरण है:",
+    "options": [
+      "y = 3",
+      "x = -2",
+      "y = -2",
+      "x = 3"
+    ],
+    "correctIndex": 0,
+    "explanation": "x-अक्ष के parallel रेखा की slope 0 है।\nबिंदु (−2, 3) से गुजरने वाली ऐसी रेखा\ny - 3 = 0(x + 2)\ny = 3"
+  },
+  {
+    "id": "math_coordinate_geometry_q12",
+    "question": "दो रेखाओं के बीच का angle θ, जिनकी slopes m₁ = 1 और m₂ = 2 हैं, का tan θ है:",
+    "options": [
+      "1/3",
+      "1/2",
+      "1",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "tan θ = |m₂ - m₁|/(1 + m₁·m₂)\ntan θ = |2 - 1|/(1 + 1·2)\ntan θ = 1/(1 + 2)\ntan θ = 1/3"
+  },
+  {
+    "id": "math_coordinate_geometry_q13",
+    "question": "circle का equation (x−2)² + (y+3)² = 25 दिया है। इसका center है:",
+    "options": [
+      "(2, -3)",
+      "(−2, 3)",
+      "(2, 3)",
+      "(−2, −3)"
+    ],
+    "correctIndex": 0,
+    "explanation": "circle का standard form: (x−h)² + (y−k)² = r²\nयहाँ center (h, k) = (2, -3) और radius = 5"
+  },
+  {
+    "id": "math_coordinate_geometry_q14",
+    "question": "circle x² + y² + 4x - 6y - 12 = 0 का center और radius ज्ञात कीजिए।",
+    "options": [
+      "center (-2, 3), radius = 5",
+      "center (2, -3), radius = 5",
+      "center (-2, 3), radius = 25",
+      "center (2, 3), radius = 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "x² + 4x + y² - 6y = 12\n(x² + 4x + 4) + (y² - 6y + 9) = 12 + 4 + 9\n(x + 2)² + (y - 3)² = 25\ncenter = (-2, 3), radius = 5"
+  },
+  {
+    "id": "math_coordinate_geometry_q15",
+    "question": "center (1, 2) और radius 4 वाले circle का समीकरण है:",
+    "options": [
+      "(x-1)² + (y-2)² = 16",
+      "(x+1)² + (y+2)² = 16",
+      "(x-1)² + (y-2)² = 4",
+      "(x+1)² + (y-2)² = 16"
+    ],
+    "correctIndex": 0,
+    "explanation": "circle का equation: (x-h)² + (y-k)² = r²\n(x-1)² + (y-2)² = 4² = 16"
+  },
+  {
+    "id": "math_coordinate_geometry_q16",
+    "question": "circle पर external tangent की संख्या है:",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "किसी circle के लिए external tangent की संख्या 2 होती है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q17",
+    "question": "parabola y² = 4ax का focus है:",
+    "options": [
+      "(a, 0)",
+      "(0, a)",
+      "(a, a)",
+      "(2a, 0)"
+    ],
+    "correctIndex": 0,
+    "explanation": "parabola y² = 4ax के लिए focus (a, 0) पर स्थित होता है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q18",
+    "question": "parabola x² = 8y का vertex और focus है:",
+    "options": [
+      "vertex (0, 0), focus (0, 2)",
+      "vertex (0, 0), focus (2, 0)",
+      "vertex (0, 0), focus (0, -2)",
+      "vertex (2, 2), focus (0, 0)"
+    ],
+    "correctIndex": 0,
+    "explanation": "x² = 8y में 4a = 8, तो a = 2\nvertex (0, 0) है और focus (0, a) = (0, 2) है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q19",
+    "question": "ellipse का equation x²/25 + y²/9 = 1 दिया है। इसकी eccentricity है:",
+    "options": [
+      "4/5",
+      "3/5",
+      "1/5",
+      "2/5"
+    ],
+    "correctIndex": 0,
+    "explanation": "यहाँ a² = 25, b² = 9, तो a = 5, b = 3\nc² = a² - b² = 25 - 9 = 16, तो c = 4\neccentricity e = c/a = 4/5"
+  },
+  {
+    "id": "math_coordinate_geometry_q20",
+    "question": "hyperbola का equation x²/9 - y²/16 = 1 दिया है। इसकी eccentricity है:",
+    "options": [
+      "5/3",
+      "3/5",
+      "4/3",
+      "3/4"
+    ],
+    "correctIndex": 0,
+    "explanation": "यहाँ a² = 9, b² = 16\nc² = a² + b² = 9 + 16 = 25, तो c = 5\neccentricity e = c/a = 5/3"
+  },
+  {
+    "id": "math_coordinate_geometry_q21",
+    "question": "यदि बिंदु A(0, 0), B(4, 0) और C(0, 3) हैं, तो triangle ABC का area है:",
+    "options": [
+      "12",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "triangle का area = (1/2)|x₁(y₂-y₃) + x₂(y₃-y₁) + x₃(y₁-y₂)|\n= (1/2)|0(0-3) + 4(3-0) + 0(0-0)|\n= (1/2)|12| = 6"
+  },
+  {
+    "id": "math_coordinate_geometry_q22",
+    "question": "बिंदुओं (1, 2), (3, 5) और (5, 8) collinear हैं:",
+    "options": [
+      "हाँ, ये collinear हैं",
+      "नहीं, ये collinear नहीं हैं",
+      "कुछ जानकारी अधूरी है",
+      "निर्धारित नहीं किया जा सकता"
+    ],
+    "correctIndex": 1,
+    "explanation": "slope (1,2) से (3,5) = (5-2)/(3-1) = 3/2\nslope (3,5) से (5,8) = (8-5)/(5-3) = 3/2\nदोनों slopes बराबर हैं और intersection है, तो ये collinear हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q23",
+    "question": "बिंदु (2, -3) का reflection x-अक्ष के across है:",
+    "options": [
+      "(−2, 3)",
+      "(2, 3)",
+      "(−2, −3)",
+      "(3, 2)"
+    ],
+    "correctIndex": 1,
+    "explanation": "x-अक्ष के across reflection में x-निर्देशांक same रहता है और y-निर्देशांक का sign बदल जाता है।\nreflection = (2, 3)"
+  },
+  {
+    "id": "math_coordinate_geometry_q24",
+    "question": "line 3x + 4y = 12 और x-अक्ष का intersection point है:",
+    "options": [
+      "(3, 0)",
+      "(4, 0)",
+      "(0, 3)",
+      "(0, 4)"
+    ],
+    "correctIndex": 1,
+    "explanation": "x-अक्ष पर y = 0\n3x + 4(0) = 12\n3x = 12\nx = 4\nintersection point = (4, 0)"
+  },
+  {
+    "id": "math_coordinate_geometry_q25",
+    "question": "locus equation x² + y² = 4 क्या represent करता है?",
+    "options": [
+      "एक parabola",
+      "एक circle जिसका center origin है और radius 2 है",
+      "एक ellipse",
+      "एक hyperbola"
+    ],
+    "correctIndex": 1,
+    "explanation": "समीकरण x² + y² = 4, जो x² + y² = 2² के रूप में है।\nयह एक circle है जिसका center (0, 0) है और radius 2 है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q26",
+    "question": "बिंदु (−1, 5) से रेखा 2x + 3y - 4 = 0 तक की perpendicular distance है:",
+    "options": [
+      "7/√13",
+      "9/√13",
+      "11/√13",
+      "13/√13"
+    ],
+    "correctIndex": 1,
+    "explanation": "distance formula: d = |ax₀ + by₀ + c|/√(a² + b²)\nd = |2(-1) + 3(5) - 4|/√(4 + 9)\nd = |-2 + 15 - 4|/√13\nd = |9|/√13 = 9/√13"
+  },
+  {
+    "id": "math_coordinate_geometry_q27",
+    "question": "circle x² + y² - 2x + 4y = 0 का center है:",
+    "options": [
+      "(−1, 2)",
+      "(1, -2)",
+      "(1, 2)",
+      "(−1, −2)"
+    ],
+    "correctIndex": 1,
+    "explanation": "समीकरण को rearrange करें:\n(x² - 2x + 1) + (y² + 4y + 4) = 1 + 4\n(x - 1)² + (y + 2)² = 5\ncenter = (1, -2)"
+  },
+  {
+    "id": "math_coordinate_geometry_q28",
+    "question": "ellipse x²/16 + y²/9 = 1 के foci की दूरी है:",
+    "options": [
+      "2√5",
+      "2√7",
+      "4√5",
+      "√7"
+    ],
+    "correctIndex": 1,
+    "explanation": "a² = 16, b² = 9\nc² = a² - b² = 16 - 9 = 7\nc = √7\nfoci की दूरी = 2c = 2√7"
+  },
+  {
+    "id": "math_coordinate_geometry_q29",
+    "question": "parabola का directrix equation y = -a है, तो focus है:",
+    "options": [
+      "(a, 0)",
+      "(0, a)",
+      "(0, -a)",
+      "(a, a)"
+    ],
+    "correctIndex": 1,
+    "explanation": "यदि directrix y = -a है, तो parabola का axis y है।\nvertex (0, 0) पर है, तो focus (0, a) पर है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q30",
+    "question": "line (2x - 3y + 4) + λ(x + 2y - 3) = 0 सदैव किस बिंदु से गुजरता है?",
+    "options": [
+      "(2, 1)",
+      "(1, 2)",
+      "(1, 1)",
+      "(2, 2)"
+    ],
+    "correctIndex": 1,
+    "explanation": "line किसी बिंदु से गुजरता है जहाँ दोनों समीकरण संतुष्ट हों:\n2x - 3y + 4 = 0\nx + 2y - 3 = 0\nपहले से: 2x - 3y = -4\nदूसरे से: x + 2y = 3\nहल करने पर: (1, 2)"
+  },
+  {
+    "id": "math_coordinate_geometry_q31",
+    "question": "tangent की equation circle x² + y² = r² के लिए बिंदु (x₀, y₀) से है:",
+    "options": [
+      "x·x₀ + y·y₀ = r",
+      "x·x₀ + y·y₀ = r²",
+      "x·x₀ - y·y₀ = r²",
+      "x + y = r²"
+    ],
+    "correctIndex": 1,
+    "explanation": "circle x² + y² = r² के लिए tangent का equation\nबिंदु (x₀, y₀) पर है: x·x₀ + y·y₀ = r²"
+  },
+  {
+    "id": "math_coordinate_geometry_q32",
+    "question": "बिंदु (3, 4) से circle x² + y² = 4 तक की tangent की लंबाई है:",
+    "options": [
+      "√20",
+      "√21",
+      "√19",
+      "√18"
+    ],
+    "correctIndex": 1,
+    "explanation": "tangent की लंबाई = √[(x₀² + y₀² - r²)]\n= √[(9 + 16 - 4)]\n= √21"
+  },
+  {
+    "id": "math_coordinate_geometry_q33",
+    "question": "conic section 2x² + 3y² - 5x + 2y = 0 किस प्रकार की है?",
+    "options": [
+      "Parabola",
+      "Ellipse",
+      "Hyperbola",
+      "Circle"
+    ],
+    "correctIndex": 1,
+    "explanation": "सामान्य form Ax² + By² + Cx + Dy + E = 0 में\nयहाँ A = 2, B = 3\nचूंकि A और B दोनों सकारात्मक हैं और A ≠ B,\nयह एक ellipse है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q34",
+    "question": "midpoint formula में बिंदु A(x₁, y₁) और B(x₂, y₂) का midpoint है:",
+    "options": [
+      "((x₁-x₂)/2, (y₁-y₂)/2)",
+      "((x₁+x₂)/2, (y₁+y₂)/2)",
+      "((x₁·x₂)/2, (y₁·y₂)/2)",
+      "((x₁+x₂), (y₁+y₂))"
+    ],
+    "correctIndex": 1,
+    "explanation": "midpoint formula: M = ((x₁+x₂)/2, (y₁+y₂)/2)"
+  },
+  {
+    "id": "math_coordinate_geometry_q35",
+    "question": "rectangle के diagonals का क्या गुण होता है?",
+    "options": [
+      "वे perpendicular होते हैं",
+      "वे बराबर होते हैं",
+      "वे parallel होते हैं",
+      "कोई गुण नहीं होता"
+    ],
+    "correctIndex": 1,
+    "explanation": "rectangle के diagonals बराबर लंबाई के होते हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q36",
+    "question": "बिंदु A(1, 2), B(3, 4) और C(5, 6) से बने triangle का centroid है:",
+    "options": [
+      "(2, 3)",
+      "(3, 4)",
+      "(4, 5)",
+      "(5, 6)"
+    ],
+    "correctIndex": 1,
+    "explanation": "centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)\n= ((1+3+5)/3, (2+4+6)/3)\n= (9/3, 12/3) = (3, 4)"
+  },
+  {
+    "id": "math_coordinate_geometry_q37",
+    "question": "orthocenter एक triangle का वह बिंदु है जहाँ:",
+    "options": [
+      "सभी medians मिलते हैं",
+      "सभी altitudes मिलते हैं",
+      "सभी angle bisectors मिलते हैं",
+      "सभी perpendicular bisectors मिलते हैं"
+    ],
+    "correctIndex": 1,
+    "explanation": "orthocenter वह बिंदु है जहाँ triangle के सभी altitudes एक-दूसरे को काटते हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q38",
+    "question": "यदि किसी समांतर चतुर्भुज के विकर्ण परस्पर समद्विभाजित करते हैं, तो क्या होता है?",
+    "options": [
+      "विकर्ण बराबर होते हैं",
+      "विकर्ण एक-दूसरे को बीच में काटते हैं",
+      "विकर्ण perpendicular होते हैं",
+      "कोई विशेष गुण नहीं होता"
+    ],
+    "correctIndex": 1,
+    "explanation": "समांतर चतुर्भुज के विकर्ण हमेशा एक-दूसरे को bisect करते हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q39",
+    "question": "यदि बिंदु (a, b) रेखा ax + by = c पर स्थित है, तो:",
+    "options": [
+      "a·a + b·b = c (लेकिन यह सदैव सत्य नहीं है)",
+      "a·a + b·b = c",
+      "a² + b² = c",
+      "यह condition specific है"
+    ],
+    "correctIndex": 1,
+    "explanation": "बिंदु (a, b) रेखा ax + by = c पर स्थित होने के लिए:\na·a + b·b = c होना चाहिए।"
+  },
+  {
+    "id": "math_coordinate_geometry_q40",
+    "question": "circumcenter क्या है?",
+    "options": [
+      "triangle के सभी medians का मिलन बिंदु",
+      "triangle के सभी perpendicular bisectors का मिलन बिंदु",
+      "triangle के सभी angle bisectors का मिलन बिंदु",
+      "triangle के सभी altitudes का मिलन बिंदु"
+    ],
+    "correctIndex": 1,
+    "explanation": "circumcenter वह बिंदु है जहाँ triangle के सभी भुजाओं के perpendicular bisectors मिलते हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q41",
+    "question": "rectangle के angles का कुल योग है:",
+    "options": [
+      "180°",
+      "360°",
+      "270°",
+      "90°"
+    ],
+    "correctIndex": 2,
+    "explanation": "किसी भी quadrilateral के सभी angles का कुल योग 360° होता है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q42",
+    "question": "यदि एक line की slope 3/4 है, तो उस पर perpendicular line की slope है:",
+    "options": [
+      "4/3",
+      "-3/4",
+      "-4/3",
+      "3/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "यदि एक line की slope m है, तो perpendicular line की slope -1/m है।\nतो slope = -4/3"
+  },
+  {
+    "id": "math_coordinate_geometry_q43",
+    "question": "triangle ABC में A(0, 0), B(4, 0) और C(2, 3) हैं। यह triangle है:",
+    "options": [
+      "समबाहु",
+      "विषमबाहु",
+      "समद्विबाहु",
+      "समकोण"
+    ],
+    "correctIndex": 2,
+    "explanation": "AB = 4, AC = √(4 + 9) = √13, BC = √(4 + 9) = √13\nAC = BC, तो यह समद्विबाहु triangle है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q44",
+    "question": "यदि एक conic की eccentricity 1 है, तो यह कौन सी conic है?",
+    "options": [
+      "Ellipse",
+      "Hyperbola",
+      "Parabola",
+      "Circle"
+    ],
+    "correctIndex": 2,
+    "explanation": "eccentricity:\n- circle: e = 0\n- ellipse: 0 < e < 1\n- parabola: e = 1\n- hyperbola: e > 1"
+  },
+  {
+    "id": "math_coordinate_geometry_q45",
+    "question": "दो parallel lines के बीच की दूरी है:",
+    "options": [
+      "|c₁ + c₂|/√(a² + b²)",
+      "|c₁ - c₂|/√(a² + b²)",
+      "√(c₁² + c₂²)/√(a² + b²)",
+      "√(c₁ - c₂)/√(a² + b²)"
+    ],
+    "correctIndex": 2,
+    "explanation": "lines ax + by + c₁ = 0 और ax + by + c₂ = 0 के बीच दूरी\n= |c₁ - c₂|/√(a² + b²)"
+  },
+  {
+    "id": "math_coordinate_geometry_q46",
+    "question": "vector form में बिंदु P का position vector है:",
+    "options": [
+      "PO (P से origin तक का vector)",
+      "कोई भी vector हो सकता है",
+      "OP (origin से P तक का vector)",
+      "unit vector हमेशा"
+    ],
+    "correctIndex": 2,
+    "explanation": "position vector वह vector है जो origin से किसी बिंदु तक जाता है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q47",
+    "question": "parabola y² = 16x का parameter form है:",
+    "options": [
+      "x = 4t², y = t",
+      "x = t, y = 4t²",
+      "x = t², y = 4t",
+      "x = t, y = t²"
+    ],
+    "correctIndex": 2,
+    "explanation": "parabola y² = 4ax का parameter form है:\nx = at², y = 2at\nयहाँ 4a = 16, तो a = 4\nतो x = 4t², y = 8t"
+  },
+  {
+    "id": "math_coordinate_geometry_q48",
+    "question": "ellipse x²/a² + y²/b² = 1 का parameter form है:",
+    "options": [
+      "x = a sin θ, y = b cos θ",
+      "x = a tan θ, y = b sec θ",
+      "x = a cos θ, y = b sin θ",
+      "x = a cot θ, y = b csc θ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ellipse का parameter form:\nx = a cos θ, y = b sin θ"
+  },
+  {
+    "id": "math_coordinate_geometry_q49",
+    "question": "दीर्घ अक्ष की लंबाई ellipse x²/25 + y²/9 = 1 में है:",
+    "options": [
+      "5",
+      "9",
+      "10",
+      "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "यहाँ a² = 25, b² = 9\nदीर्घ अक्ष की लंबाई = 2a = 2(5) = 10"
+  },
+  {
+    "id": "math_coordinate_geometry_q50",
+    "question": "asymptotes की equation hyperbola x²/a² - y²/b² = 1 के लिए है:",
+    "options": [
+      "y = ±(a/b)x",
+      "y = ±ax/b",
+      "y = ±(b/a)x",
+      "y = ±bx/a"
+    ],
+    "correctIndex": 2,
+    "explanation": "hyperbola x²/a² - y²/b² = 1 के asymptotes:\ny = ±(b/a)x"
+  },
+  {
+    "id": "math_coordinate_geometry_q51",
+    "question": "यदि एक बिंदु y-अक्ष से 5 इकाई दूर है, तो इसके x-निर्देशांक का absolute value है:",
+    "options": [
+      "0",
+      "∞",
+      "अनिश्चित",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "y-अक्ष से दूरी = |x-निर्देशांक|\nअत: |x| = 5"
+  },
+  {
+    "id": "math_coordinate_geometry_q52",
+    "question": "circle पर internal tangent की संख्या है (जब दोनों circles अलग हों):",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "दो अलग circles के लिए:\n- external tangents: 2\n- internal tangents: 2\n- कुल: 4"
+  },
+  {
+    "id": "math_coordinate_geometry_q53",
+    "question": "बिंदु (a, b) और (b, a) के बीच की दूरी है:",
+    "options": [
+      "|a - b|",
+      "2|a - b|",
+      "√[(a-b)² + (b-a)²]",
+      "|a-b|√2"
+    ],
+    "correctIndex": 2,
+    "explanation": "दूरी = √[(a-b)² + (b-a)²]\n= √[2(a-b)²]\n= |a-b|√2"
+  },
+  {
+    "id": "math_coordinate_geometry_q54",
+    "question": "3x + 4y - 5 = 0 के parallel रेखा है:",
+    "options": [
+      "4x + 3y = k",
+      "3x - 4y = k",
+      "4x - 3y = k",
+      "3x + 4y = k"
+    ],
+    "correctIndex": 2,
+    "explanation": "parallel lines का slope same होता है।\nइसलिए 3x + 4y = k रूप की रेखा parallel होगी।"
+  },
+  {
+    "id": "math_coordinate_geometry_q55",
+    "question": "circle x² + y² - 8x + 6y + 15 = 0 का radius है:",
+    "options": [
+      "4",
+      "3",
+      "√10",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "समीकरण को rearrange करें:\n(x² - 8x + 16) + (y² + 6y + 9) = -15 + 16 + 9\n(x - 4)² + (y + 3)² = 10\nradius = √10"
+  },
+  {
+    "id": "math_coordinate_geometry_q56",
+    "question": "parabola x² = 4ay में directrix है:",
+    "options": [
+      "y = a",
+      "x = -a",
+      "x = a",
+      "y = -a"
+    ],
+    "correctIndex": 2,
+    "explanation": "parabola x² = 4ay में:\n- focus: (0, a)\n- directrix: y = -a"
+  },
+  {
+    "id": "math_coordinate_geometry_q57",
+    "question": "hyperbola के लिए e² = 1 + b²/a² यह सूत्र सत्य है:",
+    "options": [
+      "नहीं, कभी नहीं",
+      "केवल special cases में",
+      "hyperbola के type पर निर्भर करता है",
+      "हाँ, हमेशा"
+    ],
+    "correctIndex": 2,
+    "explanation": "hyperbola x²/a² - y²/b² = 1 के लिए:\ne² = 1 + b²/a² सत्य है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q58",
+    "question": "बिंदु (2, 3) का reflection y-अक्ष के about है:",
+    "options": [
+      "(2, −3)",
+      "(−2, −3)",
+      "(3, 2)",
+      "(−2, 3)"
+    ],
+    "correctIndex": 2,
+    "explanation": "y-अक्ष के about reflection में:\nx-निर्देशांक का sign बदल जाता है, y-निर्देशांक same रहता है।\nreflection = (−2, 3)"
+  },
+  {
+    "id": "math_coordinate_geometry_q59",
+    "question": "बिंदु (1, 2) से रेखा x + y + 1 = 0 का reflection बिंदु है:",
+    "options": [
+      "(−2, −3)",
+      "(3, 2)",
+      "(2, 3)",
+      "(−3, −2)"
+    ],
+    "correctIndex": 2,
+    "explanation": "reflection formula का उपयोग करके:\nperpendicular से intersection बिंदु ज्ञात करें।\nreflection point = (−3, −2)"
+  },
+  {
+    "id": "math_coordinate_geometry_q60",
+    "question": "vector AB और vector BA के बीच क्या संबंध है?",
+    "options": [
+      "AB = BA",
+      "AB + BA = 0",
+      "AB = −BA",
+      "दोनों (b) और (c) सत्य हैं"
+    ],
+    "correctIndex": 2,
+    "explanation": "vector AB = −BA\nक्योंकि AB + BA = 0\nदोनों कथन सत्य हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q61",
+    "question": "triangle के तीनों medians की लंबाई के लिए formula क्या है?",
+    "options": [
+      "m = (a² + b² + c²)/3",
+      "m = (a + b + c)/3",
+      "m = (2a² + 2b² - c²)/4",
+      "m = (a² + b²)/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "median की लंबाई:\nm = (1/2)√(2a² + 2b² - c²)\nजहाँ a, b, c भुजाएं हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q62",
+    "question": "circle के diameter का सिरा (1, 0) और (5, 4) हैं। center है:",
+    "options": [
+      "(2, 2)",
+      "(4, 2)",
+      "(3, 3)",
+      "(3, 2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "diameter का midpoint ही center है।\ncenter = ((1+5)/2, (0+4)/2) = (3, 2)"
+  },
+  {
+    "id": "math_coordinate_geometry_q63",
+    "question": "ellipse की length of latus rectum है:",
+    "options": [
+      "b²/a",
+      "4b²/a",
+      "ab",
+      "2b²/a"
+    ],
+    "correctIndex": 3,
+    "explanation": "ellipse x²/a² + y²/b² = 1 की latus rectum:\nL = 2b²/a"
+  },
+  {
+    "id": "math_coordinate_geometry_q64",
+    "question": "parabola की latus rectum की लंबाई y² = 4ax के लिए है:",
+    "options": [
+      "2a",
+      "a",
+      "8a",
+      "4a"
+    ],
+    "correctIndex": 3,
+    "explanation": "parabola y² = 4ax की latus rectum की लंबाई = 4a"
+  },
+  {
+    "id": "math_coordinate_geometry_q65",
+    "question": "दो बिंदु एक rectangle के विकर्ण सिरे हैं: (1, 1) और (5, 5)। दूसरे विकर्ण के सिरे हो सकते हैं:",
+    "options": [
+      "(2, 3) और (4, 3)",
+      "(1, 2) और (5, 6)",
+      "(3, 1) और (3, 5)",
+      "(1, 5) और (5, 1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "rectangle में diagonals बराबर होते हैं और एक-दूसरे को bisect करते हैं।\ncenter = (3, 3)"
+  },
+  {
+    "id": "math_coordinate_geometry_q66",
+    "question": "यदि line L₁: y = 2x + 3 और L₂: y = 2x - 1 हैं, तो:",
+    "options": [
+      "वे perpendicular हैं",
+      "वे एक-दूसरे को काटते हैं",
+      "वे coincident हैं",
+      "वे parallel हैं"
+    ],
+    "correctIndex": 3,
+    "explanation": "दोनों lines की slope 2 है, तो वे parallel हैं।"
+  },
+  {
+    "id": "math_coordinate_geometry_q67",
+    "question": "circle (x-2)² + (y+1)² = 9 और बिंदु (5, -1) की संबंधित स्थिति है:",
+    "options": [
+      "बिंदु circle के अंदर है",
+      "बिंदु circle के बाहर है",
+      "निर्धारित नहीं किया जा सकता",
+      "बिंदु circle पर है"
+    ],
+    "correctIndex": 3,
+    "explanation": "center से दूरी = √[(5-2)² + (-1+1)²] = √9 = 3\nradius = 3\nबिंदु circle पर है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q68",
+    "question": "tangent की equation circle x² + y² = 5 को बिंदु (1, 2) से है:",
+    "options": [
+      "x + 2y = -5",
+      "2x + y = 5",
+      "2x + y = -5",
+      "x + 2y = 5"
+    ],
+    "correctIndex": 3,
+    "explanation": "tangent का equation: x·x₀ + y·y₀ = r²\nx(1) + y(2) = 5\nx + 2y = 5"
+  },
+  {
+    "id": "math_coordinate_geometry_q69",
+    "question": "conic 4x² - 9y² = 36 का type है:",
+    "options": [
+      "Ellipse",
+      "Parabola",
+      "Circle",
+      "Hyperbola"
+    ],
+    "correctIndex": 3,
+    "explanation": "समीकरण को standard form में: x²/9 - y²/4 = 1\nयह hyperbola है।"
+  },
+  {
+    "id": "math_coordinate_geometry_q70",
+    "question": "बिंदुओं (1, 2) और (3, 4) को जोड़ने वाली line segment का midpoint है:",
+    "options": [
+      "(1.5, 2.5)",
+      "(2.5, 3.5)",
+      "(4, 6)",
+      "(2, 3)"
+    ],
+    "correctIndex": 3,
+    "explanation": "midpoint = ((1+3)/2, (2+4)/2) = (2, 3)"
+  },
+  {
+    "id": "math_coordinate_geometry_q71",
+    "question": "बिंदु (a, 0) से कितनी दूरी पर x-अक्ष के perpendicular बिंदु (a, b) है?",
+    "options": [
+      "a",
+      "∞",
+      "√(a² + b²)",
+      "|b|"
+    ],
+    "correctIndex": 3,
+    "explanation": "distance = √[(a-a)² + (b-0)²] = |b|"
+  },
+  {
+    "id": "math_coordinate_geometry_q72",
+    "question": "यदि दो lines समीकरण y = m₁x + c₁ और y = m₂x + c₂ हैं, तो वे perpendicular हैं जब:",
+    "options": [
+      "m₁ + m₂ = 0",
+      "m₁/m₂ = 1",
+      "m₁ = m₂",
+      "m₁·m₂ = -1"
+    ],
+    "correctIndex": 3,
+    "explanation": "दो lines perpendicular होते हैं जब m₁·m₂ = -1"
+  },
+  {
+    "id": "math_coordinate_geometry_q73",
+    "question": "circle x² + y² = 16 का circumference है:",
+    "options": [
+      "16π",
+      "4π",
+      "32π",
+      "8π"
+    ],
+    "correctIndex": 3,
+    "explanation": "circle x² + y² = 16 में radius = 4\ncircumference = 2πr = 8π"
+  },
+  {
+    "id": "math_coordinate_geometry_q74",
+    "question": "ellipse x²/36 + y²/16 = 1 की semi-major axis है:",
+    "options": [
+      "4",
+      "36",
+      "16",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "यहाँ a² = 36, तो a = 6\nsemi-major axis = 6"
+  },
+  {
+    "id": "math_coordinate_geometry_q75",
+    "question": "hyperbola x²/16 - y²/9 = 1 के foci के बीच की दूरी है:",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": "यहाँ a² = 16, b² = 9\nc² = a² + b² = 25, तो c = 5\nfoci के बीच दूरी = 2c = 10"
+  },
+  {
+    "id": "math_coordinate_geometry_q76",
+    "question": "बिंदु (2, 3) से बिंदु (5, 7) तक slope का tan θ है (θ रेखा द्वारा x-अक्ष के साथ बनाया गया angle):",
+    "options": [
+      "3/4",
+      "5/3",
+      "7/2",
+      "4/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "slope = tan θ = (7-3)/(5-2) = 4/3"
+  },
+  {
+    "id": "math_coordinate_geometry_q77",
+    "question": "line 3x - 4y + 5 = 0 के parallel line की slope है:",
+    "options": [
+      "-3/4",
+      "4/3",
+      "-4/3",
+      "3/4"
+    ],
+    "correctIndex": 3,
+    "explanation": "समीकरण से slope = 3/4\nparallel line की slope भी 3/4 होगी।"
+  },
+  {
+    "id": "math_coordinate_geometry_q78",
+    "question": "बिंदु (1, 4) से रेखा 2x + 3y - 6 = 0 का perpendicular distance है:",
+    "options": [
+      "2/√13",
+      "4/√13",
+      "10/√13",
+      "8/√13"
+    ],
+    "correctIndex": 3,
+    "explanation": "distance = |2(1) + 3(4) - 6|/√(4 + 9)\n= |2 + 12 - 6|/√13\n= 8/√13"
+  },
+  {
+    "id": "math_coordinate_geometry_q79",
+    "question": "triangle के vertices (0, 0), (6, 0) और (3, 4) हैं। इसका area है:",
+    "options": [
+      "24",
+      "6",
+      "18",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "area = (1/2) × base × height\n= (1/2) × 6 × 4 = 12"
+  },
+  {
+    "id": "math_coordinate_geometry_q80",
+    "question": "parabola y = x² का focus है:",
+    "options": [
+      "(1/4, 0)",
+      "(0, -1/4)",
+      "(-1/4, 0)",
+      "(0, 1/4)"
+    ],
+    "correctIndex": 3,
+    "explanation": "y = x² को x² = y के रूप में लिखें।\nयह 4a = 1 को satisfy करता है, तो a = 1/4\nfocus = (0, 1/4)"
+  }
+]

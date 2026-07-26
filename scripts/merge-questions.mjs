@@ -23,6 +23,7 @@ async function main() {
       for (const q of data.questions) {
         allQuestions.push({
           ...q,
+          subject: unit.subject,
           unitId: unit.id,
           unitName: unit.name,
           topicId: topic.id,

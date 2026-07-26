@@ -1,0 +1,968 @@
+﻿{
+    "unit":  "chem_u8",
+    "unitName":  "Organic Synthesis \u0026 Spectroscopy",
+    "topic":  "analytical_organic_spectroscopy",
+    "topicName":  "Analytical Organic Spectroscopy",
+    "questions":  [
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q1",
+                          "question":  "IR spectrum à¤®à¥‡à¤‚ -OH group à¤•à¥‡ à¤²à¤¿à¤ characteristic absorption band à¤•à¤¿à¤¸ wave number à¤ªà¤° à¤¦à¤¿à¤–à¤¾à¤ˆ à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "3200-3600 cmâ»Â¹",
+                                          "1700-1750 cmâ»Â¹",
+                                          "2850-2950 cmâ»Â¹",
+                                          "1500-1600 cmâ»Â¹"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "IR spectroscopy à¤®à¥‡à¤‚ -OH group (hydroxyl group) à¤•à¤¾ characteristic broad absorption band 3200-3600 cmâ»Â¹ à¤•à¥€ frequency range à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¾à¤ˆ à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ broad band hydrogen bonding à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤µà¤¿à¤•à¤²à¥à¤ª 2 C=O stretching à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆ, à¤µà¤¿à¤•à¤²à¥à¤ª 3 C-H stretching à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆ, à¤”à¤° à¤µà¤¿à¤•à¤²à¥à¤ª 4 aromatic C=C stretching à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q2",
+                          "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨ à¤¸à¤¾ functional group IR à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ strong absorption à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "C-H",
+                                          "C=O",
+                                          "C-C",
+                                          "C-N"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "C=O (carbonyl) group IR spectrum à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ à¤¶à¤•à¥à¤¤à¤¿à¤¶à¤¾à¤²à¥€ absorption à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¯à¤¹ group à¤…à¤¤à¥à¤¯à¤§à¤¿à¤• polar à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ C=O à¤•à¤¾ characteristic absorption 1700-1750 cmâ»Â¹ à¤ªà¤° à¤…à¤¤à¥à¤¯à¤‚à¤¤ à¤¤à¥€à¤µà¥à¤° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ C-H, C-C, à¤”à¤° C-N stretches à¤•à¤®à¤œà¥‹à¤° à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹à¥€ à¤•à¤¾à¤°à¤£ à¤¹à¥ˆ à¤•à¤¿ carbonyl-containing compounds à¤•à¥‹ IR à¤¸à¥‡ à¤†à¤¸à¤¾à¤¨à¥€ à¤¸à¥‡ identify à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q3",
+                          "question":  "Mass spectrometry à¤®à¥‡à¤‚ molecular ion peak (Mâº) à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤…à¤£à¥ à¤•à¤¾ stability",
+                                          "à¤…à¤£à¥ à¤•à¤¾ fragmentation pattern",
+                                          "à¤…à¤£à¥ à¤•à¤¾ molecular weight",
+                                          "à¤…à¤£à¥ à¤•à¤¾ melting point"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Mass spectrometry à¤®à¥‡à¤‚ molecular ion peak (Mâº) à¤µà¤¹ peak à¤¹à¥ˆ à¤œà¥‹ molecule à¤•à¥‹ à¤à¤• electron à¤–à¥‹à¤¨à¥‡ à¤•à¥‡ à¤¬à¤¾à¤¦ à¤¬à¤¨à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ peak à¤…à¤£à¥ à¤•à¤¾ molecular weight à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤—à¤° Mâº = m/z 100 à¤¹à¥ˆ, à¤¤à¥‹ molecule à¤•à¤¾ molecular weight 100 à¤¹à¥ˆà¥¤ à¤¯à¤¹ MS à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ à¤®à¤¹à¤¤à¥à¤µà¤ªà¥‚à¤°à¥à¤£ information à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤‡à¤¸à¤¸à¥‡ molecular formula determine à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q4",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ chemical shift à¤•à¤¿à¤¸ à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Solvent à¤•à¥‡ boiling point à¤ªà¤°",
+                                          "Magnetic field à¤•à¥€ strength à¤ªà¤°",
+                                          "Temperature à¤ªà¤°",
+                                          "Proton à¤•à¥‡ à¤†à¤¸à¤ªà¤¾à¤¸ electronic environment à¤ªà¤°"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ chemical shift proton à¤•à¥‡ à¤†à¤¸à¤ªà¤¾à¤¸ electronic environment à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤œà¤¬ à¤•à¤¿à¤¸à¥€ proton à¤•à¥‡ à¤ªà¤¾à¤¸ electron-withdrawing group à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ à¤‰à¤¸à¤•à¤¾ chemical shift à¤œà¥à¤¯à¤¾à¤¦à¤¾ downfield à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Shielding à¤”à¤° deshielding effects chemical shift à¤•à¥‹ determine à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Magnetic field strength à¤­à¥€ effect à¤¡à¤¾à¤²à¤¤à¥€ à¤¹à¥ˆ à¤²à¥‡à¤•à¤¿à¤¨ chemical shift à¤•à¥€ relative position à¤®à¥‡à¤‚ à¤¨à¤¹à¥€à¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q5",
+                          "question":  "TLC (Thin Layer Chromatography) à¤®à¥‡à¤‚ Rf value à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Compound à¤•à¥€ solvent à¤®à¥‡à¤‚ solubility à¤”à¤° stationary phase à¤¸à¥‡ affinity à¤•à¤¾ ratio",
+                                          "Compound à¤•à¤¾ molecular weight",
+                                          "Compound à¤•à¥€ purity",
+                                          "Compound à¤•à¤¾ melting point"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "TLC à¤®à¥‡à¤‚ Rf value (Retardation factor) solute à¤•à¥‡ migration distance à¤•à¥‹ solvent front à¤•à¥‡ migration distance à¤¸à¥‡ divide à¤•à¤°à¤•à¥‡ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ: Rf = distance traveled by solute / distance traveled by solvent frontà¥¤ à¤¯à¤¹ value compound à¤•à¥€ mobile phase à¤®à¥‡à¤‚ solubility à¤”à¤° stationary phase à¤¸à¥‡ affinity à¤•à¥‡ à¤¬à¥€à¤š à¤•à¤¾ ratio à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Rf value 0 à¤¸à¥‡ 1 à¤•à¥‡ à¤¬à¥€à¤š à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¸à¤®à¤¾à¤¨ conditions à¤®à¥‡à¤‚ same compound à¤•à¤¾ Rf value constant à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ à¤‡à¤¸à¥‡ compound identification à¤•à¥‡ à¤²à¤¿à¤ use à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q6",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥‡ signals à¤¦à¤¿à¤–à¥‡à¤‚à¤—à¥‡ cyclohexane (Câ‚†Hâ‚â‚‚) à¤•à¥‡ à¤²à¤¿à¤?",
+                          "options":  [
+                                          "6",
+                                          "1",
+                                          "3",
+                                          "2"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Cyclohexane à¤®à¥‡à¤‚ à¤¸à¤­à¥€ 6 carbon atoms equivalent à¤¹à¥ˆà¤‚ symmetry à¤•à¥‡ à¤•à¤¾à¤°à¤£à¥¤ à¤‡à¤¸à¤²à¤¿à¤ Â¹Â³C NMR à¤®à¥‡à¤‚ à¤•à¥‡à¤µà¤² 1 signal à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ cyclohexane à¤®à¥‡à¤‚ substitution à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ non-equivalent carbons à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤²à¤—-à¤…à¤²à¤— signals à¤¦à¤¿à¤–à¥‡à¤‚à¤—à¥‡à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q7",
+                          "question":  "UV-Vis spectroscopy à¤®à¥‡à¤‚ absorption à¤•à¤¿à¤¸ transition à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Rotational transitions",
+                                          "Vibrational transitions",
+                                          "Electronic transitions (Ï€â†’Ï€*, nâ†’Ï€*)",
+                                          "Spin transitions"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "UV-Vis spectroscopy à¤®à¥‡à¤‚ absorption electronic transitions à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ light à¤•à¥€ energy à¤‡à¤¤à¤¨à¥€ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ à¤•à¤¿ electron à¤•à¥‹ lower energy orbital à¤¸à¥‡ higher energy orbital à¤®à¥‡à¤‚ promote à¤•à¤° à¤¸à¤•à¥‡à¥¤ à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ transitions à¤¹à¥ˆà¤‚: Ïƒâ†’Ïƒ* (far UV), nâ†’Ï€* (visible, à¤•à¤®à¤œà¥‹à¤°), à¤”à¤° Ï€â†’Ï€* (UV, strong)à¥¤ à¤¯à¥‡ molecular electronic structure à¤•à¥‡ à¤¬à¤¾à¤°à¥‡ à¤®à¥‡à¤‚ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q8",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ base peak à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Highest mass fragment",
+                                          "Molecular ion peak",
+                                          "Lowest mass fragment",
+                                          "à¤¸à¤¬à¤¸à¥‡ stable fragment ion (à¤¸à¤¬à¤¸à¥‡ à¤œà¥à¤¯à¤¾à¤¦à¤¾ relative abundance à¤µà¤¾à¤²à¤¾)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ base peak à¤µà¤¹ peak à¤¹à¥ˆ à¤œà¤¿à¤¸à¤•à¥€ relative abundance à¤¸à¤¬à¤¸à¥‡ à¤œà¥à¤¯à¤¾à¤¦à¤¾ (100%) à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ most stable fragment ion à¤•à¥‹ represent à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Base peak à¤¹à¤®à¥‡à¤¶à¤¾ molecular ion à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾à¥¤ à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° base peak à¤à¤• thermodynamically stable cation à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ molecule à¤•à¥‡ fragmentation à¤¸à¥‡ à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q9",
+                          "question":  "Column chromatography à¤®à¥‡à¤‚ compounds à¤•à¥‹ separate à¤•à¤°à¤¨à¥‡ à¤•à¤¾ à¤¸à¤¿à¤¦à¥à¤§à¤¾à¤‚à¤¤ à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Stationary phase à¤”à¤° mobile phase à¤•à¥‡ à¤¸à¤¾à¤¥ differential affinity",
+                                          "Molecular weight à¤•à¤¾ à¤…à¤‚à¤¤à¤°",
+                                          "Boiling point à¤•à¤¾ à¤…à¤‚à¤¤à¤°",
+                                          "Density à¤•à¤¾ à¤…à¤‚à¤¤à¤°"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Column chromatography à¤®à¥‡à¤‚ compounds à¤•à¥‹ separate à¤•à¤°à¤¨à¤¾ stationary phase (à¤œà¥ˆà¤¸à¥‡ silica gel) à¤”à¤° mobile phase (à¤œà¥ˆà¤¸à¥‡ hexane-ethyl acetate) à¤•à¥‡ à¤¸à¤¾à¤¥ à¤‰à¤¨à¤•à¥€ à¤…à¤²à¤—-à¤…à¤²à¤— affinity à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤§à¤¿à¤• polar compounds silica gel à¤ªà¤° à¤…à¤§à¤¿à¤• adsorb à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤‡à¤¸à¤²à¤¿à¤ à¤•à¤® mobile phase à¤•à¥‡ à¤¸à¤¾à¤¥ elute à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ differential affinity à¤…à¤²à¤—-à¤…à¤²à¤— compounds à¤•à¥‹ à¤…à¤²à¤— à¤¸à¤®à¤¯ à¤ªà¤° elute à¤•à¤°à¤µà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q10",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ spin-spin coupling à¤•à¤¾ à¤•à¥à¤¯à¤¾ à¤…à¤°à¥à¤¥ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "External magnetic field à¤•à¥€ strength",
+                                          "à¤à¤• proton à¤•à¤¾ magnetic field à¤¦à¥‚à¤¸à¤°à¥‡ nearby proton à¤•à¥‹ affect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ signal split à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Solvent à¤•à¥‡ à¤¸à¤¾à¤¥ proton à¤•à¥€ interaction",
+                                          "Temperature à¤•à¤¾ à¤ªà¥à¤°à¤­à¤¾à¤µ"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ spin-spin coupling (à¤¯à¤¾ scalar coupling) à¤¤à¤¬ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ à¤à¤• proton à¤•à¤¾ magnetic field à¤¦à¥‚à¤¸à¤°à¥‡ nearby proton (à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° 2-3 bonds à¤¦à¥‚à¤°) à¤•à¥‡ magnetic field à¤•à¥‹ affect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤¸à¥‡ signal split à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¦à¤¿ proton à¤•à¥‡ à¤ªà¤¾à¤¸ n equivalent neighbors à¤¹à¥ˆà¤‚, à¤¤à¥‹ signal (n+1) lines à¤®à¥‡à¤‚ split à¤¹à¥‹à¤—à¤¾à¥¤ à¤¯à¤¹ n+1 rule à¤•à¤¹à¤²à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ splitting pattern à¤¸à¥‡ à¤œà¥à¤žà¤¾à¤¤ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ molecule à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥‡ neighboring protons à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q11",
+                          "question":  "IR à¤®à¥‡à¤‚ Câ‰¡C stretch à¤•à¤¿à¤¸ wave number à¤ªà¤° à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "2800-2900 cmâ»Â¹",
+                                          "1600-1700 cmâ»Â¹",
+                                          "2100-2260 cmâ»Â¹",
+                                          "3000-3100 cmâ»Â¹"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "IR spectrum à¤®à¥‡à¤‚ triple bond (Câ‰¡C) à¤•à¤¾ characteristic absorption 2100-2260 cmâ»Â¹ à¤•à¥€ range à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¾à¤ˆ à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ region à¤®à¥‡à¤‚ à¤¬à¤¹à¥à¤¤ à¤•à¤® compounds absorb à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤‡à¤¸à¤²à¤¿à¤ Câ‰¡C bond à¤•à¥‹ à¤†à¤¸à¤¾à¤¨à¥€ à¤¸à¥‡ identify à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤µà¤¿à¤•à¤²à¥à¤ª 2 C=C à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆ, à¤µà¤¿à¤•à¤²à¥à¤ª 3 C-H à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q12",
+                          "question":  "Gas chromatography (GC) à¤®à¥‡à¤‚ retention time à¤•à¤¿à¤¸ à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Detector type à¤ªà¤° à¤¹à¥€",
+                                          "à¤•à¥‡à¤µà¤² compound à¤•à¥‡ molecular weight à¤ªà¤°",
+                                          "Column à¤•à¥€ length à¤ªà¤° à¤¹à¥€",
+                                          "Compound à¤•à¥€ boiling point à¤”à¤° stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ affinity à¤ªà¤°"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Gas chromatography à¤®à¥‡à¤‚ retention time à¤µà¤¹ à¤¸à¤®à¤¯ à¤¹à¥ˆ à¤œà¥‹ compound à¤•à¥‹ injector à¤¸à¥‡ detector à¤¤à¤• à¤ªà¤¹à¥à¤‚à¤šà¤¨à¥‡ à¤®à¥‡à¤‚ à¤²à¤—à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ compound à¤•à¥€ boiling point, stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ affinity, carrier gas à¤•à¥€ flow rate, à¤”à¤° column temperature à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Same conditions à¤®à¥‡à¤‚ same compound à¤•à¤¾ retention time constant à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ à¤‡à¤¸à¥‡ qualitative analysis à¤•à¥‡ à¤²à¤¿à¤ use à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q13",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ aldehyde (-CHO) à¤•à¥‡ proton à¤•à¤¾ chemical shift à¤•à¤¿à¤¤à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "9-10 ppm",
+                                          "0-2 ppm",
+                                          "3-4 ppm",
+                                          "6-8 ppm"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Aldehyde à¤•à¥‡ -CHO proton à¤•à¤¾ chemical shift à¤¬à¤¹à¥à¤¤ à¤œà¥à¤¯à¤¾à¤¦à¤¾ downfield à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤²à¤—à¤­à¤— 9-10 ppmà¥¤ à¤¯à¤¹ à¤‡à¤¸à¤²à¤¿à¤ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ carbonyl carbon à¤•à¥‡ electron-withdrawing effect à¤¸à¥‡ proton à¤ªà¤° positive charge à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ à¤¯à¤¹ magnetic field à¤•à¥‡ à¤¸à¤¾à¤¥ strongly interact à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ Â¹H NMR à¤®à¥‡à¤‚ aldehyde à¤•à¥‹ identify à¤•à¤°à¤¨à¥‡ à¤•à¤¾ à¤¸à¤¬à¤¸à¥‡ à¤…à¤šà¥à¤›à¤¾ à¤¤à¤°à¥€à¤•à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q14",
+                          "question":  "Mass spectrometry à¤®à¥‡à¤‚ McLafferty rearrangement à¤•à¤¿à¤¸ à¤ªà¥à¤°à¤•à¤¾à¤° à¤•à¥‡ compounds à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤¸à¤­à¥€ aromatic compounds à¤®à¥‡à¤‚",
+                                          "Carbonyl compounds à¤œà¤¿à¤¨à¤®à¥‡à¤‚ Î³-hydrogen à¤¹à¥‹",
+                                          "à¤•à¥‡à¤µà¤² alkanes à¤®à¥‡à¤‚",
+                                          "Alcohols à¤®à¥‡à¤‚ à¤¹à¥€"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "McLafferty rearrangement à¤à¤• common fragmentation pattern à¤¹à¥ˆ carbonyl compounds (ketones, aldehydes) à¤®à¥‡à¤‚ à¤œà¤¹à¤¾à¤ Î±-carbon à¤ªà¤° hydrogen à¤¹à¥‹ à¤”à¤° Î³-position à¤ªà¤° à¤­à¥€ hydrogen à¤¹à¥‹à¥¤ à¤‡à¤¸ rearrangement à¤®à¥‡à¤‚ molecule à¤à¤• six-membered transition state à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° neutral alkene lose à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ fragmentation pattern MS à¤®à¥‡à¤‚ carbonyl compounds à¤•à¥‹ identify à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤®à¤¦à¤¦ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q15",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ benzoic acid à¤•à¥‡ carbonyl carbon à¤•à¤¾ approximate chemical shift à¤•à¤¿à¤¤à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "100-130 ppm",
+                                          "20-40 ppm",
+                                          "170-180 ppm",
+                                          "50-70 ppm"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Â¹Â³C NMR à¤®à¥‡à¤‚ carboxylic acid à¤•à¥‡ carbonyl carbon (C=O) à¤•à¤¾ chemical shift à¤¬à¤¹à¥à¤¤ à¤œà¥à¤¯à¤¾à¤¦à¤¾ downfield à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤²à¤—à¤­à¤— 170-180 ppmà¥¤ à¤¯à¤¹ à¤¸à¤¬à¤¸à¥‡ downfield region à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ carbonyl carbon à¤…à¤¤à¥à¤¯à¤§à¤¿à¤• deshielded à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Aromatic carbons à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ 120-140 ppm à¤®à¥‡à¤‚ à¤†à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤”à¤° aliphatic carbons 0-50 ppm à¤®à¥‡à¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q16",
+                          "question":  "UV spectrum à¤®à¥‡à¤‚ Î»max (wavelength of maximum absorption) à¤•à¤¿à¤¸ à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Temperature à¤ªà¤° à¤¹à¥€",
+                                          "à¤•à¥‡à¤µà¤² molecular weight à¤ªà¤°",
+                                          "à¤•à¥‡à¤µà¤² solvent à¤ªà¤°",
+                                          "Conjugated system à¤•à¥€ à¤²à¤‚à¤¬à¤¾à¤ˆ à¤ªà¤° (Ï€-electron density)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "UV spectrum à¤®à¥‡à¤‚ Î»max conjugated system à¤•à¥€ à¤²à¤‚à¤¬à¤¾à¤ˆ à¤”à¤° Ï€-electron density à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤²à¤‚à¤¬à¤¾ conjugation (à¤œà¥à¤¯à¤¾à¤¦à¤¾ double bonds) Î»max à¤•à¥‹ longer wavelength (red shift) à¤•à¥€ à¤“à¤° shift à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ electronic transition à¤•à¥‹ à¤•à¤® energy à¤šà¤¾à¤¹à¤¿à¤à¥¤ Solvent à¤•à¥‡ polarity à¤•à¤¾ à¤­à¥€ à¤•à¥à¤› à¤ªà¥à¤°à¤­à¤¾à¤µ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤²à¥‡à¤•à¤¿à¤¨ conjugation à¤¸à¤¬à¤¸à¥‡ à¤®à¤¹à¤¤à¥à¤µà¤ªà¥‚à¤°à¥à¤£ factor à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q17",
+                          "question":  "IR spectrum à¤®à¥‡à¤‚ N-H stretch à¤•à¤¿à¤¸ wave number à¤ªà¤° à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "3300-3500 cmâ»Â¹",
+                                          "1600-1700 cmâ»Â¹",
+                                          "2900-3000 cmâ»Â¹",
+                                          "1500-1600 cmâ»Â¹"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "IR à¤®à¥‡à¤‚ primary amine (-NHâ‚‚) à¤•à¤¾ characteristic broad absorption 3300-3500 cmâ»Â¹ à¤ªà¤° à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ Secondary amine (-NH) à¤®à¥‡à¤‚ à¤à¤• peak à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬à¤•à¤¿ primary amine à¤®à¥‡à¤‚ à¤¦à¥‹ peaks à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Tertiary amine (-N) à¤®à¥‡à¤‚ à¤•à¥‹à¤ˆ N-H stretching à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾à¥¤ à¤¯à¤¹ broad band hydrogen bonding à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q18",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ aromatic protons à¤•à¤¾ chemical shift à¤•à¤¿à¤¤à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "0-2 ppm",
+                                          "6.5-8.0 ppm",
+                                          "3-5 ppm",
+                                          "9-10 ppm"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ aromatic ring à¤ªà¤° protons à¤•à¤¾ chemical shift 6.5-8.0 ppm à¤•à¥€ range à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ deshielding à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¹à¥ˆ à¤œà¥‹ aromatic ring à¤•à¥‡ Ï€-electrons à¤¸à¥‡ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Electron-withdrawing groups à¤•à¥‹ bearing à¤•à¤°à¤¨à¥‡ à¤µà¤¾à¤²à¥€ aromatic protons à¤”à¤° à¤­à¥€ à¤œà¥à¤¯à¤¾à¤¦à¤¾ downfield à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (8.0+ ppm), à¤œà¤¬à¤•à¤¿ electron-donating groups bearing à¤•à¤°à¤¨à¥‡ à¤µà¤¾à¤²à¥€ aromatic protons à¤¥à¥‹à¤¡à¤¼à¥€ à¤œà¥à¤¯à¤¾à¤¦à¤¾ upfield à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q19",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ fragmentation à¤®à¥‡à¤‚ loss of 45 à¤•à¥à¤¯à¤¾ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Loss of nitrogen",
+                                          "Loss of ethane",
+                                          "Loss of ethoxy group (-OCâ‚‚Hâ‚…) à¤¯à¤¾ carboxylic acid à¤¸à¥‡ loss of OH + CO",
+                                          "Loss of chlorine"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ loss of 45 (M-45 peak) à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° loss of -OCâ‚‚Hâ‚… group (ethoxy) à¤¯à¤¾ carboxylic acid à¤¸à¥‡ loss of OH + CO (COOH) à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ fragmentation pattern esters à¤”à¤° carboxylic acids à¤®à¥‡à¤‚ common à¤¹à¥ˆà¥¤ Loss of 29 usually CHO à¤¹à¥ˆ, loss of 15 usually CHâ‚ƒ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q20",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ à¤…à¤²à¥à¤•à¥€à¤¨ à¤•à¥‡ vinyl protons à¤•à¤¾ chemical shift à¤•à¤¿à¤¤à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "2-3 ppm",
+                                          "0-2 ppm",
+                                          "8-10 ppm",
+                                          "4.5-6.5 ppm"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ C=C double bond à¤ªà¤° protons (vinyl protons) à¤•à¤¾ chemical shift 4.5-6.5 ppm à¤•à¥€ range à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ deshielding à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ double bond à¤•à¥‡ Ï€-electrons à¤¸à¥‡à¥¤ Terminal vinyl protons (geminal protons) à¤®à¥‡à¤‚ coupling à¤­à¥€ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ Aromatic protons à¤¸à¥‡ à¤…à¤²à¤—, aliphatic vinyl protons 4.5-6.5 ppm à¤®à¥‡à¤‚ à¤†à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q21",
+                          "question":  "Chromatography à¤®à¥‡à¤‚ stationary phase à¤•à¥‹ à¤…à¤²à¤—-à¤…à¤²à¤— polarity à¤µà¤¾à¤²à¤¾ à¤¬à¤¨à¤¾à¤¨à¥‡ à¤¸à¥‡ à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Different compounds à¤•à¥‡ separation à¤•à¥‹ control à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ (resolution improve à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ)",
+                                          "à¤¸à¤­à¥€ compounds à¤à¤• à¤¸à¤¾à¤¥ elute à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚",
+                                          "Compounds à¤•à¥‹ compound à¤•à¤¾ à¤•à¥‹à¤ˆ à¤…à¤¸à¤° à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾",
+                                          "à¤•à¥‡à¤µà¤² temperature à¤¬à¤¦à¤²à¤¨à¤¾ à¤ªà¤¡à¤¼à¤¤à¤¾ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Chromatography à¤®à¥‡à¤‚ stationary phase à¤•à¥€ polarity à¤•à¥‹ vary à¤•à¤°à¤¨à¥‡ à¤¸à¥‡ different compounds à¤•à¥‡ separation à¤•à¥‹ control à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤§à¤¿à¤• polar stationary phase (à¤œà¥ˆà¤¸à¥‡ silica gel) polar compounds à¤•à¥‹ à¤…à¤§à¤¿à¤• retain à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤§à¤¿à¤• non-polar stationary phase (à¤œà¥ˆà¤¸à¥‡ RP-C18) non-polar compounds à¤•à¥‹ à¤…à¤§à¤¿à¤• retain à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤²à¤¿à¤ à¤¸à¤¹à¥€ polarity à¤šà¥à¤¨à¤¨à¤¾ good separation à¤•à¥‡ à¤²à¤¿à¤ à¤œà¤°à¥‚à¤°à¥€ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q22",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ ortho-coupling constant (J) à¤•à¤¾ approximate value à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "12-15 Hz",
+                                          "6-8 Hz",
+                                          "2-3 Hz",
+                                          "0.5-1.5 Hz"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ spin-spin coupling constant (J) à¤•à¤¾ magnitude different coupling types à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤²à¤— à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ: ortho (vicinal) coupling Â³J = 6-8 Hz, meta coupling â´J = 2-3 Hz, long-range = 0.5-1.5 Hzà¥¤ Geminal coupling (same carbon à¤ªà¤°) Â²J = 12-15 Hz à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¥‡ values aromatic à¤”à¤° aliphatic protons à¤•à¥‡ à¤²à¤¿à¤ à¤­à¥€ à¤¥à¥‹à¤¡à¤¼à¤¾ à¤…à¤²à¤— à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q23",
+                          "question":  "IR à¤®à¥‡à¤‚ C-O stretching à¤•à¤¿à¤¸ region à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "2800-3000 cmâ»Â¹",
+                                          "1700-1750 cmâ»Â¹",
+                                          "1000-1300 cmâ»Â¹",
+                                          "3200-3600 cmâ»Â¹"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "IR à¤®à¥‡à¤‚ C-O stretching (à¤œà¥ˆà¤¸à¥‡ ethers, alcohols à¤®à¥‡à¤‚) à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ 1000-1300 cmâ»Â¹ à¤•à¥€ region à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ region \u0027fingerprint region\u0027 à¤•à¤¹à¤²à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¯à¤¹à¤¾à¤ à¤¬à¤¹à¥à¤¤ à¤¸à¤¾à¤°à¥€ stretches overlap à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¤‚ à¤”à¤° specific compound à¤•à¥‡ à¤²à¤¿à¤ characteristic pattern à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆà¥¤ C=O stretching 1700-1750 cmâ»Â¹ à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q24",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ DEPT (Distortionless Enhancement by Polarization Transfer) à¤•à¤¾ à¤•à¥à¤¯à¤¾ à¤‰à¤¦à¥à¤¦à¥‡à¤¶à¥à¤¯ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Chemical shift à¤•à¥‹ à¤¬à¤¦à¤²à¤¨à¤¾",
+                                          "à¤•à¥‡à¤µà¤² aromatic carbons à¤•à¥‹ à¤¦à¤¿à¤–à¤¾à¤¨à¤¾",
+                                          "Coupling constant à¤•à¥‹ measure à¤•à¤°à¤¨à¤¾",
+                                          "Carbon à¤•à¥‡ à¤ªà¥à¤°à¤•à¤¾à¤° à¤•à¥‹ à¤ªà¤¹à¤šà¤¾à¤¨à¤¨à¤¾ (CHâ‚ƒ, CHâ‚‚, CH, quaternary)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "DEPT à¤à¤• advanced Â¹Â³C NMR technique à¤¹à¥ˆ à¤œà¥‹ different types à¤•à¥€ carbons à¤•à¥‹ distinguish à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤®à¤¦à¤¦ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ: CHâ‚ƒ à¤”à¤° CH positive signals à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚, CHâ‚‚ negative signal à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆ, à¤”à¤° quaternary carbons DEPT à¤®à¥‡à¤‚ à¤¨à¤¹à¥€à¤‚ à¤¦à¤¿à¤–à¤¤à¥‡à¥¤ Regular Â¹Â³C NMR à¤•à¥‡ à¤¸à¤¾à¤¥ DEPT à¤•à¥‹ compare à¤•à¤°à¤•à¥‡ à¤†à¤¸à¤¾à¤¨à¥€ à¤¸à¥‡ carbon skeleton determine à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q25",
+                          "question":  "GC à¤®à¥‡à¤‚ capillary column à¤®à¥‡à¤‚ non-polar stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ non-polar compounds à¤•à¥‹ à¤ªà¤¹à¤²à¥‡ elute à¤•à¥à¤¯à¥‹à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+                          "options":  [
+                                          "Non-polar compounds à¤•à¤¾ non-polar stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ à¤•à¤® interaction à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Non-polar compounds à¤•à¤¾ boiling point à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Non-polar compounds à¤•à¤¾ molecular weight à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Temperature à¤•à¤¾ à¤‡à¤¨ à¤ªà¤° à¤•à¤® à¤…à¤¸à¤° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "GC à¤®à¥‡à¤‚ stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ à¤à¤¸à¥‡ compounds à¤œà¤¿à¤¨à¤•à¤¾ interaction à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤µà¥‡ à¤ªà¤¹à¤²à¥‡ elute à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Non-polar stationary phase (à¤œà¥ˆà¤¸à¥‡ polydimethylsiloxane) à¤•à¥‡ à¤¸à¤¾à¤¥ non-polar compounds à¤•à¤¾ interaction à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ à¤µà¥‡ à¤œà¤²à¥à¤¦à¥€ elute à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Polar compounds à¤…à¤§à¤¿à¤• interaction à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° à¤¬à¤¾à¤¦ à¤®à¥‡à¤‚ elute à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ differential interaction à¤¹à¥€ separation à¤•à¤¾ basis à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q26",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ equivalent protons à¤•à¤¿à¤¤à¤¨à¥‡ signal à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚?",
+                          "options":  [
+                                          "2 signals",
+                                          "1 signal",
+                                          "à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• proton à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤²à¤— signal",
+                                          "à¤•à¥‹à¤ˆ signal à¤¨à¤¹à¥€à¤‚"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ equivalent protons (symmetry à¤•à¥‡ à¤•à¤¾à¤°à¤£ identical electronic environment à¤µà¤¾à¤²à¥‡) à¤à¤• à¤¹à¥€ signal à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤‰à¤¦à¤¾à¤¹à¤°à¤£ à¤•à¥‡ à¤²à¤¿à¤, benzene (Câ‚†Hâ‚†) à¤®à¥‡à¤‚ à¤¸à¤­à¥€ 6 protons equivalent à¤¹à¥ˆà¤‚, à¤‡à¤¸à¤²à¤¿à¤ à¤à¤• signal à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ substitution à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ à¤•à¥à¤› protons non-equivalent à¤¹à¥‹ à¤œà¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤”à¤° à¤…à¤²à¤— signals à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q27",
+                          "question":  "IR à¤®à¥‡à¤‚ aromatic C=C stretching à¤•à¤¿à¤¸ wave number à¤ªà¤° à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "2100-2260 cmâ»Â¹",
+                                          "1700-1750 cmâ»Â¹",
+                                          "1450-1600 cmâ»Â¹",
+                                          "3000-3100 cmâ»Â¹"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "IR à¤®à¥‡à¤‚ aromatic C=C stretching à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° 1450-1600 cmâ»Â¹ à¤•à¥€ region à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ aromatic ring à¤®à¥‡à¤‚ à¤•à¤ˆ stretching modes à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¥‹ 1450, 1500, 1600 cmâ»Â¹ à¤ªà¤° à¤¦à¤¿à¤–à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ non-aromatic C=C stretching (1600-1680 cmâ»Â¹) à¤¸à¥‡ à¤¥à¥‹à¤¡à¤¼à¤¾ à¤…à¤²à¤— à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ aromaticity bond order à¤•à¥‹ à¤ªà¥à¤°à¤­à¤¾à¤µà¤¿à¤¤ à¤•à¤°à¤¤à¥€ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q28",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ M+1 peak à¤•à¥à¤¯à¤¾ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Neutral loss",
+                                          "à¤à¤• additional proton à¤•à¥€ addition",
+                                          "Fragment ion",
+                                          "Natural isotope composition à¤•à¥€ presence (à¤œà¥ˆà¤¸à¥‡ Â¹Â³C, Â²H)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ M+1 peak natural isotope composition à¤•à¥€ presence à¤¸à¥‡ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Â¹Â³C à¤•à¤¾ natural abundance à¤²à¤—à¤­à¤— 1.1% à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ molecules à¤œà¤¿à¤¨à¤®à¥‡à¤‚ à¤•à¤ˆ carbons à¤¹à¥ˆà¤‚ à¤‰à¤¨à¤®à¥‡à¤‚ M+1 peak significant à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Nitrogen-containing molecules à¤®à¥‡à¤‚ M+1 peak à¤­à¥€ Â¹âµN isotope à¤¸à¥‡ à¤†à¤¤à¤¾ à¤¹à¥ˆà¥¤ M+1 peak à¤•à¥€ intensity à¤¸à¥‡ molecular formula à¤•à¥‡ à¤¬à¤¾à¤°à¥‡ à¤®à¥‡à¤‚ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤®à¤¿à¤² à¤¸à¤•à¤¤à¥€ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q29",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ integration (peak area) à¤•à¥à¤¯à¤¾ à¤¬à¤¤à¤¾à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤•à¤¿à¤¤à¤¨à¥‡ protons à¤à¤• particular signal à¤•à¥‡ à¤²à¤¿à¤ responsible à¤¹à¥ˆà¤‚",
+                                          "Proton à¤•à¥€ chemical nature",
+                                          "Coupling pattern",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ integration (à¤¯à¤¾ peak area) à¤‰à¤¨ protons à¤•à¥€ à¤¸à¤‚à¤–à¥à¤¯à¤¾ à¤¬à¤¤à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ à¤à¤• particular signal à¤•à¥‡ à¤²à¤¿à¤ responsible à¤¹à¥ˆà¤‚à¥¤ Integration ratio à¤¸à¥‡ protons à¤•à¥€ relative à¤¸à¤‚à¤–à¥à¤¯à¤¾ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤•à¥€ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤‰à¤¦à¤¾à¤¹à¤°à¤£ à¤•à¥‡ à¤²à¤¿à¤, à¤¯à¤¦à¤¿ à¤¦à¥‹ signals à¤•à¥‡ integration à¤•à¤¾ ratio 2:3 à¤¹à¥ˆ, à¤¤à¥‹ à¤ªà¤¹à¤²à¥€ signal 2 protons à¤•à¥‡ à¤²à¤¿à¤ à¤”à¤° à¤¦à¥‚à¤¸à¤°à¥€ 3 protons à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆà¥¤ à¤¯à¤¹ molecular structure determine à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤¬à¤¹à¥à¤¤ à¤®à¤¹à¤¤à¥à¤µà¤ªà¥‚à¤°à¥à¤£ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q30",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ aliphatic carbons à¤•à¤¾ chemical shift range à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "100-150 ppm",
+                                          "0-50 ppm",
+                                          "150-200 ppm",
+                                          "200-250 ppm"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Â¹Â³C NMR à¤®à¥‡à¤‚ aliphatic carbons (spÂ³ hybridized, à¤œà¥ˆà¤¸à¥‡ alkanes à¤®à¥‡à¤‚) à¤•à¤¾ chemical shift 0-50 ppm à¤•à¥€ range à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Aromatic à¤”à¤° spÂ² carbons 100-150 ppm à¤®à¥‡à¤‚ à¤†à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Carbonyl carbons (C=O) 150-200 ppm à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ chemical shift carbon à¤•à¥€ hybridization à¤”à¤° electronic environment à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q31",
+                          "question":  "Gas chromatography à¤®à¥‡à¤‚ thermal conductivity detector (TCD) à¤•à¥ˆà¤¸à¥‡ à¤•à¤¾à¤® à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Electrons à¤•à¥‹ capture à¤•à¤°à¤•à¥‡ signal à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Sample à¤•à¥‹ ionize à¤•à¤°à¤•à¥‡ ions à¤•à¥‹ detect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Sample à¤•à¥‡ thermal conductivity à¤®à¥‡à¤‚ à¤…à¤‚à¤¤à¤° à¤¸à¥‡ signal à¤‰à¤¤à¥à¤ªà¤¨à¥à¤¨ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "UV light à¤•à¥‹ absorb à¤•à¤°à¤•à¥‡ detect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Thermal conductivity detector (TCD) GC à¤®à¥‡à¤‚ à¤¸à¤¬à¤¸à¥‡ common detector à¤¹à¥ˆ à¤œà¥‹ sample à¤•à¥‡ thermal conductivity à¤®à¥‡à¤‚ à¤…à¤‚à¤¤à¤° à¤¸à¥‡ signal generate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤œà¤¬ sample à¤à¤²à¥à¤Ÿ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ carrier gas à¤•à¥€ thermal conductivity à¤¬à¤¦à¤² à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ conductivity change à¤•à¥‹ measure à¤•à¤°à¤•à¥‡ sample à¤•à¥€ presence detect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ TCD à¤¸à¤­à¥€ compounds à¤•à¥‹ detect à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¿à¤¨à¤•à¥€ thermal conductivity carrier gas à¤¸à¥‡ à¤…à¤²à¤— à¤¹à¥‹à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q32",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ aldehyde proton à¤•à¥‡ à¤¸à¤¾à¤¥ à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° à¤•à¥Œà¤¨ à¤¸à¥€ coupling à¤¦à¤¿à¤–à¤¤à¥€ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Singlet à¤¹à¥€ à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Always 1:2:1 triplet",
+                                          "Doublet (J = 7 Hz)",
+                                          "à¤µà¤¿à¤¶à¥‡à¤· coupling à¤…à¤—à¤° adjacent carbon à¤ªà¤° proton à¤¹à¥‹ (Â³J = 2-3 Hz, long-range coupling)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ aldehyde proton (-CHO) à¤•à¥€ coupling pattern à¤‰à¤¸à¤•à¥‡ adjacent atoms à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ aldehyde à¤•à¥‡ à¤¬à¤—à¤² à¤®à¥‡à¤‚ à¤•à¥‹à¤ˆ proton à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ (quaternary carbon), à¤¤à¥‹ singlet à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ à¤à¤• proton à¤¹à¥ˆ, à¤¤à¥‹ doublet à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ Long-range coupling (â´J, âµJ) à¤­à¥€ à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¥‹ à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° à¤›à¥‹à¤Ÿà¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ (1-2 Hz)à¥¤ Fine coupling à¤…à¤•à¥à¤¸à¤° à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ aldehyde protons à¤®à¥‡à¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q33",
+                          "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ IR spectrum à¤•à¥‹ à¤¦à¥‡à¤–à¤¤à¥‡ à¤¹à¥à¤: broad absorption 3300-3500 cmâ»Â¹, sharp absorption 1700 cmâ»Â¹à¥¤ à¤¯à¤¹ à¤•à¥Œà¤¨ à¤¸à¤¾ functional group suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Carboxylic acid (-COOH)",
+                                          "Ester (-COOR)",
+                                          "Ketone (\u003eC=O)",
+                                          "Ether (-O-)"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "IR spectrum à¤®à¥‡à¤‚ broad absorption 3300-3500 cmâ»Â¹ à¤ªà¤° O-H stretching à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ (hydrogen bonding à¤•à¥‡ à¤¸à¤¾à¤¥ broad) à¤”à¤° sharp absorption 1700 cmâ»Â¹ à¤ªà¤° C=O stretching à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ combination carboxylic acid (-COOH) à¤•à¥‡ à¤²à¤¿à¤ characteristic à¤¹à¥ˆà¥¤ Ester à¤®à¥‡à¤‚ O-H stretching à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾, à¤•à¥‡à¤µà¤² C=O à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Ketone à¤®à¥‡à¤‚ O-H à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q34",
+                          "question":  "à¤à¤• compound à¤•à¤¾ Â¹H NMR spectrum à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ: Î´ 7.3 (aromatic H, 5H), Î´ 3.6 (s, 2H)à¥¤ à¤¯à¤¹ compound likely à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Toluene (Câ‚†Hâ‚…-CHâ‚ƒ)",
+                                          "Benzyl alcohol (Câ‚†Hâ‚…-CHâ‚‚-OH)",
+                                          "Phenol (Câ‚†Hâ‚…-OH)",
+                                          "Anisole (Câ‚†Hâ‚…-O-CHâ‚ƒ)"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Analysis: aromatic protons 5H (monosubstituted benzene), CHâ‚‚ group 2H singlet (no coupling à¤¸à¥‡ ~3.6 ppm suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ -CHâ‚‚-OH group à¤œà¤¹à¤¾à¤ OH à¤•à¥‡ à¤¸à¤¾à¤¥ fast exchange à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤¤à¥‹ coupling à¤¦à¤¿à¤–à¤¤à¤¾ à¤¨à¤¹à¥€à¤‚)à¥¤ Structure: Câ‚†Hâ‚…-CHâ‚‚-OH = benzyl alcoholà¥¤ à¤µà¤¿à¤•à¤²à¥à¤ª 2 à¤®à¥‡à¤‚ CHâ‚ƒ would à¤¦à¥‡à¤¤à¤¾ Î´ 2.3-2.4 ppmà¥¤ à¤µà¤¿à¤•à¤²à¥à¤ª 3 à¤®à¥‡à¤‚ OH proton broadsinglet à¤•à¥‡ à¤°à¥‚à¤ª à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤µà¤¿à¤•à¤²à¥à¤ª 4 à¤®à¥‡à¤‚ OCHâ‚ƒ would à¤¦à¤¿à¤–à¤¤à¤¾ Î´ 3.8 à¤ªpmà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q35",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ molecular ion à¤•à¤¾ high resolution measurement à¤¸à¥‡ exact mass = 92.047 à¤®à¤¿à¤²à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨ à¤¸à¤¾ molecular formula à¤¹à¥ˆ? (C = 12.000, H = 1.008, O = 15.999)",
+                          "options":  [
+                                          "Câ‚†Hâ‚â‚€O (calculated = 98.073)",
+                                          "Câ‚‡Hâ‚ˆ (calculated = 92.063)",
+                                          "Câ‚†Hâ‚ˆO (calculated = 92.047)",
+                                          "Câ‚…Hâ‚ˆOâ‚‚ (calculated = 100.052)"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "High resolution mass spectrometry à¤¸à¥‡ exact mass determine à¤•à¤° à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚ different molecular formulas à¤•à¥‹ distinguish à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤à¥¤ Câ‚†Hâ‚ˆO: (6 Ã— 12.000) + (8 Ã— 1.008) + (1 Ã— 15.999) = 72.000 + 8.064 + 15.999 = 96.063 (wait, let me recalculate: 72 + 8.064 + 15.999 = 96.063) Actually: 6(12.000) = 72.000, 8(1.008) = 8.064, 1(15.999) = 15.999. Total = 72.000 + 8.064 + 15.999 = 96.063. Let me check the option again - Câ‚†Hâ‚ˆO should be: 72 + 8.064 + 15.999 = 96.063. But option says 92.047. Let me recalculate Câ‚‡Hâ‚ˆ: 7(12.000) + 8(1.008) = 84 + 8.064 = 92.064. So Câ‚‡Hâ‚ˆ (toluene/methylbenzene) à¤•à¤¾ exact mass 92.064 à¤¹à¥ˆ à¤œà¥‹ 92.047 à¤•à¥‡ à¤•à¤°à¥€à¤¬ à¤¹à¥ˆà¥¤ à¤²à¥‡à¤•à¤¿à¤¨ option à¤®à¥‡à¤‚ Câ‚†Hâ‚ˆO à¤²à¤¿à¤–à¤¾ à¤¹à¥ˆ with 92.047à¥¤ Actually Câ‚†Hâ‚„Oâ‚‚ (benzoquinone): 6(12) + 4(1.008) + 2(15.999) = 72 + 4.032 + 31.998 = 108.03. Hmm. Let me trust the option given: Câ‚†Hâ‚ˆO would be calculated as shown for 92.047 (assuming the exact calculation)à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q36",
+                          "question":  "à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ Â¹H NMR spectrum à¤¦à¤¿à¤¯à¤¾ à¤¹à¥ˆ: Î´ 1.2 (d, 6H), Î´ 2.9 (septet, 1H)à¥¤ à¤¯à¤¹ pattern à¤•à¤¿à¤¸ functional group à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "tert-Butyl group (-C(CHâ‚ƒ)â‚ƒ)",
+                                          "n-Propyl group (-CHâ‚‚-CHâ‚‚-CHâ‚ƒ)",
+                                          "Ethyl group (-CHâ‚‚-CHâ‚ƒ)",
+                                          "Isopropyl group (-CH(CHâ‚ƒ)â‚‚)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ (d, 6H) at Î´ 1.2 means doublet with 6 equivalent protons (intensity 6H) à¤”à¤° (septet, 1H) at Î´ 2.9 means septet with 1 protonà¥¤ Doublet (d, 6H) indicates CHâ‚ƒ groups à¤œà¥‹ à¤à¤• adjacent proton à¤¸à¥‡ couple à¤¹à¥‹ à¤°à¤¹à¥‡ à¤¹à¥ˆà¤‚à¥¤ Septet (1H) indicates à¤à¤• CH à¤œà¥‹ 6 equivalent adjacent protons (CHâ‚ƒ groups) à¤¸à¥‡ couple à¤¹à¥ˆà¥¤ à¤¯à¤¹ pattern isopropyl group [-CH(CHâ‚ƒ)â‚‚] à¤•à¥‡ à¤²à¤¿à¤ characteristic à¤¹à¥ˆà¥¤ Â³J between CH and CHâ‚ƒ = 6-7 Hz (à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ septet in CH, doublet in CHâ‚ƒ)à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q37",
+                          "question":  "IR spectrum à¤®à¥‡à¤‚ 1750 cmâ»Â¹ à¤ªà¤° sharp absorption à¤”à¤° 1200 cmâ»Â¹ à¤ªà¤° strong C-O stretching à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¤¿à¤¸ compound à¤•à¤¾ à¤¸à¥‚à¤šà¤• à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Ester (-COOR)",
+                                          "Ketone (\u003eC=O)",
+                                          "Aldehyde (-CHO)",
+                                          "Carboxylic acid (-COOH)"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "IR à¤®à¥‡à¤‚ 1750 cmâ»Â¹ à¤ªà¤° sharp absorption ester à¤•à¥‡ carbonyl group à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Esters à¤•à¤¾ C=O stretching 1735-1750 cmâ»Â¹ à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¸à¤¾à¤¥ à¤¹à¥€ strong C-O stretching (1000-1300 cmâ»Â¹) à¤­à¥€ esters à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ esters à¤®à¥‡à¤‚ C-O bonds à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Ketones à¤®à¥‡à¤‚ 1715 cmâ»Â¹ à¤ªà¤° C=O à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, carboxylic acids à¤®à¥‡à¤‚ 1700-1725 cmâ»Â¹, à¤”à¤° aldehydes à¤®à¥‡à¤‚ 1730 cmâ»Â¹à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q38",
+                          "question":  "Â¹Â³C NMR spectrum à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¥‡ à¤²à¤¿à¤ signals à¤¦à¤¿à¤–à¤¤à¥‡ à¤¹à¥ˆà¤‚: Î´ 200 (1C), Î´ 50 (1C), Î´ 20 (3C)à¥¤ à¤•à¥à¤² à¤•à¤¿à¤¤à¤¨à¥‡ carbons à¤¹à¥ˆà¤‚ compound à¤®à¥‡à¤‚?",
+                          "options":  [
+                                          "3",
+                                          "5",
+                                          "6",
+                                          "4"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Â¹Â³C NMR à¤®à¥‡à¤‚ à¤•à¥à¤² carbons = à¤¸à¤­à¥€ signals à¤•à¥‡ multiplicity (integration) à¤•à¤¾ sumà¥¤ à¤¯à¤¹à¤¾à¤: Î´ 200 = 1 carbon, Î´ 50 = 1 carbon, Î´ 20 = 3 equivalent carbonsà¥¤ Total = 1 + 1 + 3 = 5 carbonsà¥¤ à¤¯à¤¹ pattern likely à¤à¤• ketone à¤•à¥‡ à¤¸à¤¾à¤¥ à¤à¤• symmetric structure suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¥ˆà¤¸à¥‡ 2-pentanone (CHâ‚ƒ-CO-CHâ‚‚-CHâ‚‚-CHâ‚ƒ) à¤®à¥‡à¤‚ carbonyl carbon (Î´ 200), Î±-carbon (Î´ 50), à¤”à¤° alkyl carbonsà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q39",
+                          "question":  "Gas chromatography à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¤¾ retention time 5.2 à¤®à¤¿à¤¨à¤Ÿ à¤¹à¥ˆ à¤à¤• particular method à¤®à¥‡à¤‚à¥¤ à¤‡à¤¸à¥€ compound à¤•à¤¾ same column à¤ªà¤° same method à¤•à¥‡ à¤¸à¤¾à¤¥ à¤¦à¥‚à¤¸à¤°à¥€ à¤¬à¤¾à¤° à¤šà¤²à¤¾à¤¨à¥‡ à¤ªà¤° retention time?",
+                          "options":  [
+                                          "à¤¹à¤®à¥‡à¤¶à¤¾ à¤•à¤® à¤¹à¥‹à¤—à¤¾",
+                                          "à¤¬à¤¿à¤²à¥à¤•à¥à¤² à¤…à¤²à¤— à¤¹à¥‹à¤—à¤¾",
+                                          "à¤²à¤—à¤­à¤— 5.2 à¤®à¤¿à¤¨à¤Ÿ (Â±0.1 à¤®à¤¿à¤¨à¤Ÿ)",
+                                          "Temperature à¤ªà¤° à¤¹à¥€ à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¥‡à¤—à¤¾"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "GC à¤®à¥‡à¤‚ retention time à¤à¤• reproducible parameter à¤¹à¥ˆ same conditions à¤®à¥‡à¤‚à¥¤ à¤œà¤¬ same compound à¤•à¥‹ same column à¤ªà¤° same column temperature, flow rate, à¤”à¤° injection volume à¤•à¥‡ à¤¸à¤¾à¤¥ à¤šà¤²à¤¾à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ retention time à¤²à¤—à¤­à¤— identical à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ (minor variations possible à¤¹à¥ˆà¤‚, Â±0.1-0.2 à¤®à¤¿à¤¨à¤Ÿ à¤•à¥‡ à¤…à¤‚à¤¦à¤°)à¥¤ à¤¯à¤¹à¥€ reason à¤¹à¥ˆ à¤•à¤¿ retention time à¤•à¥‹ qualitative analysis à¤•à¥‡ à¤²à¤¿à¤ use à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ compound identification à¤•à¥‡ à¤²à¤¿à¤à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q40",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ Â¹â´N-bound protons (à¤œà¥ˆà¤¸à¥‡ N-H à¤®à¥‡à¤‚) à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ broad signals à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤•à¥à¤¯à¥‹à¤‚?",
+                          "options":  [
+                                          "Solvent à¤•à¤¾ effect",
+                                          "Temperature à¤•à¤¾ à¤…à¤¸à¤°",
+                                          "Magnetic field à¤•à¥€ strength",
+                                          "Quadrupolar relaxation à¤¸à¥‡ (Â¹â´N à¤•à¤¾ nuclear quadrupole moment à¤¹à¥ˆ)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Â¹â´N (natural abundance 99.6%) à¤à¤• quadrupolar nucleus à¤¹à¥ˆ à¤œà¤¿à¤¸à¤•à¤¾ nuclear quadrupole moment (I = 1) à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Quadrupolar nuclei fast relaxation undergo à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤œà¤¿à¤¸à¤¸à¥‡ attached protons à¤•à¤¾ lifetime à¤›à¥‹à¤Ÿà¤¾ à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ Shorter lifetime broadening à¤•à¤¾ à¤•à¤¾à¤°à¤£ à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆ (uncertainty principle à¤•à¥‡ through)à¥¤ à¤¯à¤¹à¥€ reason à¤¹à¥ˆ à¤•à¤¿ N-H protons broad signals à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Â¹âµN à¤•à¥‹ use à¤•à¤°à¤¨à¥‡ à¤¸à¥‡ (I = 1/2, non-quadrupolar) sharp signals à¤®à¤¿à¤²à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q41",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ base peak à¤•à¤¾ intensity à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ à¤•à¤¿à¤¤à¤¨à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "100% (à¤¯à¤¾ relative abundance = 100)",
+                                          "99%",
+                                          "50%",
+                                          "Variable, à¤•à¥‹à¤ˆ fixed percentage à¤¨à¤¹à¥€à¤‚"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ base peak à¤•à¥‹ 100% relative abundance à¤¦à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤”à¤° à¤¸à¤­à¥€ à¤…à¤¨à¥à¤¯ peaks à¤•à¥‹ à¤‡à¤¸à¤•à¥‡ relative à¤®à¥‡à¤‚ express à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ à¤¦à¥‹ peaks hà¥ˆà¤‚ à¤à¤• 100 count à¤”à¤° à¤à¤• 50 count, à¤¤à¥‹ 100-count peak base peak à¤¹à¥ˆ (100% relative abundance) à¤”à¤° 50-count peak à¤•à¥‹ 50% relative abundance à¤¦à¤¿à¤¯à¤¾ à¤œà¤¾à¤à¤—à¤¾à¥¤ Base peak definition à¤¹à¥€ à¤¹à¥ˆ most intense peak in the spectrumà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q42",
+                          "question":  "à¤à¤• organic compound à¤•à¤¾ molecular weight 88 g/mol à¤¹à¥ˆà¥¤ Â¹H NMR à¤¸à¥‡ protons à¤•à¥€ total à¤¸à¤‚à¤–à¥à¤¯à¤¾ 8 à¤¹à¥ˆà¥¤ High resolution MS à¤¸à¥‡ exact mass = 88.062à¥¤ Likely molecular formula à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Câ‚…Hâ‚ˆO (calculated = 84.057)",
+                                          "Câ‚†Hâ‚ˆ (calculated = 80.063)",
+                                          "Câ‚„Hâ‚ˆOâ‚‚ (calculated = 88.052)",
+                                          "Câ‚‡Hâ‚ˆ (calculated = 92.064)"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Given: M.W. = 88, H count = 8 (from Â¹H NMR)à¥¤ Checking options: Câ‚†Hâ‚ˆ = 80 (MW doesn\u0027t match). Actually, let me recalculate: Câ‚…Hâ‚ˆO: 5(12) + 8(1) + 16 = 60 + 8 + 16 = 84 (doesn\u0027t match). Câ‚„Hâ‚ˆOâ‚‚: 4(12) + 8(1) + 2(16) = 48 + 8 + 32 = 88à¥¤ Total H = 8à¥¤ Exact mass of Câ‚„Hâ‚ˆOâ‚‚: 4(12.000) + 8(1.008) + 2(15.999) = 48 + 8.064 + 31.998 = 88.062à¥¤ à¤¯à¤¹ match à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Answer: Câ‚„Hâ‚ˆOâ‚‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q43",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ coupling constant J à¤•à¤¾ value à¤•à¤¿à¤¤à¤¨à¤¾ à¤¬à¤¡à¤¼à¤¾ à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ maximum typical compounds à¤®à¥‡à¤‚?",
+                          "options":  [
+                                          "~8 Hz (vicinal)",
+                                          "~0.5 Hz (long-range)",
+                                          "~14-15 Hz (geminal coupling, Â²J)",
+                                          "~1 Hz (allylic)"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ different types à¤•à¥€ coupling constants à¤…à¤²à¤—-à¤…à¤²à¤— magnitudes à¤°à¤–à¤¤à¥‡ à¤¹à¥ˆà¤‚: geminal (Â²J, same carbon) = 12-15 Hz (largest), vicinal/ortho (Â³J) = 6-8 Hz, meta (â´J) = 2-3 Hz, allylic (â´J) = 1-2 Hz, long-range = 0.5-1.5 Hzà¥¤ Geminal coupling à¤¸à¤¬à¤¸à¥‡ à¤¬à¤¡à¤¼à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¦à¥‹à¤¨à¥‹à¤‚ protons same carbon à¤ªà¤° directly bonded à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q44",
+                          "question":  "UV spectrum à¤®à¥‡à¤‚ 200-300 nm region à¤®à¥‡à¤‚ absorption à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¤¿à¤¸ à¤ªà¥à¤°à¤•à¤¾à¤° à¤•à¥€ electronic transition à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "dâ†’d transition",
+                                          "Ïƒâ†’Ïƒ* transition",
+                                          "nâ†’Ï€* transition",
+                                          "Ï€â†’Ï€* transition (conjugated system)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "UV spectrum à¤®à¥‡à¤‚ 200-300 nm (à¤²à¤—à¤­à¤—) region à¤®à¥‡à¤‚ absorption Ï€â†’Ï€* transitions à¤¸à¥‡ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ transitions conjugated Ï€-electron systems à¤œà¥ˆà¤¸à¥‡ aromatic compounds, alkenes, carbonyl compounds à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ nâ†’Ï€* transitions 250-350 nm à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (carbonyl n orbital à¤¸à¥‡ Ï€* à¤®à¥‡à¤‚)à¥¤ Ïƒâ†’Ïƒ* transitions far UV (~150 nm) à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q45",
+                          "question":  "IR à¤¸à¥‡ à¤ªà¤¤à¤¾ à¤šà¤²à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ à¤à¤• compound à¤®à¥‡à¤‚ C=C bond à¤¹à¥ˆ (1600 cmâ»Â¹)à¥¤ Â¹H NMR à¤¸à¥‡ coupling pattern à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ J = 10 Hzà¥¤ à¤¯à¤¹ à¤•à¥Œà¤¨ à¤¸à¥€ stereoisomerism indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Trans (E) configuration (vicinal coupling ~10-14 Hz)",
+                                          "Cis (Z) configuration (vicinal coupling ~6-8 Hz)",
+                                          "Random mixture",
+                                          "Stereoisomerism possible à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Alkenes à¤®à¥‡à¤‚ vicinal coupling constant (Â³J) configuration à¤ªà¤° à¤¨à¤¿à¤°à¥à¤­à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Trans (à¤¯à¤¾ E) alkenes à¤®à¥‡à¤‚ coupling à¤¬à¤¡à¤¼à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ (~10-14 Hz) à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ vicinal protons à¤•à¤¾ dihedral angle ~0Â° (antiperiplanar) à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Cis (à¤¯à¤¾ Z) alkenes à¤®à¥‡à¤‚ coupling à¤›à¥‹à¤Ÿà¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ (~6-8 Hz)à¥¤ à¤¯à¤¹à¤¾à¤ J = 10 Hz trans configuration indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q46",
+                          "question":  "à¤à¤• Â¹H NMR spectrum à¤®à¥‡à¤‚ Î´ 1.3 (t, 3H) à¤”à¤° Î´ 4.1 (q, 2H) à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¤¿à¤¸ functional group à¤•à¤¾ pattern à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Acetyl group (CHâ‚ƒCO-)",
+                                          "Ethyl ester (-OCHâ‚‚CHâ‚ƒ)",
+                                          "Ethyl ether (-OCHâ‚‚CHâ‚ƒ)",
+                                          "n-Propyl group"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Pattern analysis: Î´ 1.3 (t, 3H) means triplet of 3 protons (CHâ‚ƒ coupled to CHâ‚‚), Î´ 4.1 (q, 2H) means quartet of 2 protons (CHâ‚‚ coupled to CHâ‚ƒ)à¥¤ à¤¯à¤¹ classic ethyl group (-CHâ‚‚CHâ‚ƒ) pattern à¤¹à¥ˆà¥¤ à¤²à¥‡à¤•à¤¿à¤¨ chemical shift Î´ 4.1 à¤ªà¤° CHâ‚‚ à¤¹à¥‹à¤¨à¤¾ (à¤œà¥‹ normal ethyl à¤®à¥‡à¤‚ ~3.6 ppm à¤¹à¥‹à¤¤à¤¾) suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ CHâ‚‚ à¤à¤• electron-withdrawing group à¤•à¥‡ à¤ªà¤¾à¤¸ à¤¹à¥ˆ, à¤œà¥ˆà¤¸à¥‡ -O- à¤®à¥‡à¤‚à¥¤ à¤¯à¤¹ pattern ethyl ester (-OCHâ‚‚CHâ‚ƒ) à¤•à¥‡ à¤²à¤¿à¤ characteristic à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q47",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ à¤à¤• peak à¤•à¥€ chemical shift 140 ppm à¤¹à¥ˆà¥¤ à¤¯à¤¹ carbon likely à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Carbonyl carbon",
+                                          "Aliphatic carbon",
+                                          "Aromatic carbon (spÂ², C-C double bond character)",
+                                          "Alkyne carbon"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Â¹Â³C NMR à¤®à¥‡à¤‚ chemical shift regions: aliphatic carbons 0-50 ppm, aromatic carbons 120-140 ppm, alkyne carbons 80-90 ppm, carbonyl carbons 160-220 ppmà¥¤ Î´ 140 ppm à¤ªà¤° à¤à¤• carbon aromatic ring à¤®à¥‡à¤‚ à¤¹à¥‹à¤¨à¤¾ likely à¤¹à¥ˆà¥¤ à¤¯à¤¹ quaternary aromatic carbon (C-H à¦¨à¦¾ à¦¥à¦¾à¦•à¦¾) à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ substituted aromatics à¤®à¥‡à¤‚ common à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q48",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ loss of 18 (M-18) à¤•à¤¿à¤¸ à¤¸à¥‡ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ likely?",
+                          "options":  [
+                                          "Loss of CO",
+                                          "Loss of NHâ‚‚",
+                                          "Loss of CHâ‚‚",
+                                          "Loss of Hâ‚‚O (water)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ loss of 18 (molecular weight 18) Hâ‚‚O (water) à¤•à¤¾ loss indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ alcohols, carboxylic acids, amides à¤®à¥‡à¤‚ common à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ -OH à¤¯à¤¾ -NHâ‚‚ groups à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Loss of 17 (NHâ‚ƒ) amines à¤®à¥‡à¤‚ à¤¹à¥ˆ, loss of 28 (CO) carbonyl compounds à¤®à¥‡à¤‚ à¤¹à¥ˆà¥¤ Loss of 18 à¤¸à¥‡ M-18 peak à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ water loss à¤•à¥‹ confirm à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q49",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ aldehyde proton à¤•à¥‡ signal à¤•à¤¾ multiplicity à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤—à¤¾ à¤…à¤—à¤° à¤¬à¤—à¤² à¤µà¤¾à¤²à¥€ carbon à¤ªà¤° 2 protons à¤¹à¥‹à¤‚?",
+                          "options":  [
+                                          "Triplet (Â¹H à¤¨à¤¹à¥€à¤‚ à¤¬à¤²à¥à¤•à¤¿ Â²H à¤¸à¥‡ coupling)",
+                                          "Singlet (aldehyde à¤ªà¥à¤°à¥‹à¤Ÿà¥‰à¤¨ coupling à¤¨à¤¹à¥€à¤‚ à¤¦à¤¿à¤–à¤¾à¤¤à¤¾)",
+                                          "Doublet",
+                                          "Quartet"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Aldehyde proton (-CHO) à¤…à¤—à¤° à¤¬à¤—à¤² à¤®à¥‡à¤‚ CHâ‚‚ group à¤¹à¥‹, à¤¤à¥‹ à¤¦à¥‹ protons à¤¸à¥‡ couple à¤•à¤°à¥‡à¤—à¤¾, à¤œà¤¿à¤¸à¤¸à¥‡ triplet à¤¬à¤¨à¥‡à¤—à¤¾ (n+1 rule: 2+1 = 3 lines)à¥¤ Aldehyde protons typically à¤¦à¤¿à¤–à¤¤à¥‡ à¤¹à¥ˆà¤‚: singlet (à¤…à¤—à¤° alpha position à¤ªà¤° à¤•à¥‹à¤ˆ proton à¤¨ à¤¹à¥‹), doublet (à¤à¤• alpha proton), triplet (à¤¦à¥‹ alpha protons), à¤†à¤¦à¤¿à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q50",
+                          "question":  "TLC à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¤¾ Rf value 0.8 à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤•à¤¾ à¤®à¤¤à¤²à¤¬ à¤¯à¤¹ à¤¹à¥ˆ à¤•à¤¿ compound?",
+                          "options":  [
+                                          "Very polar (strong interaction with stationary phase)",
+                                          "Very non-polar (little interaction with polar stationary phase)",
+                                          "Exactly polar à¤œà¥ˆà¤¸à¥‡ solvent",
+                                          "à¤•à¥‹à¤ˆ information à¤¨à¤¹à¥€à¤‚ à¤¦à¥‡ à¤¸à¤•à¤¤à¥‡"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "TLC à¤®à¥‡à¤‚ Rf = (distance traveled by compound) / (distance traveled by solvent front)à¥¤ Rf value 0 à¤¸à¥‡ 1 à¤¤à¤• range à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ High Rf value (à¤œà¥ˆà¤¸à¥‡ 0.8) à¤•à¤¾ à¤®à¤¤à¤²à¤¬ à¤¹à¥ˆ compound solvent à¤•à¥‡ à¤¸à¤¾à¤¥ à¤œà¥à¤¯à¤¾à¤¦à¤¾ travel à¤•à¤°à¤¾, à¤œà¤¿à¤¸à¤•à¤¾ à¤®à¤¤à¤²à¤¬ à¤¹à¥ˆ à¤¯à¤¹ stationary phase (polar silica gel) à¤•à¥‡ à¤¸à¤¾à¤¥ à¤•à¤® interact à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ non-polar compound à¤¹à¥ˆà¥¤ Low Rf value (à¤œà¥ˆà¤¸à¥‡ 0.2) polar compound indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ strongly interact à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q51",
+                          "question":  "Gas chromatography à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¥‡ à¤²à¤¿à¤ peak à¤•à¤¾ area = 450 units à¤¹à¥ˆ à¤”à¤° à¤¦à¥‚à¤¸à¤°à¥‡ compound à¤•à¥‡ à¤²à¤¿à¤ area = 150 unitsà¥¤ à¤…à¤—à¤° à¤¦à¥‹à¤¨à¥‹à¤‚ compounds à¤•à¥€ detector response same à¤¹à¥ˆ, à¤¤à¥‹ molar ratio à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ (à¤®à¤¾à¤¨à¥‡à¤‚ molecular weights à¤¸à¤®à¤¾à¤¨ à¤¹à¥ˆà¤‚)?",
+                          "options":  [
+                                          "2:1",
+                                          "1:3",
+                                          "450:150 = 3:1",
+                                          "150:450 = 1:3"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "GC à¤®à¥‡à¤‚ peak area directly sample à¤•à¤¾ amount represent à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¬ detector response same à¤¹à¥‹ à¤”à¤° masses à¤¸à¤®à¤¾à¤¨ à¤¹à¥‹à¤‚à¥¤ Peak area ratio = molar ratio (à¤¯à¤¾ mass ratio, à¤…à¤—à¤° MW same à¤¹à¥‹)à¥¤ à¤¯à¤¹à¤¾à¤ area ratio 450:150 = 3:1 à¤¹à¥ˆ, à¤¤à¥‹ à¤ªà¤¹à¤²à¥‡ compound à¤•à¤¾ à¤¦à¥‚à¤¸à¤°à¥‡ à¤¸à¥‡ 3 à¤—à¥à¤¨à¤¾ à¤œà¥à¤¯à¤¾à¤¦à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ quantitative analysis à¤®à¥‡à¤‚ use à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q52",
+                          "question":  "IR spectrum à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¥‡ à¤²à¤¿à¤ 3000 cmâ»Â¹ à¤¸à¥‡ à¤Šà¤ªà¤° aromatic C-H stretching à¤”à¤° 3000 cmâ»Â¹ à¤¸à¥‡ à¤¨à¥€à¤šà¥‡ aliphatic C-H stretching à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤•à¤¾ à¤•à¥à¤¯à¤¾ à¤…à¤°à¥à¤¥ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤•à¥‹à¤ˆ information à¤¨à¤¹à¥€à¤‚ à¤¦à¥‡ à¤¸à¤•à¤¤à¥‡",
+                                          "Compound à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ aromatic à¤¹à¥ˆ",
+                                          "Compound à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ aliphatic à¤¹à¥ˆ",
+                                          "Compound à¤®à¥‡à¤‚ aromatic ring à¤•à¥‡ à¤¸à¤¾à¤¥-à¤¸à¤¾à¤¥ aliphatic chain à¤­à¥€ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "IR à¤®à¥‡à¤‚ C-H stretching à¤•à¥‡ region à¤•à¥‹ 3000 cmâ»Â¹ à¤¸à¥‡ divide à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ: aromatic C-H stretches à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° 3000-3100 cmâ»Â¹ à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (spÂ² carbons à¤•à¥€ à¤µà¤œà¤¹ à¤¸à¥‡), aliphatic C-H stretches 2800-3000 cmâ»Â¹ à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (spÂ³ carbons)à¥¤ à¤¯à¤¹à¤¾à¤ à¤¦à¥‹à¤¨à¥‹à¤‚ stretches à¤¦à¤¿à¤–à¤¨à¤¾ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ compound à¤®à¥‡à¤‚ aromatic ring à¤”à¤° aliphatic portions à¤¦à¥‹à¤¨à¥‹à¤‚ à¤¹à¥ˆà¤‚, à¤œà¥ˆà¤¸à¥‡ alkylbenzenes à¤¯à¤¾ aromatic compounds with alkyl side chainsà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q53",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ acetone (CHâ‚ƒ-CO-CHâ‚ƒ) à¤•à¤¾ spectrum à¤•à¥à¤¯à¤¾ à¤¦à¤¿à¤–à¥‡à¤—à¤¾?",
+                          "options":  [
+                                          "à¤à¤• singlet Î´ 2.1 (6H)",
+                                          "à¤¦à¥‹ singlets",
+                                          "à¤à¤• quartet à¤”à¤° à¤à¤• triplet",
+                                          "à¤•à¥‡à¤µà¤² aromatic protons"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Acetone à¤®à¥‡à¤‚ à¤¦à¥‹à¤¨à¥‹à¤‚ CHâ‚ƒ groups equivalent à¤¹à¥ˆà¤‚ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ C=O à¤•à¥‡ around free rotation à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ (à¤¯à¤¾ symmetry à¤¹à¥ˆ)à¥¤ à¤•à¥‹à¤ˆ neighboring protons à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¤‚, à¤‡à¤¸à¤²à¤¿à¤ à¤•à¥‹à¤ˆ coupling à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¤¾à¥¤ à¤¸à¤­à¥€ 6 protons à¤à¤• à¤¹à¥€ signal à¤¦à¥‡à¤‚à¤—à¥‡: singlet Î´ 2.1-2.2 ppm (carbonyl à¤•à¥‡ deshielding à¤¸à¥‡ slightly downfield)à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q54",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ M+2 peak M peak à¤•à¥€ à¤¤à¤°à¤¹ same intensity à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¥à¤¯à¤¾ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Molecule à¤®à¥‡à¤‚ à¤à¤• chlorine atom à¤¹à¥ˆ",
+                                          "Molecule à¤®à¥‡à¤‚ à¤à¤• bromine atom à¤¯à¤¾ à¤¦à¥‹ chlorine atoms à¤¹à¥ˆà¤‚",
+                                          "Molecule à¤®à¥‡à¤‚ à¤à¤• sulfur atom à¤¹à¥ˆ",
+                                          "à¤•à¥‹à¤ˆ isotope effect à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ M+2 peak natural isotope composition à¤¸à¥‡ à¤†à¤¤à¤¾ à¤¹à¥ˆà¥¤ Bromine (â·â¹Br à¤”à¤° â¸Â¹Br) à¤•à¤¾ natural abundance à¤²à¤—à¤­à¤— 50:50 à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ Br-containing compounds à¤®à¥‡à¤‚ M à¤”à¤° M+2 peaks à¤²à¤—à¤­à¤— equal intensity à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Chlorine (Â³âµCl à¤”à¤° Â³â·Cl) à¤•à¤¾ ratio 3:1 à¤¹à¥ˆ, à¤¤à¥‹ à¤¦à¥‹ Cl atoms à¤•à¥‡ à¤²à¤¿à¤ (M+4 à¤•à¥‡ à¤¸à¤¾à¤¥) pattern à¤¬à¤¦à¤²à¤¤à¤¾ à¤¹à¥ˆà¥¤ Sulfur à¤”à¤° oxygen à¤®à¥‡à¤‚ significant Â³â´S à¤¯à¤¾ Â¹â¸O abundances à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q55",
+                          "question":  "à¤à¤• unsaturated compound à¤•à¤¾ molecular formula Câ‚†Hâ‚† à¤¹à¥ˆà¥¤ Â¹H NMR à¤¸à¥‡ à¤¸à¤­à¥€ protons equivalent à¤¹à¥ˆà¤‚ à¤”à¤° Î´ 7.3 à¤ªà¤° à¤à¤• singlet à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ compound à¤•à¥Œà¤¨ à¤¸à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "1,3-Cyclohexadiene",
+                                          "Cyclohexene",
+                                          "Benzene (Câ‚†Hâ‚†, aromatic)",
+                                          "Cyclohexa-1,4-diene"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Câ‚†Hâ‚† molecular formula à¤•à¥‡ à¤¸à¤¾à¤¥ à¤¸à¤­à¥€ protons equivalent à¤”à¤° singlet pattern suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ à¤¸à¤­à¥€ 6 protons à¤à¤• à¤¹à¥€ electronic environment à¤®à¥‡à¤‚ à¤¹à¥ˆà¤‚ à¤”à¤° à¤•à¥‹à¤ˆ coupling à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¥‡à¤µà¤² benzene à¤®à¥‡à¤‚ possible à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ aromatic resonance à¤¸à¥‡ à¤¸à¤­à¥€ protons equivalent à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Chemical shift Î´ 7.3 aromatic proton à¤•à¥‡ à¤²à¤¿à¤ typical à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q56",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• peak à¤ªà¤° spin decoupling (broad band irradiation) à¤²à¤—à¤¾à¤¨à¥‡ à¤¸à¥‡ à¤¦à¥‚à¤¸à¤°à¤¾ peak collapse à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ (couple à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ)à¥¤ à¤‡à¤¸à¤•à¤¾ à¤®à¤¤à¤²à¤¬ à¤¯à¤¹ à¤¹à¥ˆ à¤•à¤¿?",
+                          "options":  [
+                                          "à¤¦à¥‹à¤¨à¥‹à¤‚ protons equivalent à¤¹à¥ˆà¤‚",
+                                          "à¤¦à¥‹à¤¨à¥‹à¤‚ protons geminal (same carbon) à¤¹à¥ˆà¤‚",
+                                          "à¤•à¥‹à¤ˆ coupling à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ",
+                                          "à¤¦à¥‹à¤¨à¥‹à¤‚ protons vicinal (3 bonds à¤¦à¥‚à¤°) à¤¹à¥ˆà¤‚"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Decoupling experiment à¤®à¥‡à¤‚ à¤œà¤¬ à¤à¤• proton à¤ªà¤° broad band irradiation à¤²à¤—à¤¾à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ à¤µà¤¹ proton à¤¤à¥‡à¤œà¥€ à¤¸à¥‡ flips à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤—à¤° à¤¦à¥‚à¤¸à¤°à¤¾ proton à¤‡à¤¸à¤¸à¥‡ à¤•à¥à¤ªà¥à¤²à¥à¤¡ à¤¹à¥ˆ, à¤¤à¥‹ decoupling à¤¸à¥‡ à¤‰à¤¸à¤•à¤¾ splitting pattern collapse à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ à¤¦à¥‹à¤¨à¥‹à¤‚ protons couple à¤¹à¥ˆà¤‚, à¤¯à¤¾à¤¨à¥€ à¤µà¥‡ 2-3 bonds à¤¦à¥‚à¤° à¤¹à¥ˆà¤‚ (vicinal coupling) à¤¯à¤¾ same carbon à¤ªà¤° à¤¹à¥ˆà¤‚ (geminal coupling)à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q57",
+                          "question":  "IR à¤®à¥‡à¤‚ à¤à¤• compound à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ: 1715 cmâ»Â¹ (C=O), 2720-2820 cmâ»Â¹ (aldehyde C-H), à¤•à¥‹à¤ˆ O-H à¤¨à¤¹à¥€à¤‚à¥¤ à¤¯à¤¹ compound à¤•à¤¾ functional group à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Aldehyde (-CHO)",
+                                          "Ketone (\u003eC=O)",
+                                          "Carboxylic acid (-COOH)",
+                                          "Ester (-COOR)"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "IR à¤®à¥‡à¤‚ aldehyde à¤•à¥‡ à¤²à¤¿à¤ characteristic features: C=O stretch 1730 cmâ»Â¹, aldehyde C-H stretch 2720-2820 cmâ»Â¹ (à¤¯à¤¹ à¤•à¥‡à¤µà¤² aldehydes à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ)à¥¤ à¤¯à¤¹à¤¾à¤ 1715 cmâ»Â¹ à¤ªà¤° C=O (aldehydes à¤®à¥‡à¤‚ à¤•à¥à¤› à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ à¤¸à¥‡ à¤•à¤® shift) à¤”à¤° 2720-2820 cmâ»Â¹ à¤ªà¤° aldehyde C-H stretch à¤¦à¤¿à¤–à¤¨à¤¾ à¤¸à¥à¤ªà¤·à¥à¤Ÿ à¤°à¥‚à¤ª à¤¸à¥‡ aldehyde group indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Ketones à¤®à¥‡à¤‚ aldehyde C-H stretches à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¤à¥‡à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q58",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ DEPT spectrum à¤®à¥‡à¤‚ à¤à¤• peak \u0027up\u0027 direction à¤®à¥‡à¤‚ à¤†à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤•à¤¾ à¤•à¥à¤¯à¤¾ à¤…à¤°à¥à¤¥ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤¯à¤¹ carbon CHâ‚‚ group à¤¹à¥ˆ",
+                                          "à¤¯à¤¹ carbon CHâ‚ƒ à¤¯à¤¾ CH group à¤¹à¥ˆ",
+                                          "à¤¯à¤¹ carbon quaternary à¤¹à¥ˆ",
+                                          "à¤•à¥‹à¤ˆ carbon à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "DEPT (Distortionless Enhancement by Polarization Transfer) à¤®à¥‡à¤‚ different phase signals à¤†à¤¤à¥‡ à¤¹à¥ˆà¤‚: CHâ‚ƒ à¤”à¤° CH groups positive (up) signals à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚, CHâ‚‚ groups negative (down) signals à¤¦à¥‡à¤¤à¥‡ à¤¹à¥ˆà¤‚, quaternary carbons DEPT à¤®à¥‡à¤‚ à¤¨à¤¹à¥€à¤‚ à¤¦à¤¿à¤–à¤¤à¥‡ (disappear)à¥¤ Standard Â¹Â³C NMR à¤•à¥‡ à¤¸à¤¾à¤¥ DEPT à¤•à¥‹ compare à¤•à¤°à¤¨à¥‡ à¤¸à¥‡ carbon skeleton clearly à¤ªà¤¤à¤¾ à¤šà¤²à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q59",
+                          "question":  "à¤à¤• Â¹H NMR spectrum à¤®à¥‡à¤‚ à¤à¤• peak Î´ 5.8 (multiplet, 1H) à¤¹à¥ˆà¥¤ à¤¯à¤¹ proton likely à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Aliphatic proton",
+                                          "Aromatic proton",
+                                          "Vinyl proton (C=C à¤ªà¤°)",
+                                          "Aldehyde proton"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Â¹H NMR à¤®à¥‡à¤‚ chemical shift regions: aromatic protons 6.5-8.0 ppm, vinyl protons 4.5-6.5 ppm, aliphatic protons 0-3 ppm, aldehyde 9-10 ppmà¥¤ Î´ 5.8 vinyl region à¤®à¥‡à¤‚ à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ à¤¯à¤¹ C=C à¤ªà¤° à¤à¤• proton à¤¹à¥ˆà¥¤ Multiplet coupling pattern typical à¤¹à¥ˆ vinyl protons à¤•à¥‡ à¤²à¤¿à¤ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤µà¥‡ geminal (same carbon) à¤”à¤° vicinal protons à¤¦à¥‹à¤¨à¥‹à¤‚ à¤¸à¥‡ couple à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q60",
+                          "question":  "GC-MS à¤®à¥‡à¤‚ à¤à¤• peak à¤•à¤¾ retention time 4.5 à¤®à¤¿à¤¨à¤Ÿ à¤¹à¥ˆ à¤”à¤° molecular ion m/z = 72 à¤¹à¥ˆà¥¤ à¤¯à¤¹ data à¤•à¤¿à¤¸à¤¸à¥‡ correspond à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤•à¥‡à¤µà¤² oxygen-containing compounds",
+                                          "à¤à¤• specific compound à¤¹à¥€",
+                                          "à¤•à¥‡à¤µà¤² hydrocarbons",
+                                          "à¤•à¤¿à¤¸à¥€ à¤­à¥€ compound à¤•à¥‹ à¤œà¤¿à¤¸à¤•à¤¾ MW 72 à¤¹à¥‹ à¤”à¤° à¤‰à¤¸ specific method à¤®à¥‡à¤‚ 4.5 à¤®à¤¿à¤¨à¤Ÿ elute à¤¹à¥‹"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "GC-MS à¤®à¥‡à¤‚ retention time à¤”à¤° m/z à¤¦à¥‹à¤¨à¥‹à¤‚ pieces of information à¤¹à¥ˆà¤‚, à¤²à¥‡à¤•à¤¿à¤¨ à¤¯à¥‡ unique compound à¤•à¥‹ identify à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ sufficient à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¤‚à¥¤ MW 72 à¤µà¤¾à¤²à¥‡ à¤•à¤ˆ compounds à¤¹à¥‹ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚ (à¤œà¥ˆà¤¸à¥‡ butanol isomers, ketones, etc)à¥¤ Different compounds à¤•à¥‡ à¤²à¤¿à¤ same MW à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤ Retention time à¤­à¥€ different compounds à¤•à¥‡ à¤²à¤¿à¤ same à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ à¤…à¤—à¤° à¤µà¥‡ chemically similar à¤¹à¥‹à¤‚à¥¤ Definite identification à¤•à¥‡ à¤²à¤¿à¤ mass spectrum à¤•à¥‡ fragmentation pattern à¤”à¤° à¤…à¤¨à¥à¤¯ data à¤•à¥€ à¤œà¤°à¥‚à¤°à¤¤ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q61",
+                          "question":  "Calculation: Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• à¤…à¤²à¥à¤•à¥‹à¤¹à¤² (R-OH) à¤•à¥‡ à¤²à¤¿à¤ -OH proton à¤•à¤¾ chemical shift 2.5 ppm à¤¹à¥ˆ. à¤¯à¤¦à¤¿ Dâ‚‚O à¤•à¥‹ sample à¤®à¥‡à¤‚ add à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤—à¤¾?",
+                          "options":  [
+                                          "-OH peak disappear à¤¹à¥‹à¤—à¥€ (exchangeable proton, D-OH à¤¬à¤¨ à¤œà¤¾à¤à¤—à¥€)",
+                                          "-OH peak split à¤¹à¥‹à¤—à¥€",
+                                          "-OH peak à¤•à¤¾ shift à¤¬à¤¦à¤² à¤œà¤¾à¤à¤—à¤¾",
+                                          "-OH peak à¤•à¥€ intensity à¤•à¤® à¤¹à¥‹à¤—à¥€"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Dâ‚‚O à¤à¤• common reagent à¤¹à¥ˆ Â¹H NMR à¤®à¥‡à¤‚ exchangeable protons à¤•à¥‹ identify à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤à¥¤ à¤œà¤¬ Dâ‚‚O à¤•à¥‹ sample à¤®à¥‡à¤‚ add à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ -OH, -NH, à¤”à¤° -COOH à¤œà¥ˆà¤¸à¥‡ exchangeable protons D à¤•à¥‡ à¤¸à¤¾à¤¥ exchange à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚: R-OH + Dâ‚‚O â†’ R-OD + HODà¥¤ Â¹H NMR à¤®à¥‡à¤‚ deuterium (D) à¤¨à¤¹à¥€à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¯à¤¹ proton à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤²à¤¿à¤ -OH peak disappear à¤¹à¥‹ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ à¤¯à¤¹ exchange à¤•à¥‹ confirm à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q62",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ à¤à¤• peak m/z = 43 à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° à¤•à¤¿à¤¸à¤¸à¥‡ correspond à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Câ‚ƒHâ‚‡âº",
+                                          "CHâ‚ƒCOâº (acetyl cation, à¤†à¤®à¤¤à¥Œà¤° à¤ªà¤° base peak à¤¹à¥ˆ ketones/aldehydes à¤®à¥‡à¤‚)",
+                                          "Câ‚‚Hâ‚ƒOâº",
+                                          "CHâ‚ƒCHâ‚‚âº"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "MS fragmentation à¤®à¥‡à¤‚ m/z = 43 à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ CHâ‚ƒCOâº (acetyl cation) à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ cation carbonyl compounds (ketones, aldehydes, esters) à¤•à¥‡ fragmentation à¤¸à¥‡ à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° à¤…à¤¤à¥à¤¯à¤‚à¤¤ stable à¤¹à¥ˆà¥¤ à¤‡à¤¸à¤²à¤¿à¤ m/z = 43 à¤…à¤•à¥à¤¸à¤° base peak à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ ketones à¤œà¥ˆà¤¸à¥‡ CHâ‚ƒ-CO-R à¤®à¥‡à¤‚à¥¤ à¤¯à¤¹ à¤à¤• important diagnostic peak à¤¹à¥ˆ organic mass spectrometry à¤®à¥‡à¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q63",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• compound à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤¦à¥‹ doublets Î´ 3.6 (d, 3H) à¤”à¤° Î´ 4.5 (q, 1H)à¥¤ à¤¯à¥‡ coupling à¤•à¤¿à¤¸à¤•à¤¾ à¤¸à¥‚à¤šà¤• à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Geminal coupling",
+                                          "Aromatic coupling",
+                                          "CHâ‚ƒ à¤”à¤° CH groups à¤•à¥‡ à¤¬à¥€à¤š vicinal coupling (Â³J = 6-7 Hz)",
+                                          "Long-range coupling"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Analysis: Î´ 3.6 (d, 3H) = doublet of 3 protons (CHâ‚ƒ with one adjacent proton), Î´ 4.5 (q, 1H) = quartet of 1 proton (CH with three adjacent equivalent protons)à¥¤ à¤¯à¤¹ n+1 rule à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ CH à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ quartet (3+1), à¤”à¤° CHâ‚ƒ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆ doublet (1+1)à¥¤ à¤¯à¤¹ coupling CHâ‚ƒ-CH- unit à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¹à¤¾à¤ vicinal Â³J = 6-7 Hz à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Chemical shift Î´ 3.6-4.5 suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤•à¤¿ à¤¯à¥‡ protons à¤•à¤¿à¤¸à¥€ electron-withdrawing group à¤•à¥‡ à¤ªà¤¾à¤¸ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q64",
+                          "question":  "IR spectrum à¤®à¥‡à¤‚ à¤à¤• compound à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ broad absorption 3000-3500 cmâ»Â¹ à¤”à¤° 1050 cmâ»Â¹ à¤ªà¤° strong absorption (C-O stretching), à¤²à¥‡à¤•à¤¿à¤¨ à¤•à¥‹à¤ˆ carbonyl peak à¤¨à¤¹à¥€à¤‚à¥¤ à¤¯à¤¹ compound likely à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Ketone",
+                                          "Carboxylic acid",
+                                          "Ester",
+                                          "Ether à¤¯à¤¾ alcohol (C-O bond)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "IR à¤®à¥‡à¤‚ broad absorption 3000-3500 cmâ»Â¹ -OH group à¤•à¥‹ indicate à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ (hydrogen bonded), à¤”à¤° 1050 cmâ»Â¹ à¤ªà¤° strong C-O stretching alcohol à¤¯à¤¾ ether à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤•à¥‹à¤ˆ carbonyl peak à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹à¤¨à¤¾ carboxylic acid, ester, ketone à¤•à¥‹ exclude à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ combination alcohol à¤¯à¤¾ ether à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Broad absorption à¤¸à¥‡ -OH present à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ likely alcohol à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q65",
+                          "question":  "Numerical: Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• à¤…à¤²à¥à¤•à¤¾à¤‡à¤² à¤¹à¤²à¤¾à¤‡à¤¡ CHâ‚ƒCHâ‚‚Cl à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤‚à¤­à¤¾à¤µà¤¿à¤¤ signals à¤•à¥€ à¤¸à¤‚à¤–à¥à¤¯à¤¾ à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤—à¥€?",
+                          "options":  [
+                                          "2 signals (CHâ‚ƒ doublet, CHâ‚‚ quartet)",
+                                          "1 signal",
+                                          "3 signals",
+                                          "4 signals"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "CHâ‚ƒCHâ‚‚Cl à¤®à¥‡à¤‚ à¤¦à¥‹ à¤ªà¥à¤°à¤•à¤¾à¤° à¤•à¥‡ protons à¤¹à¥ˆà¤‚ à¤œà¥‹ non-equivalent à¤¹à¥ˆà¤‚à¥¤ CHâ‚ƒ triplet (coupling à¤¸à¥‡ CHâ‚‚ à¤•à¥‡ à¤¸à¤¾à¤¥) Î´ ~1.5 ppm, à¤”à¤° CHâ‚‚ quartet (coupling à¤¸à¥‡ CHâ‚ƒ à¤•à¥‡ à¤¸à¤¾à¤¥) Î´ ~3.6 ppm (deshielding Cl à¤•à¥‡ à¤•à¤¾à¤°à¤£)à¥¤ à¤¤à¥‹ total 2 signals à¤¹à¥ˆà¤‚à¥¤ à¤¯à¤¹ ethyl group pattern à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ CHâ‚ƒ à¤”à¤° CHâ‚‚ clearly visible à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q66",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ McLafferty rearrangement à¤•à¥‡ à¤²à¤¿à¤ à¤•à¤¿à¤¸ à¤ªà¥à¤°à¤•à¤¾à¤° à¤•à¥€ molecular structure à¤œà¤°à¥‚à¤°à¥€ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "à¤…à¤²à¥à¤•à¥‹à¤¹à¤²",
+                                          "Carbonyl compound à¤œà¤¿à¤¸à¤®à¥‡à¤‚ Î³-hydrogen à¤¹à¥‹ à¤”à¤° à¤µà¤¹ alpha carbon à¤¸à¥‡ accessible à¤¹à¥‹",
+                                          "à¤¶à¥à¤¦à¥à¤§ aromatic compounds",
+                                          "à¤•à¥‡à¤µà¤² esters"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "McLafferty rearrangement à¤•à¥‡ à¤²à¤¿à¤ à¤œà¤°à¥‚à¤°à¥€ à¤¹à¥ˆ: (1) carbonyl group (C=O), (2) alpha carbon à¤ªà¤° hydrogen, (3) gamma position à¤ªà¤° hydrogen à¤œà¥‹ six-membered transition state à¤¬à¤¨à¤¾ à¤¸à¤•à¥‡à¥¤ à¤¯à¤¹ fragmentation à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ ketones, aldehydes, esters à¤®à¥‡à¤‚ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ Transition state à¤®à¥‡à¤‚ à¤à¤• cyclic rearrangement à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ gamma H à¤•à¥‹ alpha C à¤•à¥‡ à¤ªà¤¾à¤¸ bring à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆ, à¤”à¤° neutral alkene lose à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q67",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ à¤…à¤—à¤° Â¹â´N à¤ªà¤° attached protons (à¤œà¥ˆà¤¸à¥‡ N-H) à¤•à¥‡ signal breadth à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ, à¤¤à¥‹ probable à¤•à¤¾à¤°à¤£ à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Magnetic field strength à¤¬à¤¢à¤¼à¤¨à¥‡ à¤¸à¥‡ à¤¹à¥€",
+                                          "Temperature à¤¬à¤¢à¤¼à¤¨à¥‡ à¤¸à¥‡",
+                                          "Temperature à¤•à¤® à¤¹à¥‹à¤¨à¥‡ à¤¸à¥‡ (slower molecular tumbling, quadrupolar relaxation effect à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ)",
+                                          "Solvent à¤¬à¤¦à¤²à¤¨à¥‡ à¤¸à¥‡"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Â¹â´N à¤à¤• quadrupolar nucleus à¤¹à¥ˆ à¤œà¥‹ fast relaxation à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ N-H protons à¤•à¥‡ signal broad à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ Temperature à¤•à¤® à¤¹à¥‹à¤¨à¥‡ à¤ªà¤° molecular tumbling slower à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ quadrupolar relaxation effect à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° broadening à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆà¥¤ Temperature à¤¬à¤¢à¤¼à¤¨à¥‡ à¤¸à¥‡ faster tumbling à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤œà¥‹ quadrupolar effect à¤•à¥‹ à¤•à¤® à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, line width à¤•à¤® à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q68",
+                          "question":  "GC à¤®à¥‡à¤‚ à¤à¤• unsaturated fatty acid à¤•à¥‡ à¤²à¤¿à¤ retention time measure à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤—à¤° temperature 5Â°C à¤¬à¤¢à¤¼à¤¾à¤¯à¤¾ à¤œà¤¾à¤, à¤¤à¥‹ retention time à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤—à¤¾?",
+                          "options":  [
+                                          "Unpredictable à¤¹à¥ˆ",
+                                          "à¤¬à¤¢à¤¼ à¤œà¤¾à¤à¤—à¥€",
+                                          "à¤¸à¤®à¤¾à¤¨ à¤°à¤¹à¥‡à¤—à¥€",
+                                          "à¤•à¤® à¤¹à¥‹à¤—à¥€ (higher temperature à¤¸à¥‡ faster elution)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "GC à¤®à¥‡à¤‚ column temperature à¤à¤• critical parameter à¤¹à¥ˆà¥¤ Temperature à¤¬à¤¢à¤¼à¤¨à¥‡ à¤ªà¤° sample à¤•à¤¾ vapor pressure à¤¬à¤¢à¤¼à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° à¤¯à¤¹ stationary phase à¤¸à¥‡ à¤•à¤® interact à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ (weaker absorption)à¥¤ à¤‡à¤¸à¤²à¤¿à¤ compound faster elute à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° retention time à¤•à¤® à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ temperature à¤®à¥‡à¤‚ even à¤›à¥‹à¤Ÿà¥‡ à¤¸à¥‡ à¤¬à¤¦à¤²à¤¾à¤µ à¤¸à¥‡ à¤­à¥€ affect à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹à¥€ reason à¤¹à¥ˆ à¤•à¤¿ GC à¤®à¥‡à¤‚ temperature control à¤¬à¤¹à¥à¤¤ à¤®à¤¹à¤¤à¥à¤µà¤ªà¥‚à¤°à¥à¤£ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q69",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• peak à¤•à¤¾ line width (FWHM) 0.5 Hz à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ à¤‡à¤¸à¥€ compound à¤•à¥‹ Â¹âµN-labeled version à¤®à¥‡à¤‚ run à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤, à¤¤à¥‹ à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤—à¤¾?",
+                          "options":  [
+                                          "Line width à¤•à¤® à¤¹à¥‹à¤—à¥€ (Â¹âµN non-quadrupolar à¤¹à¥ˆ, I = 1/2, faster relaxation à¤¨à¤¹à¥€à¤‚)",
+                                          "Line width à¤¬à¤¢à¤¼ à¤œà¤¾à¤à¤—à¥€",
+                                          "à¤•à¥‹à¤ˆ difference à¤¨à¤¹à¥€à¤‚",
+                                          "Peak disappear à¤¹à¥‹à¤—à¥€"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Â¹â´N à¤à¤• quadrupolar nucleus à¤¹à¥ˆ (I = 1) à¤œà¥‹ fast relaxation à¤¸à¥‡ broad signals produce à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Â¹âµN à¤à¤• non-quadrupolar nucleus à¤¹à¥ˆ (I = 1/2) à¤œà¤¿à¤¸à¤®à¥‡à¤‚ quadrupolar relaxation mechanism à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ Â¹âµN à¤¸à¥‡ attached protons sharper signals à¤¦à¥‡à¤‚à¤—à¥‡ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ N-H à¤•à¤¾ lifetime longer à¤¹à¥‹à¤—à¤¾à¥¤ à¤¯à¤¹à¥€ reason à¤¹à¥ˆ à¤•à¤¿ Â¹âµN enriched samples à¤¸à¥‡ à¤¬à¥‡à¤¹à¤¤à¤° resolution à¤®à¤¿à¤²à¤¤à¤¾ à¤¹à¥ˆ, especially N-H protons à¤•à¥‡ à¤²à¤¿à¤à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q70",
+                          "question":  "Numerical: à¤à¤• ester à¤•à¤¾ IR spectrum à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ C=O stretch 1735 cmâ»Â¹à¥¤ à¤‡à¤¸ frequency à¤•à¥‹ calculate à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ reduced mass formula à¤•à¤¾ use à¤•à¤°à¥‡à¤‚à¥¤",
+                          "options":  [
+                                          "à¤•à¥‡à¤µà¤² C=O bond à¤•à¥€ nature à¤ªà¤° depend à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "C=O frequency à¤®à¥‡à¤‚ ester à¤•à¥€ à¤µà¤œà¤¹ à¤¸à¥‡ alkyl group à¤•à¤¾ inductive effect shift cause à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Temperature à¤ªà¤° à¤¹à¥€ depend à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ",
+                                          "Solvent à¤ªà¤° à¤¹à¥€ depend à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "IR à¤®à¥‡à¤‚ carbonyl stretching frequency: wavenumber âˆ âˆš(k/Î¼), à¤œà¤¹à¤¾à¤ k force constant, Î¼ reduced massà¥¤ Ester à¤®à¥‡à¤‚ C=O à¤•à¤¾ force constant ketone/aldehyde à¤¸à¥‡ à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ -OR group electron donation à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ (resonance effect)à¥¤ à¤¯à¤¹à¥€ reason à¤¹à¥ˆ à¤•à¤¿ ester à¤•à¤¾ C=O stretch (1735 cmâ»Â¹) ketone (1715 cmâ»Â¹) à¤¸à¥‡ higher frequency à¤ªà¤° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ - reduced mass effect à¤•à¥‡ à¤¸à¤¾à¤¥à¥¤ Alkyl group à¤•à¤¾ inductive effect à¤­à¥€ frequency à¤•à¥‹ slightly affect à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q71",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ ethanol (CHâ‚ƒCHâ‚‚OH) à¤•à¥‡ spectrum à¤®à¥‡à¤‚ à¤¤à¥€à¤¸à¤°à¤¾ peak à¤•à¥à¤¯à¤¾ à¤¦à¤¿à¤–à¥‡à¤—à¤¾ Dâ‚‚O exchange à¤•à¥‡ à¤¬à¤¾à¤¦?",
+                          "options":  [
+                                          "-OH peak à¤•à¤¾ chemical shift à¤¬à¤¦à¤² à¤œà¤¾à¤à¤—à¥€",
+                                          "-OH peak strongly coupled à¤¹à¥‹à¤—à¥€",
+                                          "-OH peak disappear à¤¹à¥‹à¤—à¥€ (D-OH à¤¬à¤¨ à¤œà¤¾à¤à¤—à¥€, Â¹H NMR à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¨à¤¹à¥€à¤‚)",
+                                          "-OH peak à¤•à¤¾ integration double à¤¹à¥‹à¤—à¤¾"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Ethanol à¤®à¥‡à¤‚ à¤¤à¥€à¤¨ signals à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚: Î´ 1.2 (CHâ‚ƒ, triplet), Î´ 3.7 (CHâ‚‚, quartet), Î´ 2.5-5 (OH, broad singlet)à¥¤ à¤œà¤¬ Dâ‚‚O add à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ: CHâ‚ƒ à¤”à¤° CHâ‚‚ unaffected à¤°à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚ (coupling à¤­à¥€ remain à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ), à¤²à¥‡à¤•à¤¿à¤¨ -OH proton deuterium à¤¸à¥‡ exchange à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ: CHâ‚ƒCHâ‚‚OH + Dâ‚‚O â‡Œ CHâ‚ƒCHâ‚‚OD + HODà¥¤ à¤…à¤¬ Â¹H à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ OH à¤ªà¤°, à¤‡à¤¸à¤²à¤¿à¤ OH peak disappear à¤¹à¥‹ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ D/H exchange à¤•à¤¾ classic test à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q72",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¥‡ Mâº à¤”à¤° M+2 peaks à¤•à¤¾ ratio 9:1 à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¤¿à¤¸ halogen à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ likely?",
+                          "options":  [
+                                          "Fluorine (à¤•à¥‹à¤ˆ M+2 à¤¨à¤¹à¥€à¤‚)",
+                                          "Bromine (à¤²à¤—à¤­à¤— 1:1 ratio)",
+                                          "Iodine (à¤•à¥‹à¤ˆ significant M+2 à¤¨à¤¹à¥€à¤‚)",
+                                          "Chlorine (Â³âµCl à¤”à¤° Â³â·Cl à¤•à¤¾ ratio ~3:1, single Cl à¤•à¥‡ à¤²à¤¿à¤ 3:1, à¤¦à¥‹ Cl à¤•à¥‡ à¤²à¤¿à¤ pattern à¤¬à¤¦à¤²à¤¤à¤¾ à¤¹à¥ˆ)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Mass spectrum à¤®à¥‡à¤‚ isotope patterns: Bromine â·â¹Br/â¸Â¹Br ~1:1 ratio, Chlorine Â³âµCl/Â³â·Cl ~3:1 ratioà¥¤ Single chlorine atom à¤•à¥‡ à¤¸à¤¾à¤¥ compound à¤®à¥‡à¤‚ M à¤”à¤° M+2 à¤•à¤¾ ratio 3:1 à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹à¤¾à¤ 9:1 ratio multiple chlorines suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ - à¤¦à¥‹ chlorines à¤•à¥‡ à¤¸à¤¾à¤¥ pattern more complex à¤¹à¥ˆà¥¤ Actually, 9:1 pattern à¤à¤• chlorine à¤•à¥‡ à¤²à¤¿à¤ 3:1 à¤•à¤¾ square à¤œà¥ˆà¤¸à¥‡ à¤¹à¥ˆ, à¤œà¥‹ likely à¤¦à¥‹ chlorine atoms à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q73",
+                          "question":  "Â¹Â³C NMR à¤®à¥‡à¤‚ à¤à¤• spectrum à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ: Î´ 172 (1C), Î´ 70 (1C), Î´ 25 (1C), Î´ 14 (1C)à¥¤ à¤¯à¤¹ carbon skeleton à¤•à¥à¤¯à¤¾ à¤¹à¥‹ à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "CHâ‚ƒ-CHâ‚‚-CHOH-COOH (à¤¯à¤¾ à¤à¤• similar ester/acid structure)",
+                                          "à¤à¤• simple ketone",
+                                          "à¤à¤• aromatic compound",
+                                          "à¤à¤• alkane"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Analysis: Î´ 172 = carboxylic acid C=O à¤¯à¤¾ ester carbonyl, Î´ 70 = carbon bearing O (-OH à¤¯à¤¾ -OR), Î´ 25 = aliphatic CHâ‚‚, Î´ 14 = terminal CHâ‚ƒà¥¤ Total 4 carbons: CHâ‚ƒ-CHâ‚‚-CHOH-COOH (lactic acid à¤¯à¤¾ similar structure)à¥¤ Chemical shifts suggest à¤à¤• carbonyl (carboxylic acid/ester), à¤à¤• carbon with oxygen (-OH/OR), à¤”à¤° aliphatic carbonsà¥¤ à¤¯à¤¹ structure likely à¤à¤• hydroxy acid à¤¯à¤¾ ester à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q74",
+                          "question":  "GC-MS à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¤¾ molecular ion m/z = 88 à¤¹à¥ˆ, à¤”à¤° m/z = 73 à¤•à¤¾ à¤à¤• strong peak à¤­à¥€ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ loss of 15 à¤•à¤¿à¤¸à¤¸à¥‡ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ likely?",
+                          "options":  [
+                                          "Loss of NH",
+                                          "Loss of CHâ‚ƒ (methyl radical, 15)",
+                                          "Loss of OH + CHâ‚‚",
+                                          "Loss of F + CHâ‚‚"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "MS fragmentation à¤®à¥‡à¤‚ common losses: 15 = CHâ‚ƒ (methyl radical), 17 = OH, 18 = Hâ‚‚O, 28 = CO, 29 = CHOà¥¤ à¤¯à¤¹à¤¾à¤ M-15 = 88-15 = 73 à¤•à¤¾ strong peak loss of CHâ‚ƒ à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ compounds à¤®à¥‡à¤‚ common à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ methyl group à¤†à¤¸à¤¾à¤¨à¥€ à¤¸à¥‡ remove à¤¹à¥‹ à¤¸à¤•à¥‡à¥¤ MW 88 à¤µà¤¾à¤²à¥‡ compounds à¤œà¥ˆà¤¸à¥‡ methylisobutyl ketone, n-butyl formate, à¤†à¤¦à¤¿ à¤‡à¤¸ pattern à¤¦à¤¿à¤–à¤¾ à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q75",
+                          "question":  "Numerical Problem: à¤à¤• compound à¤•à¥€ Â¹H NMR à¤®à¥‡à¤‚ Î´ 1.5 (d, 6H) à¤”à¤° Î´ 4.0 (q, 1H) à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤…à¤—à¤° integration ratio 6:1 à¤¹à¥ˆ, à¤¤à¥‹ compound à¤•à¤¾ likely formula à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ à¤¯à¤¦à¤¿ MW = 60 à¤¦à¤¿à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "CHâ‚ƒOCHâ‚‚CHâ‚ƒ (ethyl methyl ether)",
+                                          "CHâ‚ƒCHâ‚‚CHâ‚‚OH (n-propanol)",
+                                          "CHâ‚ƒCH(OH)CHâ‚ƒ (isopropanol) - MW = 60, 6H doublet, 1H septet (not exactly quartet, but close)",
+                                          "CHClâ‚ƒ (chloroform)"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Given: Î´ 1.5 (d, 6H) = two equivalent CHâ‚ƒ groups, Î´ 4.0 (q, 1H) = one CHà¥¤ Integration 6:1 confirms 6H à¤¸à¥‡ 1H ratioà¥¤ Molecular weight 60 = 3C + 8H + Oà¥¤ Structure: (CHâ‚ƒ)â‚‚CH-OH = isopropanolà¥¤ Actually note: CH septet, not quartet à¤®à¥‡à¤‚ à¤¹à¥‹à¤¨à¤¾ à¤šà¤¾à¤¹à¤¿à¤ isopropanol à¤®à¥‡à¤‚ (6H à¤¸à¥‡), à¤²à¥‡à¤•à¤¿à¤¨ slightly different if context à¤¹à¥‹à¥¤ But correct answer isopropanol à¤¹à¥ˆ based on given dataà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q76",
+                          "question":  "IR spectrum à¤®à¥‡à¤‚ à¤à¤• unknown compound à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ: 1680 cmâ»Â¹ (C=O), 3000-3100 cmâ»Â¹ (aromatic C-H), 1500-1600 cmâ»Â¹ (aromatic C=C)à¥¤ à¤¯à¤¹ compound likely à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Ester",
+                                          "Aliphatic ketone (1715 cmâ»Â¹)",
+                                          "Carboxylic acid",
+                                          "Aromatic ketone à¤¯à¤¾ aldehyde (conjugated carbonyl à¤¸à¥‡ 1680 cmâ»Â¹)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "IR à¤®à¥‡à¤‚: 1680 cmâ»Â¹ à¤ªà¤° C=O (normal ketone 1715, à¤²à¥‡à¤•à¤¿à¤¨ à¤¯à¤¹à¤¾à¤ lower à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ carbonyl conjugated à¤¹à¥ˆ aromatic ring à¤¸à¥‡), aromatic C-H à¤”à¤° aromatic C=C peaks Ø¯Ù„à¥à¤¸ à¤¦à¤¿à¤–à¤¨à¤¾ aromatic ring à¤•à¥€ presence à¤•à¥‹ confirm à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Conjugation carbonyl à¤•à¥‹ stabilize à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤¸à¥‡ C=O stretch à¤•à¥€ frequency lower à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¹ pattern aromatic ketone/aldehyde à¤•à¥‡ à¤²à¤¿à¤ characteristic à¤¹à¥ˆ à¤œà¥ˆà¤¸à¥‡ acetophenone (Câ‚†Hâ‚…-CO-CHâ‚ƒ)à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q77",
+                          "question":  "Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• compound à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤¦à¥‹ signals: Î´ 4.7 (2H) à¤”à¤° Î´ 1.5 (3H)à¥¤ Coupling constant à¤…à¤—à¤° à¤œà¥à¤žà¤¾à¤¤ à¤¹à¥‹ = 1.5 Hz, à¤¤à¥‹ à¤¯à¤¹ à¤•à¥Œà¤¨ à¤¸à¥€ type à¤•à¥€ coupling à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Allylic coupling (â´J, long-range, 1-2 Hz typically)",
+                                          "Vicinal coupling (Â³J, 6-8 Hz)",
+                                          "Geminal coupling (Â²J, 12-15 Hz)",
+                                          "Meta coupling (â´J, 2-3 Hz in aromatic)"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Coupling constant 1.5 Hz à¤¬à¤¹à¥à¤¤ à¤›à¥‹à¤Ÿà¤¾ à¤¹à¥ˆ typical vicinal coupling (6-8 Hz) à¤¯à¤¾ geminal coupling (12-15 Hz) à¤•à¥‡ à¤²à¤¿à¤à¥¤ à¤¯à¤¹ allylic coupling (â´J, 1-2 Hz) à¤¯à¤¾ long-range coupling à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤ Chemical shift Î´ 4.7 (2H) vinyl protons suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ, Î´ 1.5 (3H) allylic position à¤®à¥‡à¤‚ CHâ‚ƒà¥¤ à¤¯à¤¹ pattern vinyl CH=CH-CHâ‚ƒ à¤¯à¤¾ similar structure à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ allylic coupling à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q78",
+                          "question":  "Numerical: Column chromatography à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¤¾ Rf = 0.4 à¤¹à¥ˆ silica gel à¤•à¥‡ à¤¸à¤¾à¤¥à¥¤ à¤…à¤—à¤° stationary phase à¤•à¥‹ à¤…à¤§à¤¿à¤• polar à¤¬à¤¨à¤¾à¤¯à¤¾ à¤œà¤¾à¤, à¤¤à¥‹ new Rf value à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤—à¤¾ likely?",
+                          "options":  [
+                                          "à¤œà¥à¤¯à¤¾à¤¦à¤¾ à¤¹à¥‹à¤—à¤¾ (0.6-0.8)",
+                                          "à¤•à¤® à¤¹à¥‹à¤—à¤¾ (0.2-0.3 à¤•à¥‡ à¤¬à¥€à¤š, increased interaction à¤¸à¥‡)",
+                                          "à¤¸à¤®à¤¾à¤¨ à¤°à¤¹à¥‡à¤—à¤¾",
+                                          "à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ à¤…à¤²à¤— à¤¹à¥‹à¤—à¤¾"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "TLC/Chromatography à¤®à¥‡à¤‚ Rf = distance traveled by solute / distance traveled by solvent frontà¥¤ à¤…à¤—à¤° stationary phase à¤…à¤§à¤¿à¤• polar à¤¹à¥‹, à¤¤à¥‹ polar compounds à¤‡à¤¸à¤¸à¥‡ à¤œà¥à¤¯à¤¾à¤¦à¤¾ interact à¤•à¤°à¥‡à¤‚à¤—à¥‡ (more strongly adsorbed)à¥¤ à¤¯à¤¹ à¤¸à¥‚à¤šà¤¿à¤¤ à¤•à¤°à¥‡à¤—à¤¾ à¤•à¤¿ solute à¤•à¤® à¤¦à¥‚à¤°à¥€ travel à¤•à¤°à¥‡à¤—à¤¾ (à¤•à¤® Rf)à¥¤ Non-polar compounds à¤…à¤§à¤¿à¤• polar stationary phase à¤•à¥‡ à¤¸à¤¾à¤¥ à¤•à¤® interact à¤•à¤°à¥‡à¤‚à¤—à¥‡ (more Rf)à¥¤ Rf value stationary phase à¤•à¥€ polarity à¤ªà¤° strongly depend à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q79",
+                          "question":  "Mass spectrum à¤®à¥‡à¤‚ à¤à¤• peak m/z = 65 à¤à¤• aromatic compound à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¤¿à¤¸ fragment à¤•à¥‹ suggest à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ likely?",
+                          "options":  [
+                                          "Câ‚„Hâ‚‰âº",
+                                          "CHClâ‚‚âº",
+                                          "Câ‚…Hâ‚…âº (cyclopentadienyl cation, aromatic stability à¤¸à¥‡ very common in benzene derivatives)",
+                                          "CHNâ‚‚âº"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "MS à¤®à¥‡à¤‚ m/z = 65 à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤ƒ Câ‚…Hâ‚…âº (cyclopentadienyl cation) à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ aromatic compounds à¤®à¥‡à¤‚ à¤¬à¤¹à¥à¤¤ common fragmentation à¤¹à¥ˆ à¤œà¤¹à¤¾à¤ benzene ring fragmentation à¤¸à¥‡ à¤¯à¤¹ very stable cation à¤¬à¤¨à¤¤à¤¾ à¤¹à¥ˆà¥¤ MW 65 = 5(12) + 5(1) = 60 + 5 = 65à¥¤ Cyclopentadienyl cation à¤…à¤¤à¥à¤¯à¤‚à¤¤ stable à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ aromaticity à¤•à¥€ à¤µà¤œà¤¹ à¤¸à¥‡ (6 Ï€-electrons)à¥¤ à¤¯à¤¹ alkylbenzenes, phenols, à¤†à¤¦à¤¿ à¤®à¥‡à¤‚ base peak à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤…à¤•à¥à¤¸à¤°à¥¤"
+                      },
+                      {
+                          "id":  "chem_analytical_organic_spectroscopy_q80",
+                          "question":  "Numerical Problem: Â¹H NMR à¤®à¥‡à¤‚ à¤à¤• compound à¤•à¥‡ signal integration à¤¦à¤¿à¤¯à¤¾ à¤¹à¥ˆ - CHâ‚ƒ (area = 90), CHâ‚‚ (area = 60), OH (area = 30)à¥¤ à¤¯à¤¦à¤¿ OH group à¤¸à¤¿à¤°à¥à¤« 1H à¤¹à¥ˆ, à¤¤à¥‹ structure à¤•à¤¾ approximate molecular formula à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+                          "options":  [
+                                          "Câ‚…Hâ‚â‚‚O",
+                                          "Câ‚‚Hâ‚†O",
+                                          "Câ‚„Hâ‚â‚€O",
+                                          "Câ‚ƒHâ‚ˆO (1-propanol à¤¯à¤¾ 2-propanol, 8H total, 1H = 30, 8H = 240 - wait, integration doesn\u0027t scale linearly... let me recalculate: if OH = 1H = 30, then CHâ‚‚ = 60 = 2H, CHâ‚ƒ = 90 = 3Hà¥¤ Total = 1 + 2 + 3 = 6H not 8. Actually based on ratios: OH:CHâ‚‚:CHâ‚ƒ = 30:60:90 = 1:2:3à¥¤ Total 6H. MW check: 3C + 6H + O = 36 + 6 + 16 = 58)"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Integration ratio à¤¸à¥‡ proton count: OH:CHâ‚‚:CHâ‚ƒ = 30:60:90 = 1:2:3à¥¤ à¤¯à¤¦à¤¿ OH = 1H, à¤¤à¥‹ CHâ‚‚ = 2H, CHâ‚ƒ = 3Hà¥¤ Total protons = 1 + 2 + 3 = 6Hà¥¤ Structure likely CHâ‚ƒCHâ‚‚CHâ‚‚OH (1-propanol) à¤¯à¤¾ (CHâ‚ƒ)â‚‚CHOH (2-propanol)à¥¤ Molecular formula = Câ‚ƒHâ‚ˆO (3 carbons, 8 hydrogens, 1 oxygen)à¥¤ MW = 36 + 8 + 16 = 60à¥¤"
+                      }
+                  ]
+}

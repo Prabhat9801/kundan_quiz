@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u1",
+  "unitName": "Atomic Structure and Chemical Bonding",
+  "topic": "hybridization_geometry",
+  "topicName": "Hybridization & Molecular Geometry",
+  "questions": [
+    {
+      "id": "chem_hybridization_geometry_q1",
+      "question": "Methane (CH4) molecule mein central carbon atom kis type ka hybridization dikhata hai aur uski molecular geometry kya hai?",
+      "options": [
+        "sp2, trigonal planar",
+        "sp3d, trigonal bipyramidal",
+        "sp, linear",
+        "sp3, tetrahedral"
+      ],
+      "correctIndex": 3,
+      "explanation": "Carbon apne 4 valence electrons se 4 H atoms ke saath 4 equivalent sigma bonds banata hai, koi lone pair nahi hota, isliye 1 s aur 3 p orbitals mix hokar 4 sp3 hybrid orbitals banate hain jo tetrahedral geometry (bond angle 109.5 degree) deta hai. Option A (sp2) 3 sigma bonds wale planar systems ke liye hai, option C (sp) 2 sigma bonds wale linear molecules ke liye hai, aur option D (sp3d) 5 bonding domains wale molecules (jaise PCl5) ke liye hota hai — CH4 mein sirf 4 sigma bonds hain, isliye ye teen options fit nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q2",
+      "question": "SF4 molecule mein sulphur atom ka hybridization aur uska characteristic molecular shape kya hai?",
+      "options": [
+        "sp3d, trigonal bipyramidal",
+        "sp3, tetrahedral",
+        "sp3d2, square pyramidal",
+        "sp3d, see-saw"
+      ],
+      "correctIndex": 3,
+      "explanation": "S ke around 4 bond pairs (S-F) aur 1 lone pair hote hain, total 5 electron domains, isliye hybridization sp3d hoti hai jisme electron geometry trigonal bipyramidal hoti hai. Lone pair equatorial position occupy karta hai (kam repulsion ke liye), jisse actual molecular shape distorted tetrahedron ban jaati hai jise see-saw shape kehte hain. Option A electron domain geometry hai lekin molecular shape nahi, option C 6 domains ke liye hota hai (jaise BrF5), aur option D lone pair ko ignore karta hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q3",
+      "question": "NH3 molecule mein nitrogen atom ka hybridization state aur molecular shape kya hoga, jab is par ek lone pair bhi present hai?",
+      "options": [
+        "sp3, trigonal pyramidal",
+        "sp2, trigonal planar",
+        "sp3, tetrahedral",
+        "sp3d, see-saw"
+      ],
+      "correctIndex": 0,
+      "explanation": "N ke around 3 bond pairs (N-H) aur 1 lone pair hote hain, total 4 electron domains, isliye hybridization sp3 hota hai. Lone pair ek corner occupy karta hai, isliye actual molecular shape tetrahedral electron geometry se derive hoti hui trigonal pyramidal ban jaati hai. Option B (sp2) sirf 3 domains ke liye sahi hota, option C (sp3 tetrahedral) tab hota jab lone pair na ho (jaise CH4), aur option D (see-saw) 5 domains wale AX4E1 systems (jaise SF4) ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q4",
+      "question": "ClF3 molecule mein chlorine atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3, trigonal pyramidal",
+        "sp2, trigonal planar",
+        "sp3d2, square planar",
+        "sp3d, T-shaped"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cl ke around 3 bond pairs (Cl-F) aur 2 lone pairs hote hain, total 5 electron domains, isliye hybridization sp3d hoti hai. Electron geometry trigonal bipyramidal hoti hai jisme dono lone pairs equatorial positions occupy karte hain (minimum repulsion ke liye), jisse 3 F atoms T-shaped arrangement mein reh jaate hain. Option A 4 domains me 1 lone pair ke liye hota hai, option C 6 domains ke liye (jaise XeF4), aur option D 3 domains me zero lone pair ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q5",
+      "question": "XeOF4 molecule mein Xe atom ka hybridization aur shape determine karne ke liye electron domains kaise count kiye jaate hain, aur final answer kya hai?",
+      "options": [
+        "1 Xe=O (1 domain) + 4 Xe-F (4 domains) + 0 lone pair = 5 domains, isliye sp3d, trigonal bipyramidal",
+        "4 Xe-F (4 domains) + 1 lone pair = 5 domains (O atom count nahi hota), isliye sp3d, see-saw",
+        "1 Xe=O (1 domain) + 4 Xe-F (4 domains) + 2 lone pairs = 7 domains, isliye sp3d3, pentagonal bipyramidal",
+        "1 Xe=O (1 domain) + 4 Xe-F (4 domains) + 1 lone pair = 6 domains, isliye sp3d2, square pyramidal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiple bond (Xe=O) hybridization counting mein ek single electron domain ki tarah count hoti hai. XeOF4 mein Xe ke around domains = 1 (Xe=O) + 4 (Xe-F) + Xe par bacha hua 1 lone pair = total 6 electron domains. Isliye hybridization sp3d2 hoti hai; octahedral electron geometry mein lone pair ek position occupy karta hai, jisse molecular shape square pyramidal ban jaata hai. Options A aur D galat tarah se O ya lone pair ko ignore karte hain, aur option C extra lone pair add kar deta hai jo actual electron count se match nahi karta."
+    },
+    {
+      "id": "chem_hybridization_geometry_q6",
+      "question": "H2O molecule mein oxygen atom ka hybridization aur uska experimentally measured bond angle (approx) kya hai?",
+      "options": [
+        "sp3, approx 104.5 degree",
+        "sp2, approx 120 degree",
+        "sp3, approx 90 degree",
+        "sp, approx 180 degree"
+      ],
+      "correctIndex": 0,
+      "explanation": "O ke around 2 bond pairs aur 2 lone pairs hote hain (total 4 electron domains), isliye hybridization sp3 hota hai aur ideal tetrahedral angle 109.5 degree hota hai. Do lone pairs ki strong lp-lp aur lp-bp repulsion ki wajah se actual H-O-H bond angle compress hokar approx 104.5 degree ho jaata hai. Option A galat angle deta hai, option B sp2 (120 degree) trigonal planar systems ke liye hota hai jinme lone pair effect alag hota hai, aur option D sp linear molecules (jaise CO2) ke liye hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q7",
+      "question": "XeF2 molecule mein xenon atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3d, linear",
+        "sp3, bent",
+        "sp3d, T-shaped",
+        "sp3d2, square planar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xe ke around 2 bond pairs (Xe-F) aur 3 lone pairs hote hain, total 5 electron domains, isliye hybridization sp3d hoti hai. Trigonal bipyramidal electron geometry mein sabhi 3 lone pairs equatorial positions occupy kar lete hain (minimum lp-lp repulsion ke liye), jisse dono F atoms axial positions par reh jaate hain aur molecule linear (180 degree) ban jaata hai. Option A galat domain distribution hai, option B 4 domains ke liye, aur option D 6 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q8",
+      "question": "Gaseous BeCl2 molecule mein central Be atom kis hybridization se apna linear shape banata hai?",
+      "options": [
+        "sp",
+        "sp2",
+        "sp3",
+        "sp3d2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Be ke valence shell mein sirf 2 electrons hote hain jo 2 Cl atoms ke saath 2 sigma bonds banane ke liye excite hokar 1 s aur 1 p orbital se sp hybrid orbitals banate hain, jisse 180 degree bond angle wala linear shape milta hai. Option A (sp3) 4 domains ke liye hota hai, option B (sp2) 3 domains ke liye, aur option D (sp3d2) 6 domains wale octahedral molecules (jaise SF6) ke liye hota hai — BeCl2 mein sirf 2 bonding domains hain aur koi lone pair nahi hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q9",
+      "question": "XeF4 molecule mein xenon atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3d2, square planar",
+        "sp3d, see-saw",
+        "sp3d2, octahedral",
+        "sp3, tetrahedral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xe ke around 4 bond pairs (Xe-F) aur 2 lone pairs hote hain, total 6 electron domains, isliye hybridization sp3d2 hoti hai. Octahedral electron geometry mein dono lone pairs opposite (axial) positions occupy kar lete hain (minimum lp-lp repulsion ke liye), jisse 4 F atoms ek hi plane mein reh jaate hain aur molecule square planar ban jaata hai. Option A tab hota jab lone pairs zero ho (jaise SF6), aur options B, D galat domain counts hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q10",
+      "question": "XeO3 molecule mein Xe atom ka hybridization aur shape kya hoga, jab Xe teen O atoms ke saath double bonds banata hai?",
+      "options": [
+        "3 Xe=O (3 domains) + 0 lone pair = 3 domains, sp2, trigonal planar",
+        "3 Xe=O (3 domains) + 3 lone pairs = 6 domains, sp3d2, square pyramidal",
+        "3 Xe=O (3 domains) + 2 lone pairs = 5 domains, sp3d, T-shaped",
+        "3 Xe=O (3 domains) + 1 lone pair = 4 domains, sp3, pyramidal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Xe ke 8 valence electrons mein se 3 Xe=O double bonds ke domains banate hue bacha hua electrons 1 lone pair banate hain. Isliye total electron domains = 3 bonding domains + 1 lone pair = 4, jo sp3 hybridization deta hai. Tetrahedral electron geometry mein lone pair ek corner occupy karta hai, jisse molecular shape pyramidal (NH3 jaisi trigonal pyramidal) ban jaati hai. Option A lone pair ko ignore karta hai, aur options C, D extra lone pairs add karte hain jo Xe ke actual valence electron count se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q11",
+      "question": "BF3 molecule mein boron atom ka hybridization state aur molecular geometry kya hogi?",
+      "options": [
+        "sp, linear",
+        "sp3d, trigonal bipyramidal",
+        "sp3, tetrahedral",
+        "sp2, trigonal planar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Boron ke around 3 bond pairs (B-F) hote hain aur koi lone pair nahi hota, isliye 1 s aur 2 p orbitals mix hokar 3 sp2 hybrid orbitals banate hain jo trigonal planar geometry (bond angle 120 degree) deta hai. Option A sirf 2 domains ke liye hota hai, option C 4 domains (jaise CH4) ke liye, aur option D 5 domains wale molecules ke liye hota hai — BF3 mein exactly 3 bonding domains aur zero lone pair hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q12",
+      "question": "XeF6 molecule mein xenon atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3d3, distorted octahedral",
+        "sp3d2, octahedral",
+        "sp3d3, pentagonal bipyramidal",
+        "sp3d, see-saw"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xe ke around 6 bond pairs (Xe-F) aur 1 lone pair hote hain, total 7 electron domains, isliye hybridization sp3d3 hoti hai. 7 domains ka ideal arrangement pentagonal bipyramidal hota hai, lekin lone pair ki presence ki wajah se ek face ko distort kar deti hai, jisse actual molecular shape ek distorted (irregular) octahedron ban jaata hai. Option B lone pair ko ignore karta hai, option C IF7 (0 lone pair, 7 bond pairs) ke liye sahi hota, aur option D sirf 5 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q13",
+      "question": "VSEPR (Valence Shell Electron Pair Repulsion) theory ka basic postulate kya kehta hai molecular shape decide karne ke baare mein?",
+      "options": [
+        "Sirf central atom ki electronegativity hi molecular shape decide karti hai",
+        "Sirf bond length hi molecular geometry decide karti hai",
+        "Molecular shape hamesha molecular mass par depend karti hai",
+        "Central atom ke around electron pairs ek-doosre se repel karte hain aur maximum possible distance par arrange hote hain, jisse molecular geometry decide hoti hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "VSEPR theory ke anusaar, central atom ke valence shell mein present electron pairs (bond pairs aur lone pairs) ek-doosre ko electrostatically repel karte hain, isliye ye jitna possible ho sake utni maximum distance par arrange hote hain taki repulsion minimum ho, aur isi arrangement se molecule ki three-dimensional geometry decide hoti hai. Option A, C aur D incomplete/incorrect factors hain jo actual VSEPR postulate nahi represent karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q14",
+      "question": "BrF5 molecule mein bromine atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3d2, square pyramidal",
+        "sp3d, see-saw",
+        "sp3d2, octahedral",
+        "sp3d3, pentagonal bipyramidal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Br ke around 5 bond pairs (Br-F) aur 1 lone pair hote hain, total 6 electron domains, isliye hybridization sp3d2 hoti hai. Octahedral electron geometry mein lone pair ek position occupy karta hai, jisse baaki 5 F atoms square pyramidal arrangement mein reh jaate hain. Option A lone pair ko ignore karta hai, option B 5 domains ke liye hota hai, aur option D 7 domains ke liye hota hai (jaise IF7)."
+    },
+    {
+      "id": "chem_hybridization_geometry_q15",
+      "question": "XeO2F2 molecule mein Xe atom ka hybridization aur shape kya hoga? (2 Xe=O double bonds aur 2 Xe-F single bonds)",
+      "options": [
+        "4 bonding domains + 0 lone pair = 4, sp3, tetrahedral",
+        "4 bonding domains + 1 lone pair = 5, sp3d, T-shaped",
+        "4 bonding domains + 2 lone pairs = 6, sp3d2, square planar",
+        "4 bonding domains + 1 lone pair = 5, sp3d, see-saw"
+      ],
+      "correctIndex": 3,
+      "explanation": "XeO2F2 mein bonding domains = 2 (Xe=O, har double bond ek domain) + 2 (Xe-F) = 4, aur Xe par bacha hua electrons 1 lone pair banate hain. Isliye total electron domains = 5, jo sp3d hybridization deta hai. Trigonal bipyramidal electron geometry mein lone pair ek equatorial position occupy karta hai, jisse molecular shape SF4 jaisi see-saw ban jaati hai. Option A lone pair ko ignore karta hai, option C extra lone pair add karta hai, aur option D galat shape assign karta hai (T-shaped 2 lone pairs ke liye hota hai, na ki 1 ke liye)."
+    },
+    {
+      "id": "chem_hybridization_geometry_q16",
+      "question": "VSEPR theory ke anusaar electron pair repulsions ki relative strength ka sahi decreasing order kya hai?",
+      "options": [
+        "lone pair-lone pair > lone pair-bond pair > bond pair-bond pair",
+        "lone pair-lone pair > bond pair-bond pair > lone pair-bond pair",
+        "bond pair-bond pair > lone pair-bond pair > lone pair-lone pair",
+        "lone pair-bond pair > lone pair-lone pair > bond pair-bond pair"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lone pairs sirf ek nucleus se attract hote hain isliye unka electron cloud diffuse aur spread out hota hai, jisse unki repulsion sabse strong hoti hai. Bond pairs do nuclei ke beech me localize hote hain isliye unki repulsion sabse kam hoti hai. Isliye sahi order hai: lone pair-lone pair (sabse strong) > lone pair-bond pair (medium) > bond pair-bond pair (sabse weak). Options A, B aur D is fundamental order ko galat sequence me present karte hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q17",
+      "question": "IF7 molecule mein iodine atom ka hybridization aur molecular geometry kya hai?",
+      "options": [
+        "sp3d2, octahedral",
+        "sp3d3, distorted octahedral",
+        "sp3d, trigonal bipyramidal",
+        "sp3d3, pentagonal bipyramidal"
+      ],
+      "correctIndex": 3,
+      "explanation": "I ke around 7 bond pairs (I-F) hote hain aur koi lone pair nahi hota, isliye 1 s, 3 p aur 3 d orbitals mix hokar 7 sp3d3 hybrid orbitals banate hain jo pentagonal bipyramidal geometry deta hai — ek equatorial pentagon (5 F atoms, approx 72 degree apart) aur 2 axial F atoms. Option A 6 domains ke liye, option C 5 domains ke liye, aur option D XeF6 (1 lone pair ke saath) ke liye hota hai — IF7 mein lone pair zero hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q18",
+      "question": "PCl5 molecule mein phosphorus atom ka hybridization aur molecular geometry kya hai?",
+      "options": [
+        "sp3, tetrahedral",
+        "sp2, trigonal planar",
+        "sp3d2, octahedral",
+        "sp3d, trigonal bipyramidal"
+      ],
+      "correctIndex": 3,
+      "explanation": "P ke around 5 bond pairs (P-Cl) hote hain aur koi lone pair nahi hota, isliye 1 s, 3 p aur 1 d orbital mix hokar 5 sp3d hybrid orbitals banate hain, jisse trigonal bipyramidal geometry milti hai jisme 3 equatorial bonds (120 degree apart) aur 2 axial bonds hote hain. Option A 4 domains ke liye, option C 6 domains ke liye, aur option D 3 domains ke liye hota hai — PCl5 mein exactly 5 bonding domains hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q19",
+      "question": "I3- (triiodide) ion mein central iodine atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3, bent",
+        "sp2, trigonal planar",
+        "sp3d2, square planar",
+        "sp3d, linear"
+      ],
+      "correctIndex": 3,
+      "explanation": "I3- mein central I atom ke around 2 bond pairs (dono terminal I atoms ke saath) aur 3 lone pairs hote hain (total valence electron counting se: central I ke 7 electrons + 2 bonding electrons terminal atoms se + 1 extra electron negative charge ke liye = 10 electrons = 5 pairs, jisme 2 bond pairs aur 3 lone pairs), total 5 electron domains, isliye hybridization sp3d hoti hai. 3 lone pairs equatorial positions occupy karte hain, jisse dono I atoms axial position mein reh jaate hain aur ion linear ban jaata hai. Options A, C aur D galat domain distributions hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q20",
+      "question": "XeF5- ion mein central Xe atom ka hybridization aur uska unusual molecular shape kya hai, jab is par 5 bond pairs aur 2 lone pairs hain?",
+      "options": [
+        "sp3d2, square pyramidal",
+        "sp3d2, octahedral",
+        "sp3d3, pentagonal bipyramidal",
+        "sp3d3, pentagonal planar"
+      ],
+      "correctIndex": 3,
+      "explanation": "XeF5- mein Xe ke around 5 bond pairs (Xe-F) aur 2 lone pairs hote hain, total 7 electron domains, isliye hybridization sp3d3 hoti hai. In 7 domains mein dono lone pairs axial-jaisi positions (ek dusre se 180 degree, plane ke perpendicular) occupy kar lete hain, jisse baaki 5 F atoms ek hi plane mein symmetric pentagon banate hain — ye ek rare exception hai jaha molecule perfectly pentagonal planar hota hai. Option A 6 domains ke liye hota hai, option C 0 lone pair (jaise IF7) ke liye, aur option D 6 domains me zero lone pair ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q21",
+      "question": "SF6 molecule mein sulphur atom ka hybridization aur molecular geometry kya hai?",
+      "options": [
+        "sp3d2, octahedral",
+        "sp2, trigonal planar",
+        "sp3d, trigonal bipyramidal",
+        "sp3, tetrahedral"
+      ],
+      "correctIndex": 0,
+      "explanation": "S ke around 6 bond pairs (S-F) hote hain aur koi lone pair nahi hota, isliye 1 s, 3 p aur 2 d orbitals mix hokar 6 sp3d2 hybrid orbitals banate hain jo octahedral geometry (sabhi bond angles 90 degree) deta hai. Option A 5 domains ke liye hota hai, option B 3 domains ke liye, aur option D 4 domains ke liye — SF6 mein exactly 6 bonding domains hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q22",
+      "question": "ICl2- ion mein central iodine atom ka hybridization aur shape kya hai, jab is par 3 lone pairs present hain?",
+      "options": [
+        "sp3d, T-shaped",
+        "sp3d2, square planar",
+        "sp3, trigonal pyramidal",
+        "sp3d, linear"
+      ],
+      "correctIndex": 3,
+      "explanation": "ICl2- mein central I ke around 2 bond pairs (I-Cl) aur 3 lone pairs hote hain, total 5 electron domains, isliye hybridization sp3d hoti hai. Trigonal bipyramidal electron geometry mein sabhi 3 lone pairs equatorial positions occupy kar lete hain (minimum repulsion ke liye), jisse dono Cl atoms axial position mein reh jaate hain aur ion linear (180 degree) ban jaata hai — ICl2- I3- ke saath isostructural hai. Option A 2 lone pairs ke liye hota hai (jaise ClF3), aur options C, D galat domain counts hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q23",
+      "question": "CO2 molecule mein central carbon atom ka hybridization determine karte waqt pi bonds ka kya role hota hai?",
+      "options": [
+        "Har pi bond alag se hybridization mein count hoti hai, isliye C sp3 hybridized hota hai",
+        "CO2 mein carbon koi hybridization nahi dikhata kyunki double bonds hoti hain",
+        "Sirf lone pairs hybridization decide karti hain, isliye C sp2 hybridized hota hai",
+        "Sigma bonds aur lone pairs hi hybridization decide karte hain; pi bonds ignore hoti hain, isliye C sp hybridized hota hai (2 sigma bonds, 0 lone pair)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hybridization sirf sigma bond framework aur lone pairs se decide hoti hai; pi bonds unhybridized p orbitals se bante hain aur count nahi hote. CO2 mein C ke 2 sigma bonds (dono O atoms se) hote hain aur zero lone pair, isliye electron domain count 2 hai, jo sp hybridization (linear, 180 degree) deta hai; baaki 2 pi bonds unhybridized p orbitals overlap se bante hain. Options A, C aur D pi bonds ko galat tarike se hybridization counting mein include karte hain ya concept ko hi reject karte hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q24",
+      "question": "SO2 molecule mein sulphur atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp2, trigonal planar (no lone pair)",
+        "sp, linear",
+        "sp3, trigonal pyramidal",
+        "sp2, bent (1 lone pair ke saath)"
+      ],
+      "correctIndex": 3,
+      "explanation": "SO2 mein S ke around 2 sigma bonds (2 S=O bonds, jinme pi bonds count nahi hoti) aur 1 lone pair hote hain, total 3 electron domains, isliye hybridization sp2 hoti hai. Trigonal planar electron geometry mein lone pair ek corner occupy karta hai, jisse molecule bent/angular shape (approx 119 degree) dikhata hai. Option A SO3 (lone pair zero) ke liye sahi hota hai, option C higher domain count ke liye hota hai, aur option D sirf 2 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q25",
+      "question": "SOCl2 (thionyl chloride) molecule mein central sulphur atom ka hybridization aur shape kya hoga? (S mein 1 S=O double bond, 2 S-Cl single bonds, aur 1 lone pair hai)",
+      "options": [
+        "3 bonding domains + 1 lone pair = 4, sp3, pyramidal",
+        "3 bonding domains + 0 lone pair = 3, sp2, trigonal planar",
+        "2 bonding domains + 2 lone pairs = 4, sp3, bent",
+        "3 bonding domains + 2 lone pairs = 5, sp3d, see-saw"
+      ],
+      "correctIndex": 0,
+      "explanation": "SOCl2 mein S ke around bonding domains = 1 (S=O) + 2 (S-Cl) = 3, aur S par 1 lone pair bacha rehta hai. Isliye total electron domains = 4, jo sp3 hybridization deta hai. Tetrahedral electron geometry mein lone pair ek corner occupy karta hai, jisse molecular shape pyramidal ban jaati hai. Option B lone pair ko ignore karta hai, aur options C, D galat bond/lone pair combinations hain jo SOCl2 ki actual Lewis structure se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q26",
+      "question": "Kisi bhi central atom ka steric number (jo uska hybridization decide karta hai) kaise calculate kiya jaata hai?",
+      "options": [
+        "Central atom par present sigma bonds ki number + lone pairs ki number se",
+        "Sirf sigma bonds ki number se",
+        "Sirf lone pairs ki number se",
+        "Molecule ke total atoms ki number se"
+      ],
+      "correctIndex": 0,
+      "explanation": "Steric number (jo hybridization type decide karta hai) = central atom ke around sigma bonds ki total number + us par present lone pairs ki total number. Pi bonds is count mein shamil nahi hoti. Isliye steric number 2 -> sp, 3 -> sp2, 4 -> sp3, 5 -> sp3d, 6 -> sp3d2. Options A aur B akele incomplete hain kyunki wo dono factors ko combine nahi karte, aur option D irrelevant factor hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q27",
+      "question": "SO3 molecule mein sulphur atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp2, bent",
+        "sp3, tetrahedral",
+        "sp2, trigonal planar (no lone pair)",
+        "sp, linear"
+      ],
+      "correctIndex": 2,
+      "explanation": "SO3 mein S ke around 3 sigma bonds (3 S=O bonds) hote hain aur koi lone pair nahi hota (S apne saare 6 valence electrons bonding mein use karta hai), total 3 electron domains, isliye hybridization sp2 hoti hai jo symmetric trigonal planar shape (120 degree) deta hai. Option A SO2 (1 lone pair ke saath) ke liye hota hai, option B 4 domains ke liye, aur option D 2 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q28",
+      "question": "Ek central atom ke around 2 bond pairs hain aur 0 lone pair hai (AX2 type). Iska molecular shape kya hoga?",
+      "options": [
+        "Bent/angular",
+        "Trigonal pyramidal",
+        "Trigonal planar",
+        "Linear"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jab electron domain geometry aur molecular geometry same ho (kyunki koi lone pair nahi hai), aur total 2 domains ho, to VSEPR theory ke anusaar dono bond pairs 180 degree par arrange hokar linear shape banate hain (jaise BeCl2, CO2). Option A (bent) tab hoti jab lone pairs bhi present hote (jaise H2O), aur options C, D higher domain count ke liye hote hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q29",
+      "question": "NO2- (nitrite) ion mein nitrogen atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp2, bent (approx 115 degree)",
+        "sp2, trigonal planar",
+        "sp, linear",
+        "sp3, trigonal pyramidal"
+      ],
+      "correctIndex": 0,
+      "explanation": "NO2- mein N ke around 2 sigma bonds (N-O bonds, resonance ke saath) aur 1 lone pair hote hain, total 3 electron domains, isliye hybridization sp2 hoti hai. Lone pair ek corner occupy karta hai isliye ion bent shape dikhata hai, jiska bond angle approx 115 degree hota hai. Option B lone pair zero hone par sahi hota (jaise NO3-), option C sirf 2 domains ke liye, aur option D 4 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q30",
+      "question": "POCl3 (phosphoryl chloride) molecule mein central phosphorus atom ka hybridization aur shape kya hoga? (P mein 1 P=O double bond aur 3 P-Cl single bonds hote hain, koi lone pair nahi)",
+      "options": [
+        "4 bonding domains + 0 lone pair = 4, sp3, tetrahedral",
+        "4 bonding domains + 1 lone pair = 5, sp3d, see-saw",
+        "3 bonding domains + 1 lone pair = 4, sp3, pyramidal",
+        "4 bonding domains + 0 lone pair = 4, sp3d, tetrahedral"
+      ],
+      "correctIndex": 0,
+      "explanation": "POCl3 mein P ke around bonding domains = 1 (P=O) + 3 (P-Cl) = 4, aur P par koi lone pair nahi bachta (P apne saare 5 valence electrons bonding mein use karta hai). Isliye total electron domains = 4, jo sp3 hybridization deta hai aur symmetric tetrahedral shape deta hai — SO4^2- ke isoelectronic/isostructural. Option B extra lone pair add karta hai, option C galat bond count deta hai, aur option D sp3d likhta hai jabki 4 domains ke liye hybridization sp3 hoti hai, sp3d nahi."
+    },
+    {
+      "id": "chem_hybridization_geometry_q31",
+      "question": "Central atom ke around 3 bond pairs hain aur 0 lone pair hai (AX3 type, jaise BF3). Molecular shape kya hoga?",
+      "options": [
+        "Trigonal pyramidal",
+        "Bent/angular",
+        "Trigonal planar",
+        "T-shaped"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 bonding domains aur zero lone pair hone par repulsion minimum karne ke liye teeno bond pairs 120 degree ke angle par ek hi plane mein arrange hote hain, jisse trigonal planar shape milti hai (BF3, SO3, CO3 2- jaise examples). Option A tab hoti jab 1 lone pair bhi present ho (jaise NH3), option B tab jab 2 lone pairs ho, aur option D 5 domains wale AX3E2 system (jaise ClF3) ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q32",
+      "question": "NO2+ (nitronium) ion mein nitrogen atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp2, bent",
+        "sp3d, T-shaped",
+        "sp3, trigonal pyramidal",
+        "sp, linear"
+      ],
+      "correctIndex": 3,
+      "explanation": "NO2+ mein N ke around sirf 2 sigma bonds hote hain aur koi lone pair nahi hota (yeh CO2 ke saath isoelectronic hai), total 2 electron domains, isliye hybridization sp hoti hai jo linear shape (180 degree) deta hai. Option A NO2- ya NO2 (lone pair present) ke liye hota hai, aur options C, D higher domain counts ke liye hote hain jo NO2+ ki simple linear structure se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q33",
+      "question": "Central atom ke around 4 bond pairs hain aur 0 lone pair hai (AX4 type, jaise CH4). Molecular geometry kya hogi?",
+      "options": [
+        "Square planar",
+        "Trigonal pyramidal",
+        "See-saw",
+        "Tetrahedral"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 bonding domains aur zero lone pair hone par sp3 hybridization se maximum separation ke liye 109.5 degree ka tetrahedral arrangement milta hai (CH4, SiF4, SO4 2- jaise examples). Option A (square planar) tab hoti hai jab 6 domains me 2 lone pairs ho (jaise XeF4), option C (see-saw) 5 domains me 1 lone pair (SF4) ke liye, aur option D 4 domains me 1 lone pair (NH3) ke liye hoti hai — yaha lone pair zero hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q34",
+      "question": "NO3- (nitrate) ion mein central nitrogen atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3, tetrahedral",
+        "sp2, bent",
+        "sp2, trigonal planar",
+        "sp, linear"
+      ],
+      "correctIndex": 2,
+      "explanation": "NO3- mein N ke around 3 sigma bonds (resonance-delocalized N-O bonds) hote hain aur koi lone pair nahi hota, total 3 electron domains, isliye hybridization sp2 hoti hai jo symmetric trigonal planar shape (120 degree) deta hai, jisme negative charge equally teen oxygen atoms par delocalized hota hai. Option A 4 domains ke liye, option B lone pair present hone par (jaise NO2-), aur option D 2 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q35",
+      "question": "Octahedral SF6 molecule mein central S atom ke around adjacent F-S-F bond angles mein kitne bond angles exactly 90 degree ke hote hain?",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Octahedral geometry mein 6 bonds hote hain jo 3 pairs of opposite (180 degree) bonds banate hain, aur baaki sabhi adjacent pairs 90 degree ka angle banate hain. Total possible unique pairs of bonds = 6C2 = 15, jinme 3 pairs opposite (180 degree) hote hain, isliye baaki 15 - 3 = 12 pairs adjacent (90 degree) hote hain. Isliye SF6 mein exactly 12 bond angles 90 degree ke hote hain. Option A, B aur D is systematic counting se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q36",
+      "question": "NH3 jaisa AX3E1 type molecule (3 bond pairs + 1 lone pair) kaunsa molecular shape dikhata hai?",
+      "options": [
+        "Trigonal pyramidal",
+        "Trigonal planar",
+        "Bent/angular",
+        "Tetrahedral"
+      ],
+      "correctIndex": 0,
+      "explanation": "AX3E1 arrangement mein electron domain geometry tetrahedral hoti hai (kyunki total 4 domains hain), lekin ek corner par lone pair hone ki wajah se molecular shape (sirf atoms ki position dekhte hue) trigonal pyramidal ban jaati hai, jaise NH3, PCl3 mein dekha jaata hai. Option B tab hoti jab lone pair zero ho, option C tab jab 2 lone pairs ho (jaise H2O), aur option D tab jab lone pair bhi zero ho aur 4 bond pairs ho."
+    },
+    {
+      "id": "chem_hybridization_geometry_q37",
+      "question": "CO3^2- (carbonate) ion mein central carbon atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3, tetrahedral",
+        "sp3d, see-saw",
+        "sp, linear",
+        "sp2, trigonal planar"
+      ],
+      "correctIndex": 3,
+      "explanation": "CO3^2- mein C ke around 3 sigma bonds (resonance-delocalized C-O bonds) hote hain aur koi lone pair nahi hota, total 3 electron domains, isliye hybridization sp2 hoti hai jo symmetric trigonal planar shape (120 degree) deta hai, jaisa NO3- aur SO3 mein bhi dekha jaata hai (sab isoelectronic species). Option A 4 domains ke liye, option C 2 domains ke liye, aur option D 5 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q38",
+      "question": "H2O jaisa AX2E2 type molecule (2 bond pairs + 2 lone pairs) kaunsa molecular shape dikhata hai?",
+      "options": [
+        "Linear",
+        "Trigonal pyramidal",
+        "Bent/angular (V-shaped)",
+        "Tetrahedral"
+      ],
+      "correctIndex": 2,
+      "explanation": "AX2E2 arrangement mein electron domain geometry tetrahedral hoti hai (total 4 domains), lekin 2 corners par lone pairs hone ki wajah se sirf 2 atoms ki relative position dekhne par molecular shape bent ya angular ban jaati hai, jaise H2O, OF2, H2S mein dekha jaata hai. Option A tab hoti jab lone pairs zero ho, option B tab jab sirf 1 lone pair ho, aur option D tab jab lone pairs zero ho."
+    },
+    {
+      "id": "chem_hybridization_geometry_q39",
+      "question": "SO4^2- (sulphate) ion mein central sulphur atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp2, trigonal planar",
+        "sp3, tetrahedral",
+        "sp3d, trigonal bipyramidal",
+        "sp3d2, octahedral"
+      ],
+      "correctIndex": 1,
+      "explanation": "SO4^2- mein S ke around 4 sigma bonds (4 S-O bonds) hote hain aur koi lone pair nahi hota, total 4 electron domains, isliye hybridization sp3 hoti hai jo symmetric tetrahedral shape (109.5 degree) deta hai. Option A 3 domains ke liye hota hai, aur options C, D higher domain counts ke liye hote hain jo sulphate ki structure se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q40",
+      "question": "Trigonal bipyramidal PCl5 molecule mein total kitne bond angles exactly 90 degree ke hote hain (axial-equatorial bonds ke beech)?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "PCl5 mein 2 axial bonds hote hain aur 3 equatorial bonds hote hain. Har axial bond har equatorial bond ke saath 90 degree ka angle banata hai, isliye total 90 degree wale angles = 2 (axial) x 3 (equatorial) = 6. (Isके alawa 3 equatorial-equatorial angles 120 degree ke hote hain aur 1 axial-axial angle 180 degree ka hota hai). Isliye sahi answer 6 hai, jo option B deta hai; options A, C aur D is calculation se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q41",
+      "question": "PCl5 jaisa AX5 type molecule (5 bond pairs, 0 lone pair) kaunsa molecular geometry dikhata hai?",
+      "options": [
+        "Octahedral",
+        "Trigonal bipyramidal",
+        "Square pyramidal",
+        "See-saw"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 bonding domains aur zero lone pair hone par sp3d hybridization se trigonal bipyramidal geometry milti hai, jisme 3 equatorial positions (120 degree apart) aur 2 axial positions (90 degree se equatorial) hoti hain. Option A 6 domains ke liye, option C 6 domains me 1 lone pair ke liye (jaise BrF5), aur option D 5 domains me 1 lone pair ke liye (jaise SF4) hota hai — yaha lone pair zero hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q42",
+      "question": "PO4^3- (phosphate) ion mein central phosphorus atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp3, tetrahedral",
+        "sp3d, trigonal bipyramidal",
+        "sp2, trigonal planar",
+        "sp3d2, octahedral"
+      ],
+      "correctIndex": 0,
+      "explanation": "PO4^3- mein P ke around 4 sigma bonds (4 P-O bonds) hote hain aur koi lone pair nahi hota, total 4 electron domains, isliye hybridization sp3 hoti hai jo symmetric tetrahedral shape (109.5 degree) deta hai, jaisa SO4^2- aur ClO4- mein bhi dekha jaata hai. Options B aur D higher domain counts ke liye hote hain, aur option C 3 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q43",
+      "question": "SF6 jaisa AX6 type molecule (6 bond pairs, 0 lone pair) kaunsa molecular geometry dikhata hai?",
+      "options": [
+        "Trigonal bipyramidal",
+        "Square pyramidal",
+        "Octahedral",
+        "Pentagonal bipyramidal"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 bonding domains aur zero lone pair hone par sp3d2 hybridization se octahedral geometry milti hai jisme sabhi 6 bond angles 90 degree hote hain aur koi lone pair distortion nahi hota. Option A 5 domains ke liye, option B 6 domains me 1 lone pair ke liye (jaise BrF5), aur option D 7 domains ke liye (jaise IF7) hota hai — yaha lone pair zero hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q44",
+      "question": "ClO4- (perchlorate) ion mein central chlorine atom ka hybridization aur molecular shape kya hai?",
+      "options": [
+        "sp2, trigonal planar",
+        "sp3d, see-saw",
+        "sp3, tetrahedral",
+        "sp3d2, square planar"
+      ],
+      "correctIndex": 2,
+      "explanation": "ClO4- mein Cl ke around 4 sigma bonds (4 Cl-O bonds) hote hain aur koi lone pair nahi hota, total 4 electron domains, isliye hybridization sp3 hoti hai jo symmetric tetrahedral shape (109.5 degree) deta hai — SO4^2- aur PO4^3- ke saath isoelectronic/isostructural. Option A 3 domains ke liye, option B 5 domains me 1 lone pair ke liye, aur option D 6 domains me 2 lone pairs ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q45",
+      "question": "NH3 (bond angle approx 107 degree) ke comparison mein NF3 (bond angle approx 102 degree) ka bond angle kam kyun hota hai, jabki F, H se zyada electronegative hai?",
+      "options": [
+        "F atoms N-F bonding orbitals mein zyada p-character khinch lete hain (Bent's rule), jisse N ka lone pair zyada s-character retain karta hai aur uska electron cloud N ke paas concentrated ho kar lp-bp repulsion badha deta hai",
+        "F ka size H se bada hone ki wajah se steric hindrance badh jaata hai",
+        "NF3 mein N sp2 hybridized ho jaata hai jabki NH3 mein sp3 hota hai",
+        "F-F repulsion N-H-N repulsion se zyada strong hoti hai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bent's rule ke anusaar, central atom apne bonding orbitals mein zyada p-character un substituents ki taraf direct karta hai jo zyada electronegative hote hain (taki bonding electrons un electronegative atoms ke paas rahe). F, H se kaafi zyada electronegative hai, isliye N-F bonds zyada p-character use karte hain, jisse N ka lone pair (jo bacha hua hybrid orbital mein hota hai) zyada s-character retain karta hai. Zyada s-character wala lone pair nucleus ke zyada paas concentrated hota hai, jisse uski lp-bp repulsion effectively strong ho jaati hai aur N-F bonds ko aur zyada compress kar deta hai (102 degree, NH3 ke 107 degree se bhi kam). Options B, C aur D actual accepted reasoning nahi hain — dono molecules N sp3 hybridized hi hote hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q46",
+      "question": "CH4 molecule ka H-C-H bond angle standard tetrahedral value ke around kitna hota hai?",
+      "options": [
+        "90 degree",
+        "120 degree",
+        "109.5 degree",
+        "180 degree"
+      ],
+      "correctIndex": 2,
+      "explanation": "CH4 mein carbon sp3 hybridized hota hai aur koi lone pair present nahi hoti, isliye chaaro C-H bonds bina kisi distortion ke ideal tetrahedral angle 109.5 degree par set hote hain. Option A octahedral geometry ke adjacent bonds ke liye hota hai, option B trigonal planar (sp2) ke liye, aur option D linear (sp) geometry ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q47",
+      "question": "[Ni(CN)4]2- complex diamagnetic hota hai (dsp2, square planar), jabki [NiCl4]2- paramagnetic hota hai (sp3, tetrahedral). Iska main reason kya hai?",
+      "options": [
+        "CN- weak field ligand hai jo electrons pair nahi karta",
+        "Cl- strong field ligand hai jo sabhi electrons pair kar deta hai",
+        "CN- strong field ligand hai jo Ni2+ ke unpaired 3d electrons ko pair karke inner d-orbital khali kar deta hai jisse dsp2 hybridization possible hoti hai, jabki weak field Cl- pairing nahi karwata isliye sp3 hybridization hoti hai",
+        "Ni ka oxidation state dono complexes mein different hota hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ni2+ (d8 configuration) mein 2 unpaired electrons hote hain. CN- ek strong field ligand hai jo bade crystal field splitting ki wajah se un unpaired electrons ko force-pair kar deta hai, jisse ek 3d orbital khali ho jaata hai aur wo 1 (n-1)d + 1 s + 2 p orbital mix hokar dsp2 hybridization se square planar, diamagnetic complex banata hai. Cl- ek weak field ligand hai jo pairing nahi karwata, isliye Ni2+ apne outer 4s aur 4p orbitals use karke sp3 hybridization se tetrahedral, paramagnetic complex banata hai. Options A, B aur D is fundamental ligand field concept ko galat represent karte hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q48",
+      "question": "BF3 molecule ka F-B-F bond angle kitna hota hai?",
+      "options": [
+        "109.5 degree",
+        "90 degree",
+        "180 degree",
+        "120 degree"
+      ],
+      "correctIndex": 3,
+      "explanation": "BF3 mein boron sp2 hybridized hai aur koi lone pair present nahi hai, isliye teeno B-F bonds symmetrical trigonal planar arrangement mein exactly 120 degree ka angle banate hain. Option A sp3 tetrahedral ke liye, option B octahedral adjacent bonds ke liye, aur option C sp linear geometry ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q49",
+      "question": "[Co(NH3)6]3+ complex ion mein cobalt atom ka hybridization state kya hota hai aur ye diamagnetic kyun hota hai?",
+      "options": [
+        "sp3d2 (outer orbital), paramagnetic",
+        "d2sp3 (inner orbital), diamagnetic kyunki strong field NH3 ligand sabhi 3d electrons pair karwa deta hai",
+        "sp3, paramagnetic",
+        "dsp2, diamagnetic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Co3+ (d6 configuration) mein NH3 jaisa strong field ligand hone par sabhi 6 electrons paired ho jaate hain, jisse 2 inner (n-1)d orbitals khali ho jaate hain jo 1 s aur 3 p orbitals ke saath mix hokar d2sp3 (inner orbital) hybridization banate hain. Ye octahedral geometry deta hai aur koi unpaired electron na hone ki wajah se complex diamagnetic hota hai. Option A weak field ligand (jaise F-) ke saath outer orbital complex ke liye hota hai, aur options C, D galat hybridization types hain jo octahedral 6-coordinate geometry se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q50",
+      "question": "XeF3+ cation mein central Xe atom ka hybridization aur shape kya hoga, jab is par 3 bond pairs aur 2 lone pairs hain (ClF3 ke isostructural)?",
+      "options": [
+        "sp3, trigonal pyramidal",
+        "sp3d, T-shaped",
+        "sp3d2, square pyramidal",
+        "sp2, trigonal planar"
+      ],
+      "correctIndex": 1,
+      "explanation": "XeF3+ mein Xe ke around 3 bond pairs (Xe-F) aur 2 lone pairs hote hain, total 5 electron domains, isliye hybridization sp3d hoti hai. Trigonal bipyramidal electron geometry mein dono lone pairs equatorial positions occupy karte hain (minimum repulsion), jisse 3 F atoms T-shaped arrangement mein reh jaate hain — ye neutral ClF3 ke saath isoelectronic/isostructural hota hai. Option A 4 domains ke liye hota hai, option C 6 domains ke liye, aur option D 3 domains me zero lone pair ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q51",
+      "question": "Gaseous BeCl2 molecule ka Cl-Be-Cl bond angle kitna hota hai?",
+      "options": [
+        "120 degree",
+        "109.5 degree",
+        "180 degree",
+        "90 degree"
+      ],
+      "correctIndex": 2,
+      "explanation": "BeCl2 mein Be sp hybridized hai (2 bond pairs, 0 lone pair), isliye dono Be-Cl bonds exactly opposite direction mein arrange hokar 180 degree ka linear angle banate hain, minimum repulsion ke liye. Option A trigonal planar (sp2) ke liye, option B tetrahedral (sp3) ke liye, aur option D octahedral adjacent bonds ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q52",
+      "question": "[CoF6]3- complex ion mein cobalt atom ka hybridization state kya hota hai aur ye paramagnetic kyun hota hai?",
+      "options": [
+        "d2sp3, diamagnetic",
+        "sp3d2 (outer orbital), paramagnetic kyunki weak field F- ligand electrons ko pair nahi karwata",
+        "sp3, paramagnetic",
+        "dsp2, diamagnetic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Co3+ (d6 configuration) mein F- ek weak field ligand hai jo bahut kam crystal field splitting deta hai, isliye electrons apne existing (n-1)d orbitals mein unpaired reh jaate hain (Hund's rule follow hoti hai) aur inner d orbitals available nahi hote hybridization ke liye. Isliye Co outer 4s, 4p, 4d orbitals use karke sp3d2 (outer orbital) hybridization se octahedral complex banata hai, jisme 4 unpaired electrons hone ki wajah se ye paramagnetic hota hai. Option A strong field ligand ([Co(NH3)6]3+) ke liye hota hai, aur options C, D galat hybridization types hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q53",
+      "question": "NH3 mein H-N-H bond angle ideal tetrahedral value 109.5 degree se kam hokar approx 107 degree kyun ho jaata hai?",
+      "options": [
+        "Kyunki N ka size chota hai",
+        "Kyunki lone pair ki electron cloud bond pairs se zyada space occupy karti hai aur unhe strongly repel karke paas laati hai",
+        "Kyunki N-H bond length bahut lambi hoti hai",
+        "Kyunki hydrogen atoms bahut heavy hote hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nitrogen ka lone pair sirf ek nucleus se attract hota hai isliye uska electron cloud diffuse hota hai aur bond pairs ke comparison mein zyada space occupy karta hai. Is lone pair-bond pair repulsion strong hone ki wajah se teen N-H bond pairs thoda paas aa jaate hain, jisse ideal 109.5 degree ka angle compress hokar approx 106.6-107.8 degree ho jaata hai. Options A, C aur D actual physical reason nahi hain — ye size/bond length/mass se related nahi hai balki lone pair repulsion se hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q54",
+      "question": "Group 15 ke hydrides mein bond angle ka decreasing order NH3 > PH3 > AsH3 > SbH3 hota hai. Iska main reason kya hai?",
+      "options": [
+        "Central atom ka size ghatta jaata hai group mein neeche jaate hue",
+        "Central atom ka size aur electronegativity group mein neeche jaate hue ghatte hain, jisse bonding orbitals mein s-character kam hota jaata hai aur bond angle pure p-orbital wale approx 90 degree ke kareeb aa jaata hai",
+        "Hydrogen atoms ka size change ho jaata hai",
+        "Bond length constant rehti hai isliye angle change nahi hona chahiye tha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Group 15 mein neeche jaane par central atom ka size badhta hai aur electronegativity ghatti hai, jisse central atom apne bonding orbitals mein kam s-character aur zyada pure p-character use karta hai (Bent's rule ke anusaar lone pair zyada s-character retain karta hai). Zyada pure p-orbitals ka use karne se bond angle 90 degree ke kareeb approach karta hai, isliye order NH3 (approx 107 degree) > PH3 (approx 93.5 degree) > AsH3 (approx 91.8 degree) > SbH3 (approx 91.3 degree) banta hai. Options A, C aur D incomplete ya irrelevant factors hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q55",
+      "question": "XeF5+ cation mein central Xe atom ka hybridization aur shape kya hoga, jab is par 5 bond pairs aur 1 lone pair hai (BrF5 ke isostructural)?",
+      "options": [
+        "sp3d, see-saw",
+        "sp3d3, pentagonal bipyramidal",
+        "sp3d2, square pyramidal",
+        "sp3d2, octahedral"
+      ],
+      "correctIndex": 2,
+      "explanation": "XeF5+ mein Xe ke around 5 bond pairs (Xe-F) aur 1 lone pair hote hain, total 6 electron domains, isliye hybridization sp3d2 hoti hai. Octahedral electron geometry mein lone pair ek position occupy karta hai, jisse baaki 5 F atoms square pyramidal arrangement mein reh jaate hain — ye BrF5 ke saath isoelectronic/isostructural hota hai. Option A 5 domains ke liye hota hai, option B 7 domains ke liye, aur option D zero lone pair ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q56",
+      "question": "H2O ka bond angle (approx 104.5 degree) NH3 ke bond angle (approx 107 degree) se kam kyun hota hai?",
+      "options": [
+        "Kyunki oxygen zyada heavy hota hai nitrogen se",
+        "Kyunki H2O mein 2 lone pairs hoti hain jinki combined repulsion NH3 ki 1 lone pair se zyada strong hoti hai",
+        "Kyunki O-H bond length N-H se kam hoti hai",
+        "Kyunki water liquid state mein exist karta hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "H2O mein oxygen par 2 lone pairs hoti hain jabki NH3 mein N par sirf 1 lone pair hoti hai. Zyada lone pairs ka matlab hai zyada strong lone pair-lone pair aur lone pair-bond pair repulsion, jo bond pairs ko aur zyada close-in karke bond angle ko 104.5 degree tak compress kar deta hai (NH3 ke 107 degree se bhi kam). Options A, C aur D irrelevant physical factors hain jo VSEPR repulsion se related nahi hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q57",
+      "question": "Group 16 ke hydrides mein bond angle ka decreasing order H2O > H2S > H2Se hota hai. Iska main reason kya hai?",
+      "options": [
+        "Oxygen sabse heavy element hai group mein",
+        "Central atom ka size badhne aur electronegativity ghatne se bonding orbitals mein s-character kam hota hai, jisse bond angle pure p-orbital wale approx 90 degree ke kareeb aata hai",
+        "H2O liquid hai jabki H2S gas hai isliye angle different hai",
+        "Lone pairs ki number har hydride mein different hoti hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jaise group 15 ke hydrides mein hota hai, group 16 mein neeche jaane par central atom ka size badhta hai aur electronegativity ghatti hai, jisse bonding orbitals mein s-character kam hota jaata hai aur bond angle 90 degree ke kareeb approach karta hai. Isliye order H2O (approx 104.5 degree) > H2S (approx 92.1 degree) > H2Se (approx 91 degree) banta hai. Option A irrelevant factor hai, option C physical state se related hai na ki hybridization se, aur option D galat hai kyunki har hydride mein exactly 2 lone pairs hote hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q58",
+      "question": "Benzene ring (C6H6) mein har carbon atom kis hybridization state mein hota hai?",
+      "options": [
+        "sp3",
+        "sp",
+        "sp2",
+        "sp3d"
+      ],
+      "correctIndex": 2,
+      "explanation": "Benzene ke har carbon atom 3 sigma bonds banata hai — 2 adjacent ring carbons ke saath aur 1 hydrogen ke saath — aur delocalized pi electron system ke liye 1 unhybridized p orbital bacha rehta hai. Isliye har carbon sp2 hybridized hota hai jo planar hexagonal ring aur 120 degree bond angles deta hai. Option A saturated alkanes (jaise ethane) ke liye hota hai, option B triple bond carbons ke liye, aur option D expanded octet wale atoms ke liye hota hai — carbon kabhi sp3d nahi ho sakta."
+    },
+    {
+      "id": "chem_hybridization_geometry_q59",
+      "question": "sp, sp2 aur sp3 hybrid orbitals mein percentage s-character respectively kitna hota hai?",
+      "options": [
+        "25%, 33.3%, 50%",
+        "50%, 33.3%, 25%",
+        "50%, 25%, 33.3%",
+        "33.3%, 50%, 25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hybrid orbital ka % s-character = (1 / total orbitals mix hue) x 100. sp mein 1 s + 1 p mix hote hain isliye s-character = 1/2 x 100 = 50%. sp2 mein 1 s + 2 p mix hote hain isliye s-character = 1/3 x 100 = 33.3%. sp3 mein 1 s + 3 p mix hote hain isliye s-character = 1/4 x 100 = 25%. Isliye sahi order sp (50%) > sp2 (33.3%) > sp3 (25%) hai, jo option B mein diya gaya hai; jitna zyada s-character, utna zyada bond angle (180, 120, 109.5 degree respectively)."
+    },
+    {
+      "id": "chem_hybridization_geometry_q60",
+      "question": "PCl3 molecule mein central P atom ka hybridization aur bond angle approx kitna hota hai, jab is par 3 bond pairs aur 1 lone pair hai?",
+      "options": [
+        "sp3, approx 100 degree",
+        "sp2, approx 120 degree",
+        "sp3, approx 109.5 degree (no deviation)",
+        "sp3d, approx 90 degree"
+      ],
+      "correctIndex": 0,
+      "explanation": "PCl3 mein P ke around 3 bond pairs (P-Cl) aur 1 lone pair hote hain, total 4 electron domains, isliye hybridization sp3 hoti hai aur shape trigonal pyramidal hoti hai (NH3 jaisi). Lone pair-bond pair repulsion ki wajah se ideal 109.5 degree se angle compress hokar approx 100 degree ho jaata hai (NH3 ke 107 degree se bhi kam, kyunki P, N se bada hai aur kam electronegative hai, jisse bonding orbitals mein kam s-character hoti hai). Option B galat hybridization hai, option C deviation ko ignore karta hai, aur option D galat domain count deta hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q61",
+      "question": "NH4+ (ammonium) ion mein nitrogen atom ka hybridization state aur shape kya hai?",
+      "options": [
+        "sp3, trigonal pyramidal (lone pair ke saath)",
+        "sp3, tetrahedral (koi lone pair nahi)",
+        "sp2, trigonal planar",
+        "sp3d, see-saw"
+      ],
+      "correctIndex": 1,
+      "explanation": "NH4+ mein N apna lone pair use karke chautha N-H bond banata hai (4th H+ ke saath coordinate bond), isliye N ke around 4 bond pairs hote hain aur koi lone pair nahi bachta. Isliye hybridization sp3 hoti hai aur shape perfect tetrahedral (109.5 degree) hoti hai, NH3 ke trigonal pyramidal shape ke ulat. Option A NH3 ke liye sahi hota (jahan lone pair present hai), aur options C, D wrong domain counts represent karte hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q62",
+      "question": "XeF4 molecule ke central Xe atom par kitne lone pairs present hote hain? (Xe ke valence electrons = 8, har F bond ke liye Xe apna 1 electron deta hai)",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Xe ke total 8 valence electrons hote hain. 4 Xe-F sigma bonds banane mein Xe apne 4 electrons use karta hai (har bond ke liye 1 electron), isliye bacha hua electrons = 8 - 4 = 4 electrons = 2 lone pairs. Total electron domains = 4 bond pairs + 2 lone pairs = 6, jo sp3d2 hybridization aur square planar shape deta hai. Options A, B aur D galat calculation se aate hain jo Xe ke actual 4 remaining electrons ko sahi se count nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q63",
+      "question": "HCN (hydrogen cyanide) molecule mein carbon atom ka hybridization state kya hai?",
+      "options": [
+        "sp3",
+        "sp2",
+        "sp",
+        "sp3d"
+      ],
+      "correctIndex": 2,
+      "explanation": "HCN mein carbon 1 sigma bond H ke saath aur 1 sigma bond N ke saath banata hai (total 2 sigma bonds, 0 lone pair), N ke saath triple bond ka baaki 2 pi bonds unhybridized p orbitals se bante hain. Isliye carbon sp hybridized hota hai jo linear geometry (180 degree, H-C-N) deta hai. Options A, B aur D higher domain counts ke liye hote hain jo HCN ki simple linear structure se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q64",
+      "question": "I3- ion mein central iodine atom par kitne lone pairs present hote hain?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Central I atom ke 7 valence electrons hote hain, 2 terminal I atoms ke saath 2 bonds banane mein 2 electrons use hote hain, aur -1 charge ke liye 1 extra electron add hota hai, total = 7 + 2(bonding contribution consideration) - lekin simple counting se: total electron pairs around central I = 5 (2 bond pairs + 3 lone pairs). Isliye central I par 3 lone pairs hote hain, jinki equatorial position occupancy se molecule linear shape deta hai (sp3d hybridization). Options A, B aur D is standard result se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q65",
+      "question": "OF2 molecule mein central O atom ka hybridization aur bond angle approx kitna hota hai, jab is par 2 bond pairs aur 2 lone pairs hain?",
+      "options": [
+        "sp3, approx 103 degree (H2O ke 104.5 degree se bhi kam)",
+        "sp2, approx 120 degree",
+        "sp3, approx 109.5 degree",
+        "sp, approx 180 degree"
+      ],
+      "correctIndex": 0,
+      "explanation": "OF2 mein O ke around 2 bond pairs (O-F) aur 2 lone pairs hote hain, total 4 electron domains, isliye hybridization sp3 hoti hai aur shape bent hoti hai (H2O jaisi). F, H se zyada electronegative hai, isliye Bent's rule ke anusaar O-F bonds zyada p-character use karte hain aur lone pairs zyada s-character retain karte hain, jisse lp-bp repulsion H2O ke comparison mein bhi thodi strong ho jaati hai aur bond angle H2O ke approx 104.5 degree se bhi kam, approx 103 degree ho jaata hai. Options B, C aur D galat hybridization/angle values hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q66",
+      "question": "Acetylene (C2H2) molecule mein total kitne pi (π) bonds present hote hain aur carbon ka hybridization kya hai?",
+      "options": [
+        "1 pi bond, sp2 hybridization",
+        "2 pi bonds, sp hybridization",
+        "0 pi bond, sp3 hybridization",
+        "3 pi bonds, sp hybridization"
+      ],
+      "correctIndex": 1,
+      "explanation": "C2H2 mein H-C≡C-H structure hoti hai jisme carbon-carbon triple bond ek sigma aur do pi bonds se banti hai. Har carbon ke around sirf 2 sigma bonds (1 H se, 1 C se) hote hain, isliye carbon sp hybridized hota hai (linear, 180 degree) aur triple bond ke 2 extra bonds unhybridized p orbitals ke overlap se bane 2 pi bonds hote hain. Option A ek hi pi bond batata hai jo double bond (jaise ethylene) ke liye sahi hai, aur options C, D galat counts hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q67",
+      "question": "PCl4+ cation aur PCl6- anion mein central phosphorus atom ka hybridization respectively kya hota hai?",
+      "options": [
+        "sp3d aur sp3, respectively",
+        "sp3 aur sp3d2, respectively",
+        "sp3d2 aur sp3, respectively",
+        "sp3 aur sp3d, respectively"
+      ],
+      "correctIndex": 1,
+      "explanation": "PCl4+ mein P ke around 4 bond pairs hote hain aur koi lone pair nahi (P ne apna extra electron pair positive charge banane mein diya), isliye hybridization sp3 hoti hai aur shape tetrahedral hoti hai. PCl6- mein P ke around 6 bond pairs hote hain (extra electron pair negative charge se aata hai jo bonding mein use hota hai), isliye hybridization sp3d2 hoti hai aur shape octahedral hoti hai. Isliye sahi jawab hai sp3 (PCl4+) aur sp3d2 (PCl6-), jo option B deta hai; baaki options galat combinations hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q68",
+      "question": "PCl5 (trigonal bipyramidal, sp3d) mein axial-equatorial aur equatorial-equatorial bond angles respectively kitne hote hain?",
+      "options": [
+        "120 degree aur 90 degree",
+        "90 degree aur 120 degree",
+        "109.5 degree aur 109.5 degree",
+        "180 degree aur 90 degree"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trigonal bipyramidal geometry mein 3 equatorial bonds ek plane mein 120 degree ke angle par hote hain, aur 2 axial bonds equatorial plane se perpendicular hote hue axial-equatorial angle 90 degree banate hain. Isliye sahi jawab hai axial-equatorial = 90 degree aur equatorial-equatorial = 120 degree. Option A order ulta hai, option C tetrahedral angle deta hai jo yaha applicable nahi, aur option D incorrect combination hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q69",
+      "question": "CO2, NO2+ aur N3- (azide ion) — teeno species mein central atom ka hybridization aur shape common taur par kya hoti hai?",
+      "options": [
+        "sp2, trigonal planar (kyunki teeno mein 16 valence electrons hote hain)",
+        "sp3, tetrahedral",
+        "sp, linear (kyunki teeno isoelectronic hain, central atom ke 2 sigma bonds aur 0 lone pair hote hain)",
+        "sp3d, T-shaped"
+      ],
+      "correctIndex": 2,
+      "explanation": "CO2, NO2+ aur N3- teeno 16-valence-electron isoelectronic species hain jinme central atom (C ya N) ke around exactly 2 sigma bonds hote hain aur koi lone pair nahi hota (double/triple bonds ki extra pi bonds hybridization mein count nahi hoti). Isliye teeno mein central atom sp hybridized hota hai jo 180 degree ka linear shape deta hai. Option A aur B galat domain counts hain, aur option D higher domain count wale species ke liye hota hai jo yaha applicable nahi hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q70",
+      "question": "ClO2- (chlorite) ion mein central Cl atom ka hybridization aur shape kya hoga, jab is par 2 bond pairs aur 2 lone pairs hain?",
+      "options": [
+        "sp2, bent",
+        "sp3, bent (V-shaped), approx 111 degree",
+        "sp3, trigonal pyramidal",
+        "sp3d, see-saw"
+      ],
+      "correctIndex": 1,
+      "explanation": "ClO2- mein Cl ke around 2 sigma bonds (Cl-O bonds) aur 2 lone pairs hote hain, total 4 electron domains, isliye hybridization sp3 hoti hai. Tetrahedral electron geometry mein 2 corners lone pairs occupy karte hain, jisse molecular shape bent/V-shaped ban jaati hai, jiska bond angle approx 111 degree hota hai (H2O se thoda zyada, kyunki Cl, O se bada hai). Option A galat hybridization hai, option C 1 lone pair ke liye hota hai (3 bonding domains ke saath), aur option D 5 domains ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q71",
+      "question": "Ethylene (C2H4) mein carbon-carbon double bond wale carbon atoms kis hybridization state mein hote hain aur H-C-H bond angle approx kitna hota hai?",
+      "options": [
+        "sp3, approx 109.5 degree",
+        "sp, approx 180 degree",
+        "sp2, approx 120 degree",
+        "sp3d, approx 90 degree"
+      ],
+      "correctIndex": 2,
+      "explanation": "C2H4 mein har carbon 3 sigma bonds banata hai — 1 doosre carbon se aur 2 hydrogen se — isliye har carbon sp2 hybridized hota hai jo planar trigonal arrangement (approx 120 degree bond angles) deta hai; C=C ka pi bond unhybridized p orbital ke overlap se banta hai. Option A saturated ethane ke liye hota hai, option B triple bond wale acetylene ke liye, aur option D expanded octet systems ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q72",
+      "question": "AXnEm notation mein agar kisi central atom ke around n=4 bond pairs aur m=2 lone pairs hain (AX4E2), to iska molecular shape aur hybridization kya hoga?",
+      "options": [
+        "sp3d, see-saw",
+        "sp3d2, square planar",
+        "sp3, tetrahedral",
+        "sp3d2, square pyramidal"
+      ],
+      "correctIndex": 1,
+      "explanation": "AX4E2 ka total electron domain count = 4 + 2 = 6, isliye hybridization sp3d2 hoti hai aur electron geometry octahedral hoti hai. Dono lone pairs opposite (axial) positions occupy karte hain (minimum lp-lp repulsion), jisse 4 bond pairs ek plane mein reh jaate hain aur molecular shape square planar ban jaata hai (jaise XeF4). Option A 5 domains (AX4E1) ke liye hota hai, option C 4 domains me lone pair zero ke liye, aur option D AX5E1 (6 domains, 1 lone pair) ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q73",
+      "question": "Ethane (C2H6) mein har carbon atom ka hybridization state kya hai?",
+      "options": [
+        "sp",
+        "sp2",
+        "sp3",
+        "sp3d2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ethane mein har carbon 4 sigma bonds banata hai — 1 doosre carbon se aur 3 hydrogen atoms se — koi pi bond nahi hoti kyunki C-C single bond hai. Isliye har carbon sp3 hybridized hota hai, jo tetrahedral arrangement (109.5 degree) deta hai. Option A double/triple bond carbons ke liye hota hai, option B alkenes ke liye, aur option D expanded octet inorganic molecules ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q74",
+      "question": "SF4 molecule ke central sulphur atom ka steric number calculate karne ke liye kitne sigma bonds aur kitne lone pairs count karne honge?",
+      "options": [
+        "3 sigma bonds + 2 lone pairs = 5",
+        "4 sigma bonds + 0 lone pair = 4",
+        "4 sigma bonds + 1 lone pair = 5",
+        "5 sigma bonds + 1 lone pair = 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "SF4 mein S apne 6 valence electrons mein se 4 electrons 4 S-F sigma bonds banane mein use karta hai (har bond 1 electron), bacha hua 2 electrons 1 lone pair banate hain. Isliye steric number = 4 sigma bonds + 1 lone pair = 5, jo sp3d hybridization aur see-saw shape deta hai. Options A, B aur D galat bond/lone pair combinations hain jo S ke actual valence electron count se match nahi karte."
+    },
+    {
+      "id": "chem_hybridization_geometry_q75",
+      "question": "Kisi diatomic-se-badi species mein agar central atom ka steric number 6 hai jisme 1 lone pair present hai (AX5E1), to molecular shape aur hybridization kya honge?",
+      "options": [
+        "sp3d2, square pyramidal",
+        "sp3d, see-saw",
+        "sp3d3, pentagonal bipyramidal",
+        "sp3d2, square planar"
+      ],
+      "correctIndex": 0,
+      "explanation": "AX5E1 ka total electron domain count = 5 + 1 = 6, isliye hybridization sp3d2 hoti hai aur electron geometry octahedral hoti hai. Lone pair ek position occupy karta hai, jisse baaki 5 bond pairs square pyramidal arrangement mein reh jaate hain (jaise BrF5, IF5, XeF5+). Option B 5 domains ke liye hota hai, option C 7 domains (0 lone pair) ke liye, aur option D 6 domains me 2 lone pairs (AX4E2) ke liye hota hai."
+    },
+    {
+      "id": "chem_hybridization_geometry_q76",
+      "question": "BF4- ion mein boron atom ka hybridization state aur shape kya hai?",
+      "options": [
+        "sp2, trigonal planar",
+        "sp3, tetrahedral",
+        "sp3d, see-saw",
+        "sp, linear"
+      ],
+      "correctIndex": 1,
+      "explanation": "BF4- mein boron apna empty p orbital use karke chautha F- ke saath coordinate bond banata hai, isliye B ke around 4 bond pairs ho jaate hain aur koi lone pair nahi hota. Isliye hybridization sp3 hoti hai aur shape perfect tetrahedral hoti hai, BF3 (sp2, trigonal planar) ke ulat. Options A, C aur D galat domain counts represent karte hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q77",
+      "question": "XeF6 molecule ke central xenon atom ka steric number calculate karne ke liye kitne sigma bonds aur kitne lone pairs count karne honge?",
+      "options": [
+        "6 sigma bonds + 0 lone pair = 6",
+        "6 sigma bonds + 1 lone pair = 7",
+        "5 sigma bonds + 1 lone pair = 6",
+        "6 sigma bonds + 2 lone pairs = 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xe ke 8 valence electrons mein se 6 electrons 6 Xe-F sigma bonds banane mein use hote hain, bacha hua 2 electrons 1 lone pair banate hain. Isliye steric number = 6 sigma bonds + 1 lone pair = 7, jo sp3d3 hybridization deta hai; ideal 7-domain arrangement pentagonal bipyramidal hota hai lekin lone pair distortion ki wajah se actual shape distorted octahedron ban jaata hai. Option A SF6 jaise zero-lone-pair systems ke liye hota hai, aur options C, D galat electron counts hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q78",
+      "question": "H3O+ (hydronium) ion mein oxygen atom ka hybridization state aur shape kya hai?",
+      "options": [
+        "sp3, trigonal pyramidal",
+        "sp3, tetrahedral",
+        "sp2, trigonal planar",
+        "sp3d, see-saw"
+      ],
+      "correctIndex": 0,
+      "explanation": "H3O+ mein O ke around 3 bond pairs (3 O-H bonds) aur 1 lone pair hote hain (H2O ke 2 lone pairs se 1 kam, kyunki ek lone pair ne H+ ke saath coordinate bond banaya), total 4 domains, isliye hybridization sp3 hoti hai aur shape trigonal pyramidal hoti hai (NH3 ke jaisa). Option B tab hoti jab lone pair zero ho, aur options C, D galat domain counts ke liye hote hain."
+    },
+    {
+      "id": "chem_hybridization_geometry_q79",
+      "question": "See-saw shaped SF4 molecule (sp3d hybridization) mein equatorial lone pair ki presence ki wajah se dono axial S-F bonds ke beech ka bond angle 180 degree se thoda kam (approx 173 degree) kyun ho jaata hai?",
+      "options": [
+        "Kyunki dono axial F atoms ka size alag hota hai",
+        "Kyunki equatorial position mein baithi lone pair, axial bond pairs ko apni taraf thoda kam repel karti hai isliye angle badh jaana chahiye tha",
+        "Kyunki equatorial lone pair ki strong repulsion dono axial bond pairs ko halka sa apni taraf (equatorial plane ki taraf) mod deti hai, jisse unka mutual angle 180 degree se kam ho jaata hai",
+        "Kyunki S-F bond length axial aur equatorial positions mein same hoti hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "SF4 ki trigonal bipyramidal electron geometry mein lone pair equatorial position choose karta hai kyunki wahan sirf 2 axial bond pairs (90 degree par) se repulsion milti hai, jo equatorial position lene se kam hoti hai compare karke agar lone pair axial hoti (jaha usse 3 equatorial bonds 90 degree par milte). Lekin ye equatorial lone pair phir bhi dono axial bond pairs ko strongly repel karti hai, jisse wo bond pairs thoda equatorial plane ki taraf bend ho jaate hain aur unka mutual (axial-axial) bond angle 180 degree se ghatakar approx 173 degree reh jaata hai. Options A aur D irrelevant physical factors hain, aur option B galat direction ka effect batata hai — repulsion angle ko ghataati hai, badhati nahi."
+    },
+    {
+      "id": "chem_hybridization_geometry_q80",
+      "question": "% s-character aur bond angle ke beech general relationship (sp, sp2, sp3 series mein) kya hai?",
+      "options": [
+        "% s-character jitna zyada hoga, bond angle utna hi chhota hoga",
+        "% s-character jitna zyada hoga, bond angle utna hi bada hoga (sp: 50% s, 180 degree > sp2: 33.3% s, 120 degree > sp3: 25% s, 109.5 degree)",
+        "% s-character ka bond angle se koi direct relationship nahi hota",
+        "% s-character sirf lone pairs ki number par depend karta hai, bond angle par nahi"
+      ],
+      "correctIndex": 1,
+      "explanation": "s aur p orbitals ke different geometric properties ki wajah se, jitna zyada s-character kisi hybrid orbital mein hota hai, utna hi zyada bond angle hota hai — is trend ko clearly sp (50% s-character, 180 degree), sp2 (33.3% s-character, 120 degree) aur sp3 (25% s-character, 109.5 degree) ki series mein dekha ja sakta hai. Yehi principle Bent's rule ka base hai jo explain karta hai ki electronegative substituents kam s-character wale (zyada p-character) orbitals ke saath bond banate hain, jisse unse related bond angle chhota ho jaata hai. Options A, C aur D is fundamental aur well-established relationship ko galat represent karte hain."
+    }
+  ]
+}

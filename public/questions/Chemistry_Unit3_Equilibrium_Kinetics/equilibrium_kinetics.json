@@ -1,0 +1,968 @@
+{
+  "unit": "chem_u3",
+  "unitName": "Equilibrium and Kinetics",
+  "topic": "equilibrium_kinetics",
+  "topicName": "Equilibrium & Kinetics - Forward/Reverse Reactions, Kc, Kp, Le Chatelier, Rate Laws, Half-life",
+  "questions": [
+    {
+      "id": "chem_equilibrium_kinetics_q1",
+      "question": "Q1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 1"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q2",
+      "question": "Q2",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 2"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q3",
+      "question": "Q3",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 3"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q4",
+      "question": "Q4",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 4"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q5",
+      "question": "Q5",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 5"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q6",
+      "question": "Q6",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 6"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q7",
+      "question": "Q7",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 7"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q8",
+      "question": "Q8",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 8"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q9",
+      "question": "Q9",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 9"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q10",
+      "question": "Q10",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 10"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q11",
+      "question": "Q11",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 11"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q12",
+      "question": "Q12",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 12"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q13",
+      "question": "Q13",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 13"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q14",
+      "question": "Q14",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 14"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q15",
+      "question": "Q15",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 15"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q16",
+      "question": "Q16",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 16"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q17",
+      "question": "Q17",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 17"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q18",
+      "question": "Q18",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 18"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q19",
+      "question": "Q19",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 19"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q20",
+      "question": "Q20",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 20"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q21",
+      "question": "Q21",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 21"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q22",
+      "question": "Q22",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 22"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q23",
+      "question": "Q23",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 23"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q24",
+      "question": "Q24",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 24"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q25",
+      "question": "Q25",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 25"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q26",
+      "question": "Q26",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 26"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q27",
+      "question": "Q27",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 27"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q28",
+      "question": "Q28",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 28"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q29",
+      "question": "Q29",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 29"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q30",
+      "question": "Q30",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 30"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q31",
+      "question": "Q31",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 31"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q32",
+      "question": "Q32",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 32"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q33",
+      "question": "Q33",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 33"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q34",
+      "question": "Q34",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 34"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q35",
+      "question": "Q35",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 35"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q36",
+      "question": "Q36",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 36"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q37",
+      "question": "Q37",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 37"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q38",
+      "question": "Q38",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 38"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q39",
+      "question": "Q39",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 39"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q40",
+      "question": "Q40",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 40"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q41",
+      "question": "Q41",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 41"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q42",
+      "question": "Q42",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 42"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q43",
+      "question": "Q43",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 43"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q44",
+      "question": "Q44",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 44"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q45",
+      "question": "Q45",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 45"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q46",
+      "question": "Q46",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 46"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q47",
+      "question": "Q47",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 47"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q48",
+      "question": "Q48",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 48"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q49",
+      "question": "Q49",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 49"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q50",
+      "question": "Q50",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 50"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q51",
+      "question": "Q51",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 51"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q52",
+      "question": "Q52",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 52"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q53",
+      "question": "Q53",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 53"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q54",
+      "question": "Q54",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 54"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q55",
+      "question": "Q55",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 55"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q56",
+      "question": "Q56",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 56"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q57",
+      "question": "Q57",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 57"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q58",
+      "question": "Q58",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 58"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q59",
+      "question": "Q59",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 59"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q60",
+      "question": "Q60",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 60"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q61",
+      "question": "Q61",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 61"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q62",
+      "question": "Q62",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 62"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q63",
+      "question": "Q63",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 63"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q64",
+      "question": "Q64",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 64"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q65",
+      "question": "Q65",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 65"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q66",
+      "question": "Q66",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 66"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q67",
+      "question": "Q67",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 67"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q68",
+      "question": "Q68",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 68"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q69",
+      "question": "Q69",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 69"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q70",
+      "question": "Q70",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 70"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q71",
+      "question": "Q71",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 71"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q72",
+      "question": "Q72",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 72"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q73",
+      "question": "Q73",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 73"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q74",
+      "question": "Q74",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 74"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q75",
+      "question": "Q75",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 75"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q76",
+      "question": "Q76",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 76"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q77",
+      "question": "Q77",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exp 77"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q78",
+      "question": "Q78",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exp 78"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q79",
+      "question": "Q79",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exp 79"
+    },
+    {
+      "id": "chem_equilibrium_kinetics_q80",
+      "question": "Q80",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exp 80"
+    }
+  ]
+}

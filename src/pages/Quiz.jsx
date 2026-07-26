@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import { loadAllQuestions, loadQuestionsForTopics, prepareQuizQuestions } from '../data/questionBank'
-import { saveAttempt } from '../db/historyService'
+import { loadAllQuestions, loadQuestionsForTopics, prepareQuizQuestions, preparePracticeSetQuestions, reshufflePracticeSetQuestionsForRetry } from '../data/questionBank'
+import { saveAttempt, getAttemptById } from '../db/historyService'
 import Timer from '../components/Timer.jsx'
 
 export default function Quiz() {
@@ -20,12 +20,26 @@ export default function Quiz() {
     if (!state) return
     let cancelled = false
     async function load() {
-      const pool =
-        state.mode === 'practiceset'
-          ? await loadAllQuestions()
-          : await loadQuestionsForTopics(state.topicRefs)
-      if (cancelled) return
-      const prepared = prepareQuizQuestions(pool, state.questionCount)
+      let prepared
+
+      // For practice set retry: load previous questions and reshuffle them
+      if (state.mode === 'practiceset' && state.previousAttemptId) {
+        const previousAttempt = await getAttemptById(state.previousAttemptId)
+        if (cancelled || !previousAttempt) return
+        // Keep original question data but reshuffle order and options
+        prepared = reshufflePracticeSetQuestionsForRetry(previousAttempt.questions)
+      } else {
+        // For new quizzes: load pool and prepare fresh questions
+        const pool =
+          state.mode === 'practiceset'
+            ? await loadAllQuestions()
+            : await loadQuestionsForTopics(state.topicRefs)
+        if (cancelled) return
+        prepared = state.mode === 'practiceset'
+          ? preparePracticeSetQuestions(pool)
+          : prepareQuizQuestions(pool, state.questionCount)
+      }
+
       setQuestions(prepared)
       setAnswers(new Array(prepared.length).fill(null))
       startTimeRef.current = Date.now()

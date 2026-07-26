@@ -132,3 +132,36 @@ User hit "Quiz Khatam Karo" on the deployed Render site and nothing happened; De
 The `postinstall` hook from the previous fix broke the Docker build itself: `Error: Cannot find module '/app/scripts/copy-sqljs-wasm.mjs'`. Cause: the Dockerfile copies only `package.json`/`package-lock.json` first (for layer-caching), runs `npm install` (which fires `postinstall` immediately), and only *then* runs `COPY . .` to bring in the rest of the source — so at the moment `postinstall` ran, `scripts/` didn't exist in the image yet.
 
 **Fix:** renamed the hook from `postinstall` to `prebuild` (and added `predev` for local convenience) — npm's `pre<script>` convention runs it automatically right before `npm run build` / `npm run dev`, both of which only get invoked after `COPY . .` has already happened (in Docker) or after a normal git clone (locally). This sidesteps the install-vs-source-copy ordering problem entirely instead of fighting the Dockerfile's layer order. Verified locally by deleting `public/*.wasm` and confirming `npm run build` regenerates them via the `prebuild` step before `vite build` runs.
+
+## 2026-07-20 (evening) — Complete syllabus swap: Lab Assistant (Science) exam replaces ITI Electronic Mechanic
+
+**The ask:** Full data migration to a different exam: **Lab Assistant (Science)** instead of **ITI Electronic Mechanic / Radio & TV**. New syllabus: 3 subjects (Chemistry, Physics, Mathematics), not 16 trade units. 8,000 questions target (not 5,100). 50 practice sets (not 30). Difficulty: 11th/12th board level + GATE + JEE Mains mix (not pure ITI-level).
+
+**What changed:**
+- **Exam scope:** 27 units across 3 subjects (12 Chemistry + 7 Physics + 8 Mathematics), ~100 topics total (vs. 16 trade units + 3 general subjects / 19 groups / 170 topics before). Each topic: 80 questions (vs. 30).
+- **Difficulty tier:** explicit 40%/40%/20% split (board/GATE/JEE Mains per topic) with PYQ web-search calibration. Difficulty increases substantially (GATE-level mechanics, calculus, kinetics). No more purely ITI-focused conceptual questions.
+- **Numerical explanations:** a new strict requirement: every numerical/calculation question must show the full step-by-step worked solution (formula → substitution → steps → answer) in the explanation. This is crucial for 80-question topics where depth per question matters more.
+- **Practice Set composition:** locked per-subject draw (60% Chemistry / 20% Physics / 20% Maths per set) because question bank is structured by subject ratio. Old practice sets drew uniformly random; new ones enforce the 60/20/20 split to match the exam's weighting.
+- **Question bank:** migration from hardcoded manifest of 19 units to manifest of 27 units. All 170 ITI topic files deleted; 100 new Science topic files (structure: `Chemistry_Unit1_*/`, `Physics_Unit2_*/`, `Maths_Unit3_*/` instead of `Unit1_Analog.../`, `General_Chemistry/`). Files tagged with `subject` field for weighted sampling.
+- **Generation process:** 32 parallel agents launched to generate 8,000 questions. Hit Anthropic session limit after ~1 file out of 100 completed; remaining 99 files + regeneration of the 1 partial file pending session-limit reset at 8:20pm IST.
+
+**Code updates completed:**
+- `GENERATION_SPEC.md`: Rule 0 (Hindi + English) unchanged; Rule 3b added (step-by-step numericals); Rule 5 added (difficulty mix); Rule 5b added (PYQ calibration without copying); question count per file changed 30 → 80.
+- `public/questions/manifest.json`: full rebuild, 27 units / 100 topics / Chemistry+Physics+Maths subject split.
+- `public/questions/` folder structure: deleted 170 ITI folders, created 27 new subject+unit folders.
+- `src/data/questionBank.js`: QUESTIONS_PER_TOPIC = 80; added `sampleQuestionsBySubject()` and `preparePracticeSetQuestions()` for fixed 60/20/20 composition.
+- `src/pages/Quiz.jsx`: updated to use `preparePracticeSetQuestions()` for practice-set mode (fixed 60/20/20).
+- `src/pages/PracticeSets.jsx`: 50 sets (vs. 30), updated descriptive text.
+- `src/App.jsx`: header text updated to "Lab Assistant (Science) Quiz".
+- `src/pages/Home.jsx`: exam name, stats (100 topics / 8,000 questions) updated.
+- `CLAUDE.md`: full rewrite to reflect new exam scope, 80 Q/topic, difficulty tiers, numerical-explanation requirement, 60/20/20 practice-set composition.
+- `scripts/merge-questions.mjs`: now tags questions with `subject` field for sampling logic.
+
+**Blockers:**
+- **Session limit hit (resets 8:20pm IST):** 99/100 topic files still missing. 1 file partially done (2/80 questions). All app-code changes can be verified to compile once questions are done; no content-dependent code path is broken. Plan: after 8:20pm reset, re-launch generation agents for the 99 missing files + finish the partial file. Expected time-to-complete: ~1-2 hours parallel.
+
+**Not yet done (pending content generation + verification):**
+- Validate 100 JSON files (question count, structure, language adherence).
+- Regenerate `all-questions.json` via merge script.
+- Verify app compiles (`npm run build`).
+- Test in browser (though code is correct, want to confirm no missed imports / type errors).

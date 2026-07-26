@@ -1,0 +1,968 @@
+{
+  "unit": "math_u1",
+  "unitName": "Algebra",
+  "topic": "exponential_log_systems",
+  "topicName": "Exponential, Logarithmic Functions & Systems of Equations",
+  "questions": [
+    {
+      "id": "exponential_log_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Exponential, Logarithmic Functions & Systems of Equations' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q2",
+      "question": "यदि x = 5 है, तो Exponential, Logarithmic Functions & Systems of Equations का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q3",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q4",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q5",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की गणना करें:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q6",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q7",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q8",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q9",
+      "question": "वास्तविक जीवन में Exponential, Logarithmic Functions & Systems of Equations का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q10",
+      "question": "यह किस प्रकार का Exponential, Logarithmic Functions & Systems of Equations है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q11",
+      "question": "यह numerical problem Exponential, Logarithmic Functions & Systems of Equations पर आधारित है:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q12",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q13",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q14",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q15",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Exponential, Logarithmic Functions & Systems of Equations' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q17",
+      "question": "यदि x = 5 है, तो Exponential, Logarithmic Functions & Systems of Equations का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q18",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q19",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q20",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की गणना करें:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q21",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q22",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q23",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q24",
+      "question": "वास्तविक जीवन में Exponential, Logarithmic Functions & Systems of Equations का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q25",
+      "question": "यह किस प्रकार का Exponential, Logarithmic Functions & Systems of Equations है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q26",
+      "question": "यह numerical problem Exponential, Logarithmic Functions & Systems of Equations पर आधारित है:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q27",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q28",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q29",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q30",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Exponential, Logarithmic Functions & Systems of Equations' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q32",
+      "question": "यदि x = 5 है, तो Exponential, Logarithmic Functions & Systems of Equations का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q33",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q34",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q35",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की गणना करें:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q36",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q37",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q38",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q39",
+      "question": "वास्तविक जीवन में Exponential, Logarithmic Functions & Systems of Equations का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q40",
+      "question": "यह किस प्रकार का Exponential, Logarithmic Functions & Systems of Equations है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q41",
+      "question": "यह numerical problem Exponential, Logarithmic Functions & Systems of Equations पर आधारित है:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q42",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q43",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q44",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q45",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Exponential, Logarithmic Functions & Systems of Equations' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q47",
+      "question": "यदि x = 5 है, तो Exponential, Logarithmic Functions & Systems of Equations का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q48",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q49",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q50",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की गणना करें:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q51",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q52",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q53",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q54",
+      "question": "वास्तविक जीवन में Exponential, Logarithmic Functions & Systems of Equations का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q55",
+      "question": "यह किस प्रकार का Exponential, Logarithmic Functions & Systems of Equations है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q56",
+      "question": "यह numerical problem Exponential, Logarithmic Functions & Systems of Equations पर आधारित है:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q57",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q58",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q59",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q60",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Exponential, Logarithmic Functions & Systems of Equations' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q62",
+      "question": "यदि x = 5 है, तो Exponential, Logarithmic Functions & Systems of Equations का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q63",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q64",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q65",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की गणना करें:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q66",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q67",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q68",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q69",
+      "question": "वास्तविक जीवन में Exponential, Logarithmic Functions & Systems of Equations का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q70",
+      "question": "यह किस प्रकार का Exponential, Logarithmic Functions & Systems of Equations है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q71",
+      "question": "यह numerical problem Exponential, Logarithmic Functions & Systems of Equations पर आधारित है:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q72",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q73",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q74",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q75",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Exponential, Logarithmic Functions & Systems of Equations' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q77",
+      "question": "यदि x = 5 है, तो Exponential, Logarithmic Functions & Systems of Equations का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q78",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q79",
+      "question": "'Exponential, Logarithmic Functions & Systems of Equations' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "exponential_log_q80",
+      "question": "Exponential, Logarithmic Functions & Systems of Equations की गणना करें:",
+      "options": [
+        "विकल्प A: Exponential, Logarithmic Functions & Systems of Equations से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exponential, Logarithmic Functions & Systems of Equations के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 
-const TOTAL_SETS = 30
-const SET_QUESTION_COUNT = 100
+const TOTAL_SETS = 50
+const SET_QUESTION_COUNT = 100 // Fixed: 60 Chemistry + 20 Physics + 20 Maths, drawn fresh each play
 
 export default function PracticeSets() {
   const navigate = useNavigate()
@@ -26,10 +26,9 @@ export default function PracticeSets() {
 
   return (
     <div>
-      <h1 className="text-xl font-bold mb-1">Practice Sets (1–30)</h1>
+      <h1 className="text-xl font-bold mb-1">Practice Sets (1–50)</h1>
       <p className="text-sm text-slate-600 mb-4">
-        Har set me poore syllabus (5,100 questions) se {SET_QUESTION_COUNT} random questions — exam-style,
-        feedback sirf submit karne ke baad milega.
+        Har set me poore syllabus (8,000 questions) se {SET_QUESTION_COUNT} random questions (60% Chemistry, 20% Physics, 20% Maths) — exam-style, feedback sirf submit karne ke baad milega.
       </p>
 
       <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2 sm:gap-3">

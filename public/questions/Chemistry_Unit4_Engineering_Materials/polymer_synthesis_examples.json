@@ -1,0 +1,968 @@
+{
+    "unit":  "chem_u4",
+    "unitName":  "Engineering Materials",
+    "topic":  "chem_polymer_synthesis_examples",
+    "topicName":  "Polymer Synthesis (Polythene, PVC, Nylon, Bakelite)",
+    "questions":  [
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q1",
+                          "question":  "Polythene (polyethylene) का निर्माण किस प्रक्रिया द्वारा होता है?",
+                          "options":  [
+                                          "Free radical polymerization",
+                                          "Ionic polymerization",
+                                          "Anionic polymerization",
+                                          "Cationic polymerization"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Polythene सामान्यतः free radical polymerization प्रक्रिया द्वारा synthesize होता है। High pressure (100-300 MPa) और उच्च तापमान (300-500°C) पर, initiator (जैसे peroxide) का उपयोग करके ethene (C2H4) के अणु जुड़ते हैं। यह प्रक्रिया LDPE को branched संरचना देती है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q2",
+                          "question":  "LDPE और HDPE के बीच मुख्य संरचनात्मक अंतर क्या है?",
+                          "options":  [
+                                          "HDPE अधिक branched है, LDPE linear है",
+                                          "LDPE अधिक branched है, HDPE linear है",
+                                          "दोनों की संरचना समान है",
+                                          "HDPE में cyclic structure होती है"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "LDPE में महत्वपूर्ण short-chain branches होती हैं जो free radical polymerization के दौरान बनती हैं। इसके कारण LDPE की density कम (0.91-0.93 g/cm³) होती है। HDPE को Ziegler-Natta catalyst से linear synthesis से प्राप्त किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q3",
+                          "question":  "PVC (polyvinyl chloride) का monomer क्या है?",
+                          "options":  [
+                                          "Vinyl chloride (CH2=CHCl)",
+                                          "Ethyl chloride",
+                                          "Chlorobenzene",
+                                          "Chloroform"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "PVC का monomer vinyl chloride (CH2=CHCl) है। यह monomer unsaturated compound है जिसमें C=C double bond होता है। Vinyl chloride को acetylene और HCl से industrial scale पर produce किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q4",
+                          "question":  "Nylon-6,6 का synthesis किन दो मुख्य अणुओं से होता है?",
+                          "options":  [
+                                          "Caprolactam और ethylene glycol",
+                                          "Hexamethylene diamine और adipic acid",
+                                          "Phenol और formaldehyde",
+                                          "Styrene और butadiene"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Nylon-6,6 का synthesis hexamethylene diamine (H2N(CH2)6NH2) और adipic acid (HOOC(CH2)4COOH) के बीच condensation polymerization द्वारा होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q5",
+                          "question":  "Bakelite किन दो अणुओं के condensation से बनता है?",
+                          "options":  [
+                                          "Phenol और formaldehyde",
+                                          "Aniline और formaldehyde",
+                                          "Benzene और acetaldehyde",
+                                          "Toluene और formic acid"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Bakelite phenol (C6H5OH) और formaldehyde (HCHO) के बीच condensation polymerization से बनता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q6",
+                          "question":  "Nylon-6 का synthesis किस मुख्य monomer से होता है?",
+                          "options":  [
+                                          "Caprolactam",
+                                          "Adipic acid",
+                                          "Vinyl chloride",
+                                          "Ethylene glycol"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Nylon-6 को caprolactam (6-membered cyclic lactam) के ring-opening polymerization से synthesize किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q7",
+                          "question":  "PVC का polymerization किस प्रकार की प्रक्रिया है?",
+                          "options":  [
+                                          "Addition polymerization",
+                                          "Condensation polymerization",
+                                          "Ring-opening polymerization",
+                                          "Anionic polymerization only"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "PVC का polymerization addition polymerization है क्योंकि vinyl chloride में C=C double bond होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q8",
+                          "question":  "Ziegler-Natta catalyst का उपयोग मुख्यतः किसके synthesis में होता है?",
+                          "options":  [
+                                          "HDPE",
+                                          "LDPE",
+                                          "PVC",
+                                          "Bakelite"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Ziegler-Natta catalyst का उपयोग HDPE के synthesis में किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q9",
+                          "question":  "Polythene के synthesis में कौन सा initiator free radical generate करता है?",
+                          "options":  [
+                                          "Organic peroxide या azo compound",
+                                          "NaCl",
+                                          "H2SO4",
+                                          "KMnO4"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Free radical polymerization में, organic peroxide (जैसे benzoyl peroxide) का उपयोग किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q10",
+                          "question":  "Bakelite एक thermosetting plastic है क्योंकि?",
+                          "options":  [
+                                          "इसमें extensive cross-linking होती है जो curing के बाद irreversible होती है",
+                                          "इसकी melting point बहुत अधिक है",
+                                          "इसमें aromatic rings होती हैं",
+                                          "यह पानी में dissolve नहीं होता"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Bakelite में three-dimensional cross-linked network बनता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q11",
+                          "question":  "LDPE की branching किस कारण होती है?",
+                          "options":  [
+                                          "Side reactions during free radical polymerization में H-abstraction",
+                                          "Ziegler-Natta catalyst की presence",
+                                          "Monomer impurities",
+                                          "Low temperature के कारण"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "LDPE के synthesis में, growing polymer chain अपने ही chain से hydrogen को abstract कर सकता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q12",
+                          "question":  "Nylon fibers में hydrogen bonding किस atoms के बीच होती है?",
+                          "options":  [
+                                          "N-H और C=O के बीच (amide linkages में)",
+                                          "C-H और O के बीच",
+                                          "C=C और C-H के बीच",
+                                          "Aromatic rings के बीच"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Nylon में -CO-NH- amide linkages होती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q13",
+                          "question":  "PVC को plasticizers क्यों add किए जाते हैं?",
+                          "options":  [
+                                          "पॉलिमर को flexible बनाने के लिए",
+                                          "पॉलिमर को मजबूत करने के लिए",
+                                          "पॉलिमर की melting point बढ़ाने के लिए",
+                                          "पॉलिमर के density को कम करने के लिए"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Plasticizers (जैसे dioctyl phthalate) PVC को flexible बनाते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q14",
+                          "question":  "Adipic acid की संरचना क्या है?",
+                          "options":  [
+                                          "HOOC(CH2)4COOH",
+                                          "HOOC(CH2)2COOH",
+                                          "HOOC(CH2)6COOH",
+                                          "C6H4(COOH)2"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Adipic acid की structure HOOC(CH2)4COOH है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q15",
+                          "question":  "Polythene का degree of polymerization (DP) आमतौर पर क्या होता है?",
+                          "options":  [
+                                          "1000 से 50000 के बीच",
+                                          "50 से 200 के बीच",
+                                          "200 से 500 के बीच",
+                                          "10000 से 1000000 के बीच"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Polythene का DP आमतौर पर 1000 से 50000 तक होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q16",
+                          "question":  "Phenol-formaldehyde condensation में किस प्रकार की linking बनती है?",
+                          "options":  [
+                                          "C-C और C-O-C linkages",
+                                          "Only C-C linkages",
+                                          "C-N linkages",
+                                          "केवल hydrogen bonds"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Bakelite में CH2 bridges (-CH2-) aromatic rings को जोड़ते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q17",
+                          "question":  "Caprolactam में ring-opening polymerization को क्या कहते हैं?",
+                          "options":  [
+                                          "Anionic polymerization",
+                                          "Cationic polymerization",
+                                          "Ring-opening anionic polymerization",
+                                          "Free radical polymerization"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Caprolactam का polymerization anionic ring-opening polymerization होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q18",
+                          "question":  "Hexamethylene diamine की संरचना क्या है?",
+                          "options":  [
+                                          "H2N(CH2)6NH2",
+                                          "H2N(CH2)4NH2",
+                                          "H2N(CH2)8NH2",
+                                          "CH3(CH2)6CH3"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Hexamethylene diamine की structure H2N(CH2)6NH2 है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q19",
+                          "question":  "PVC में dehydrochlorination क्या है?",
+                          "options":  [
+                                          "HCl का elimination जो polymer को degrade करता है",
+                                          "Chlorine atoms को दोबारा add करना",
+                                          "PVC को dissolve करना",
+                                          "PVC को polymerize करना"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "PVC thermal degradation में HCl eliminate होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q20",
+                          "question":  "किस प्रकार की polymers को condensation polymers कहते हैं?",
+                          "options":  [
+                                          "वे polymers जिनमें small molecules (जैसे water) eliminate होते हैं",
+                                          "वे polymers जिनमें double bonds होती हैं",
+                                          "वे polymers जिनमें aromatic rings होती हैं",
+                                          "वे polymers जिनमें cross-linking होती है"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Nylon, Bakelite condensation polymers हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q21",
+                          "question":  "LDPE synthesis में कौन LDPE देता है?",
+                          "options":  [
+                                          "High pressure (1000-2000 atm), high temperature (200-300°C)",
+                                          "Low pressure (50-100 atm), low temperature (50-100°C)",
+                                          "Moderate pressure (500 atm), moderate temperature",
+                                          "Pressure का कोई effect नहीं है"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "LDPE high pressure और high temperature पर बनता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q22",
+                          "question":  "PVC synthesis में emulsion polymerization कैसे होती है?",
+                          "options":  [
+                                          "Monomer को water में emulsion form में रखा जाता है",
+                                          "Monomer को organic solvent में dissolve करके polymerize किया जाता है",
+                                          "Solid state में polymerization होती है",
+                                          "Gas phase में polymerization होती है"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "PVC synthesis emulsion polymerization द्वारा किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q23",
+                          "question":  "Nylon-6,6 का reaction equation क्या है?",
+                          "options":  [
+                                          "n H2N(CH2)6NH2 + n HOOC(CH2)4COOH → Nylon + 2n H2O",
+                                          "C2H4 + C2H4 → Polythene",
+                                          "C6H5OH + HCHO → Bakelite",
+                                          "CH2=CHCl → PVC"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "यह Nylon-6,6 synthesis का सही equation है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q24",
+                          "question":  "PVC brittleness का कारण क्या है?",
+                          "options":  [
+                                          "Dehydrochlorination से conjugated C=C bonds",
+                                          "Plasticizer की कमी",
+                                          "Temperature में अचानक बदलाव",
+                                          "Moisture absorption"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Conjugated C=C bonds polymer को brittle बनाते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q25",
+                          "question":  "Phenol में formaldehyde किन positions पर attack करता है?",
+                          "options":  [
+                                          "Ortho और para positions",
+                                          "केवल meta position",
+                                          "केवल para position",
+                                          "सभी positions equally"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Formaldehyde ortho और para positions पर attack करता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q26",
+                          "question":  "Nylon में moisture absorption क्यों होती है?",
+                          "options":  [
+                                          "Hydrogen bonding groups पानी के साथ hydrogen bonds बना सकते हैं",
+                                          "Nylon में पानी dissolve हो जाता है",
+                                          "Nylon aromatic नहीं है",
+                                          "Nylon की hydrophobic nature है"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Amide groups water के साथ hydrogen bonding कर सकते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q27",
+                          "question":  "PVC की crystallinity कम क्यों होती है?",
+                          "options":  [
+                                          "Chlorine atoms chain packing को irregular बनाते हैं",
+                                          "PVC का molecular weight कम होता है",
+                                          "PVC में branching अधिक होती है",
+                                          "PVC की melting point ज्यादा होती है"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Chlorine atoms efficient packing को prevent करते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q28",
+                          "question":  "Caprolactam ring-opening में कौन सी groups participate करती हैं?",
+                          "options":  [
+                                          "Lactam ring के C=O और NH groups",
+                                          "केवल C=O group",
+                                          "केवल NH group",
+                                          "Aromatic rings"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "C=O और NH दोनों groups polymerization में participate करती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q29",
+                          "question":  "Polythene और PVC में कौन chemically inert है?",
+                          "options":  [
+                                          "Polythene क्योंकि इसमें केवल C-H और C-C bonds हैं",
+                                          "PVC क्योंकि chlorine मजबूत होता है",
+                                          "दोनों समान",
+                                          "कोई भी नहीं"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Polythene में C-H और C-C bonds very inert होती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q30",
+                          "question":  "Bakelite synthesis में catalyst का role क्या है?",
+                          "options":  [
+                                          "Acid या alkali condensation को accelerate करता है",
+                                          "Polymerization को रोकता है",
+                                          "Branching को encourage करता है",
+                                          "कोई role नहीं है"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Acid या alkali catalyst reaction को accelerate करता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q31",
+                          "question":  "DP कैसे calculate होता है?",
+                          "options":  [
+                                          "DP = Polymer MW / Monomer MW",
+                                          "DP = Number of atoms / Number of molecules",
+                                          "DP = Polymer density / Monomer density",
+                                          "DP = Chain length / Bond length"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "DP = Molar mass of polymer / Molar mass of monomer।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q32",
+                          "question":  "Ziegler-Natta catalyst के क्या फायदे हैं?",
+                          "options":  [
+                                          "Stereospecific linear polymer देता है",
+                                          "Polymerization को रोकता है",
+                                          "Branching increase करता है",
+                                          "कोई advantage नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "यह catalyst high crystallinity और high density polymer देता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q33",
+                          "question":  "42,000 MW वाले polythene का DP क्या है? (Ethene MW = 28)",
+                          "options":  [
+                                          "1500",
+                                          "1000",
+                                          "2000",
+                                          "500"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "DP = 42,000 / 28 = 1500।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q34",
+                          "question":  "Nylon-6,6 में molar ratio क्या होना चाहिए?",
+                          "options":  [
+                                          "1:1",
+                                          "2:1",
+                                          "1:2",
+                                          "3:1"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "दोनों monomers का 1:1 ratio होना चाहिए।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q35",
+                          "question":  "Emulsion vs suspension polymerization में क्या अंतर है?",
+                          "options":  [
+                                          "बेहतर particle control से emulsion पसंद है",
+                                          "अधिक yield के लिए",
+                                          "कम cost के लिए",
+                                          "Faster reaction के लिए"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Emulsion से बेहतर particle size control मिलता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q36",
+                          "question":  "Free radical polymerization के 3 steps कौन से हैं?",
+                          "options":  [
+                                          "Initiation, Propagation, Termination",
+                                          "Initiation, Elongation, Polymerization",
+                                          "Chain, Extension, Completion",
+                                          "Start, Middle, End"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "तीन steps हैं: Initiation, Propagation, Termination।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q37",
+                          "question":  "Cross-linking के क्या फायदे हैं?",
+                          "options":  [
+                                          "Mechanical strength, thermal stability, rigid structure",
+                                          "Flexibility increase करता है",
+                                          "Melting point कम करता है",
+                                          "Polymerization को रोकता है"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Cross-linking बेहतर properties देता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q38",
+                          "question":  "Chain transfer से branching कैसे होती है?",
+                          "options":  [
+                                          "Radical अपने chain से H abstract करता है",
+                                          "Chain termination होती है",
+                                          "Monomer reactivity बढ़ता है",
+                                          "Temperature control"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Chain transfer से branch points बनती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q39",
+                          "question":  "PVC thermal degradation को कैसे रोकते हैं?",
+                          "options":  [
+                                          "Stabilizers add करके",
+                                          "Low temperature पर",
+                                          "Plasticizers से",
+                                          "Exposure avoid करके"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Stabilizers HCl को neutralize करते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q40",
+                          "question":  "यह किस polymer का equation है? nHOOC-R-COOH + nH2N-R\u0027-NH2 → Polymer + 2nH2O",
+                          "options":  [
+                                          "Polyamide (Nylon)",
+                                          "Polyethylene",
+                                          "Polyvinyl chloride",
+                                          "Polystyrene"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "यह Nylon synthesis का equation है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q41",
+                          "question":  "70% crystallinity Nylon में क्या दर्शाता है?",
+                          "options":  [
+                                          "अच्छी crystallinity है",
+                                          "बहुत कम है",
+                                          "कोई महत्व नहीं",
+                                          "पूरी तरह crystalline है"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "70% crystallinity उच्च value है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q42",
+                          "question":  "LDPE और HDPE density में अंतर का कारण?",
+                          "options":  [
+                                          "LDPE में branching अधिक है",
+                                          "Different monomers",
+                                          "Molecular weight",
+                                          "Temperature"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Branching density को affect करती है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q43",
+                          "question":  "Polythene को UV damage से कैसे बचाते हैं?",
+                          "options":  [
+                                          "UV absorbers या carbon black add करके",
+                                          "अच्छी UV stability है",
+                                          "कोई protection नहीं चाहिए",
+                                          "Temperature control"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Additives UV damage को prevent करते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q44",
+                          "question":  "Nylon fiber के लिए कौन से properties test किए जाते हैं?",
+                          "options":  [
+                                          "Tensile strength, elongation, moisture regain, melting point",
+                                          "केवल color",
+                                          "केवल weight",
+                                          "कुछ नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Multiple properties test किए जाते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q45",
+                          "question":  "DOP को PVC में क्यों add किया जाता है?",
+                          "options":  [
+                                          "Plasticizer के रूप में",
+                                          "Stabilizer के रूप में",
+                                          "Colorant के रूप में",
+                                          "Reinforcing agent"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "DOP PVC को flexible बनाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q46",
+                          "question":  "Bakelite में phenol:formaldehyde ratio क्या होता है?",
+                          "options":  [
+                                          "1:1.2-1:1.5",
+                                          "1:1",
+                                          "1:2",
+                                          "2:1"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Slight formaldehyde excess use किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q47",
+                          "question":  "56,000 MW वाले polythene का DP क्या है?",
+                          "options":  [
+                                          "2000",
+                                          "1500",
+                                          "3000",
+                                          "500"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "DP = 56,000 / 28 = 2000।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q48",
+                          "question":  "Caprolactam ring-opening में कौन सा nucleophile काम कर सकता है?",
+                          "options":  [
+                                          "Water, hydroxide, अन्य nucleophiles",
+                                          "केवल oxygen",
+                                          "केवल nitrogen",
+                                          "कोई नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "विभिन्न nucleophiles काम कर सकते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q49",
+                          "question":  "PVC low temperature पर कैसा होता है?",
+                          "options":  [
+                                          "Rigid और brittle",
+                                          "Soft और flexible",
+                                          "कोई समस्या नहीं",
+                                          "Color change"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Low Tg नीचे PVC rigid होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q50",
+                          "question":  "Nylon-6 और Nylon-6,6 में अंतर?",
+                          "options":  [
+                                          "अलग-अलग monomers से synthesis",
+                                          "दोनों में amide linkages",
+                                          "कोई अंतर नहीं",
+                                          "Branching अंतर"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Nylon-6 single monomer से, Nylon-6,6 दो monomers से बनता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q51",
+                          "question":  "क्या Bakelite को melting से process किया जा सकता है?",
+                          "options":  [
+                                          "नहीं, thermosetting है",
+                                          "हाँ, आसानी से",
+                                          "केवल molding",
+                                          "केवल melting"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Bakelite decompose होता है, melting नहीं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q52",
+                          "question":  "LDPE synthesis का temperature और pressure?",
+                          "options":  [
+                                          "200-300°C, 1000-2000 atm",
+                                          "50-100°C, 10-100 atm",
+                                          "500-600°C, 100 atm",
+                                          "कोई specific नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "High conditions branching को promote करती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q53",
+                          "question":  "PVC suspension polymerization में कौन सा initiator?",
+                          "options":  [
+                                          "Oil-soluble initiator",
+                                          "Water-soluble",
+                                          "Solid state",
+                                          "कोई भी type"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Oil-soluble initiators use किए जाते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q54",
+                          "question":  "Nylon synthesis में कितना water eliminate होता है?",
+                          "options":  [
+                                          "2n moles per n moles",
+                                          "1n moles",
+                                          "Variable amount",
+                                          "कोई नहीं"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "हर amide bond के लिए water निकलता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q55",
+                          "question":  "Bakelite में -CH2- bridges क्या हैं?",
+                          "options":  [
+                                          "Phenol molecules को जोड़ने वाले cross-links",
+                                          "Side chains",
+                                          "Hydrogen bonds",
+                                          "Ether linkages"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "-CH2- bridges network बनाते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q56",
+                          "question":  "25% crystallinity LDPE की strength?",
+                          "options":  [
+                                          "कम होगी",
+                                          "Crystallinity से कोई relationship नहीं",
+                                          "ज्यादा crystallinity कम strength देती है",
+                                          "Branching का कोई effect नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Low crystallinity कम strength indicate करती है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q57",
+                          "question":  "PVC का Tg कितना होता है?",
+                          "options":  [
+                                          "80-90°C",
+                                          "150-160°C",
+                                          "200-220°C",
+                                          "0-10°C"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Tg से नीचे PVC rigid होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q58",
+                          "question":  "Nylon moisture absorption को कम करने के लिए?",
+                          "options":  [
+                                          "Coating, drying, modified nylon",
+                                          "Nylon use नहीं करना चाहिए",
+                                          "High temperature पर",
+                                          "Sunlight में expose"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Multiple strategies काम करती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q59",
+                          "question":  "Acid-catalyzed Bakelite synthesis में क्या होता है?",
+                          "options":  [
+                                          "OH को protonates करके reactivity बढ़ाता है",
+                                          "Base generates",
+                                          "Slow down होती है",
+                                          "कोई reaction नहीं"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Acid aromatic ring को activate करता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q60",
+                          "question":  "Ziegler-Natta में monomer coordination क्यों महत्वपूर्ण है?",
+                          "options":  [
+                                          "Stereospecific control देता है",
+                                          "Slow down करता है",
+                                          "कोई relationship नहीं",
+                                          "Branching increase"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Coordination linear polymer देता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q61",
+                          "question":  "1000 moles diol + 1000 moles dicarboxylic acid, 98% conversion में water?",
+                          "options":  [
+                                          "1960 moles",
+                                          "1000 moles",
+                                          "2000 moles",
+                                          "980 moles"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "2000 × 0.98 = 1960 moles water।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q62",
+                          "question":  "PVC thermal stability के लिए stabilizer?",
+                          "options":  [
+                                          "Calcium-zinc या tin-based",
+                                          "केवल acid scavengers",
+                                          "केवल antioxidants",
+                                          "कोई नहीं"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Modern formulations में Ca-Zn stabilizers popular हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q63",
+                          "question":  "Nylon-6,6 का Tm अधिक क्यों है?",
+                          "options":  [
+                                          "अधिक regular structure crystallization को better करता है",
+                                          "Nylon-6 linear है",
+                                          "Branching अधिक है",
+                                          "कोई अंतर नहीं"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Regular alternating structure बेहतर crystallization देता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q64",
+                          "question":  "Emulsion polymerization में surfactant का role?",
+                          "options":  [
+                                          "Monomer को water में emulsify करता है",
+                                          "Polymerization को रोकता है",
+                                          "Color देता है",
+                                          "कोई special role नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Surfactant particle size control देता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q65",
+                          "question":  "1000 kg vinyl chloride, 99% polymerize में कितना PVC?",
+                          "options":  [
+                                          "990 kg",
+                                          "1000 kg",
+                                          "995 kg",
+                                          "980 kg"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Addition polymerization में पूरा monomer polymer में जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q66",
+                          "question":  "100 kg adipic acid + 90 kg hexamethylene diamine में limiting reactant?",
+                          "options":  [
+                                          "Adipic acid",
+                                          "Hexamethylene diamine",
+                                          "दोनों equimolar",
+                                          "दोनों excess"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Adipic acid के moles कम हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q67",
+                          "question":  "LDPE और HDPE में सबसे बड़ा property अंतर?",
+                          "options":  [
+                                          "Tensile strength",
+                                          "Density में अंतर नहीं",
+                                          "Color",
+                                          "Refractive index"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Strength में significant difference है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q68",
+                          "question":  "Nylon-6 fiber strength 50 MPa किससे आता है?",
+                          "options":  [
+                                          "Hydrogen bonding और chain alignment",
+                                          "Van der Waals forces",
+                                          "Ionic bonds",
+                                          "Covalent bonds"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Intermolecular hydrogen bonds main contribution करते हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q69",
+                          "question":  "Bakelite का densification क्या है?",
+                          "options":  [
+                                          "Volatile components release से density बढ़ता है",
+                                          "Temperature बढ़ाने से",
+                                          "कोई densification नहीं",
+                                          "Cooling से"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Curing में volatile release होती है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q70",
+                          "question":  "PVC emulsion polymerization कहाँ होती है?",
+                          "options":  [
+                                          "Emulsified droplets में",
+                                          "केवल water phase में",
+                                          "Interface पर",
+                                          "दोनों simultaneously"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Polymerization organic phase में होती है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q71",
+                          "question":  "Caprolactam ring में कितनी atoms?",
+                          "options":  [
+                                          "6 (5C + 1N)",
+                                          "5 atoms",
+                                          "7 atoms",
+                                          "8 atoms"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "6-membered ring है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q72",
+                          "question":  "क्या temperature से monomer reactivity control कर सकते हैं?",
+                          "options":  [
+                                          "हाँ, higher temp में reactivity बढ़ता है",
+                                          "कोई effect नहीं",
+                                          "Lower temp में बढ़ता है",
+                                          "केवल catalyst से"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Temperature Arrhenius equation को follow करता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q73",
+                          "question":  "Nylon fiber spinning से पहले कौन से properties?",
+                          "options":  [
+                                          "MW, moisture content, thermal stability",
+                                          "केवल color",
+                                          "केवल weight",
+                                          "कोई properties नहीं"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Multiple quality checks होती हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q74",
+                          "question":  "PVC thermal degradation में damage कैसे होती है?",
+                          "options":  [
+                                          "C=C conjugation से brittle होता है",
+                                          "केवल color change",
+                                          "Polymer strong बनता है",
+                                          "कोई damage नहीं"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Conjugation brittleness लाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q75",
+                          "question":  "Molecular weight calculation में क्या assumption?",
+                          "options":  [
+                                          "पूरा monomer incorporate हो गया",
+                                          "Linear polymerization",
+                                          "कोई assumption नहीं",
+                                          "Branching नहीं होती"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Conversion को assume किया जाता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q76",
+                          "question":  "Active center क्या है?",
+                          "options":  [
+                                          "जहाँ C-C bond formation होता है",
+                                          "केवल color के लिए",
+                                          "Temperature control",
+                                          "कोई specific reason नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "Monomer coordination यहीं होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q77",
+                          "question":  "Polythene (0.5 dL/g) का MW लगभग?",
+                          "options":  [
+                                          "~50,000",
+                                          "~5,000",
+                                          "~100,000",
+                                          "~20,000"
+                                      ],
+                          "correctIndex":  0,
+                          "explanation":  "Kuhn-Mark-Houwink equation से calculate किया जा सकता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q78",
+                          "question":  "Nylon-6 crystallinity 60% से 75% बढ़ाने के लिए?",
+                          "options":  [
+                                          "Annealing (controlled heating)",
+                                          "Rapid cooling",
+                                          "UV exposure",
+                                          "कोई भी process नहीं"
+                                      ],
+                          "correctIndex":  1,
+                          "explanation":  "Annealing से crystallization improve होता है।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q79",
+                          "question":  "Ca-Zn stabilizer का advantage lead compound से?",
+                          "options":  [
+                                          "Eco-friendly, non-toxic",
+                                          "अधिक effective",
+                                          "कम cost",
+                                          "सभी above"
+                                      ],
+                          "correctIndex":  2,
+                          "explanation":  "Environmental और health benefits हैं।"
+                      },
+                      {
+                          "id":  "chem_polymer_synthesis_examples_q80",
+                          "question":  "Bakelite 150°C पर 1 hour में पूरी तरह cure होगा?",
+                          "options":  [
+                                          "नहीं, higher T और P दोनों चाहिए",
+                                          "हाँ, पूरी तरह",
+                                          "Pressure चाहिए नहीं",
+                                          "Temperature चाहिए नहीं"
+                                      ],
+                          "correctIndex":  3,
+                          "explanation":  "दोनों temperature और pressure महत्वपूर्ण हैं।"
+                      }
+                  ]
+}

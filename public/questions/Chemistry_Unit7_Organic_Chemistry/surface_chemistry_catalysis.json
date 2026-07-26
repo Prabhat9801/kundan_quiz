@@ -1,0 +1,962 @@
+[
+  {
+    "id": "chem_surface_chemistry_catalysis_q1",
+    "question": "Surface chemistry में adsorption का मुख्य फायदा क्या है?",
+    "options": [
+      "Reactants की concentration को बढ़ाकर reaction rate को तेज करना",
+      "Reactants को remove करना",
+      "Temperature को कम करना",
+      "Pressure को increase करना"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adsorption वह process है जहाँ molecules किसी surface पर attach होते हैं। इससे reactants surface पर concentrate होते हैं, जिससे reaction rate बढ़ता है। यह catalysis में महत्वपूर्ण role निभाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q2",
+    "question": "Chemisorption और physisorption में मुख्य अंतर क्या है?",
+    "options": [
+      "Chemisorption में chemical bonds बनते हैं, physisorption में van der Waals forces काम करते हैं",
+      "Physisorption अधिक permanent होता है",
+      "Chemisorption reversible होता है",
+      "दोनों में कोई अंतर नहीं है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chemisorption: chemical bonds (ionic/covalent) के द्वारा, high activation energy, irreversible, monolayer। Physisorption: van der Waals forces, low activation energy, reversible, multilayer possible। Chemisorption ज्यादा strong और selective होता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q3",
+    "question": "Langmuir isotherm का मुख्य assumption क्या है?",
+    "options": [
+      "Adsorbed layer monolayer होती है और सभी sites equivalent होती हैं",
+      "Multilayer adsorption होती है",
+      "Surface पर infinite sites होती हैं",
+      "Temperature का कोई effect नहीं होता"
+    ],
+    "correctIndex": 0,
+    "explanation": "Langmuir isotherm मानता है: (1) monolayer adsorption, (2) सभी adsorption sites uniform/equivalent हैं, (3) adsorbate-adsorbent interactions homogeneous हैं, (4) adsorbed molecules एक-दूसरे को affect नहीं करते। यह ideal conditions में काम करता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q4",
+    "question": "Freundlich isotherm किन cases में Langmuir से बेहतर है?",
+    "options": [
+      "Heterogeneous surfaces और multilayer adsorption के लिए",
+      "Homogeneous surfaces के लिए",
+      "Low pressure पर",
+      "High temperature पर"
+    ],
+    "correctIndex": 0,
+    "explanation": "Freundlich isotherm: x/m = k·P^(1/n), यह empirical है। यह heterogeneous surfaces पर multilayer adsorption के लिए better है। Langmuir monolayer के लिए है। Real surfaces usually heterogeneous होती हैं, इसलिए Freundlich practical में अधिक useful है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q5",
+    "question": "Surface area का adsorption पर क्या प्रभाव पड़ता है?",
+    "options": [
+      "Surface area जितना ज्यादा, adsorption उतना अधिक (same conditions पर)",
+      "Surface area का कोई effect नहीं",
+      "Surface area बढ़ने से adsorption कम होता है",
+      "केवल porous materials में effect होता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adsorption surface के area पर directly dependent है। Greater surface area → more adsorption sites → more molecules can be adsorbed। यही कारण है कि activated carbon, silica gel, zeolites (porous, high surface area) अच्छे adsorbents हैं। BET method से surface area measure किया जाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q6",
+    "question": "Colloid क्या होता है? किस size range में होते हैं?",
+    "options": [
+      "1 nm से 1000 nm (1 μm) size के dispersed particles; solution नहीं, dispersion होता है",
+      "1 μm से 1 mm size के particles",
+      "< 1 nm size के particles",
+      "> 1 mm size के particles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Colloid: heterogeneous mixture जिसमें dispersed phase की size 1 nm - 1000 nm (1 μm) होती है। यह solution नहीं है क्योंकि Tyndall effect दिखता है, light scatter होती है। Colloids में colloidal particles (macromolecules या clusters) suspension में रहते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q7",
+    "question": "Tyndall effect क्या है और यह किन में दिखता है?",
+    "options": [
+      "Light का scattering जब colloidal particles से गुजरे; colloids और suspensions में दिखता है",
+      "Light का absorption; solutions में दिखता है",
+      "Light का refraction; केवल gases में दिखता है",
+      "Light का polarization; metals में दिखता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tyndall Effect: जब light beam colloid से गुजरती है तो particles light को scatter करते हैं → beam visible हो जाती है। यह colloids और suspensions में दिखता है, लेकिन true solutions में नहीं क्योंकि solution की particle size बहुत छोटी है। यह colloidal nature का proof है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q8",
+    "question": "Brownian motion किसके कारण होती है?",
+    "options": [
+      "Medium के molecules की random thermal motion से colloidal particles को collisions",
+      "Gravity से",
+      "Magnetic field से",
+      "Electric field से"
+    ],
+    "correctIndex": 0,
+    "explanation": "Brownian Motion: colloidal particles की random zig-zag movement। कारण: dispersing medium के molecules की random thermal motion से particles को असमान collisions मिलते हैं, फलस्वरूप net random displacement होती है। यह colloidal stability का एक कारण है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q9",
+    "question": "Emulsion क्या होता है? किस प्रकार के होते हैं?",
+    "options": [
+      "दो immiscible liquids (आमतौर पर oil और water) का colloidal dispersion; O/W (oil in water) और W/O (water in oil) दो प्रकार",
+      "केवल one liquid का dispersion",
+      "Solid का liquid में dispersion",
+      "Gas का liquid में dispersion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Emulsion: liquid-liquid colloidal system। दो प्रकार: (1) O/W (oil in water): oil droplets water medium में - milk, cream। (2) W/O (water in oil): water droplets oil medium में - butter। Emulsifier (surfactant/emulsifying agent) दोनों को stabilize करता है। Unstable emulsion आसानी से separate हो जाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q10",
+    "question": "Micelle क्या होता है और कब बनता है?",
+    "options": [
+      "Surfactant molecules का aggregate जो solution में बनाते हैं अपना हाइड्रोफोबिक भाग अंदर की ओर; Critical Micelle Concentration (CMC) से ऊपर बनते हैं",
+      "Single surfactant molecule",
+      "दो oil molecules का combination",
+      "Emulsion का दूसरा नाम"
+    ],
+    "correctIndex": 0,
+    "explanation": "Micelle: surfactant molecules (amphipathic - hydrophobic tail + hydrophilic head) आपस में arrange होते हैं तथा hydrophobic tails अंदर की ओर, hydrophilic heads बाहर water की ओर होते हैं। CMC के बाद बनते हैं - अतिरिक्त surfactant micelles बनाता है। Soaps, detergents में important।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q11",
+    "question": "Catalysis की परिभाषा दीजिए। Catalyst किस तरह काम करता है?",
+    "options": [
+      "किसी substance (catalyst) द्वारा reaction की speed को बदलना बिना अपने mass को बदले; activation energy को कम करके alternative pathway provide करके",
+      "Temperature बढ़ाकर reaction rate बढ़ाना",
+      "Reactants की quantity बढ़ाना",
+      "Pressure को manipulate करना"
+    ],
+    "correctIndex": 0,
+    "explanation": "Catalysis: catalyst किसी reaction की rate को बदलता है (आमतौर पर बढ़ाता है) बिना स्वयं permanently modified हुए। Mechanism: catalyst एक intermediate compound बनाता है जिसका activation energy कम होता है → faster reaction। Catalyst reaction के बाद regenerate होता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q12",
+    "question": "Homogeneous catalysis क्या है? उदाहरण दीजिए।",
+    "options": [
+      "Catalyst वही phase में होता है जो reactants - examples: sulfuric acid catalyzed esterification, enzyme catalysis in solution",
+      "Catalyst अलग phase में है",
+      "केवल gases में possible है",
+      "केवल solids में possible है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Homogeneous Catalysis: catalyst-reactants same phase में होते हैं। Examples: (1) H2SO4 द्वारा esterification (liquid phase), (2) Enzymes water solution में substrates को catalyze करते हैं, (3) Cl atoms ozone decomposition में catalyze करते हैं (gas phase)। Advantage: better contact, Disadvantage: difficult separation।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q13",
+    "question": "Heterogeneous catalysis क्या है? उदाहरण दीजिए।",
+    "options": [
+      "Catalyst अलग phase में है - examples: N2 + 3H2 ⇌ 2NH3 (catalyst: Fe), CO + 1/2 O2 → CO2 (catalyst: Pt)",
+      "Catalyst same phase में है",
+      "केवल liquids में होता है",
+      "केवल gases में होता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heterogeneous Catalysis: catalyst-reactants different phases में हैं (आमतौर पर solid catalyst, gas/liquid reactants)। Mechanism: adsorption → reaction on surface → desorption। Examples: (1) Haber process (Fe catalyst), (2) Ostwald process (Pt catalyst), (3) catalytic converter (Pt/Pd/Rh catalysts)। Advantage: easy separation, reuse। Disadvantage: limited contact।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q14",
+    "question": "Enzyme catalysis कैसे काम करती है? Lock and key model क्या है?",
+    "options": [
+      "Enzyme substrate से active site पर fit होता है (like lock-key); substrate specificity होती है; enzyme एक complex form करता है जिसके बाद product release होता है",
+      "Enzyme हमेशा multiple substrates को simultaneously काम करता है",
+      "Enzyme temperature-independent है",
+      "Enzyme एक बार use होने के बाद destroy हो जाता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Enzyme Catalysis: (1) Substrate enzyme के active site पर जाता है, (2) Enzyme-Substrate complex forms होता है, (3) Reaction होती है, (4) Product release होता है, enzyme regenerate होता है। Lock-and-key model: substrate का shape enzyme active site के shape से match करता है → specificity। Cofactors/coenzymes often needed होते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q15",
+    "question": "Zeolite क्या होता है? इसके उपयोग बताइए।",
+    "options": [
+      "Microporous aluminosilicate minerals (e.g., ZSM-5, Y-zeolite) जिनमें regular pore structure होती है; उपयोग: ion exchange, molecular sieves, cracking of hydrocarbons",
+      "केवल एक adsorbent है, कोई अन्य use नहीं",
+      "केवल water purification में काम आता है",
+      "एक transition metal compound"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zeolites: crystalline aluminosilicates (SiO2 + Al2O3 framework) जिनमें cavities/channels होते हैं। Uses: (1) water softening (Ca2+/Mg2+ remove करना), (2) molecular sieves (size-based separation), (3) petroleum refining (FCC - Fluid Catalytic Cracking), (4) gas drying, (5) ammonia removal। High surface area और selectivity।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q16",
+    "question": "Catalytic converter किस प्रकार harmful gases को remove करता है?",
+    "options": [
+      "Precious metals (Pt, Pd, Rh) heterogeneous catalysts होते हैं; CO → CO2, NOx → N2 + O2, unburnt hydrocarbons → CO2 + H2O",
+      "Chemical reaction से harmful gases को absorb करता है",
+      "केवल pressure से gases को remove करता है",
+      "Gases को freeze करके remove करता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Catalytic Converter (automobiles में): (1) CO + 1/2 O2 → CO2 (oxidation over Pt/Pd), (2) CxHy + O2 → CO2 + H2O (oxidation), (3) NOx → N2 + O2 (reduction over Rh)। Three-way catalyst करता है ये तीनों reactions। Exhaust gases high temperature पर catalyst से गुजरते हैं, वहाँ oxidation/reduction होता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q17",
+    "question": "निम्नलिखित में से कौन सा Positive catalyst है?",
+    "options": [
+      "MnO2 (H2O2 decomposition में)",
+      "NH3 (N2 + H2 के लिए)",
+      "PCl5 (ester hydrolysis में)",
+      "सभी negative catalysts हैं"
+    ],
+    "correctIndex": 0,
+    "explanation": "Positive Catalyst: reaction rate को बढ़ाता है। MnO2 + H2O2 → H2O + O2 (MnO2 catalyst है)। Negative Catalyst: rate को कम करता है (inhibitor) - e.g., PCl5 ester hydrolysis को slow करती है। बाकी दोनों negative/inhibitors हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q18",
+    "question": "Desorption किसे कहते हैं? Adsorption से इसका संबंध क्या है?",
+    "options": [
+      "Adsorbed particles को surface से हटाना; यह reverse process है adsorption का; heat या vacuum से संभव है",
+      "Adsorption का ही एक अन्य नाम",
+      "केवल चेमिसॉर्प्शन में होता है",
+      "केवल फिजिसॉर्प्शन में होता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Desorption: adsorbed particles surface से detach होते हैं। यह adsorption की reverse process है। Methods: (1) temperature बढ़ाना (heat), (2) pressure कम करना (vacuum)। यह especially chemisorption में कठिन होता है क्योंकि chemical bonds कमजोर होते हैं। Physisorption में आसान (low energy)।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q19",
+    "question": "Adsorption isotherm का मतलब क्या होता है?",
+    "options": [
+      "Constant temperature पर adsorbed quantity का pressure/concentration से relationship का graph",
+      "Adsorption energy का graph",
+      "Temperature का pressure से relationship",
+      "Desorption की graph"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adsorption Isotherm: fixed temperature (isothermal condition) पर adsorbed amount (x/m - grams adsorbate per gram adsorbent) vs pressure/concentration का curve। Common isotherms: Langmuir (sigmoidal), Freundlich (power law), BET (multilayer)। Isotherm shape से surface characteristics समझ आते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q20",
+    "question": "Surface chemistry में physical adsorption को किन नामों से जाना जाता है?",
+    "options": [
+      "Physisorption या Van der Waals adsorption",
+      "Chemisorption या Chemical adsorption",
+      "केवल absorption",
+      "Desorption"
+    ],
+    "correctIndex": 0,
+    "explanation": "Physical Adsorption को physisorption भी कहते हैं क्योंकि यह van der Waals forces (dipole-dipole, London forces) द्वारा होता है। ये प्रमुख विशेषताएँ: weak interactions, reversible, low heat of adsorption, multilayer possible, temperature sensitive।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q21",
+    "question": "एक 5 mg adsorbent sample में 2.5 mg adsorbate adsorb हुई है। Adsorption को x/m से व्यक्त करें।",
+    "options": [
+      "बिल्कुल नहीं सही है; दूसरा option है 0.2 g/g",
+      "0.5 g/g (या 500 mg/g)",
+      "2.0 g/g",
+      "0.05 g/g"
+    ],
+    "correctIndex": 1,
+    "explanation": "x/m = (mass of adsorbate)/(mass of adsorbent) = 2.5 mg / 5 mg = 0.5 g/g या 500 mg/g। यह adsorption capacity का measure है - ज्यादा x/m value, बेहतर adsorbent।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q22",
+    "question": "Charcoal adsorption में 10 g charcoal 50 cm³ methylene blue solution को colorless कर देता है (initial conc. 100 mg/L)। x/m calculate करें।",
+    "options": [
+      "100 mg/g",
+      "500 mg/g",
+      "250 mg/g",
+      "1000 mg/g"
+    ],
+    "correctIndex": 1,
+    "explanation": "Initial methylene blue mass = concentration × volume = 100 mg/L × 0.05 L = 5 g = 5000 mg। adsorbate mass = 5000 mg। x/m = 5000 mg / 10 g = 500 mg/g। यह high adsorption capacity दर्शाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q23",
+    "question": "Langmuir equation x/m = (abc·P)/(1 + bc·P) में 'a' किसे represent करता है?",
+    "options": [
+      "Pressure",
+      "Monolayer adsorption capacity (maximum adsorption possible)",
+      "Temperature",
+      "Adsorbent का mass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Langmuir equation: x/m = (abc·P)/(1 + bc·P), जहाँ 'a' = monolayer capacity, 'b' = adsorption constant, 'c' = correction factor, 'P' = pressure। अगर P → ∞, तो x/m → a = maximum adsorption। 'a' का value high होने का मतलब अच्छा adsorbent।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q24",
+    "question": "Freundlich equation x/m = k·P^(1/n) में n का क्या significance है?",
+    "options": [
+      "Temperature है",
+      "अगर n = 1, linear adsorption; n > 1 favorable adsorption; n < 1 unfavorable adsorption",
+      "n का कोई महत्व नहीं है",
+      "n हमेशा > 2 होता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Freundlich equation में n का महत्व: (1) n = 1: linear relationship, (2) n > 1: favorable adsorption (pressure बढ़ने पर x/m बहुत ज्यादा बढ़ता है), (3) n < 1: unfavorable (pressure बढ़ने पर x/m कम बढ़ता है)। n = 1/2 से 1 के बीच सामान्य practical cases में होता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q25",
+    "question": "निम्न में से कौन सी condition में physisorption को chemisorption में convert किया जा सकता है?",
+    "options": [
+      "Pressure को बहुत अधिक घटाना",
+      "Temperature को बहुत अधिक बढ़ाना",
+      "Medium को बदलना",
+      "Catalyst add करना"
+    ],
+    "correctIndex": 1,
+    "explanation": "High temperature पर physisorption (weak van der Waals forces) को overcome किया जा सकता है और molecules को activate करके chemical bonds बना सकते हैं - यह effectively chemisorption बन जाता है। यही कारण है कि कई catalytic processes high temperature पर होती हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q26",
+    "question": "Colligative properties किन particles पर depend करते हैं - size या number पर?",
+    "options": [
+      "Particle size पर",
+      "Number पर (अगर colloidal particles हैं, तो बहुत कम contribute करते हैं क्योंकि countable होते हैं)",
+      "दोनों पर समान रूप से",
+      "केवल solvent properties पर"
+    ],
+    "correctIndex": 1,
+    "explanation": "Colligative properties (boiling point elevation, freezing point depression, osmotic pressure) solute particles की संख्या पर depend करते हैं। Colloids में large particles होते हैं जिनकी संख्या कम होती है (compare to molecules) → colligative effect कम होता है। Ions/small molecules अधिक effect दिखाते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q27",
+    "question": "Sol-gel transition क्या होता है?",
+    "options": [
+      "Gas का liquid में change",
+      "Colloidal sol का gel में transformation - aggregated particles network form करते हैं, liquid phase trapped होता है",
+      "Liquid का gas में change",
+      "Solid का melting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sol: colloidal particles dispersed, liquid रूप में। Gel: colloidal particles aggregated होकर network बनाते हैं, liquid phase pores में trapped होता है। Sol-gel transition: cooling, adding electrolyte, या pH change से हो सकता है। उदाहरण: jam, jelly, silica gel।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q28",
+    "question": "किसी colloid के लिए coagulation (flocculation) क्या है? कैसे होता है?",
+    "options": [
+      "Colloid का solution बनना",
+      "Colloidal particles का aggregation/precipitation; electrolyte add करने से या heating से सर्फेस charge neutralize होता है",
+      "Particle size का बढ़ना",
+      "Viscosity का बढ़ना"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coagulation: colloidal particles अपने charges lose करके aggregate होते हैं और बड़ी particles बनाते हैं जो settle हो जाती हैं। Methods: (1) Electrolyte add करना (opposite charge के ions से shielding), (2) Heating (kinetic energy से charge separation जाता है), (3) Mixing colloids opposite charge के। Important water treatment में।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q29",
+    "question": "Hardy-Schulze rule क्या है? Coagulation में इसका क्या महत्व है?",
+    "options": [
+      "केवल temperature effect को describe करता है",
+      "Coagulating power multivalent ions का charge का cube (या higher power) होता है - 1:1 electrolyte कम effective, 3:1 electrolyte (Al3+) सबसे ज्यादा effective",
+      "केवल volume effect को describe करता है",
+      "Enzyme catalysis से संबंधित rule"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hardy-Schulze Rule: coagulating power ion charge के अनुमानित cube के समानुपाती होता है। Al3+ > Ca2+ > Na+। इसलिए Al2(SO4)3 जल को coagulate करने में अत्यंत प्रभावी है। Rule का basis: multivalent ions opposite charges को बहुत effectively shield करते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q30",
+    "question": "Soap किस तरह से detergent action दिखाता है?",
+    "options": [
+      "Soap सीधे oil को dissolve करता है",
+      "Soap molecules (fatty acid salts) micelles बनाते हैं जिनमें oil entrap होता है; hydrophobic tails oil में जाती हैं, hydrophilic heads पानी की ओर रहती हैं",
+      "Soap केवल surface tension को बदलता है",
+      "Soap एक oxidizing agent है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Soap का cleaning mechanism: (1) Soap की tail oil-loving है (hydrophobic), head water-loving है (hydrophilic), (2) Oil के साथ interaction से tail में enters, (3) Micelle formation - oil droplet को surround करते हैं, hydrophilic head बाहर पानी की ओर, (4) Micelle water में suspend रहती है और rinse हो जाती है। Detergents भी same principle पर काम करते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q31",
+    "question": "Lyophobic and Lyophilic colloids में मुख्य अंतर क्या है?",
+    "options": [
+      "दोनों एक ही तरह के होते हैं",
+      "Lyophobic: dispersing medium को पसंद नहीं (low affinity), unstable, coagulate आसानी से होता है; Lyophilic: dispersing medium को पसंद करता है (high affinity), stable, coagulate करना मुश्किल",
+      "Lyophilic सर्वदा Lyophobic से बड़े होते हैं",
+      "केवल temperature पर difference होता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lyophobic Colloids (e.g., As2S3, gold sol): dispersing medium से repulsion, easily coagulate, no solvation, not reversible। Lyophilic Colloids (e.g., proteins, starch in water): dispersing medium से attraction, highly stable, solvation layer, reversible (dry gel + liquid → sol)। Protective colloids (e.g., gelatin) Lyophobic colloids को stabilize करती हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q32",
+    "question": "Protective colloid क्या होता है? उदाहरण दीजिए।",
+    "options": [
+      "केवल electrolyte होता है",
+      "Lyophilic colloid जो Lyophobic colloid को stabilize करता है - उदाहरण: gelatin gold sol को stabilize करता है, starch silver sol को protect करता है",
+      "एक प्रकार का surfactant",
+      "एक adsorbent होता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Protective Colloid: stable Lyophilic colloid particles के चारों ओर coat बनाता है, इससे Lyophobic particles को coagulation से बचाता है। Gelatin, starch, proteins protective colloids हैं। Mechanism: उनकी solvation layer unstable colloid particles को भी solvate कर देती है, repulsion बनाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q33",
+    "question": "Zeta potential क्या है? यह colloid stability से कैसे संबंधित है?",
+    "options": [
+      "Temperature-dependent constant",
+      "Electric potential difference particle surface और surrounding liquid के बीच; high zeta potential = strong electrostatic repulsion = colloid stable रहता है",
+      "Pressure का measurement",
+      "Particle का mass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zeta Potential (ζ): colloidal particle के double layer का potential। Higher |ζ| → stronger repulsion → better stability। |ζ| < 20 mV: unstable, coagulation संभव। |ζ| > 30 mV: fairly stable। Isoelectric point: ζ = 0, सर्वाधिक unstable (सर्वाधिक coagulation)।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q34",
+    "question": "Dialysis क्या है? इसका colloids के साथ क्या संबंध है?",
+    "options": [
+      "Boiling करके particles को separate करना",
+      "Semipermeable membrane से diffusion - small ions/molecules pass करते हैं, colloidal particles नहीं; colloidal solutions को purify करने के लिए use होता है",
+      "Centrifugation से अलग करना",
+      "केवल gases के लिए applicable है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialysis: semipermeable membrane (parchment, cellophane) से छोटे dissolved ions/molecules pass करते हैं लेकिन colloidal particles रुकते हैं। इसलिए colloidal solutions को impurities से purify किया जा सकता है। Ultradialysis: electrical potential भी apply करते हैं → तेजी से।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q35",
+    "question": "Electrodialysis में कौन सा extra element add होता है जो ordinary dialysis से अलग है?",
+    "options": [
+      "अधिक temperature",
+      "External electric field जो ions को तेजी से move करता है",
+      "अधिक pressure",
+      "Different membrane"
+    ],
+    "correctIndex": 1,
+    "explanation": "Electrodialysis: ordinary dialysis में electric field apply करते हैं। Cations cathode की ओर, anions anode की ओर जाते हैं, membrane से। यह purification को बहुत तेजी से करता है। Industrial applications में use होता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q36",
+    "question": "Ultramicroscope से क्या देख सकते हैं जो ordinary microscope से नहीं?",
+    "options": [
+      "केवल atoms को देख सकते हैं",
+      "Individual colloidal particles को देख सकते हैं (Brownian motion भी visible); Tyndall effect के साथ special illumination",
+      "केवल gases को देख सकते हैं",
+      "केवल cells को बेहतर देख सकते हैं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ultramicroscope: Tyndall effect को use करते हुए (light scattering), individual colloidal particles को see कर सकते हैं। Dark field illumination से particles bright दिखते हैं। Brownian motion directly visible होती है। Electron microscope से तो even smaller particles (< 1 nm) देख सकते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q37",
+    "question": "निम्नलिखित में से कौन सा statement सही है जल के adsorption के लिए silica gel पर?",
+    "options": [
+      "Silica gel water को absorb करता है (adsorb नहीं)",
+      "Silica gel porous है और water को adsorb करता है; color change (blue → pink) से moisture का indication मिलता है",
+      "Silica gel सिर्फ gases को adsorb करता है",
+      "Silica gel का कोई adsorbing power नहीं है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Silica Gel: SiO2 का porous form, उच्च surface area। Water molecule अपनी polarity के कारण hydrogen bonding से adsorb होते हैं। Commercial silica gel में indicator (cobalt chloride) mix होता है - blue (dry) से pink (wet) change। Used as desiccant, reusable (heating से regenerate)।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q38",
+    "question": "Activated carbon कैसे बनाया जाता है? इसकी adsorbing capacity क्यों अधिक होती है?",
+    "options": [
+      "केवल charcoal को grind करना",
+      "Carbonaceous material को heated करके steam/CO2 के साथ treat करते हैं; porous structure develop होती है जिससे surface area huge बढ़ जाता है",
+      "Chemical reaction से बनता है",
+      "केवल natural mines से निकाला जाता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Activated Carbon बनना: (1) Charcoal को heat करना, (2) Steam/CO2/air के साथ oxidation → pores open होते हैं, (3) Surface area 1000+ m²/g हो जाता है। High porosity और surface area से adsorption बहुत ज्यादा बढ़ता है। Uses: water purification, gas masks, sugar decolorization।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q39",
+    "question": "BET method क्या है? इसका use क्या है?",
+    "options": [
+      "एक प्रकार का chromatography",
+      "Brunauer-Emmett-Teller method - nitrogen adsorption के via से multilayer adsorption को measure करके specific surface area को calculate करते हैं",
+      "Temperature measurement की method",
+      "Pressure measurement की method"
+    ],
+    "correctIndex": 1,
+    "explanation": "BET Method: multilayer adsorption को account करता है (Langmuir केवल monolayer)। N2 gas को use करके low temperature (77 K) पर adsorption isotherm लेते हैं। Data से surface area, pore size distribution calculate होता है। सबसे common और reliable method है porous materials के लिए।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q40",
+    "question": "Contact angle क्या है? यह adsorption से कैसे संबंधित है?",
+    "options": [
+      "Temperature का measurement",
+      "Liquid drop के बीच surface के साथ angle; small contact angle = good wetting = adsorption favorable; large angle = poor wetting = adsorption unfavorable",
+      "Pressure का measurement",
+      "Particle size का measurement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Contact Angle (θ): liquid-solid-gas interface पर बनता है। θ < 90°: hydrophilic (water-loving), good wetting, adsorption favorable। θ > 90°: hydrophobic, poor wetting, adsorption unfavorable। θ से surface energy, adhesion, spreading tendency समझ आते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q41",
+    "question": "Langmuir isotherm formula (x/m = abc·P/(1+bc·P)) को derive करने का main assumption क्या है?",
+    "options": [
+      "Multilayer बन सकती है",
+      "Dynamic equilibrium between adsorption और desorption; प्रत्येक site एक molecule hold कर सकती है; सभी sites equivalent",
+      "No equilibrium होती है",
+      "Different sites different energy रखती हैं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Langmuir Derivation: (1) adsorption rate = k1·P·(1-θ), (2) desorption rate = k2·θ, (3) at equilibrium k1·P·(1-θ) = k2·θ → θ = bc·P/(1+bc·P), (4) x/m = a·θ = abc·P/(1+bc·P)। ये सभी assumptions ideal conditions के लिए किए गए हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q42",
+    "question": "Freundlich equation (x/m = k·P^(1/n)) empirical क्यों है? इसकी limitation क्या है?",
+    "options": [
+      "Theoretical equation है",
+      "Theoretical derivation नहीं है, experimental data पर fit है; high pressure पर valid नहीं रहती (diverges होता है)",
+      "केवल gases के लिए है",
+      "केवल liquids के लिए है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Freundlich Equation empirical है - theoretical basis नहीं। Limitations: (1) High pressure पर invalid (x/m → ∞), (2) low pressure पर भी कभी inconsistent, (3) physical basis स्पष्ट नहीं। लेकिन heterogeneous surfaces पर practically अच्छा काम करता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q43",
+    "question": "Activation energy (Ea) और catalyst का क्या संबंध है?",
+    "options": [
+      "Catalyst activation energy को बढ़ाता है",
+      "Catalyst activation energy को कम करता है; यही कारण है reaction rate बढ़ता है, बिना equilibrium को बदले",
+      "Catalyst किसी भी way activation energy को नहीं बदलता",
+      "केवल specific catalysts ही Ea को बदलते हैं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Catalyst Activation Energy को कम करता है। Alternative reaction pathway provide करके। अगर Ea कम है तो किसी भी temperature पर अधिक molecules sufficient energy रखते हैं → reaction rate बढ़ता है। Catalyst खुद आरंभिक और अंतिम state के बीच energy difference (ΔG) को नहीं बदलता।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q44",
+    "question": "Arrhenius equation (k = A·e^(-Ea/RT)) में temperature का change Ea कम करने वाले catalyst से अलग कैसे है?",
+    "options": [
+      "दोनों same effect देते हैं",
+      "Temperature बढ़ाने से सभी molecules को ज्यादा kinetic energy मिलता है (exponential); catalyst केवल Ea को कम करता है - selective होता है; catalyst ज्यादा efficient है",
+      "केवल temperature ही काम करता है",
+      "केवल catalyst ही काम करता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Temperature increase: सभी reactions faster होते हैं (non-selective, ΔG भी change हो सकता है)। Catalyst: specific pathway के लिए Ea कम करता है, selective होता है, ΔG नहीं बदलता। Catalyst efficient है क्योंकि selective है और low conditions पर काम करता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q45",
+    "question": "Michaelis-Menten equation (v = Vmax·[S]/(Km + [S])) में Km का क्या महत्व है?",
+    "options": [
+      "Maximum velocity है",
+      "Michaelis constant - substrate concentration जिसपर reaction rate Vmax का आधा होता है; Km कम = high enzyme affinity, Km ज्यादा = low affinity",
+      "Enzyme concentration है",
+      "Temperature dependency है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Michaelis-Menten: v = Vmax·[S]/(Km + [S])। जब [S] = Km, तब v = Vmax/2। Km का मान enzyme-substrate binding strength को show करता है। Km कम = tight binding = high affinity। Km ज्यादा = weak binding = low affinity। Km का unit concentration होता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q46",
+    "question": "Enzyme का specificity किसके कारण आता है?",
+    "options": [
+      "Enzyme size के कारण",
+      "3D structure of active site जो specific substrate के साथ fit होता है (lock-key या induced fit model)",
+      "Enzyme का color",
+      "Enzyme की taste"
+    ],
+    "correctIndex": 1,
+    "explanation": "Enzyme Specificity: active site का 3D geometry, charges, polarity specifically एक particular substrate (या family) के लिए designed होता है। Lock-Key Model: rigid complementarity। Induced Fit Model: substrate binding पर active site adjust होता है। यही specificity enzyme को बहुत powerful catalyst बनाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q47",
+    "question": "Cofactor और coenzyme में मुख्य अंतर क्या है?",
+    "options": [
+      "दोनों एक ही हैं",
+      "Cofactor: non-protein (metal ion जैसे Zn2+, Mg2+); Coenzyme: organic molecule (NAD+, ATP, vitamins से derived)",
+      "Cofactor organic है, coenzyme inorganic है",
+      "कोई फर्क नहीं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cofactors: metal ions (Mg2+, Zn2+, Fe2+, Fe3+, Cu2+) जो enzymes को activate करते हैं। Coenzymes: organic molecules (NAD+, NADH, ATP, FAD) जो electron/group transfer करते हैं। दोनों enzyme catalysis के लिए essential होते हैं - enzyme हल्का विभाजन दिखाता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q48",
+    "question": "Isoenzyme (isozyme) क्या है?",
+    "options": [
+      "केवल एक enzyme type होता है",
+      "एक ही enzyme का different protein form जो different tissues में पाया जाता है, same reaction को catalyze करता है लेकिन different kinetics",
+      "Different enzyme है",
+      "Mutated enzyme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Isoenzymes: genetically different proteins जो same reaction को catalyze करते हैं। Different tissues में different types। Example: lactate dehydrogenase (LDH) के 5 isoenzymes different tissues में - muscle में one type, heart में दूसरा। Medical diagnostics में important (tissue damage से specific isoenzyme release होता है)।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q49",
+    "question": "Enzyme का denaturation कैसे होता है? इसके effects क्या हैं?",
+    "options": [
+      "Enzyme का color change",
+      "High temperature, extreme pH, या organic solvents से protein structure unfold होता है; active site damaged हो जाती है → enzyme inactive हो जाता है",
+      "Enzyme का dissolve हो जाना",
+      "कोई effect नहीं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Enzyme Denaturation: 3D structure collapse हो जाता है। Causes: (1) High temperature (usually > 50°C), (2) Extreme pH, (3) Organic solvents, (4) Heavy metal ions। Denatured enzyme active नहीं होता क्योंकि active site proper conformation lose कर देती है। कुछ enzymes partial renaturation हो सकते हैं cooling पर।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q50",
+    "question": "FCC (Fluid Catalytic Cracking) में कौन सा catalyst use होता है और यह कैसे काम करता है?",
+    "options": [
+      "केवल heat use होती है",
+      "Zeolite catalyst (silica-alumina); large hydrocarbon molecules को smaller fragments में break करता है; cracking से gasoline-range hydrocarbons बनते हैं",
+      "Metal catalyst use होता है",
+      "Enzyme use होता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "FCC: petroleum refining में standard process। Zeolite catalyst के large pores में long-chain hydrocarbons enter करते हैं → thermal cracking होती है → smaller alkenes + alkanes बनते हैं। High temperature (500°C+) और fluidized bed reactor। Zeolite की selectivity से specific products target कर सकते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q51",
+    "question": "Haber Process में iron catalyst का क्या role है? क्यों specifically iron use होता है?",
+    "options": [
+      "केवल temperature को control करता है",
+      "Fe activation energy को कम करता है N-N bond breaking के लिए; Fe afford-able, active, selective है; side reactions कम होते हैं",
+      "Reactants को mix करता है",
+      "कोई specific role नहीं है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Haber Process: N2 + 3H2 ⇌ 2NH3। Fe catalyst की वजह यह efficient है: (1) N2 की triple bond को activate करता है, (2) Cost-effective, (3) Promoters (Al2O3, K2O) के साथ activity बढ़ती है, (4) High selectivity - side reactions minimal। 400-500°C, 150-300 atm, Fe catalyst।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q52",
+    "question": "Contact process में SO2 को SO3 में convert करने के लिए कौन सा catalyst use होता है?",
+    "options": [
+      "Platinum catalyst",
+      "Vanadium pentoxide (V2O5); यह SO2 को oxidize करता है oxygen की मौजूदगी में; V2O5 regenerate होता है reaction के बाद",
+      "Iron catalyst",
+      "Copper catalyst"
+    ],
+    "correctIndex": 1,
+    "explanation": "Contact Process: 2SO2 + O2 ⇌ 2SO3। V2O5 catalyst का mechanism: (1) SO2 को oxidize करता है intermediate compounds बनाकर, (2) Oxygen से regenerate होता है, (3) 450°C temperature optimal होता है। V2O5 expensive है लेकिन बहुत selective है। Platinum भी use हो सकता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q53",
+    "question": "Ostwald Process में platinum catalyst का क्या काम है?",
+    "options": [
+      "केवल heating करता है",
+      "4NH3 + 5O2 → 4NO + 6H2O - Pt catalyst oxidation को speed up करता है; high selectivity देता है; Pt expensive लेकिन दीर्घकाल में economical",
+      "Gas को mix करता है",
+      "कोई specific role नहीं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ostwald Process: ammonia oxidation से nitric acid बनता है। Pt catalyst का unique advantage: (1) High selectivity (> 90%), (2) Long lifetime, (3) Temperature control (800-900°C optimal)। Pt का oxidation state change होता है, फिर regenerate होता है। Industrial production में सबसे common method।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q54",
+    "question": "Hydrogenation reaction में nickel catalyst क्यों अक्सर use होता है?",
+    "options": [
+      "केवल platinum काम करता है",
+      "Ni affordable है, active है, और different substrates के लिए selective रहता है; oil hydrogenation (vegetable oil → ghee) के लिए standard है",
+      "Ni poisoning resistant है",
+      "Temperature को बढ़ाता है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydrogenation (C=C + H2 → C-C, unsaturated → saturated): Ni catalyst widespread use है। Advantages: (1) Low cost, (2) Good activity, (3) Easy to handle, (4) Regenerable। Disadvantages: Sulfur compounds से poisoning हो सकती है। Oil industry में vegetable oils को hydrogenate करके ghee/shortening बनाते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q55",
+    "question": "Catalyst का selective poisoning क्या होता है?",
+    "options": [
+      "सभी active sites को poison करना",
+      "Unwanted side reaction को catalyze करने वाली active sites को selectively poison करके main reaction को promote करना",
+      "Entire catalyst को deactivate करना",
+      "Temperature को बदलना"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selective Poisoning: catalyst की specificity को improve करने के लिए। Example: lead acetate को nickel catalyst में add करते हैं - यह C=C hydrogenation को promote करता है, लेकिन C≡C reduction को inhibit करता है। इससे selectivity बढ़ता है, unwanted products कम होते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q56",
+    "question": "एक adsorbent द्वारा adsorb की गई gas की quantity 0.05 mol है; adsorbent का mass 2.5 g है। मिलीमोल प्रति ग्राम में adsorption capacity क्या है?",
+    "options": [
+      "10 mmol/g",
+      "20 mmol/g",
+      "50 mmol/g",
+      "5 mmol/g"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adsorption capacity = (moles of gas / mass of adsorbent) = (0.05 mol / 2.5 g) = 0.02 mol/g = 20 mmol/g। Unit को convert करना: 1 mol = 1000 mmol।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q57",
+    "question": "Surface area को double करने से adsorption पर क्या effect होगा (same conditions)?",
+    "options": [
+      "Adsorption half हो जाएगा",
+      "Adsorption लगभग double हो जाएगा (directly proportional)",
+      "कोई effect नहीं होगा",
+      "Adsorption square गुना बढ़ेगा"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adsorption directly surface area पर निर्भर है। अगर available sites double हों तो adsorption भी दोगुना हो जाएगा (same pressure/temperature पर)। यही कारण है कि porous materials (activated carbon, zeolites) high surface area के लिए प्राथमिकता दी जाती है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q58",
+    "question": "Adsorption के लिए Freundlich equation में if n = 2, तो क्या यह favorable है?",
+    "options": [
+      "नहीं, n = 2 unfavorable है",
+      "हाँ, n = 2 > 1, इसलिए favorable adsorption है; pressure बढ़ने से adsorption बहुत अधिक बढ़ता है",
+      "n = 2 का कोई meaning नहीं",
+      "केवल n < 1 favorable है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Freundlich: x/m = k·P^(1/n)। अगर n = 2, तो x/m = k·P^(1/2) = k·√P। n > 1 favorable है (बेहतर adsorption बढ़ता है pressure के साथ)। n = 2 का मतलब adsorption square root manner में बढ़ता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q59",
+    "question": "Adsorption heat (ΔH_ads) के लिए chemisorption और physisorption में क्या अंतर है?",
+    "options": [
+      "दोनों में same heat निकलती है",
+      "Chemisorption: -200 to -400 kJ/mol (highly exothermic, chemical bonds); Physisorption: -4 to -40 kJ/mol (less exothermic, van der Waals)",
+      "Physisorption में ज्यादा heat निकलती है",
+      "Heat irrelevant है"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adsorption Heat: exothermic है दोनों में, लेकिन magnitude अलग है। Chemisorption: high enthalpy release (strong chemical bonds) → -200 to -400 kJ/mol। Physisorption: low enthalpy release (weak intermolecular forces) → -4 to -40 kJ/mol। ये values bond strength को reflect करती हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q60",
+    "question": "किसी reaction के लिए activation energy 50 kJ/mol है। अगर catalyst आकर Ea को 25 kJ/mol कर दे, तो reaction rate पर क्या effect होगा (same temperature)?",
+    "options": [
+      "Rate same रहेगा",
+      "Rate exponentially बढ़ेगा (Arrhenius equation से); 298 K पर लगभग 100-1000 गुना तेज हो सकता है",
+      "Rate आधा हो जाएगा",
+      "Rate में कोई predictable change नहीं"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arrhenius: k = A·e^(-Ea/RT)। Ea को half करने से exponent में -Ea/RT से -Ea/2RT हो जाता है, यानी exponential में बहुत बड़ा change। 298 K, R = 8.314 J/mol·K पर: e^(25000/(8.314×298)) vs e^(50000/(8.314×298)) से ~100x तक rate increase हो सकता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q61",
+    "question": "Enzyme reaction में substrate concentration को बहुत ज्यादा बढ़ाने पर reaction rate पर क्या होगा?",
+    "options": [
+      "Rate लगातार बढ़ता रहेगा",
+      "शुरुआत में बढ़ता है, फिर Vmax पर plateau हो जाता है (Michaelis-Menten kinetics); सभी enzyme molecules saturated हो जाते हैं",
+      "Rate zero हो जाएगा",
+      "कोई pattern नहीं"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enzyme Kinetics: low [S] पर rate ∝ [S] (first order)। [S] बढ़ने पर enzyme जल्दी saturate हो जाता है (सभी active sites engaged)। Maximum rate = Vmax। Further [S] increase से कोई change नहीं। यह Michaelis-Menten hyperbolic kinetics है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q62",
+    "question": "Micelle formation के लिए required critical angle की critical concentration क्या है?",
+    "options": [
+      "Maximum Micelle Concentration",
+      "Critical Micelle Concentration (CMC) - नीचे इसके surfactant individual molecules रहते हैं, ऊपर इसके micelles बनते हैं",
+      "Final Micelle Concentration",
+      "कोई specific concentration नहीं"
+    ],
+    "correctIndex": 2,
+    "explanation": "CMC: वह concentration जिसपर surfactant micelles बनाना शुरू करते हैं। Nीचे CMC के: individual molecules (monomers)। ऊपर CMC के: micelles form होते हैं, further concentration increase से micelle size/number बढ़ता है लेकिन monomer concentration constant रहती है। CMC का मान surfactant की hydrophobicity पर depend करता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q63",
+    "question": "Emulsion में O/W type क्या होता है?",
+    "options": [
+      "Water droplets oil में",
+      "Oil droplets water medium में dispersed होती हैं; water-loving emulsifier (पानी के पास हाइड्रोफिलिक भाग) use होता है; milk इसका उदाहरण है",
+      "दोनों randomly distributed",
+      "केवल oil होता है"
+    ],
+    "correctIndex": 2,
+    "explanation": "O/W (Oil in Water): oil dispersing phase, water dispersing medium। Emulsifier: hydrophilic head water की ओर (interface के), hydrophobic tail oil में। Examples: milk, mayonnaise (आंशिक रूप से), creams। W/O opposite होता है - butter, water droplets oil में।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q64",
+    "question": "Colloid का अंतर्निहित property क्या है जो suspension से अलग बनाता है?",
+    "options": [
+      "सभी properties same हैं",
+      "Particle size 1 nm से 1000 nm के बीच होती है; Tyndall effect दिखता है; semi-permanent nature",
+      "केवल color अलग है",
+      "केवल density अलग है"
+    ],
+    "correctIndex": 2,
+    "explanation": "Colloid vs Suspension: Colloid में particle size 1-1000 nm (1 μm), Tyndall effect visible, semi-stable (कुछ समय में settle हो सकता है), Brownian motion। Suspension में particle > 1 μm, Tyndall नहीं, easily settle होता है, जल्दी separate। True solution में particle < 1 nm, कोई Tyndall नहीं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q65",
+    "question": "Ferric hydroxide colloid में ferric ion (Fe3+) excess होने पर क्या होगा - positive या negative charge?",
+    "options": [
+      "Negative charge",
+      "Positive charge आएगा क्योंकि Fe3+ को prefer करता है adsorption के लिए (specific ion effect); colloidal particles Fe(OH)3⁺ बनेंगे",
+      "कोई charge नहीं",
+      "Alternating charge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ferric hydroxide colloid: Fe(OH)3। अगर Fe3+ excess है तो preferential adsorption होगी Fe3+ ions की → positive charge। अगर OH- excess है तो Fe(OH)4⁻ बनता है → negative charge। यह potential-determining ions हैं और zeta potential को define करते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q66",
+    "question": "अगर two colloids opposite charges के साथ mix किए जाएँ तो क्या होगा?",
+    "options": [
+      "दोनों stable रहेंगे",
+      "Mutual coagulation होगी क्योंकि electrostatic attraction होगी; बड़े aggregates बनेंगे और settle होंगे",
+      "कोई reaction नहीं होगी",
+      "Charge cancel होगा, लेकिन stable रहेंगे"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mutual Coagulation: opposite charge के colloids में strong electrostatic attraction होती है। जब mix करते हैं तो particles aggregate होते हैं (charge neutralization)। यह precipitation होता है। Practical उदाहरण: As2S3 (negative colloid) + Fe(OH)3 (positive colloid) mix करने से दोनों coagulate होती हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q67",
+    "question": "अगर colloidal solution को heating करते रहें तो क्या होगा?",
+    "options": [
+      "कोई effect नहीं होगा",
+      "Brownian motion intensity बढ़ेगी (kinetic energy), लेकिन साथ में particle आपस में ज्यादा interact करेंगे → aggregation/coagulation की tendency बढ़ेगी",
+      "Colloid more stable हो जाएगी",
+      "Particle size छोटा हो जाएगा"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heating colloid: (1) Brownian motion increase होती है (diffusion faster), (2) Particle kinetic energy बढ़ता है, (3) लेकिन van der Waals attraction भी बढ़ता है (thermal motion से), (4) Net effect: coagulation की tendency बढ़ता है। इसलिए colloids heat-sensitive होती हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q68",
+    "question": "Adsorption isotherm के Type I, II, और III में अंतर क्या है?",
+    "options": [
+      "सभी types same हैं",
+      "Type I: monolayer (Langmuir-like, microporous solids); Type II: multilayer (macroporous), S-shaped curve; Type III: multilayer favorable (high C), weak adsorbate-adsorbent",
+      "केवल temperature से फर्क",
+      "केवल pressure से फर्क"
+    ],
+    "correctIndex": 2,
+    "explanation": "IUPAC Isotherm Classification: (1) Type I (Langmuir shape): microporous adsorbents, monolayer → plateau, (2) Type II (S-shaped): macroporous, multilayer, knee देता है CMC के पास, (3) Type III: multilayer favorable, no knee, high adsorbate-wall interaction नहीं। Different pore structure को identify करने के लिए useful।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q69",
+    "question": "Activated charcoal चीनी को decolorize क्यों कर सकता है?",
+    "options": [
+      "Chemical reaction से",
+      "Charcoal की large surface area और porous nature colored impurities को adsorb कर लेती है; color molecules charcoal surface पर stick हो जाते हैं",
+      "Filtration से",
+      "Temperature change से"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charcoal Decolorization: colored impurities (pigments, organic compounds) charcoal की porous structure में फँस जाते हैं (adsorption)। Sugar solution को charcoal से treat करने से impurities remove हो जाती हैं। यह adsorption का practical application है। Industrial sugar refining में widely used।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q70",
+    "question": "Peptide bond hydrolysis में कौन सी enzyme काम करती है? किस type की है?",
+    "options": [
+      "Ligase",
+      "Protease (endopeptidase या exopeptidase); यह hydrolytic enzyme है जो C-N bonds को break करती है; peptide chain को छोटे fragments में convert करता है",
+      "Oxidase",
+      "Kinase"
+    ],
+    "correctIndex": 2,
+    "explanation": "Protease: enzyme जो protein/peptide को digest करता है। Types: (1) Endopeptidase: chain के बीच में break, (2) Exopeptidase: ends से amino acids remove करते हैं। Pepsin, trypsin, chymotrypsin famous हैं। Hydrolytic reactions (water use करके bond break) को catalyze करता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q71",
+    "question": "अगर enzyme का optimal pH 6 है और आप pH 3 पर काम करें, तो enzyme activity पर क्या होगा?",
+    "options": [
+      "Activity same रहेगी",
+      "Activity increase होगी",
+      "Activity significantly decrease होगी क्योंकि active site के amino acids की ionization state change होगी; substrate binding गलत होगा",
+      "Enzyme completely inactive हो जाएगा"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enzyme pH Sensitivity: active site के amino acids (His, Asp, Glu, Lys) को specific ionization state में होना चाहिए। pH change से protonation/deprotonation होता है → active site geometry/charges alter होते हैं → substrate binding गलत हो जाता है। Optimal pH से deviation → activity loss। Far से pH → denaturation भी हो सकता है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q72",
+    "question": "Immobilized enzyme क्या होता है? इसके क्या फायदे हैं?",
+    "options": [
+      "केवल free enzyme होता है",
+      "Enzyme को solid support (resin, glass, metal) पर attach करते हैं; फायदे: reusable, continuous operation possible, product contamination नहीं, easy recovery",
+      "एक type का immiscible enzyme",
+      "Denatured enzyme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Immobilized Enzyme: enzyme को physically/chemically solid matrix के साथ attach करते हैं। Methods: (1) Adsorption (physical), (2) Covalent bonding (chemical), (3) Encapsulation, (4) Cross-linking। Advantages: (1) Reusable, (2) Better control, (3) Continuous operations, (4) Product purification easy। Industrial applications में मुख्य।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q73",
+    "question": "Zeolite में pore size को क्यों 'molecular sieve' कहते हैं?",
+    "options": [
+      "केवल physical appearance के लिए",
+      "Pore size molecules को 'sieve' करता है - केवल specific size के molecules ही enter कर सकते हैं, बाकी exclude होते हैं; इससे shape-selective catalysis possible होती है",
+      "Color के कारण",
+      "Density के कारण"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zeolite Molecular Sieves: pore diameter 3-10 Å होती है (different types के लिए अलग)। यह size-selective separation करती है। Example: Y-zeolite (7.4 Å) बड़े molecules को exclude करती है। यह property petroleum cracking, gas separation, drying में use होती है। Shape-selective catalysis भी possible है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q74",
+    "question": "Regeneration of adsorbent क्या है? Activated charcoal को कैसे regenerate करते हैं?",
+    "options": [
+      "Adsorbent को नया बनाना",
+      "Adsorbed substances को remove करके adsorbent को reuse के लिए तैयार करना; charcoal को steam/CO2 से heat करते हैं 800-900°C पर, adsorbed species oxidize/vaporize होते हैं",
+      "Adsorbent को chemical treat करना",
+      "केवल cleaning करना"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adsorbent Regeneration: adsorbed material को desorb करके adsorbent को original state में restore करते हैं। Charcoal के लिए: (1) Thermal regeneration (high temperature + steam), (2) Chemical regeneration, (3) Microwave-assisted। Cost-effective क्योंकि adsorbent को बार-बार reuse कर सकते हैं।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q75",
+    "question": "Turbidity क्या होता है colloids में?",
+    "options": [
+      "Solution की color",
+      "Solution की cloudiness/haziness Tyndall effect के कारण; particles light को scatter करती हैं, उसे probe करने वाले observer को beam visible दिखता है",
+      "Solution की viscosity",
+      "Solution की density"
+    ],
+    "correctIndex": 2,
+    "explanation": "Turbidity: colloidal solution की apparent cloudiness। Cause: Tyndall effect से light scattering। Particles small हों तो cloudiness less, bड़े हों तो ज्यादा opaque दिखेगा। Water quality testing में turbidity measure करते हैं (NTU units)। Colloid के लिए characteristic property है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q76",
+    "question": "निम्नलिखित में से कौन सा सही है चेमिसॉर्प्शन के लिए?",
+    "options": [
+      "Van der Waals forces work करते हैं",
+      "Chemical bonds बनते हैं, high activation energy है, irreversible/semi-reversible होता है, monolayer form होती है, heat release ~50-400 kJ/mol",
+      "केवल physiosorption है",
+      "कोई bonds नहीं बनते"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chemisorption: (1) Chemical bonds (covalent/ionic) बनते हैं, (2) High ΔH_ads (-50 से -400 kJ/mol), (3) Specific (adsorbate-adsorbent dependent), (4) Monolayer, (5) Difficult to reverse/slow desorption, (6) Activation energy required। Catalysis में important है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q77",
+    "question": "अगर किसी reaction में dimer catalyst (दो enzyme molecules एक साथ) बनता है तो क्या होगा?",
+    "options": [
+      "कोई effect नहीं",
+      "यह allosteric interaction हो सकता है - एक active site दूसरे को affect करता है (cooperativity); activity कम या ज्यादा हो सकती है substrate concentration पर निर्भर करके",
+      "Activity always increase होगी",
+      "Activity always decrease होगी"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cooperativity (Allostery): multiple subunits/monomers जब dimer/oligomer बनाते हैं, एक site का substrate binding दूसरे को affect करता है (positive or negative cooperativity)। Positive: पहली binding अगली को easier बनाता है। Hill equation से describe होता है। Hemoglobin का O2 binding इसका classic उदाहरण है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q78",
+    "question": "अगर colloid को centrifuge करें तो क्या होगा? Settling order क्या होगा?",
+    "options": [
+      "कोई effect नहीं",
+      "Centrifugal force से particles aggregate होंगे और settle होंगी; बड़े particles पहले, छोटे बाद में settle होंगे (size के अनुसार) - Stokes law के अनुसार",
+      "सभी particles एक साथ settle होंगे",
+      "Particles size में नहीं, केवल mass में अलग हो पाएंगे"
+    ],
+    "correctIndex": 2,
+    "explanation": "Centrifugation (colloid में): centrifugal force outward push करता है → particles aggregate होती हैं (repulsion overcome होता है) और settle होती हैं। Stokes law: settling velocity ∝ r² (radius square)। बड़े particles तेजी से settle होते हैं। इसलिए centrifugation से fractionation/separation possible है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q79",
+    "question": "Hardy colloid क्या होती है?",
+    "options": [
+      "केवल एक प्रकार की colloid",
+      "Lyophilic colloid (e.g., starch, gelatin) जो lyophobic colloid (e.g., gold, As2S3) को stabilize करती है; dual nature colloid बनती है",
+      "Coagulated colloid",
+      "Non-stable colloid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hardy Colloid: hybrid colloid जहाँ stable (lyophilic) particles unstable (lyophobic) को protect करते हैं। Example: gelatin + gold sol = protected gold sol। Gelatin का solvation layer सभी particles को surround करता है, stability बढ़ाता है। Science में important है।"
+  },
+  {
+    "id": "chem_surface_chemistry_catalysis_q80",
+    "question": "अगर किसी porous adsorbent की surface area 500 m²/g है और इसमें 1 g adsorbate adsorb होती है, तो average adsorption layer thickness क्या होगी (assume monolayer)?",
+    "options": [
+      "1 nm से कम",
+      "लगभग 2-3 nm (अगर monolayer assume करें और adsorbate का molar mass ~100 g/mol, density ~1 g/cm³)",
+      "10 nm",
+      "100 nm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Calculation: Surface area = 500 m²/g = 500 × 10⁸ nm²/g। 1 g adsorbate को spread करने पर average thickness = (adsorbate volume)/(surface area)। Roughly estimate: 1 g liquid (~1 cm³) को 500 m² पर spread = 1 cm³ / (500 × 10⁴ cm²) = 2 × 10⁻⁸ cm = 0.2 nm से 2-3 nm (अगर packing लें तो)। Typical monolayer ~0.3-1 nm।"
+  }
+]

@@ -1,0 +1,122 @@
+﻿[
+  {
+    "id": "phy_optics_lenses_optical_instruments_q1",
+    "question": "एक converging lens की focal length 20 cm है। यदि object distance 60 cm है, तो image distance क्या होगी? (Thin lens formula: 1/f = 1/u + 1/v)",
+    "options": [
+      "30 cm",
+      "40 cm",
+      "50 cm",
+      "60 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thin lens formula का उपयोग करें:\n1/f = 1/u + 1/v\n1/20 = 1/60 + 1/v\n1/v = 1/20 - 1/60 = (3 - 1)/60 = 2/60 = 1/30\nv = 30 cm\nImage real, inverted, और diminished है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q2",
+    "question": "Diverging lens के लिए कौन सा कथन सत्य है?",
+    "options": [
+      "हमेशा virtual, erect, और diminished image बनाता है",
+      "हमेशा real image बनाता है",
+      "फोकस distance हमेशा positive होती है",
+      "Magnification हमेशा 1 से अधिक होती है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diverging lens (concave lens) की विशेषताएं:\n- हमेशा virtual image बनाता है\n- Image हमेशा erect (सीधा) होता है\n- Image हमेशा diminished (छोटा) होता है\n- Focal length negative होती है\n- Object की स्थिति कहीं भी हो, ये properties unchanged रहती हैं।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q3",
+    "question": "एक lens की power -5 diopters है। इसकी focal length क्या है?",
+    "options": [
+      "-0.2 m",
+      "-0.5 m",
+      "+0.2 m",
+      "+0.5 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "Power = 1/f (जहाँ f meters में है)\nP = -5 D\nf = 1/P = 1/(-5) = -0.2 m = -20 cm\nNegative focal length diverging lens को दर्शाती है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q4",
+    "question": "Magnification की परिभाषा क्या है?",
+    "options": [
+      "m = image height / object height = -v/u",
+      "m = object height / image height",
+      "m = focal length / object distance",
+      "m = image distance / focal length"
+    ],
+    "correctIndex": 0,
+    "explanation": "Linear magnification (m) = image height / object height = -v/u\nNegative sign convention:\n- Negative m = real, inverted image\n- Positive m = virtual, erect image\n|m| > 1 = enlarged image\n|m| < 1 = diminished image\n|m| = 1 = same size image"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q5",
+    "question": "एक converging lens से 40 cm की दूरी पर एक object रखा गया है। अगर focal length 15 cm है, तो magnification क्या होगी?",
+    "options": [
+      "-0.6",
+      "-1.2",
+      "+0.6",
+      "+1.2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Step 1: Image distance find करें\n1/f = 1/u + 1/v\n1/15 = 1/40 + 1/v\n1/v = 1/15 - 1/40 = (8 - 3)/120 = 5/120 = 1/24\nv = 24 cm\n\nStep 2: Magnification calculate करें\nm = -v/u = -24/40 = -0.6\nNegative magnification real, inverted image दर्शाती है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q6",
+    "question": "Ray diagram में एक parallel ray converging lens से गुजरकर कहाँ से होकर जाती है?",
+    "options": [
+      "Focal point (F) से होकर",
+      "Center of curvature से होकर",
+      "Lens के center से होकर",
+      "Optical axis के parallel रहती है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Converging lens के ray diagrams के नियम:\n1. Optical axis के parallel ray = focal point F से होकर जाती है\n2. Focal point से आने वाली ray = optical axis के parallel हो जाती है\n3. Lens के center से जाने वाली ray = undeviated रहती है\nये तीनों ray diagrams बनाने में essential हैं।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q7",
+    "question": "एक plano-convex lens की curved surface की radius of curvature 30 cm है। Focal length क्या होगी? (n = 1.5)",
+    "options": [
+      "60 cm",
+      "30 cm",
+      "15 cm",
+      "90 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lensmaker's formula:\n1/f = (n - 1)[1/R₁ - 1/R₂]\n\nPlano-convex lens के लिए:\nR₁ = 30 cm (curved surface)\nR₂ = ∞ (flat surface)\n\n1/f = (1.5 - 1)[1/30 - 1/∞]\n1/f = 0.5 × (1/30)\n1/f = 1/60\nf = 60 cm"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q8",
+    "question": "Biconcave lens का combination कैसे बर्ताव करता है?",
+    "options": [
+      "Diverging lens जैसे (negative focal length)",
+      "Converging lens जैसे",
+      "Neutral element",
+      "Variable behavior दिखाता है"
+    ],
+    "correctIndex": 0,
+    "explanation": "Biconcave lens की विशेषताएं:\n- दोनों surfaces outward curved हैं\n- Thickness center से edges पर अधिक है\n- हमेशा diverging (negative f) होता है\n- Virtual image बनाता है\n- Object की position से independent behavior"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q9",
+    "question": "अगर focal length f = 25 cm वाला converging lens, object को infinity में रखा गया हो, तो image कहाँ बनेगी?",
+    "options": [
+      "Focal point पर (f = 25 cm)",
+      "2f पर",
+      "Center of curvature पर",
+      "Infinity पर"
+    ],
+    "correctIndex": 0,
+    "explanation": "जब object at infinity (u → ∞) हो:\n1/f = 1/∞ + 1/v\n1/f = 0 + 1/v\n1/v = 1/f\nv = f\n\nImage focal point पर बनती है।\nयह telescope और microscope का मूल सिद्धांत है।"
+  },
+  {
+    "id": "phy_optics_lenses_optical_instruments_q10",
+    "question": "Lens combination में equivalent focal length निकालने का formula क्या है? (अगर 2 thin lenses एक दूसरे के contact में हों)",
+    "options": [
+      "1/F = 1/f₁ + 1/f₂",
+      "F = f₁ + f₂",
+      "1/F = f₁f₂/(f₁ + f₂)",
+      "F = f₁/f₂"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two thin lenses in contact:\n1/F = 1/f₁ + 1/f₂\n\nजहाँ F = equivalent focal length\n\nExtended version (separation d के साथ):\n1/F = 1/f₁ + 1/f₂ - d/(f₁f₂)\n\nजब d = 0 (contact में):\n1/F = 1/f₁ + 1/f₂"
+  }
+]

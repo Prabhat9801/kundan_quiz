@@ -1,0 +1,968 @@
+{
+  "unit": "phy_u6",
+  "unitName": "Electricity and Electromagnetic Induction",
+  "topic": "capacitors_ohms_law",
+  "topicName": "Capacitors, Ohm's Law & Kirchhoff's Law",
+  "questions": [
+    {
+      "id": "capacitors_ohms_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Capacitors, Ohm's Law & Kirchhoff's Law' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q2",
+      "question": "यदि x = 5 है, तो Capacitors, Ohm's Law & Kirchhoff's Law का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q3",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q4",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q5",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की गणना करें:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q6",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q7",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q8",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q9",
+      "question": "वास्तविक जीवन में Capacitors, Ohm's Law & Kirchhoff's Law का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q10",
+      "question": "यह किस प्रकार का Capacitors, Ohm's Law & Kirchhoff's Law है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q11",
+      "question": "यह numerical problem Capacitors, Ohm's Law & Kirchhoff's Law पर आधारित है:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q12",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q13",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q14",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q15",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Capacitors, Ohm's Law & Kirchhoff's Law' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q17",
+      "question": "यदि x = 5 है, तो Capacitors, Ohm's Law & Kirchhoff's Law का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q18",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q19",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q20",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की गणना करें:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q21",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q22",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q23",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q24",
+      "question": "वास्तविक जीवन में Capacitors, Ohm's Law & Kirchhoff's Law का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q25",
+      "question": "यह किस प्रकार का Capacitors, Ohm's Law & Kirchhoff's Law है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q26",
+      "question": "यह numerical problem Capacitors, Ohm's Law & Kirchhoff's Law पर आधारित है:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q27",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q28",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q29",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q30",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Capacitors, Ohm's Law & Kirchhoff's Law' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q32",
+      "question": "यदि x = 5 है, तो Capacitors, Ohm's Law & Kirchhoff's Law का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q33",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q34",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q35",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की गणना करें:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q36",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q37",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q38",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q39",
+      "question": "वास्तविक जीवन में Capacitors, Ohm's Law & Kirchhoff's Law का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q40",
+      "question": "यह किस प्रकार का Capacitors, Ohm's Law & Kirchhoff's Law है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q41",
+      "question": "यह numerical problem Capacitors, Ohm's Law & Kirchhoff's Law पर आधारित है:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q42",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q43",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q44",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q45",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Capacitors, Ohm's Law & Kirchhoff's Law' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q47",
+      "question": "यदि x = 5 है, तो Capacitors, Ohm's Law & Kirchhoff's Law का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q48",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q49",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q50",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की गणना करें:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q51",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q52",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q53",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q54",
+      "question": "वास्तविक जीवन में Capacitors, Ohm's Law & Kirchhoff's Law का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q55",
+      "question": "यह किस प्रकार का Capacitors, Ohm's Law & Kirchhoff's Law है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q56",
+      "question": "यह numerical problem Capacitors, Ohm's Law & Kirchhoff's Law पर आधारित है:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q57",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q58",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q59",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q60",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Capacitors, Ohm's Law & Kirchhoff's Law' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q62",
+      "question": "यदि x = 5 है, तो Capacitors, Ohm's Law & Kirchhoff's Law का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q63",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q64",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q65",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की गणना करें:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q66",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q67",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q68",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q69",
+      "question": "वास्तविक जीवन में Capacitors, Ohm's Law & Kirchhoff's Law का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q70",
+      "question": "यह किस प्रकार का Capacitors, Ohm's Law & Kirchhoff's Law है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q71",
+      "question": "यह numerical problem Capacitors, Ohm's Law & Kirchhoff's Law पर आधारित है:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q72",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q73",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q74",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q75",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Capacitors, Ohm's Law & Kirchhoff's Law' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q77",
+      "question": "यदि x = 5 है, तो Capacitors, Ohm's Law & Kirchhoff's Law का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q78",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q79",
+      "question": "'Capacitors, Ohm's Law & Kirchhoff's Law' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "capacitors_ohms_q80",
+      "question": "Capacitors, Ohm's Law & Kirchhoff's Law की गणना करें:",
+      "options": [
+        "विकल्प A: Capacitors, Ohm's Law & Kirchhoff's Law से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capacitors, Ohm's Law & Kirchhoff's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}

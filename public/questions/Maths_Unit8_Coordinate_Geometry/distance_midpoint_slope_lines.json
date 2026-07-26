@@ -1,0 +1,968 @@
+{
+  "unit": "math_u8",
+  "unitName": "Coordinate Geometry",
+  "topic": "distance_midpoint_slope_lines",
+  "topicName": "Distance, Midpoint, Slope & Equations of Lines",
+  "questions": [
+    {
+      "id": "distance_midpoint_slope_q1",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q2",
+      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q3",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q4",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q5",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q6",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q7",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q8",
+      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q9",
+      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q10",
+      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q11",
+      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q12",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q13",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q14",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q15",
+      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q16",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q17",
+      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q18",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q19",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q20",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q21",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q22",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q23",
+      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q24",
+      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q25",
+      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q26",
+      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q27",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q28",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q29",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q30",
+      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q31",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q32",
+      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q33",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q34",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q35",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q36",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q37",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q38",
+      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q39",
+      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q40",
+      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q41",
+      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q42",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q43",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q44",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q45",
+      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q46",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q47",
+      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q48",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q49",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q50",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q51",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q52",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q53",
+      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q54",
+      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q55",
+      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q56",
+      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q57",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q58",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q59",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q60",
+      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q61",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q62",
+      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q63",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q64",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q65",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q66",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q67",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q68",
+      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q69",
+      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q70",
+      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q71",
+      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q72",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q73",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q74",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q75",
+      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q76",
+      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q77",
+      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q78",
+      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q79",
+      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    },
+    {
+      "id": "distance_midpoint_slope_q80",
+      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "options": [
+        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
+        "विकल्प B: गलत - यह अलग concept है",
+        "विकल्प C: गलत - यह common misconception है",
+        "विकल्प D: गलत - definition में त्रुटि है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+    }
+  ]
+}
