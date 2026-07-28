@@ -81,7 +81,7 @@ export async function loadQuestionsForTopics(topicRefs) {
   return groups.flat()
 }
 
-function shuffle(array) {
+export function shuffle(array) {
   const result = [...array]
   for (let i = result.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
@@ -106,14 +106,6 @@ export function shuffleQuestionOptions(question) {
 /** Prepares a quiz-ready set: sample `count` questions, then shuffle each one's option order. */
 export function prepareQuizQuestions(pool, count) {
   return sampleQuestions(pool, count).map(shuffleQuestionOptions)
-}
-
-/** Fixed subject composition for every Practice Set: 100 questions = 60 Chemistry + 20 Physics + 20 Mathematics. */
-export const PRACTICE_SET_SUBJECT_COMPOSITION = { Chemistry: 60, Physics: 20, Mathematics: 20 }
-
-/** Prepares a Practice Set: sample the fixed 60/20/20 subject composition, then shuffle each question's option order. */
-export function preparePracticeSetQuestions(pool) {
-  return sampleQuestionsBySubject(pool, PRACTICE_SET_SUBJECT_COMPOSITION).map(shuffleQuestionOptions)
 }
 
 /**

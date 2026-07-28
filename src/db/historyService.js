@@ -14,6 +14,7 @@ function newId() {
  * @param {number} attempt.timeTakenSeconds
  * @param {Array} attempt.questions - full snapshot: [{id, question, options, correctIndex, userAnswer, explanation, unitName, topicName}]
  * @param {object} attempt.retryConfig - enough info to relaunch the same scope with fresh random questions
+ * @param {number} [attempt.setNumber] - practice set number (1-50), null for non-practiceset modes
  * @returns {Promise<string>} the new attempt's id
  */
 export async function saveAttempt(attempt) {
@@ -26,8 +27,8 @@ export async function saveAttempt(attempt) {
   await runAndPersist(
     `INSERT INTO attempts
       (id, timestamp, mode, scope_label, is_exam, question_count, timer_seconds, time_taken_seconds,
-       score, correct_count, wrong_count, unattempted_count, questions_json, retry_config_json)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+       score, correct_count, wrong_count, unattempted_count, questions_json, retry_config_json, set_number)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     [
       id,
       Date.now(),
@@ -43,6 +44,7 @@ export async function saveAttempt(attempt) {
       unattemptedCount,
       JSON.stringify(attempt.questions),
       JSON.stringify(attempt.retryConfig),
+      attempt.setNumber ?? null,
     ]
   )
   return id
@@ -52,10 +54,18 @@ export async function saveAttempt(attempt) {
 export async function getAllAttempts() {
   const rows = await queryAll(
     `SELECT id, timestamp, mode, scope_label, is_exam, question_count, timer_seconds,
-            time_taken_seconds, score, correct_count, wrong_count, unattempted_count, retry_config_json
+            time_taken_seconds, score, correct_count, wrong_count, unattempted_count, retry_config_json, set_number
      FROM attempts ORDER BY timestamp DESC`
   )
   return rows.map((r) => ({ ...r, retryConfig: JSON.parse(r.retry_config_json) }))
+}
+
+/** Set of practice-set numbers (1-50) that have at least one submitted attempt. */
+export async function getCompletedPracticeSetNumbers() {
+  const rows = await queryAll(
+    `SELECT DISTINCT set_number FROM attempts WHERE mode = 'practiceset' AND set_number IS NOT NULL`
+  )
+  return new Set(rows.map((r) => r.set_number))
 }
 
 /** Full row including the question snapshot, for the Review screen. */

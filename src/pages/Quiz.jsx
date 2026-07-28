@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import { loadAllQuestions, loadQuestionsForTopics, prepareQuizQuestions, preparePracticeSetQuestions, reshufflePracticeSetQuestionsForRetry } from '../data/questionBank'
+import { loadQuestionsForTopics, prepareQuizQuestions, reshufflePracticeSetQuestionsForRetry } from '../data/questionBank'
+import { buildPracticeSetQuestions } from '../data/practiceSets'
 import { saveAttempt, getAttemptById } from '../db/historyService'
 import Timer from '../components/Timer.jsx'
 
@@ -28,16 +29,15 @@ export default function Quiz() {
         if (cancelled || !previousAttempt) return
         // Keep original question data but reshuffle order and options
         prepared = reshufflePracticeSetQuestionsForRetry(previousAttempt.questions)
+      } else if (state.mode === 'practiceset') {
+        // Fixed practice set: same 100 questions every time this set number is opened.
+        prepared = await buildPracticeSetQuestions(state.setNumber)
+        if (cancelled) return
       } else {
         // For new quizzes: load pool and prepare fresh questions
-        const pool =
-          state.mode === 'practiceset'
-            ? await loadAllQuestions()
-            : await loadQuestionsForTopics(state.topicRefs)
+        const pool = await loadQuestionsForTopics(state.topicRefs)
         if (cancelled) return
-        prepared = state.mode === 'practiceset'
-          ? preparePracticeSetQuestions(pool)
-          : prepareQuizQuestions(pool, state.questionCount)
+        prepared = prepareQuizQuestions(pool, state.questionCount)
       }
 
       setQuestions(prepared)
@@ -140,6 +140,7 @@ export default function Quiz() {
       timerSeconds: state.timerSeconds,
       scopeLabel: state.scopeLabel,
       isExam: state.isExam,
+      setNumber: state.setNumber,
     }
 
     const id = await saveAttempt({
@@ -150,6 +151,7 @@ export default function Quiz() {
       timeTakenSeconds,
       questions: snapshot,
       retryConfig,
+      setNumber: state.mode === 'practiceset' ? state.setNumber : null,
     })
     navigate(`/review/${id}`, { replace: true })
   }

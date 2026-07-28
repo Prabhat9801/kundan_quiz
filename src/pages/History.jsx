@@ -18,7 +18,12 @@ export default function History() {
 
   function handleRetry(e, attempt) {
     e.stopPropagation()
-    navigate('/quiz', { state: attempt.retryConfig })
+    navigate('/quiz', {
+      state: {
+        ...attempt.retryConfig,
+        previousAttemptId: attempt.mode === 'practiceset' ? attempt.id : undefined,
+      },
+    })
   }
 
   if (!attempts) return <p className="text-slate-600">Load ho raha hai…</p>

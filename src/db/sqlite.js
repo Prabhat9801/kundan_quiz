@@ -18,7 +18,8 @@ CREATE TABLE IF NOT EXISTS attempts (
   wrong_count INTEGER NOT NULL,
   unattempted_count INTEGER NOT NULL,
   questions_json TEXT NOT NULL,
-  retry_config_json TEXT NOT NULL
+  retry_config_json TEXT NOT NULL,
+  set_number INTEGER
 );
 `
 
@@ -39,6 +40,14 @@ async function createDb() {
   const savedBytes = await get(DB_STORAGE_KEY)
   const db = savedBytes ? new SQL.Database(savedBytes) : new SQL.Database()
   db.run(SCHEMA)
+
+  // Migration for DBs persisted before set_number existed.
+  const columns = db.exec("PRAGMA table_info(attempts)")
+  const hasSetNumber = columns[0]?.values.some((row) => row[1] === 'set_number')
+  if (!hasSetNumber) {
+    db.run('ALTER TABLE attempts ADD COLUMN set_number INTEGER')
+  }
+
   return db
 }
 

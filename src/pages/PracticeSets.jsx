@@ -1,20 +1,27 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { getCompletedPracticeSetNumbers } from '../db/historyService'
 
 const TOTAL_SETS = 50
-const SET_QUESTION_COUNT = 100 // Fixed: 60 Chemistry + 20 Physics + 20 Maths, drawn fresh each play
+const SET_QUESTION_COUNT = 100 // Fixed: 60 Chemistry + 20 Physics + 20 Maths, same 100 questions every time this set is opened
 
 export default function PracticeSets() {
   const navigate = useNavigate()
   const [openSet, setOpenSet] = useState(null)
   const [timerEnabled, setTimerEnabled] = useState(true)
   const [timerMinutes, setTimerMinutes] = useState('90')
+  const [completedSets, setCompletedSets] = useState(new Set())
+
+  useEffect(() => {
+    getCompletedPracticeSetNumbers().then(setCompletedSets)
+  }, [])
 
   function handleStart(setNumber) {
     const minutes = Math.max(1, Number(timerMinutes) || 1)
     navigate('/quiz', {
       state: {
         mode: 'practiceset',
+        setNumber,
         topicRefs: [],
         questionCount: SET_QUESTION_COUNT,
         timerSeconds: timerEnabled ? minutes * 60 : null,
@@ -28,7 +35,7 @@ export default function PracticeSets() {
     <div>
       <h1 className="text-xl font-bold mb-1">Practice Sets (1–50)</h1>
       <p className="text-sm text-slate-600 mb-4">
-        Har set me poore syllabus (8,000 questions) se {SET_QUESTION_COUNT} random questions (60% Chemistry, 20% Physics, 20% Maths) — exam-style, feedback sirf submit karne ke baad milega.
+        Har set fixed hai — {SET_QUESTION_COUNT} questions (60% Chemistry, 20% Physics, 20% Maths), koi do sets me repeat nahi hote. Ek baar submit karne ke baad set "Completed" dikhega — retry se same set fir se mil jayega, options/order shuffle ho ke.
       </p>
 
       <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2 sm:gap-3">
@@ -37,12 +44,17 @@ export default function PracticeSets() {
             key={n}
             type="button"
             onClick={() => setOpenSet(openSet === n ? null : n)}
-            className={`rounded-lg border p-2.5 sm:p-3 text-center text-sm sm:text-base font-semibold transition ${
+            className={`relative rounded-lg border p-2.5 sm:p-3 text-center text-sm sm:text-base font-semibold transition ${
               openSet === n
                 ? 'border-indigo-500 bg-indigo-50 text-indigo-700'
                 : 'border-slate-200 bg-white text-slate-700 hover:border-indigo-300'
             }`}
           >
+            {completedSets.has(n) && (
+              <span className="absolute -top-1.5 -right-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-green-500 text-[10px] font-bold text-white">
+                ✓
+              </span>
+            )}
             Set {n}
           </button>
         ))}
