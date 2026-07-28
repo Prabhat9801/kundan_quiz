@@ -4,6 +4,7 @@ import { loadQuestionsForTopics, prepareQuizQuestions, reshufflePracticeSetQuest
 import { buildPracticeSetQuestions } from '../data/practiceSets'
 import { saveAttempt, getAttemptById } from '../db/historyService'
 import Timer from '../components/Timer.jsx'
+import BackButton from '../components/BackButton.jsx'
 
 export default function Quiz() {
   const { state } = useLocation()
@@ -61,6 +62,7 @@ export default function Quiz() {
   if (!state) {
     return (
       <div>
+        <BackButton />
         <p className="text-slate-600 mb-3">Quiz config nahi mila.</p>
         <button onClick={() => navigate('/')} className="text-indigo-700 font-medium">Home par jao</button>
       </div>
@@ -68,12 +70,18 @@ export default function Quiz() {
   }
 
   if (!questions) {
-    return <p className="text-slate-600">Questions load ho rahe hain…</p>
+    return (
+      <div>
+        <BackButton />
+        <p className="text-slate-600">Questions load ho rahe hain…</p>
+      </div>
+    )
   }
 
   if (questions.length === 0) {
     return (
       <div>
+        <BackButton />
         <p className="text-slate-600 mb-3">Is selection ke liye koi questions nahi mile.</p>
         <button onClick={() => navigate('/')} className="text-indigo-700 font-medium">Home par jao</button>
       </div>
@@ -160,6 +168,7 @@ export default function Quiz() {
 
   return (
     <div className="max-w-2xl pb-28 sm:pb-24">
+      <BackButton />
       <div className="flex flex-wrap items-start sm:items-center justify-between gap-2 mb-4">
         <div className="min-w-0">
           <div className="text-xs sm:text-sm text-slate-500 truncate">{state.scopeLabel}</div>

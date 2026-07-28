@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { getAttemptById } from '../db/historyService'
+import BackButton from '../components/BackButton.jsx'
 
 function formatDuration(totalSeconds) {
   const m = Math.floor(totalSeconds / 60)
@@ -37,19 +38,26 @@ export default function Review() {
   if (notFound) {
     return (
       <div>
+        <BackButton />
         <p className="text-slate-600 mb-3">Ye attempt nahi mila.</p>
         <button onClick={() => navigate('/history')} className="text-indigo-700 font-medium">History par jao</button>
       </div>
     )
   }
 
-  if (!attempt) return <p className="text-slate-600">Load ho raha hai…</p>
+  if (!attempt) return (
+    <div>
+      <BackButton />
+      <p className="text-slate-600">Load ho raha hai…</p>
+    </div>
+  )
 
   const pct = attempt.score
   const scoreColor = pct >= 70 ? 'text-green-600' : pct >= 40 ? 'text-amber-600' : 'text-red-600'
 
   return (
     <div className="max-w-2xl">
+      <BackButton />
       <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 mb-6">
         <div className="text-sm text-slate-500 mb-1">{attempt.scope_label}</div>
         <div className="flex flex-wrap items-baseline gap-2 sm:gap-3 mb-3">

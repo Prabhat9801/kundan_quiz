@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { getUnits, QUESTIONS_PER_TOPIC } from '../data/questionBank'
+import BackButton from '../components/BackButton.jsx'
 
 const MODE_TITLES = {
   topic: 'Topic-wise Quiz',
@@ -181,10 +182,16 @@ export default function Setup() {
     })
   }
 
-  if (loading) return <p className="text-slate-600">Load ho raha hai…</p>
+  if (loading) return (
+    <div>
+      <BackButton />
+      <p className="text-slate-600">Load ho raha hai…</p>
+    </div>
+  )
 
   return (
     <div className="max-w-2xl">
+      <BackButton />
       <h1 className="text-xl font-bold mb-4">{MODE_TITLES[mode] ?? 'Setup'}</h1>
 
       {mode === 'topic' && (

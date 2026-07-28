@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getAllAttempts } from '../db/historyService'
+import BackButton from '../components/BackButton.jsx'
 
 function formatDate(ts) {
   return new Date(ts).toLocaleString('en-IN', {
@@ -26,11 +27,17 @@ export default function History() {
     })
   }
 
-  if (!attempts) return <p className="text-slate-600">Load ho raha hai…</p>
+  if (!attempts) return (
+    <div>
+      <BackButton />
+      <p className="text-slate-600">Load ho raha hai…</p>
+    </div>
+  )
 
   if (attempts.length === 0) {
     return (
       <div>
+        <BackButton />
         <h1 className="text-xl font-bold mb-2">History</h1>
         <p className="text-slate-600">Abhi tak koi attempt nahi hua. Ek quiz shuru karo!</p>
       </div>
@@ -39,6 +46,7 @@ export default function History() {
 
   return (
     <div>
+      <BackButton />
       <h1 className="text-xl font-bold mb-4">History</h1>
       <div className="space-y-3">
         {attempts.map((a) => {

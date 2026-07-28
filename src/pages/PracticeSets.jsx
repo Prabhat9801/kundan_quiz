@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getCompletedPracticeSetNumbers } from '../db/historyService'
+import BackButton from '../components/BackButton.jsx'
 
 const TOTAL_SETS = 50
 const SET_QUESTION_COUNT = 100 // Fixed: 60 Chemistry + 20 Physics + 20 Maths, same 100 questions every time this set is opened
@@ -33,12 +34,13 @@ export default function PracticeSets() {
 
   return (
     <div>
+      <BackButton />
       <h1 className="text-xl font-bold mb-1">Practice Sets (1–50)</h1>
       <p className="text-sm text-slate-600 mb-4">
         Har set fixed hai — {SET_QUESTION_COUNT} questions (60% Chemistry, 20% Physics, 20% Maths), koi do sets me repeat nahi hote. Ek baar submit karne ke baad set "Completed" dikhega — retry se same set fir se mil jayega, options/order shuffle ho ke.
       </p>
 
-      <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2 sm:gap-3">
+      <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 lg:grid-cols-8 gap-2 sm:gap-3">
         {Array.from({ length: TOTAL_SETS }, (_, i) => i + 1).map((n) => (
           <button
             key={n}
