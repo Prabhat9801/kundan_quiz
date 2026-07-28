@@ -5,964 +5,964 @@
   "topicName": "Reflection, Refraction & Snell's Law",
   "questions": [
     {
-      "id": "reflection_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reflection, Refraction & Snell's Law' के संदर्भ में:",
+      "id": "phy_reflection_refraction_q1",
+      "question": "Reflection के नियम के अनुसार, आपतन कोण (angle of incidence) और परावर्तन कोण (angle of reflection) के बीच क्या संबंध होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "आपतन कोण = परावर्तन कोण",
+        "आपतन कोण = 2 × परावर्तन कोण",
+        "आपतन कोण + परावर्तन कोण = 90°",
+        "आपतन कोण = परावर्तन कोण/2"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Law of reflection के अनुसार आपतित किरण, परावर्तित किरण और normal एक ही plane में होते हैं तथा आपतन कोण सदैव परावर्तन कोण के बराबर होता है, यानी ∠i = ∠r।"
     },
     {
-      "id": "reflection_q2",
-      "question": "यदि x = 5 है, तो Reflection, Refraction & Snell's Law का मान क्या होगा?",
+      "id": "phy_reflection_refraction_q2",
+      "question": "Snell's law को सही रूप में व्यक्त करने वाला समीकरण कौन सा है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n1 sinθ2 = n2 sinθ1",
+        "n1 sinθ1 = n2 sinθ2",
+        "n1 cosθ1 = n2 cosθ2",
+        "n1/sinθ1 = n2/sinθ2"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Snell's law refraction को नियंत्रित करता है और इसका सही समीकरण n1 sinθ1 = n2 sinθ2 है, जहाँ n1, n2 दो माध्यमों के refractive index हैं और θ1, θ2 क्रमशः आपतन तथा अपवर्तन कोण हैं।"
     },
     {
-      "id": "reflection_q3",
-      "question": "Reflection, Refraction & Snell's Law का practical application कहां होता है?",
+      "id": "phy_reflection_refraction_q3",
+      "question": "जब प्रकाश किरण एक सघन माध्यम (denser medium) से विरल माध्यम (rarer medium) में जाती है, तो वह normal से क्या करती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "normal की ओर मुड़ती है",
+        "बिना मुड़े सीधी निकलती है",
+        "normal से दूर मुड़ती है",
+        "पूर्णतः परावर्तित हो जाती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब प्रकाश denser medium से rarer medium में प्रवेश करता है तो उसका refractive index घटता है, जिससे किरण normal से दूर मुड़ जाती है (अपवर्तन कोण आपतन कोण से बड़ा होता है), जैसा Snell's law से भी सिद्ध होता है।"
     },
     {
-      "id": "reflection_q4",
-      "question": "'Reflection, Refraction & Snell's Law' की परिभाषा क्या है?",
+      "id": "phy_reflection_refraction_q4",
+      "question": "Total internal reflection (TIR) होने के लिए आवश्यक शर्तें क्या हैं?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "प्रकाश rarer से denser माध्यम में जाए और कोण critical angle से कम हो",
+        "प्रकाश किसी भी दिशा में जाए, कोण का महत्व नहीं",
+        "केवल vacuum में TIR संभव है",
+        "प्रकाश denser से rarer माध्यम में जाए और आपतन कोण critical angle से अधिक हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "TIR तब होता है जब प्रकाश किरण denser medium से rarer medium में जाती है और आपतन कोण critical angle (θc) से अधिक होता है। इस स्थिति में पूरी किरण माध्यम की सीमा से परावर्तित हो जाती है, अपवर्तन नहीं होता।"
     },
     {
-      "id": "reflection_q5",
-      "question": "Reflection, Refraction & Snell's Law की गणना करें:",
+      "id": "phy_reflection_refraction_q5",
+      "question": "Critical angle (θc) की परिभाषा क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वह आपतन कोण जिस पर अपवर्तन कोण 90° होता है",
+        "वह कोण जिस पर अपवर्तन कोण 0° होता है",
+        "वह कोण जिस पर परावर्तन नहीं होता",
+        "वह कोण जो सदैव 45° होता है"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Critical angle वह न्यूनतम आपतन कोण है जिस पर denser medium से rarer medium में जाती किरण का अपवर्तन कोण 90° हो जाता है, यानी अपवर्तित किरण सतह के समांतर निकल जाती है। इससे अधिक कोण पर TIR होता है।"
     },
     {
-      "id": "reflection_q6",
-      "question": "Reflection, Refraction & Snell's Law का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_reflection_refraction_q6",
+      "question": "किसी माध्यम का absolute refractive index (n) निर्वात में प्रकाश की चाल (c) और माध्यम में प्रकाश की चाल (v) से किस प्रकार संबंधित है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n = v/c",
+        "n = c/v",
+        "n = c × v",
+        "n = c + v"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Absolute refractive index n = c/v होता है, जहाँ c निर्वात (vacuum) में प्रकाश की चाल तथा v दिए गए माध्यम में प्रकाश की चाल है। क्योंकि v ≤ c होता है, इसलिए n ≥ 1 होता है।"
     },
     {
-      "id": "reflection_q7",
-      "question": "'Reflection, Refraction & Snell's Law' के मुख्य characteristics क्या हैं?",
+      "id": "phy_reflection_refraction_q7",
+      "question": "पानी का refractive index 1.33 है। पानी में प्रकाश की चाल क्या होगी? (c = 3×10^8 m/s)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3.99 × 10^8 m/s",
+        "1.33 × 10^8 m/s",
+        "2.25 × 10^8 m/s",
+        "4.5 × 10^8 m/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "n = c/v ⟹ v = c/n = (3×10^8)/1.33 = 2.256 × 10^8 m/s ≈ 2.25 × 10^8 m/s। अतः पानी में प्रकाश की चाल निर्वात से कम होती है क्योंकि n > 1।"
     },
     {
-      "id": "reflection_q8",
-      "question": "Reflection, Refraction & Snell's Law के लिए सूत्र क्या है?",
+      "id": "phy_reflection_refraction_q8",
+      "question": "Diamond (हीरा) का refractive index लगभग 2.42 है। हीरे का critical angle लगभग कितना होगा? (sin θc = 1/n)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "60°",
+        "90°",
+        "41.1°",
+        "24.4°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "sinθc = 1/n = 1/2.42 = 0.413। θc = sin⁻¹(0.413) ≈ 24.4°। यह हीरे में TIR की अधिकता और चमक (sparkle) का कारण है।"
     },
     {
-      "id": "reflection_q9",
-      "question": "वास्तविक जीवन में Reflection, Refraction & Snell's Law का उदाहरण क्या है?",
+      "id": "phy_reflection_refraction_q9",
+      "question": "हीरे में असाधारण चमक (brilliance/sparkle) का मुख्य कारण क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "बहुत कम critical angle के कारण अधिक total internal reflection",
+        "उच्च घनत्व (high density)",
+        "उच्च thermal conductivity",
+        "हीरे का रंगहीन होना"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "हीरे का refractive index बहुत उच्च (≈2.42) होता है, जिसके कारण critical angle बहुत छोटा (≈24.4°) होता है। इससे हीरे में प्रविष्ट अधिकांश प्रकाश multiple total internal reflections से गुजरकर वापस बाहर सतह की ओर निकलता है, जिससे तीव्र चमक उत्पन्न होती है।"
     },
     {
-      "id": "reflection_q10",
-      "question": "यह किस प्रकार का Reflection, Refraction & Snell's Law है?",
+      "id": "phy_reflection_refraction_q10",
+      "question": "रेगिस्तान में देखी जाने वाली 'मिराज' (mirage) की घटना किस भौतिक सिद्धांत पर आधारित है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Diffraction",
+        "अलग-अलग तापमान की वायु परतों में क्रमिक अपवर्तन के कारण total internal reflection",
+        "Polarization",
+        "Interference"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "धूप में जमीन के पास की हवा गर्म होकर कम density व कम refractive index की हो जाती है। ऊँचाई के साथ हवा ठंडी व अधिक density की होती है। प्रकाश किरण जब denser (ठंडी) परतों से rarer (गर्म) परतों में जाती है तो क्रमशः अपवर्तित होकर अंततः TIR की तरह मुड़ जाती है, जिससे दूर की वस्तु का प्रतिबिम्ब पानी जैसा दिखता है — यह mirage है।"
     },
     {
-      "id": "reflection_q11",
-      "question": "यह numerical problem Reflection, Refraction & Snell's Law पर आधारित है:",
+      "id": "phy_reflection_refraction_q11",
+      "question": "Refraction of light (अपवर्तन) के दौरान प्रकाश का कौन सा गुण अपरिवर्तित रहता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तरंगदैर्घ्य (wavelength)",
+        "चाल (speed)",
+        "आवृत्ति (frequency)",
+        "तरंग संख्या (wave number)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब प्रकाश एक माध्यम से दूसरे माध्यम में जाता है तो उसकी चाल तथा तरंगदैर्घ्य बदल जाते हैं, परंतु आवृत्ति (frequency) स्रोत पर निर्भर होने के कारण अपरिवर्तित रहती है, क्योंकि यह स्रोत की oscillation दर पर निर्भर करती है, माध्यम पर नहीं।"
     },
     {
-      "id": "reflection_q12",
-      "question": "Reflection, Refraction & Snell's Law का औद्योगिक महत्व क्या है?",
+      "id": "phy_reflection_refraction_q12",
+      "question": "किसी उथले तालाब में डूबी वस्तु वास्तविक गहराई से कम गहराई पर क्यों दिखाई देती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पानी की सतह पर परावर्तन के कारण",
+        "प्रकाश का प्रकीर्णन (scattering) होने के कारण",
+        "पानी में प्रकाश अवशोषित हो जाता है",
+        "अपवर्तन के कारण अपरेंट डेप्थ वास्तविक डेप्थ से कम होती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब वस्तु से आने वाला प्रकाश पानी (denser) से हवा (rarer) में अपवर्तित होकर आँख तक पहुँचता है, तो किरणें normal से दूर मुड़ जाती हैं, जिससे वस्तु की प्रतिबिंब स्थिति वास्तविक स्थिति से ऊपर (कम गहराई पर) दिखाई देती है। इसे apparent depth < real depth कहा जाता है।"
     },
     {
-      "id": "reflection_q13",
-      "question": "'Reflection, Refraction & Snell's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_reflection_refraction_q13",
+      "question": "Apparent depth तथा real depth के बीच सूत्र क्या है (लगभग normal incidence के लिए)?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Apparent depth = Real depth / n",
+        "Apparent depth = Real depth × n",
+        "Apparent depth = Real depth + n",
+        "Apparent depth = n / Real depth"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब प्रकाश किरणें लगभग normal दिशा में आती हैं, तो Apparent depth = Real depth / n होता है, जहाँ n उस माध्यम का refractive index है जिसमें वस्तु स्थित है (denser medium के सापेक्ष rarer medium से देखने पर)।"
     },
     {
-      "id": "reflection_q14",
-      "question": "Reflection, Refraction & Snell's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_reflection_refraction_q14",
+      "question": "एक तालाब में पानी की वास्तविक गहराई 3 m है और पानी का refractive index 1.5 है। ऊपर से देखने पर तालाब की अपरेंट डेप्थ कितनी होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4.5 m",
+        "2 m",
+        "1.5 m",
+        "3 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Apparent depth = Real depth / n = 3/1.5 = 2 m। अतः वास्तविक गहराई 3 m की तुलना में तालाब केवल 2 m गहरा दिखाई देगा।"
     },
     {
-      "id": "reflection_q15",
-      "question": "Reflection, Refraction & Snell's Law को कैसे लागू किया जाता है?",
+      "id": "phy_reflection_refraction_q15",
+      "question": "Dispersion of light (प्रकाश का वर्ण-विक्षेपण) prism से गुजरने पर क्यों होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सभी रंगों का refractive index समान होता है",
+        "केवल लाल रंग अपवर्तित होता है",
+        "अलग-अलग रंगों (wavelengths) का refractive index भिन्न होता है",
+        "prism में परावर्तन के कारण"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "White light विभिन्न wavelengths (रंगों) का मिश्रण है और prism के material का refractive index wavelength पर निर्भर करता है (violet के लिए सर्वाधिक, red के लिए न्यूनतम)। इस कारण प्रत्येक रंग अलग कोण से अपवर्तित होकर विभक्त हो जाता है — इसे dispersion कहते हैं।"
     },
     {
-      "id": "reflection_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reflection, Refraction & Snell's Law' के संदर्भ में:",
+      "id": "phy_reflection_refraction_q16",
+      "question": "Prism से गुजरने के बाद white light में कौन सा रंग सबसे अधिक विचलित (deviate) होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Red",
+        "Green",
+        "Yellow",
+        "Violet"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Violet light की wavelength सबसे कम होती है और prism material का refractive index violet के लिए सर्वाधिक होता है, अतः violet light सबसे अधिक विचलित होती है, जबकि red light न्यूनतम विचलित होती है।"
     },
     {
-      "id": "reflection_q17",
-      "question": "यदि x = 5 है, तो Reflection, Refraction & Snell's Law का मान क्या होगा?",
+      "id": "phy_reflection_refraction_q17",
+      "question": "Rainbow (इंद्रधनुष) बनने का मुख्य कारण क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पानी की बूंदों में प्रकाश का अपवर्तन, परावर्तन (TIR) व dispersion",
+        "वायुमंडल में gases का diffraction",
+        "केवल परावर्तन",
+        "केवल diffraction"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "वर्षा की बूंदों में प्रवेश करते समय सूर्य का प्रकाश अपवर्तित होता है, फिर बूंद के भीतरी सतह पर total internal reflection द्वारा परावर्तित होता है और बाहर निकलते समय पुनः अपवर्तित होकर dispersion के कारण अलग-अलग रंगों में विभक्त हो जाता है, जिससे इंद्रधनुष बनता है।"
     },
     {
-      "id": "reflection_q18",
-      "question": "Reflection, Refraction & Snell's Law का practical application कहां होता है?",
+      "id": "phy_reflection_refraction_q18",
+      "question": "Optical fiber (प्रकाशीय तंतु) में सिग्नल संचरण किस सिद्धांत पर आधारित है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Diffraction",
+        "Total internal reflection",
+        "Polarization",
+        "Interference"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Optical fiber में एक उच्च refractive index वाले core को कम refractive index वाले cladding से घेरा जाता है। जब प्रकाश core के भीतर critical angle से अधिक कोण पर आपतित होता है तो वह लगातार total internal reflection द्वारा बिना ऊर्जा हानि के आगे बढ़ता रहता है।"
     },
     {
-      "id": "reflection_q19",
-      "question": "'Reflection, Refraction & Snell's Law' की परिभाषा क्या है?",
+      "id": "phy_reflection_refraction_q19",
+      "question": "यदि किसी माध्यम का refractive index n है और उस माध्यम में प्रकाश की चाल v है, तो निर्वात में प्रकाश की चाल c किस समीकरण से प्राप्त होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "c = v/n",
+        "c = n/v",
+        "c = n × v",
+        "c = n + v"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "परिभाषा से n = c/v, इसलिए c = n × v। यह दर्शाता है कि निर्वात में प्रकाश की चाल सदैव किसी माध्यम में उसकी चाल से अधिक या बराबर होती है।"
     },
     {
-      "id": "reflection_q20",
-      "question": "Reflection, Refraction & Snell's Law की गणना करें:",
+      "id": "phy_reflection_refraction_q20",
+      "question": "Glass का refractive index 1.5 है। यदि glass में प्रकाश की चाल 2×10^8 m/s है, तो निर्वात में प्रकाश की चाल कितनी होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.33×10^8 m/s",
+        "2×10^8 m/s",
+        "4×10^8 m/s",
+        "3×10^8 m/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "c = n × v = 1.5 × 2×10^8 = 3×10^8 m/s। यह मानक निर्वात में प्रकाश की चाल के अनुरूप है, जो गणना की सत्यता सिद्ध करता है।"
     },
     {
-      "id": "reflection_q21",
-      "question": "Reflection, Refraction & Snell's Law का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_reflection_refraction_q21",
+      "question": "दो माध्यमों के बीच relative refractive index (n21) किस प्रकार परिभाषित होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n21 = n2/n1",
+        "n21 = n1/n2",
+        "n21 = n1 × n2",
+        "n21 = n1 + n2"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "माध्यम 1 के सापेक्ष माध्यम 2 का relative refractive index n21 = n2/n1 होता है, जहाँ n1 और n2 क्रमशः माध्यम 1 और 2 के absolute refractive index हैं। यह Snell's law n1 sinθ1 = n2 sinθ2 से प्राप्त होता है।"
     },
     {
-      "id": "reflection_q22",
-      "question": "'Reflection, Refraction & Snell's Law' के मुख्य characteristics क्या हैं?",
+      "id": "phy_reflection_refraction_q22",
+      "question": "किसी माध्यम A का refractive index 1.2 और माध्यम B का 1.8 है। माध्यम A के सापेक्ष माध्यम B का refractive index (nAB) क्या होगा?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.667",
+        "1.5",
+        "2.16",
+        "3.0"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "nAB = nB/nA = 1.8/1.2 = 1.5। अतः माध्यम A की तुलना में माध्यम B, 1.5 गुना अधिक सघन (denser) है।"
     },
     {
-      "id": "reflection_q23",
-      "question": "Reflection, Refraction & Snell's Law के लिए सूत्र क्या है?",
+      "id": "phy_reflection_refraction_q23",
+      "question": "एक समतल दर्पण (plane mirror) से बना प्रतिबिंब किस प्रकार का होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वास्तविक व सीधा (real and erect)",
+        "वास्तविक व उल्टा (real and inverted)",
+        "आभासी, सीधा तथा वस्तु के समान आकार का (virtual, erect, same size)",
+        "आभासी व आवर्धित (virtual and magnified)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समतल दर्पण में प्रतिबिंब सदैव आभासी (virtual), सीधा (erect) और वस्तु के समान आकार का बनता है, तथा वस्तु और दर्पण से समान दूरी पर (दर्पण के पीछे) बनता है।"
     },
     {
-      "id": "reflection_q24",
-      "question": "वास्तविक जीवन में Reflection, Refraction & Snell's Law का उदाहरण क्या है?",
+      "id": "phy_reflection_refraction_q24",
+      "question": "यदि किसी वस्तु को समतल दर्पण के सामने 2 m की दूरी पर रखा जाए, तो प्रतिबिंब वस्तु से कितनी दूरी पर बनेगा?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 m",
+        "0 m",
+        "2 m",
+        "4 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समतल दर्पण में प्रतिबिंब दर्पण के पीछे उसी दूरी पर बनता है जितनी वस्तु दर्पण के आगे होती है। वस्तु दर्पण से 2 m आगे और प्रतिबिंब दर्पण से 2 m पीछे होगा, इसलिए वस्तु और प्रतिबिंब के बीच कुल दूरी = 2 + 2 = 4 m होगी।"
     },
     {
-      "id": "reflection_q25",
-      "question": "यह किस प्रकार का Reflection, Refraction & Snell's Law है?",
+      "id": "phy_reflection_refraction_q25",
+      "question": "दो समतल दर्पणों को θ कोण पर रखने पर बनने वाले प्रतिबिंबों की संख्या n का सामान्य सूत्र क्या है (जब 360/θ पूर्णांक हो)?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n = (360/θ) − 1",
+        "n = 360/θ",
+        "n = θ/360",
+        "n = (360/θ) + 1"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब दो समतल दर्पण θ कोण पर झुके होते हैं और 360/θ एक पूर्ण संख्या (even) हो, तो बनने वाले प्रतिबिंबों की संख्या n = (360/θ) − 1 होती है।"
     },
     {
-      "id": "reflection_q26",
-      "question": "यह numerical problem Reflection, Refraction & Snell's Law पर आधारित है:",
+      "id": "phy_reflection_refraction_q26",
+      "question": "दो समतल दर्पण 90° के कोण पर रखे गए हैं। इनके बीच बनने वाले प्रतिबिंबों की संख्या कितनी होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "3",
+        "4",
+        "5"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "n = (360/θ) − 1 = (360/90) − 1 = 4 − 1 = 3। अतः 90° पर रखे दो समतल दर्पणों में कुल 3 प्रतिबिंब बनते हैं।"
     },
     {
-      "id": "reflection_q27",
-      "question": "Reflection, Refraction & Snell's Law का औद्योगिक महत्व क्या है?",
+      "id": "phy_reflection_refraction_q27",
+      "question": "Refraction through a glass slab (कांच की स्लैब से अपवर्तन) में निर्गत किरण (emergent ray) आपतित किरण के सापेक्ष कैसी होती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "आपतित किरण के लंबवत",
+        "आपतित किरण के समान दिशा में बिना विस्थापन",
+        "समांतर परंतु विस्थापित (lateral shift के साथ)",
+        "पूर्णतः विपरीत दिशा में"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समांतर सतहों वाली glass slab में प्रवेश करने पर प्रकाश किरण एक बार normal की ओर तथा निकलते समय पुनः उतने ही कोण से normal से दूर मुड़ती है, जिससे निर्गत किरण मूल आपतित किरण के समांतर होती है परंतु एक lateral shift (पार्श्व विस्थापन) के साथ।"
     },
     {
-      "id": "reflection_q28",
-      "question": "'Reflection, Refraction & Snell's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_reflection_refraction_q28",
+      "question": "किसी glass slab में lateral shift (d) किन कारकों पर निर्भर करता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल slab की मोटाई पर",
+        "केवल refractive index पर",
+        "केवल आपतन कोण पर",
+        "slab की मोटाई (t), आपतन कोण (i) तथा refractive index पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Lateral shift d = t sin(i−r)/cos(r) होता है, जहाँ t slab की मोटाई, i आपतन कोण और r अपवर्तन कोण है। यह स्पष्ट करता है कि lateral shift मोटाई, आपतन कोण तथा माध्यम के refractive index (जो r निर्धारित करता है) — तीनों पर निर्भर करता है।"
     },
     {
-      "id": "reflection_q29",
-      "question": "Reflection, Refraction & Snell's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_reflection_refraction_q29",
+      "question": "Refraction of light के दौरान 'normal incidence' (लंबवत आपतन, i=0°) पर किरण किस प्रकार व्यवहार करती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "किरण बिना मुड़े सीधी निकल जाती है",
+        "किरण अधिकतम मुड़ती है",
+        "किरण पूर्णतः परावर्तित होती है",
+        "किरण विक्षेपित (dispersed) हो जाती है"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Snell's law n1 sin0° = n2 sinθ2 से sinθ2 = 0, अतः θ2 = 0° होता है। इस प्रकार normal incidence पर किरण दिशा परिवर्तन के बिना सीधी माध्यम में प्रवेश करती है, भले ही चाल बदल जाए।"
     },
     {
-      "id": "reflection_q30",
-      "question": "Reflection, Refraction & Snell's Law को कैसे लागू किया जाता है?",
+      "id": "phy_reflection_refraction_q30",
+      "question": "GATE स्तर की समस्या: प्रकाश किरण एक माध्यम (n1=1.5) से दूसरे माध्यम (n2=1.0) में 30° के आपतन कोण पर जाती है। अपवर्तन कोण θ2 ज्ञात करें (sin30°=0.5)।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30°",
+        "48.6°",
+        "60°",
+        "90°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Snell's law: n1 sinθ1 = n2 sinθ2 ⟹ 1.5 × 0.5 = 1.0 × sinθ2 ⟹ sinθ2 = 0.75। θ2 = sin⁻¹(0.75) ≈ 48.6°। अतः किरण rarer माध्यम में जाने पर normal से अधिक कोण पर मुड़ जाती है।"
     },
     {
-      "id": "reflection_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reflection, Refraction & Snell's Law' के संदर्भ में:",
+      "id": "phy_reflection_refraction_q31",
+      "question": "JEE Mains स्तर: एक माध्यम का critical angle 30° है। इस माध्यम का refractive index क्या होगा (sin30°=0.5)?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.0",
+        "1.5",
+        "2.0",
+        "0.5"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "sinθc = 1/n ⟹ n = 1/sinθc = 1/sin30° = 1/0.5 = 2.0। अतः इस माध्यम का refractive index 2.0 है।"
     },
     {
-      "id": "reflection_q32",
-      "question": "यदि x = 5 है, तो Reflection, Refraction & Snell's Law का मान क्या होगा?",
+      "id": "phy_reflection_refraction_q32",
+      "question": "यदि किसी माध्यम का refractive index 1.6 है, तो उसका critical angle लगभग कितना होगा? (sin⁻¹(1/1.6))",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30.5°",
+        "41.8°",
+        "51.3°",
+        "38.7°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "sinθc = 1/n = 1/1.6 = 0.625। θc = sin⁻¹(0.625) ≈ 38.7°। यह दर्शाता है कि उच्च refractive index वाले माध्यम का critical angle छोटा होता है।"
     },
     {
-      "id": "reflection_q33",
-      "question": "Reflection, Refraction & Snell's Law का practical application कहां होता है?",
+      "id": "phy_reflection_refraction_q33",
+      "question": "Concave mirror (अवतल दर्पण) के principal focus पर किरणें किस प्रकार व्यवहार करती हैं?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "principal axis के समांतर आने वाली किरणें परावर्तन के बाद focus पर मिलती हैं",
+        "किरणें सदैव अपसरित (diverge) होती हैं",
+        "किरणें दर्पण से नहीं टकराती",
+        "केवल normal दिशा से आने वाली किरणें ही परावर्तित होती हैं"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Concave mirror में principal axis के समांतर आपतित किरणें परावर्तन के पश्चात एक बिंदु (principal focus, F) पर अभिसरित (converge) होती हैं, जो mirror formula 1/v + 1/u = 1/f का आधार है।"
     },
     {
-      "id": "reflection_q34",
-      "question": "'Reflection, Refraction & Snell's Law' की परिभाषा क्या है?",
+      "id": "phy_reflection_refraction_q34",
+      "question": "मुख्य फोकस दूरी (f) और वक्रता अर्ध-व्यास (R) के बीच गोलीय दर्पण के लिए संबंध क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f = R",
+        "f = R/2",
+        "f = 2R",
+        "f = R²"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "गोलीय दर्पण (spherical mirror) के लिए फोकस दूरी वक्रता अर्ध-व्यास की आधी होती है, अर्थात f = R/2, यह paraxial approximation (छोटे कोणों) के अंतर्गत सत्य है।"
     },
     {
-      "id": "reflection_q35",
-      "question": "Reflection, Refraction & Snell's Law की गणना करें:",
+      "id": "phy_reflection_refraction_q35",
+      "question": "एक अवतल दर्पण की वक्रता अर्ध-व्यास 40 cm है। इसकी फोकस दूरी कितनी होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 cm",
+        "40 cm",
+        "20 cm",
+        "80 cm"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f = R/2 = 40/2 = 20 cm। यह अवतल दर्पण की मानक focal length की गणना है।"
     },
     {
-      "id": "reflection_q36",
-      "question": "Reflection, Refraction & Snell's Law का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_reflection_refraction_q36",
+      "question": "अपवर्तन के दौरान प्रकाश किरण किस स्थिति में बिना मुड़े सीधी निकल जाती है (दो माध्यमों के बीच सीमा में परिवर्तन के बावजूद)?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब आपतन कोण 90° हो",
+        "जब critical angle से अधिक कोण पर आपतन हो",
+        "हमेशा किरण मुड़ती है",
+        "जब आपतन कोण 0° (normal incidence) हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब प्रकाश normal (लंब) के अनुदिश यानी 0° के कोण पर आपतित होता है, तो Snell's law के अनुसार अपवर्तन कोण भी 0° होता है, जिससे किरण दिशा परिवर्तन के बिना माध्यम में प्रवेश कर जाती है।"
     },
     {
-      "id": "reflection_q37",
-      "question": "'Reflection, Refraction & Snell's Law' के मुख्य characteristics क्या हैं?",
+      "id": "phy_reflection_refraction_q37",
+      "question": "किसी वस्तु का प्रतिबिंब समतल परावर्तक सतह से देखने पर पार्श्व-व्युत्क्रम (lateral inversion) दर्शाता है। इसका क्या अर्थ है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "बायाँ-दायाँ उलट जाता है",
+        "ऊपर-नीचे उलट जाता है",
+        "रंग बदल जाता है",
+        "आकार बदल जाता है"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समतल दर्पण में lateral inversion के कारण वस्तु का बायाँ भाग प्रतिबिंब में दायाँ दिखता है और दायाँ भाग बायाँ दिखता है — जैसे किसी अक्षर 'R' का प्रतिबिंब mirror-image जैसा दिखता है, ऊपर-नीचे नहीं बदलता।"
     },
     {
-      "id": "reflection_q38",
-      "question": "Reflection, Refraction & Snell's Law के लिए सूत्र क्या है?",
+      "id": "phy_reflection_refraction_q38",
+      "question": "GATE स्तर: दो माध्यमों के बीच सीमा पर प्रकाश आपतन कोण 45° पर आपतित होता है और अपवर्तन कोण 30° बनता है। यदि माध्यम 1 का refractive index 1.0 है, तो माध्यम 2 का refractive index क्या होगा? (sin45°=0.707, sin30°=0.5)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.0",
+        "1.41",
+        "1.73",
+        "2.0"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "n1 sinθ1 = n2 sinθ2 ⟹ 1.0 × 0.707 = n2 × 0.5 ⟹ n2 = 0.707/0.5 = 1.414 ≈ 1.41। यह माध्यम 2, माध्यम 1 से अधिक सघन (denser) है, जो n2 > n1 से पुष्टि होती है।"
     },
     {
-      "id": "reflection_q39",
-      "question": "वास्तविक जीवन में Reflection, Refraction & Snell's Law का उदाहरण क्या है?",
+      "id": "phy_reflection_refraction_q39",
+      "question": "निम्न में से कौन सा कथन 'refraction' के लिए सत्य है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "आपतित किरण और अपवर्तित किरण सदैव समांतर होती हैं",
+        "अपवर्तन में तरंगदैर्घ्य कभी नहीं बदलती",
+        "आपतित किरण, अपवर्तित किरण एवं normal एक ही plane में होते हैं",
+        "अपवर्तन केवल vacuum में होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "अपवर्तन के नियमों में से एक यह है कि आपतित किरण, अपवर्तित किरण तथा दो माध्यमों के बीच की सीमा पर खींचा गया normal — तीनों एक ही तल (plane) में स्थित होते हैं, जो Snell's law के साथ अपवर्तन का दूसरा मूल नियम है।"
     },
     {
-      "id": "reflection_q40",
-      "question": "यह किस प्रकार का Reflection, Refraction & Snell's Law है?",
+      "id": "phy_reflection_refraction_q40",
+      "question": "बोर्ड स्तर: यदि आपतन कोण 0° है, तो परावर्तन कोण क्या होगा?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "45°",
+        "90°",
+        "180°",
+        "0°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Law of reflection ∠i = ∠r के अनुसार, जब आपतन कोण 0° (normal incidence) हो, तो परावर्तन कोण भी 0° होगा — किरण उसी मार्ग पर वापस लौटती है।"
     },
     {
-      "id": "reflection_q41",
-      "question": "यह numerical problem Reflection, Refraction & Snell's Law पर आधारित है:",
+      "id": "phy_reflection_refraction_q41",
+      "question": "किसी उत्तल लेंस (convex lens) से गुजरने पर समांतर किरणें कहाँ मिलती हैं?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Principal focus पर",
+        "Optical centre पर",
+        "अनंत पर",
+        "Pole पर"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "उत्तल लेंस में principal axis के समांतर आने वाली किरणें अपवर्तन के पश्चात एक बिंदु — principal focus (F) — पर अभिसरित होती हैं, जो लेंस की converging प्रकृति दर्शाता है।"
     },
     {
-      "id": "reflection_q42",
-      "question": "Reflection, Refraction & Snell's Law का औद्योगिक महत्व क्या है?",
+      "id": "phy_reflection_refraction_q42",
+      "question": "Lens formula में 1/f, 1/v और 1/u के बीच संबंध क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/f = 1/v + 1/u",
+        "1/f = 1/v − 1/u",
+        "1/f = v − u",
+        "1/f = 1/v × 1/u"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Lens formula के अनुसार 1/f = 1/v − 1/u, जहाँ f फोकस दूरी, v प्रतिबिंब दूरी तथा u वस्तु दूरी है (Cartesian sign convention के अनुसार, मूल बिंदु optical centre पर लिया जाता है)।"
     },
     {
-      "id": "reflection_q43",
-      "question": "'Reflection, Refraction & Snell's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_reflection_refraction_q43",
+      "question": "JEE स्तर: एक उत्तल लेंस की फोकस दूरी 20 cm है। यदि वस्तु लेंस से 30 cm दूर रखी जाए, तो प्रतिबिंब दूरी (v) क्या होगी? (Sign convention: u = −30 cm)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "−60 cm",
+        "12 cm",
+        "60 cm",
+        "−12 cm"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "1/f = 1/v − 1/u ⟹ 1/20 = 1/v − 1/(−30) ⟹ 1/20 = 1/v + 1/30 ⟹ 1/v = 1/20 − 1/30 = (3−2)/60 = 1/60 ⟹ v = 60 cm। धनात्मक v दर्शाता है कि प्रतिबिंब लेंस के दूसरी ओर वास्तविक (real) बनता है।"
     },
     {
-      "id": "reflection_q44",
-      "question": "Reflection, Refraction & Snell's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_reflection_refraction_q44",
+      "question": "Power of a lens (P) फोकस दूरी (f, मीटर में) से किस प्रकार संबंधित है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "P = f",
+        "P = f²",
+        "P = 1/f²",
+        "P = 1/f"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "किसी लेंस की क्षमता (Power) P = 1/f होती है, जहाँ f मीटर में मापी जाती है और P की इकाई diopter (D) होती है। यह लेंस की प्रकाश को अभिसारित/अपसारित करने की क्षमता दर्शाती है।"
     },
     {
-      "id": "reflection_q45",
-      "question": "Reflection, Refraction & Snell's Law को कैसे लागू किया जाता है?",
+      "id": "phy_reflection_refraction_q45",
+      "question": "यदि किसी लेंस की फोकस दूरी 25 cm है, तो उसकी power कितनी होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 D",
+        "0.25 D",
+        "25 D",
+        "2.5 D"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f = 25 cm = 0.25 m। P = 1/f = 1/0.25 = 4 D। धनात्मक power convex (converging) लेंस को दर्शाती है।"
     },
     {
-      "id": "reflection_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reflection, Refraction & Snell's Law' के संदर्भ में:",
+      "id": "phy_reflection_refraction_q46",
+      "question": "Refraction के कारण वस्तु की दृश्य स्थिति (apparent position) पर प्रभाव पानी के भीतर स्थित मछली को देखते समय क्यों पड़ता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पानी प्रकाश को अवशोषित करता है",
+        "मछली से आने वाला प्रकाश पानी से हवा में अपवर्तित होकर मुड़ता है, जिससे मछली अपनी वास्तविक स्थिति से अधिक निकट व ऊपर प्रतीत होती है",
+        "प्रकाश पानी में परावर्तित हो जाता है",
+        "मछली स्वयं प्रकाश उत्पन्न करती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "पानी (denser) से हवा (rarer) में अपवर्तन के कारण प्रकाश किरणें normal से दूर मुड़ती हैं, जिससे पर्यवेक्षक को मछली अपनी वास्तविक गहराई से ऊपर (apparent depth कम) दिखती है — यह वही सिद्धांत है जो तालाब की अपरेंट डेप्थ में लागू होता है।"
     },
     {
-      "id": "reflection_q47",
-      "question": "यदि x = 5 है, तो Reflection, Refraction & Snell's Law का मान क्या होगा?",
+      "id": "phy_reflection_refraction_q47",
+      "question": "बोर्ड स्तर: प्रकाश के किस गुण के कारण पेंसिल पानी के गिलास में टेढ़ी दिखाई देती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "परावर्तन",
+        "विवर्तन (diffraction)",
+        "अपवर्तन",
+        "ध्रुवण (polarization)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब पेंसिल आधी पानी में डूबी होती है, तो पानी के भीतर वाले भाग से आने वाला प्रकाश पानी-हवा सीमा पर अपवर्तित होकर दिशा बदलता है, जिससे पेंसिल टेढ़ी (bent) प्रतीत होती है — यह refraction का प्रत्यक्ष उदाहरण है।"
     },
     {
-      "id": "reflection_q48",
-      "question": "Reflection, Refraction & Snell's Law का practical application कहां होता है?",
+      "id": "phy_reflection_refraction_q48",
+      "question": "Refractive index का मान किस पर निर्भर नहीं करता?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "माध्यम की प्रकृति पर",
+        "प्रकाश के wavelength पर",
+        "तापमान पर",
+        "आपतन कोण पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "किसी माध्यम का refractive index उस माध्यम की प्रकृति, प्रकाश की wavelength (dispersion के कारण) तथा तापमान पर निर्भर करता है, परंतु यह आपतन कोण से स्वतंत्र होता है — refractive index एक स्थिर गुणधर्म है जो कोण बदलने पर नहीं बदलता।"
     },
     {
-      "id": "reflection_q49",
-      "question": "'Reflection, Refraction & Snell's Law' की परिभाषा क्या है?",
+      "id": "phy_reflection_refraction_q49",
+      "question": "GATE स्तर: प्रकाश हवा (n=1) से किसी माध्यम में 60° के आपतन कोण पर प्रवेश करता है और अपवर्तन कोण 30° बनता है। माध्यम का refractive index ज्ञात करें (sin60°=0.866, sin30°=0.5)।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.732",
+        "0.577",
+        "1.0",
+        "2.0"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "n1 sinθ1 = n2 sinθ2 ⟹ 1 × sin60° = n2 × sin30° ⟹ n2 = 0.866/0.5 = 1.732। यह मान √3 के लगभग बराबर है, जो एक सामान्य optical material के अनुरूप है।"
     },
     {
-      "id": "reflection_q50",
-      "question": "Reflection, Refraction & Snell's Law की गणना करें:",
+      "id": "phy_reflection_refraction_q50",
+      "question": "Brewster's angle से संबंधित परावर्तित प्रकाश की विशेषता क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पूर्णतः unpolarized होता है",
+        "पूर्णतः polarized होता है",
+        "अपवर्तित नहीं होता",
+        "dispersed हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब प्रकाश Brewster's angle (θB, जहाँ tanθB = n) पर आपतित होता है, तो परावर्तित किरण पूर्णतः plane-polarized हो जाती है, जबकि अपवर्तित किरण आंशिक रूप से polarized रहती है — यह refraction एवं reflection के मिश्रित गुणों का उदाहरण है।"
     },
     {
-      "id": "reflection_q51",
-      "question": "Reflection, Refraction & Snell's Law का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_reflection_refraction_q51",
+      "question": "किसी माध्यम का refractive index 1.732 (=√3) है। Brewster's angle क्या होगा? (tanθB = n)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30°",
+        "45°",
+        "60°",
+        "90°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "tanθB = n = 1.732 = √3 ⟹ θB = tan⁻¹(√3) = 60°। यह मानक Brewster's angle की गणना विधि है।"
     },
     {
-      "id": "reflection_q52",
-      "question": "'Reflection, Refraction & Snell's Law' के मुख्य characteristics क्या हैं?",
+      "id": "phy_reflection_refraction_q52",
+      "question": "JEE Mains स्तर: एक प्रकाश किरण पानी (n=1.33) की सतह पर हवा से 50° के कोण पर आपतित होती है। sin50° = 0.766 मानकर अपवर्तन कोण ज्ञात करें।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40.5°",
+        "44.8°",
+        "50°",
+        "35.2°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "n1 sinθ1 = n2 sinθ2 ⟹ 1 × sin50° = 1.33 × sinθ2 ⟹ sinθ2 = 0.766/1.33 = 0.576। θ2 = sin⁻¹(0.576) ≈ 35.2°। किरण denser माध्यम में normal की ओर मुड़ जाती है।"
     },
     {
-      "id": "reflection_q53",
-      "question": "Reflection, Refraction & Snell's Law के लिए सूत्र क्या है?",
+      "id": "phy_reflection_refraction_q53",
+      "question": "किसी माध्यम में प्रकाश का वेग निर्वात की तुलना में कम क्यों होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "माध्यम के परमाणु प्रकाश को अवशोषित कर पुनः उत्सर्जित करते हैं, जिससे प्रभावी चाल घटती है",
+        "माध्यम में गुरुत्वाकर्षण अधिक होता है",
+        "प्रकाश की frequency कम हो जाती है",
+        "माध्यम में प्रकाश की ऊर्जा नष्ट हो जाती है"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "माध्यम के परमाणु/अणु आपतित विद्युत-चुंबकीय तरंग को अवशोषित कर पुनः उत्सर्जित करते हैं (interaction with electrons), जिसमें समय-विलंब होता है। इस निरंतर अवशोषण-उत्सर्जन प्रक्रिया के कारण प्रकाश की प्रभावी (net) चाल माध्यम में निर्वात से कम हो जाती है, जबकि ऊर्जा व frequency अपरिवर्तित रहती हैं।"
     },
     {
-      "id": "reflection_q54",
-      "question": "वास्तविक जीवन में Reflection, Refraction & Snell's Law का उदाहरण क्या है?",
+      "id": "phy_reflection_refraction_q54",
+      "question": "किसी prism के लिए 'angle of minimum deviation' (δm) की स्थिति में कौन सी शर्त संतुष्ट होती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "आपतन कोण सदैव 90° होता है",
+        "आपतन कोण = निर्गत कोण (i = e)",
+        "अपवर्तन कोण सदैव 0° होता है",
+        "प्रकाश पूर्णतः परावर्तित हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "न्यूनतम विचलन (minimum deviation) की स्थिति में किरण prism के भीतर से symmetric पथ से गुजरती है, जिसमें आपतन कोण (i) निर्गत कोण (e) के बराबर होता है, तथा prism के भीतर अपवर्तन कोण r1=r2=A/2 होता है।"
     },
     {
-      "id": "reflection_q55",
-      "question": "यह किस प्रकार का Reflection, Refraction & Snell's Law है?",
+      "id": "phy_reflection_refraction_q55",
+      "question": "Prism formula के अनुसार, prism का refractive index n, प्रिज्म कोण A तथा न्यूनतम विचलन कोण δm से किस प्रकार संबंधित है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n = sin(A) / sin(δm)",
+        "n = sin(A/2) / sin[(A+δm)/2]",
+        "n = sin[(A+δm)/2] / sin(A/2)",
+        "n = A/δm"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Prism formula: n = sin[(A+δm)/2] / sin(A/2), जहाँ A prism angle और δm minimum deviation angle है। यह सूत्र प्रयोगशाला में prism के material का refractive index मापने हेतु उपयोग होता है।"
     },
     {
-      "id": "reflection_q56",
-      "question": "यह numerical problem Reflection, Refraction & Snell's Law पर आधारित है:",
+      "id": "phy_reflection_refraction_q56",
+      "question": "GATE स्तर: एक equilateral prism (A=60°) के लिए minimum deviation angle δm = 30° मापा गया। prism का refractive index ज्ञात करें। (sin45°=0.707, sin30°=0.5)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.0",
+        "1.73",
+        "2.0",
+        "1.41"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "n = sin[(A+δm)/2]/sin(A/2) = sin[(60+30)/2]/sin(60/2) = sin45°/sin30° = 0.707/0.5 = 1.414 ≈ 1.41। यह एक सामान्य glass prism के refractive index के अनुरूप है।"
     },
     {
-      "id": "reflection_q57",
-      "question": "Reflection, Refraction & Snell's Law का औद्योगिक महत्व क्या है?",
+      "id": "phy_reflection_refraction_q57",
+      "question": "किसी माध्यम में प्रकाश का wavelength (λ) माध्यम के refractive index (n) पर किस प्रकार निर्भर करता है (λ0 = निर्वात में wavelength)?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "λ = λ0 / n",
+        "λ = λ0 × n",
+        "λ = λ0 + n",
+        "λ = λ0 − n"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "चूँकि frequency (f) अपरिवर्तित रहती है और v = fλ, इसलिए माध्यम में wavelength λ = v/f = (c/n)/f = λ0/n होता है। इस प्रकार माध्यम में प्रवेश करने पर wavelength घट जाती है (n>1 के लिए)।"
     },
     {
-      "id": "reflection_q58",
-      "question": "'Reflection, Refraction & Snell's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_reflection_refraction_q58",
+      "question": "निर्वात में किसी प्रकाश का wavelength 600 nm है। यदि यह n=1.5 वाले माध्यम में प्रवेश करे, तो माध्यम में wavelength क्या होगी?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "900 nm",
+        "400 nm",
+        "600 nm",
+        "300 nm"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "λ = λ0/n = 600/1.5 = 400 nm। wavelength घट गई है परंतु frequency अपरिवर्तित रहती है, जो refraction का मूल गुण है।"
     },
     {
-      "id": "reflection_q59",
-      "question": "Reflection, Refraction & Snell's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_reflection_refraction_q59",
+      "question": "बोर्ड स्तर: निम्न में से कौन सा उदाहरण total internal reflection पर आधारित नहीं है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Optical fibre",
+        "हीरे की चमक",
+        "समतल दर्पण से प्रतिबिंब बनना",
+        "मिराज (mirage)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समतल दर्पण से प्रतिबिंब बनना केवल सामान्य परावर्तन (regular reflection) के नियम पर आधारित है, इसमें किसी माध्यम के भीतर से गुजरते हुए critical angle से अधिक कोण पर TIR की आवश्यकता नहीं होती, जबकि optical fibre, हीरे की चमक व mirage — तीनों TIR के उदाहरण हैं।"
     },
     {
-      "id": "reflection_q60",
-      "question": "Reflection, Refraction & Snell's Law को कैसे लागू किया जाता है?",
+      "id": "phy_reflection_refraction_q60",
+      "question": "किसी प्रयोग में यह पाया गया कि एक निश्चित कोण से अधिक आपतन कोण पर प्रकाश माध्यम की सतह से पूर्णतः परावर्तित हो जाता है और कोई अपवर्तित किरण नहीं निकलती। यह घटना क्या कहलाती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Partial reflection",
+        "Diffused reflection",
+        "Selective reflection",
+        "Total internal reflection"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यह वर्णन total internal reflection (TIR) की मानक परिभाषा है, जो तब होता है जब denser medium से rarer medium में आपतन कोण critical angle से अधिक हो जाए।"
     },
     {
-      "id": "reflection_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reflection, Refraction & Snell's Law' के संदर्भ में:",
+      "id": "phy_reflection_refraction_q61",
+      "question": "JEE Mains स्तर: एक glass slab (n=1.5, मोटाई 6 cm) में प्रकाश किरण 0° (normal incidence) पर आपतित होती है। lateral shift क्या होगा?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0 cm",
+        "2 cm",
+        "4 cm",
+        "6 cm"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Normal incidence (i=0°) पर अपवर्तन कोण r भी 0° होता है, इसलिए lateral shift d = t sin(i−r)/cos(r) = t sin(0)/cos(0) = 0 cm। किरण बिना विस्थापन के सीधी निकल जाती है।"
     },
     {
-      "id": "reflection_q62",
-      "question": "यदि x = 5 है, तो Reflection, Refraction & Snell's Law का मान क्या होगा?",
+      "id": "phy_reflection_refraction_q62",
+      "question": "निम्न में से कौन सा कथन refractive index के बारे में असत्य है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह एक आयामहीन (dimensionless) राशि है",
+        "इसकी SI इकाई मीटर होती है",
+        "इसका मान सदैव 1 से अधिक या बराबर होता है (निर्वात के सापेक्ष)",
+        "यह wavelength पर निर्भर करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Refractive index दो चालों या दो sinθ के अनुपात के रूप में परिभाषित होने के कारण एक आयामहीन (dimensionless) राशि है, इसकी कोई SI इकाई नहीं होती — इसलिए 'SI इकाई मीटर है' कथन असत्य है।"
     },
     {
-      "id": "reflection_q63",
-      "question": "Reflection, Refraction & Snell's Law का practical application कहां होता है?",
+      "id": "phy_reflection_refraction_q63",
+      "question": "किसी उत्तल लेंस से बना प्रतिबिंब कब आभासी (virtual) होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब वस्तु focus से बाहर रखी जाए",
+        "जब वस्तु 2F पर रखी जाए",
+        "जब वस्तु focus तथा optical centre के बीच रखी जाए",
+        "जब वस्तु अनंत पर रखी जाए"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब वस्तु उत्तल लेंस के focus (F) और optical centre (O) के बीच रखी जाती है, तो अपवर्तित किरणें अपसरित होकर लेंस के उसी ओर एक आभासी, सीधा तथा आवर्धित प्रतिबिंब बनाती हैं (जैसे simple microscope में)।"
     },
     {
-      "id": "reflection_q64",
-      "question": "'Reflection, Refraction & Snell's Law' की परिभाषा क्या है?",
+      "id": "phy_reflection_refraction_q64",
+      "question": "GATE स्तर: एक concave lens (f = −25 cm) से 100 cm दूर वस्तु रखी है। प्रतिबिंब दूरी (v) ज्ञात करें (u = −100 cm)।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "20 cm",
+        "−125 cm",
+        "125 cm",
+        "−20 cm"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "1/f = 1/v − 1/u ⟹ 1/(−25) = 1/v − 1/(−100) ⟹ −1/25 = 1/v + 1/100 ⟹ 1/v = −1/25 − 1/100 = (−4−1)/100 = −5/100 = −1/20 ⟹ v = −20 cm। ऋणात्मक v दर्शाता है प्रतिबिंब वस्तु की ओर ही आभासी बनता है, जो concave lens की विशेषता है।"
     },
     {
-      "id": "reflection_q65",
-      "question": "Reflection, Refraction & Snell's Law की गणना करें:",
+      "id": "phy_reflection_refraction_q65",
+      "question": "किसी माध्यम के भीतर प्रकाश की चाल v1 है। यह किरण दूसरे माध्यम में v2 चाल से यात्रा करती है, जहाँ v2 > v1। दूसरा माध्यम पहले की तुलना में कैसा है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कम सघन (rarer)",
+        "अधिक सघन (denser)",
+        "समान सघनता का",
+        "इसका निर्धारण संभव नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "क्योंकि refractive index n = c/v, अगर v2 > v1 तो n2 < n1, अर्थात दूसरा माध्यम कम सघन (optically rarer) है — प्रकाश उसमें तेज़ी से यात्रा करता है।"
     },
     {
-      "id": "reflection_q66",
-      "question": "Reflection, Refraction & Snell's Law का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_reflection_refraction_q66",
+      "question": "बोर्ड स्तर: तारों का टिमटिमाना (twinkling of stars) मुख्यतः किस परिघटना के कारण होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तारों का स्वयं चमकना बंद होना",
+        "वायुमंडल की विभिन्न घनत्व परतों में प्रकाश का सतत अपवर्तन",
+        "प्रकाश का ध्रुवीकरण",
+        "चंद्रमा की छाया"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "पृथ्वी का वायुमंडल विभिन्न ऊँचाइयों पर भिन्न तापमान व घनत्व की परतों में विभाजित है, जिनका refractive index लगातार बदलता रहता है। तारों से आने वाला प्रकाश इन परतों से गुजरते समय सतत अपवर्तित होता रहता है, जिससे तारों की चमक में उतार-चढ़ाव दिखता है — इसे twinkling कहते हैं।"
     },
     {
-      "id": "reflection_q67",
-      "question": "'Reflection, Refraction & Snell's Law' के मुख्य characteristics क्या हैं?",
+      "id": "phy_reflection_refraction_q67",
+      "question": "सूर्योदय/सूर्यास्त के समय सूर्य की वास्तविक स्थिति क्षितिज से नीचे होने पर भी वह दृश्यमान क्यों रहता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सूर्य वास्तव में क्षितिज पर ही होता है",
+        "यह प्रकीर्णन (scattering) का प्रभाव है",
+        "वायुमंडलीय अपवर्तन के कारण सूर्य का प्रतिबिंब ऊपर उठा दिखता है",
+        "यह मात्र आँखों का भ्रम है, कोई भौतिक कारण नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "वायुमंडल के rarer से denser परतों (ऊँचाई घटने के साथ) में सूर्य का प्रकाश क्रमशः अपवर्तित होकर normal की ओर मुड़ता जाता है, जिससे सूर्य वास्तविक स्थिति से ऊपर प्रतीत होता है — इसी कारण क्षितिज से नीचे होने पर भी सूर्य कुछ समय तक दिखता रहता है (advance sunrise, delayed sunset)।"
     },
     {
-      "id": "reflection_q68",
-      "question": "Reflection, Refraction & Snell's Law के लिए सूत्र क्या है?",
+      "id": "phy_reflection_refraction_q68",
+      "question": "JEE Mains स्तर: प्रकाश किरण n1=1.5 वाले माध्यम से n2=1.0 वाले माध्यम में जाती है। critical angle ज्ञात करें (sinθc = n2/n1)।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "33.7°",
+        "48.6°",
+        "60°",
+        "41.8°"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "sinθc = n2/n1 = 1.0/1.5 = 0.667। θc = sin⁻¹(0.667) ≈ 41.8°। यह मानक glass-air interface का critical angle है।"
     },
     {
-      "id": "reflection_q69",
-      "question": "वास्तविक जीवन में Reflection, Refraction & Snell's Law का उदाहरण क्या है?",
+      "id": "phy_reflection_refraction_q69",
+      "question": "निम्न में से कौन सा युग्म परावर्तन (reflection) और अपवर्तन (refraction) के बीच सही अंतर स्पष्ट करता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "परावर्तन में प्रकाश समान माध्यम में लौटता है, अपवर्तन में प्रकाश दूसरे माध्यम में प्रवेश करता है",
+        "परावर्तन में माध्यम बदलता है, अपवर्तन में नहीं",
+        "दोनों में कोई अंतर नहीं है",
+        "परावर्तन केवल दर्पण में होता है, अपवर्तन कभी दर्पण में नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Reflection में प्रकाश किरण उसी माध्यम में वापस लौट आती है (सतह से टकराकर), जबकि refraction में प्रकाश किरण एक माध्यम से दूसरे माध्यम में प्रवेश करते समय दिशा बदलती है। दोनों भिन्न भौतिक घटनाएँ हैं जो एक साथ भी हो सकती हैं (partial reflection + refraction)।"
     },
     {
-      "id": "reflection_q70",
-      "question": "यह किस प्रकार का Reflection, Refraction & Snell's Law है?",
+      "id": "phy_reflection_refraction_q70",
+      "question": "GATE स्तर: एक व्यक्ति पानी की सतह के नीचे से हवा में स्थित वस्तु को देख रहा है। यदि पानी का refractive index 1.33 है, तो पानी के भीतर से critical angle से कम कोण पर देखने पर व्यक्ति को क्या दिखेगा?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल आकाश का परावर्तन",
+        "हवा में स्थित वस्तुएं अपवर्तन के कारण एक वृत्तीय क्षेत्र (Snell's window) में दिखेंगी",
+        "कुछ भी दिखाई नहीं देगा",
+        "केवल काला क्षेत्र दिखेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "पानी के भीतर से ऊपर देखने पर critical angle (θc ≈ 48.8° पानी के लिए) के भीतर आने वाला सम्पूर्ण बाह्य दृश्य एक शंक्वाकार (conical) क्षेत्र — जिसे Snell's window कहते हैं — में सिमट कर दिखता है, जबकि इस कोण से बाहर TIR के कारण जल-तल दर्पण जैसा व्यवहार करता है।"
     },
     {
-      "id": "reflection_q71",
-      "question": "यह numerical problem Reflection, Refraction & Snell's Law पर आधारित है:",
+      "id": "phy_reflection_refraction_q71",
+      "question": "बोर्ड स्तर: किसी माध्यम में प्रवेश करते समय प्रकाश किरण का वह भाग जो पूर्णतः अपवर्तित नहीं होता बल्कि सतह से वापस लौट आता है, उसे क्या कहते हैं?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Total internal reflection",
+        "Diffraction",
+        "Partial reflection",
+        "Dispersion"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब भी प्रकाश दो माध्यमों की सीमा पर पहुँचता है, तो उसका कुछ भाग परावर्तित (partial reflection) होता है और कुछ भाग अपवर्तित होकर दूसरे माध्यम में प्रवेश करता है, बशर्ते आपतन कोण critical angle से कम हो।"
     },
     {
-      "id": "reflection_q72",
-      "question": "Reflection, Refraction & Snell's Law का औद्योगिक महत्व क्या है?",
+      "id": "phy_reflection_refraction_q72",
+      "question": "किसी माध्यम में सफ़ेद प्रकाश के लिए किस रंग का refractive index सबसे कम होता है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Violet",
+        "Blue",
+        "Green",
+        "Red"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Red light की wavelength सबसे अधिक होती है, और सामान्यतः refractive index wavelength के व्युत्क्रमानुपाती (Cauchy's relation के अनुसार) होता है, इसलिए red light का refractive index सबसे कम तथा violet का सबसे अधिक होता है।"
     },
     {
-      "id": "reflection_q73",
-      "question": "'Reflection, Refraction & Snell's Law' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_reflection_refraction_q73",
+      "question": "JEE Mains स्तर: एक prism में violet light के लिए n_v = 1.523 और red light के लिए n_r = 1.514 है। Dispersive power की गणना के लिए कौन सा पैरामीटर आवश्यक है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "mean refractive index (n_y, yellow के लिए) तथा (n_v − n_r)",
+        "केवल n_v",
+        "केवल n_r",
+        "केवल prism का कोण A"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Dispersive power ω = (n_v − n_r)/(n_y − 1) होता है, जिसके लिए violet व red के refractive index का अंतर (n_v−n_r) तथा mean (yellow light) refractive index n_y दोनों आवश्यक होते हैं, केवल prism angle A या किसी एक रंग के n से यह ज्ञात नहीं हो सकता।"
     },
     {
-      "id": "reflection_q74",
-      "question": "Reflection, Refraction & Snell's Law की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_reflection_refraction_q74",
+      "question": "GATE स्तर: एक prism के लिए n_v=1.523, n_r=1.514, n_y=1.518। इसकी dispersive power ज्ञात करें।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.0058",
+        "0.0174",
+        "0.518",
+        "1.0"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "ω = (n_v−n_r)/(n_y−1) = (1.523−1.514)/(1.518−1) = 0.009/0.518 ≈ 0.01737 ≈ 0.0174। यह prism material की रंग-विक्षेपण क्षमता को दर्शाता है।"
     },
     {
-      "id": "reflection_q75",
-      "question": "Reflection, Refraction & Snell's Law को कैसे लागू किया जाता है?",
+      "id": "phy_reflection_refraction_q75",
+      "question": "किसी सपाट काँच की खिड़की से बाहर की वस्तु देखने पर वस्तु की स्थिति में कोई स्पष्ट विचलन (deviation) नहीं दिखता, हालांकि थोड़ा lateral shift होता है। इसका कारण क्या है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "काँच में कोई अपवर्तन नहीं होता",
+        "काँच पूर्णतः पारदर्शी नहीं है",
+        "काँच की दोनों सतहें समांतर होने से निर्गत किरण मूल दिशा के समांतर रहती है",
+        "प्रकाश काँच से परावर्तित हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब किसी parallel-sided glass slab से किरण गुजरती है, तो प्रवेश और निकास पर बराबर व विपरीत मात्रा में मुड़ने के कारण निर्गत किरण मूल आपतित किरण के समांतर हो जाती है, केवल एक lateral shift उत्पन्न होता है, कोई net angular deviation नहीं होता।"
     },
     {
-      "id": "reflection_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reflection, Refraction & Snell's Law' के संदर्भ में:",
+      "id": "phy_reflection_refraction_q76",
+      "question": "बोर्ड स्तर: निम्न में से किस स्थिति में प्रकाश किरण अपवर्तन के बाद normal के अधिक निकट आ जाती है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "denser से rarer माध्यम में जाने पर",
+        "दोनों माध्यमों का refractive index समान होने पर",
+        "केवल vacuum में",
+        "rarer से denser माध्यम में जाने पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब प्रकाश rarer (कम सघन) माध्यम से denser (अधिक सघन) माध्यम में प्रवेश करता है, तो Snell's law के अनुसार अपवर्तन कोण आपतन कोण से छोटा होता है, अर्थात किरण normal की ओर मुड़ जाती है।"
     },
     {
-      "id": "reflection_q77",
-      "question": "यदि x = 5 है, तो Reflection, Refraction & Snell's Law का मान क्या होगा?",
+      "id": "phy_reflection_refraction_q77",
+      "question": "किसी माध्यम में आपतन कोण को बढ़ाते जाने पर (denser से rarer माध्यम में जाते हुए), अपवर्तन कोण किस प्रकार बदलता है जब तक वह critical angle तक न पहुंचे?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अपवर्तन कोण बढ़ता है और अंततः 90° हो जाता है",
+        "अपवर्तन कोण घटता है",
+        "अपवर्तन कोण अपरिवर्तित रहता है",
+        "अपवर्तन कोण ऋणात्मक हो जाता है"
       ],
       "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "denser से rarer माध्यम में जाते समय आपतन कोण बढ़ाने पर अपवर्तन कोण भी बढ़ता जाता है, और जब आपतन कोण critical angle के बराबर हो जाता है, तब अपवर्तन कोण 90° हो जाता है (अपवर्तित किरण सतह के समांतर निकलती है); इससे अधिक कोण पर TIR हो जाती है।"
     },
     {
-      "id": "reflection_q78",
-      "question": "Reflection, Refraction & Snell's Law का practical application कहां होता है?",
+      "id": "phy_reflection_refraction_q78",
+      "question": "JEE Mains स्तर: एक व्यक्ति पानी (n=1.33) में डूबा हुआ लेज़र पॉइंटर हवा की सतह पर 50° के कोण पर चमकाता है। क्या यह किरण हवा में निकल पाएगी? (critical angle पानी के लिए ≈48.8°)",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हाँ, आसानी से निकल जाएगी",
+        "नहीं, total internal reflection हो जाएगी क्योंकि आपतन कोण critical angle से अधिक है",
+        "किरण बिना मुड़े सीधी निकल जाएगी",
+        "यह निर्धारित नहीं किया जा सकता"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "क्योंकि आपतन कोण (50°) पानी के critical angle (≈48.8°) से अधिक है, इसलिए किरण हवा में अपवर्तित होकर नहीं निकल सकेगी, बल्कि पूर्णतः पानी की सतह से भीतर की ओर परावर्तित हो जाएगी — यह total internal reflection का उदाहरण है।"
     },
     {
-      "id": "reflection_q79",
-      "question": "'Reflection, Refraction & Snell's Law' की परिभाषा क्या है?",
+      "id": "phy_reflection_refraction_q79",
+      "question": "GATE स्तर: दो पारदर्शी माध्यमों के मध्य क्रांतिक कोण (critical angle) 45° है। सघन माध्यम का rarer माध्यम के सापेक्ष refractive index ज्ञात करें (sin45° = 0.707)।",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.707",
+        "1.0",
+        "1.414",
+        "2.0"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "sinθc = n2/n1 (rarer/denser) ⟹ n1(denser माध्यम का rarer के सापेक्ष refractive index) = 1/sinθc = 1/0.707 ≈ 1.414। यह दर्शाता है कि सघन माध्यम, विरल माध्यम की तुलना में लगभग 1.414 गुना अधिक सघन है।"
     },
     {
-      "id": "reflection_q80",
-      "question": "Reflection, Refraction & Snell's Law की गणना करें:",
+      "id": "phy_reflection_refraction_q80",
+      "question": "निम्न में से कौन सा दैनिक जीवन का उदाहरण refraction (न कि reflection) पर आधारित है?",
       "options": [
-        "विकल्प A: Reflection, Refraction & Snell's Law से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "समतल दर्पण में चेहरा देखना",
+        "periscope में परावर्तन",
+        "सड़क के convex mirror से पीछे देखना",
+        "पानी में डूबी छड़ी का टेढ़ा दिखना"
       ],
-      "correctIndex": 0,
-      "explanation": "Reflection, Refraction & Snell's Law के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "पानी में डूबी छड़ी का टेढ़ा दिखना refraction का प्रत्यक्ष उदाहरण है, क्योंकि यह प्रकाश के पानी और हवा के बीच सीमा पर मुड़ने (bending) के कारण होता है, जबकि दर्पण व periscope के उदाहरण reflection पर आधारित हैं।"
     }
   ]
 }

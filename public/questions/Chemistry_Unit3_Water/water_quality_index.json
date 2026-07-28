@@ -8,84 +8,84 @@
       "id": "chem_water_quality_index_q1",
       "question": "BOD (Biological Oxygen Demand) को किस तरह परिभाषित किया जाता है?",
       "options": [
-        "पानी में biodegradable organic matter को break down करने के लिए microorganisms द्वारा require की जाने वाली dissolved oxygen की मात्रा",
         "पानी में मौजूद total dissolved solids (TDS) की मात्रा",
+        "पानी में biodegradable organic matter को break down करने के लिए microorganisms द्वारा require की जाने वाली dissolved oxygen की मात्रा",
         "strong chemical oxidant द्वारा सभी organic पदार्थों को oxidize करने के लिए आवश्यक oxygen",
         "पानी में naturally मौजूद free oxygen की मात्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "BOD वह dissolved oxygen है जिसे aerobic microorganisms sample में मौजूद biodegradable organic matter को oxidize करने के लिए consume करते हैं — standard 5 दिन, 20°C पर measure किया जाता है (BOD5)। विकल्प B, TDS की परिभाषा है जो separate parameter है। विकल्प C, Chemical Oxygen Demand (COD) की परिभाषा है जो strong chemical oxidant use करता है। विकल्प D, Dissolved Oxygen (DO) की परिभाषा है।"
     },
     {
       "id": "chem_water_quality_index_q2",
       "question": "BOD test में कौन सा standard temperature और incubation period उपयोग किया जाता है?",
       "options": [
-        "5 दिन, 20°C पर",
-        "3 दिन, 25°C पर",
         "7 दिन, 37°C पर",
+        "3 दिन, 25°C पर",
+        "5 दिन, 20°C पर",
         "1 दिन, 15°C पर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "BOD5 test में sample को dark conditions में exactly 5 दिन के लिए 20°C constant temperature पर incubate किया जाता है। यह standard temperature इसलिए चुना गया है क्योंकि यह aerobic bacterial activity को consistent तरीके से प्रदर्शित करता है।"
     },
     {
       "id": "chem_water_quality_index_q3",
       "question": "Numerical Problem: एक water sample का initial dissolved oxygen 8 mg/L है। 5 दिन, 20°C पर BOD test के बाद, final dissolved oxygen 2 mg/L रह गया। Sample का BOD5 (mg/L में) क्या होगा?",
       "options": [
-        "6 mg/L",
+        "10 mg/L",
         "2 mg/L",
         "8 mg/L",
-        "10 mg/L"
+        "6 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "BOD = Initial DO - Final DO = 8 - 2 = 6 mg/L। BOD basically measure करता है कि 5 दिन के incubation period में कितनी oxygen biodegradation के लिए consume हुई।"
     },
     {
       "id": "chem_water_quality_index_q4",
       "question": "BOD test में dilution factor (DF) को कैसे define किया जाता है?",
       "options": [
-        "DF = diluted sample का total volume ÷ undiluted sample का volume",
+        "DF = incubation days ÷ temperature",
         "DF = undiluted sample का volume ÷ diluted sample का total volume",
         "DF = final DO ÷ initial DO",
-        "DF = incubation days ÷ temperature"
+        "DF = diluted sample का total volume ÷ undiluted sample का volume"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Dilution Factor = Total diluted volume ÷ Raw sample volume। उदाहरण के लिए, 10 mL sample को 300 mL bottle में dilute करने पर DF = 300/10 = 30।"
     },
     {
       "id": "chem_water_quality_index_q5",
       "question": "Numerical Problem: 10 mL sample को 300 mL BOD bottle में dilute किया गया। D1 (initial DO) = 8.0 mg/L, D2 (final DO after 5 days) = 5.0 mg/L. BOD5 calculate करें।",
       "options": [
-        "90 mg/L",
         "3 mg/L",
+        "90 mg/L",
         "30 mg/L",
         "60 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Step 1: DF = 300/10 = 30। Step 2: BOD5 = (D1 - D2) × DF = (8.0 - 5.0) × 30 = 3.0 × 30 = 90 mg/L।"
     },
     {
       "id": "chem_water_quality_index_q6",
       "question": "Chemical Oxygen Demand (COD) test में कौन सा oxidizing agent standard माना जाता है?",
       "options": [
-        "Potassium dichromate (K2Cr2O7) in acidic medium (H2SO4)",
-        "Potassium permanganate (KMnO4)",
         "Sodium hypochlorite (NaOCl)",
+        "Potassium permanganate (KMnO4)",
+        "Potassium dichromate (K2Cr2O7) in acidic medium (H2SO4)",
         "Hydrogen peroxide (H2O2)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Standard COD test में Potassium dichromate (K2Cr2O7) को concentrated H2SO4 में reflux करके use किया जाता है, जो लगभग सभी organic (biodegradable + non-biodegradable) substances को chemically oxidize कर देता है।"
     },
     {
       "id": "chem_water_quality_index_q7",
       "question": "Numerical Problem: COD test में 20 mL sample लिया गया। Blank titre A = 10.0 mL, Sample titre B = 6.0 mL। FAS की Normality N = 0.1। COD (mg/L) = [(A-B) × N × 8000] / V calculate करें।",
       "options": [
-        "160 mg/L",
-        "320 mg/L",
         "80 mg/L",
+        "320 mg/L",
+        "160 mg/L",
         "40 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Step 1: (A-B) = 10.0 - 6.0 = 4.0 mL। Step 2: COD = (4.0 × 0.1 × 8000) / 20 = 3200/20 = 160 mg/L।"
     },
     {
@@ -104,96 +104,96 @@
       "id": "chem_water_quality_index_q9",
       "question": "एक industrial effluent में BOD5 = 120 mg/L और COD = 300 mg/L measure किया गया। BOD/COD ratio क्या है?",
       "options": [
-        "0.4",
+        "4.0",
         "2.5",
         "0.04",
-        "4.0"
+        "0.4"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "BOD/COD ratio = 120/300 = 0.4। यह moderate biodegradability indicate करता है (0.3-0.5 range में)।"
     },
     {
       "id": "chem_water_quality_index_q10",
       "question": "Dissolved Oxygen (DO) किसे कहते हैं?",
       "options": [
-        "Water में free/molecular form में घुली हुई oxygen gas, जो aquatic organisms के respiration के लिए essential है",
+        "Water में उपस्थित carbon dioxide",
         "Water में chemically bound oxygen (जैसे H2O में)",
         "Water sample का total oxidizable organic content",
-        "Water में उपस्थित carbon dioxide"
+        "Water में free/molecular form में घुली हुई oxygen gas, जो aquatic organisms के respiration के लिए essential है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "DO वह oxygen gas है जो free/molecular form में water में dissolved रहती है, जो aquatic life के लिए essential है।"
     },
     {
       "id": "chem_water_quality_index_q11",
       "question": "जब water का temperature बढ़ता है, तो dissolved oxygen की saturation solubility पर क्या effect होता है?",
       "options": [
-        "DO solubility घट जाती है (inverse relationship with temperature)",
+        "DO solubility शून्य हो जाती है",
         "DO solubility बढ़ जाती है",
         "कोई effect नहीं होता",
-        "DO solubility शून्य हो जाती है"
+        "DO solubility घट जाती है (inverse relationship with temperature)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Gas की solubility सामान्यतः temperature बढ़ने पर घट जाती है। गर्म पानी में DO saturation कम होती है।"
     },
     {
       "id": "chem_water_quality_index_q12",
       "question": "Water में dissolved salts (salinity) की मात्रा बढ़ने पर dissolved oxygen की solubility पर क्या असर होता है?",
       "options": [
-        "DO solubility घट जाती है (salting-out effect), इसलिए seawater में freshwater से कम DO होती है",
+        "DO solubility दोगुनी हो जाती है",
         "DO solubility बढ़ जाती है",
         "कोई परिवर्तन नहीं होता",
-        "DO solubility दोगुनी हो जाती है"
+        "DO solubility घट जाती है (salting-out effect), इसलिए seawater में freshwater से कम DO होती है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Dissolved salts की presence में gas solubility घट जाती है। खारे water में DO saturation freshwater से कम होती है।"
     },
     {
       "id": "chem_water_quality_index_q13",
       "question": "Higher altitude पर dissolved oxygen की saturation value पर क्या असर पड़ता है?",
       "options": [
-        "DO saturation घट जाती है क्योंकि oxygen का partial pressure कम हो जाता है (Henry's law)",
+        "DO saturation uncertain रहती है",
         "DO saturation बढ़ जाती है",
         "कोई effect नहीं होता",
-        "DO saturation uncertain रहती है"
+        "DO saturation घट जाती है क्योंकि oxygen का partial pressure कम हो जाता है (Henry's law)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Henry's law के अनुसार gas solubility उसके partial pressure के समानुपाती है। Altitude बढ़ने पर oxygen pressure कम होता है।"
     },
     {
       "id": "chem_water_quality_index_q14",
       "question": "Numerical Problem: Winkler titration में, blank test में Na2S2O3 का titre = 9.5 mL, sample में titre = 5.5 mL। Na2S2O3 की Normality = 0.025 N। DO (mg/L) calculate करें। (V_sample = 100 mL)।",
       "options": [
-        "8 mg/L",
+        "16 mg/L",
         "0.8 mg/L",
         "4 mg/L",
-        "16 mg/L"
+        "8 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Step 1: (V1-V2) = 9.5 - 5.5 = 4.0 mL। Step 2: DO = (4.0 × 0.025 × 8 × 1000) / 100 = 8 mg/L।"
     },
     {
       "id": "chem_water_quality_index_q15",
       "question": "अगर किसी water source में DO level 4 mg/L से नीचे गिर जाए, तो यह क्या indicate करता है?",
       "options": [
-        "Water organic pollution से affected हो सकता है और aquatic life के लिए stressful/dangerous हो सकता है",
+        "Water में sirf inorganic minerals की excess है",
         "Water पूर्णतः pollution-free है",
         "Water की hardness बहुत अधिक बढ़ गई है",
-        "Water में sirf inorganic minerals की excess है"
+        "Water organic pollution से affected हो सकता है और aquatic life के लिए stressful/dangerous हो सकता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Low DO (4 mg/L से कम) प्रायः organic pollution load की excess का संकेत देता है। यह aquatic life के लिए harmful है।"
     },
     {
       "id": "chem_water_quality_index_q16",
       "question": "IS 10500 drinking water standards के अनुसार, BOD का maximum allowable limit क्या होता है?",
       "options": [
-        "2 mg/L से कम",
-        "10 mg/L तक",
         "50 mg/L तक",
+        "10 mg/L तक",
+        "2 mg/L से कम",
         "कोई limit नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "IS 10500 के अनुसार drinking water का BOD 2 mg/L से कम होना चाहिए। अधिक BOD organic contamination indicate करता है।"
     },
     {
@@ -224,12 +224,12 @@
       "id": "chem_water_quality_index_q19",
       "question": "Water treatment में activated sludge process क्या है?",
       "options": [
-        "Secondary treatment जिसमें aerated conditions में microorganisms biodegradable BOD को decompose करते हैं, usually 80-90% BOD removal होती है",
         "Primary treatment जहाँ sirf suspended solids remove होते हैं",
+        "Secondary treatment जिसमें aerated conditions में microorganisms biodegradable BOD को decompose करते हैं, usually 80-90% BOD removal होती है",
         "Tertiary treatment जहाँ color remove होता है",
         "Disinfection process"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Activated sludge process एक secondary wastewater treatment है जहाँ aeration के साथ microorganisms biodegradable organic matter को decompose करते हैं।"
     },
     {
@@ -260,48 +260,48 @@
       "id": "chem_water_quality_index_q22",
       "question": "IS standards के अनुसार drinking water में Arsenic (As) का maximum permissible limit क्या है?",
       "options": [
-        "0.01 mg/L (10 µg/L)",
         "0.1 mg/L",
+        "0.01 mg/L (10 µg/L)",
         "1.0 mg/L",
         "5.0 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "IS 10500 में Arsenic maximum 0.01 mg/L (10 µg/L) allowed है। Arsenic carcinogenic और toxic है।"
     },
     {
       "id": "chem_water_quality_index_q23",
       "question": "Primary sedimentation tank में कौन से size के suspended particles settle out होते हैं?",
       "options": [
-        ">200 µm wale heavier solids typically settle होते हैं, finer particles secondary treatment में remove होते हैं",
-        "Sabhi particle sizes settle out होते हैं",
         "Sirf <50 µm particles settle होते हैं",
+        "Sabhi particle sizes settle out होते हैं",
+        ">200 µm wale heavier solids typically settle होते हैं, finer particles secondary treatment में remove होते हैं",
         "Particle size से कोई relationship नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Primary sedimentation में 2-3 hours settling time में >200 µm heavy particles settle होते हैं।"
     },
     {
       "id": "chem_water_quality_index_q24",
       "question": "IS standards के अनुसार drinking water में Iron (Fe) का maximum allowable concentration क्या है?",
       "options": [
-        "0.3 mg/L (300 µg/L)",
+        "10.0 mg/L",
         "1.0 mg/L",
         "5.0 mg/L",
-        "10.0 mg/L"
+        "0.3 mg/L (300 µg/L)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "IS 10500 में Iron maximum 0.3 mg/L allowed है। Excess iron water को brown/reddish color देता है।"
     },
     {
       "id": "chem_water_quality_index_q25",
       "question": "5-day BOD और ultimate BOD (total BOD) में क्या difference है?",
       "options": [
-        "5-day BOD sirf first 5 days में degrade होने वाले matter को measure करता है, लेकिन ultimate BOD सभी organic matter की complete degradation को represent करता है",
-        "दोनों same हैं",
         "Ultimate BOD < 5-day BOD",
+        "दोनों same हैं",
+        "5-day BOD sirf first 5 days में degrade होने वाले matter को measure करता है, लेकिन ultimate BOD सभी organic matter की complete degradation को represent करता है",
         "दोनों का कोई relationship नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "5-day BOD standard test है। Ultimate BOD theoretical है जब सभी organic matter complete oxidize हो जाए। Usually ultimate BOD = 1.2 to 1.5 × 5-day BOD होता है।"
     },
     {
@@ -332,12 +332,12 @@
       "id": "chem_water_quality_index_q28",
       "question": "Water stratification/layering से dissolved oxygen की distribution पर क्या असर होता है?",
       "options": [
-        "Thermocline barrier develop होने से upper layer (epilimnion) में DO zyada और lower layer (hypolimnion) में DO कम होता है",
+        "Temperature से DO का कोई relationship नहीं है",
         "Sabhi layers में DO same रहता है",
         "Lower layer में DO zyada होता है",
-        "Temperature से DO का कोई relationship नहीं है"
+        "Thermocline barrier develop होने से upper layer (epilimnion) में DO zyada और lower layer (hypolimnion) में DO कम होता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Summer में water stratify होता है - warm upper layer (epilimnion) और cold lower layer (hypolimnion) बनता है। Upper layer photosynthesis से DO produce करता है। Lower layer में decomposition होता है।"
     },
     {
@@ -368,12 +368,12 @@
       "id": "chem_water_quality_index_q31",
       "question": "Water body में algal bloom (eutrophication) का main cause क्या होता है?",
       "options": [
-        "Excess nitrogen (N) और phosphorus (P) nutrients से algae को excessive growth मिलता है",
         "Excess DO से",
+        "Excess nitrogen (N) और phosphorus (P) nutrients से algae को excessive growth मिलता है",
         "Low pH से",
         "Low temperature से"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Eutrophication wastewater discharge, agricultural runoff, detergents से होता है जो N और P introduce करते हैं।"
     },
     {
@@ -392,60 +392,60 @@
       "id": "chem_water_quality_index_q33",
       "question": "Water treatment में ion exchange process mainly किसे remove करता है?",
       "options": [
-        "Hardness (Ca2+, Mg2+ ions को Na+ ions से replace करके) और कुछ heavy metal ions",
-        "BOD remove करता है",
         "Suspended solids remove करता है",
+        "BOD remove करता है",
+        "Hardness (Ca2+, Mg2+ ions को Na+ ions से replace करके) और कुछ heavy metal ions",
         "Color remove करता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Ion exchange water softening के लिए use होता है। Cation exchange resin Ca2+ और Mg2+ ions को exchange करके Na+ ions release करता है।"
     },
     {
       "id": "chem_water_quality_index_q34",
       "question": "Numerical Problem: Ek water treatment plant का output BOD = 10 mg/L है जो river में 500 m³/day discharge हो रहा है। River का upstream BOD = 2 mg/L है aur flow = 1000 m³/day है। Downstream mixed water का BOD क्या होगा?",
       "options": [
-        "4.67 mg/L (approximately)",
-        "10 mg/L",
         "2 mg/L",
+        "10 mg/L",
+        "4.67 mg/L (approximately)",
         "6 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Mass balance: Total BOD load = 5000 + 2000 = 7000। Total volume = 1500 m³। Mixed BOD = 7000/1500 = 4.67 mg/L।"
     },
     {
       "id": "chem_water_quality_index_q35",
       "question": "Water hardness removal में softening के बाद produced soft water क्या disadvantage create कर सकता है?",
       "options": [
-        "Soft water corrosive होता है pipes/equipment को क्योंकि metal leaching हो सकती है",
         "Soft water always perfect होता है",
+        "Soft water corrosive होता है pipes/equipment को क्योंकि metal leaching हो सकती है",
         "Soft water BOD increase करता है",
         "Soft water turbidity increase करता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Soft water drawbacks: (1) Corrosivity - very soft water copper/lead pipes को corrode करता है, (2) Aesthetic issues, (3) Excessive soap usage।"
     },
     {
       "id": "chem_water_quality_index_q36",
       "question": "Water quality monitoring में कौन से parameters real-time continuous monitoring से measure होते हैं?",
       "options": [
-        "DO, pH, conductivity/TDS, temperature, turbidity - ये सभी real-time sensors से continuously monitor होते हैं",
         "Sirf BOD continuously measure होता है",
+        "DO, pH, conductivity/TDS, temperature, turbidity - ये सभी real-time sensors से continuously monitor होते हैं",
         "Sirf COD continuously measure होता है",
         "Continuous monitoring possible नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Real-time monitoring parameters: DO probe, pH meter, conductivity probe, temperature sensor, turbidity sensor। Lab-based tests: BOD (5 days), COD (2-3 hours)।"
     },
     {
       "id": "chem_water_quality_index_q37",
       "question": "Wastewater treatment plants में aeration basin design के time कौन से factors BOD removal determine करते हैं?",
       "options": [
-        "BOD loading, biomass concentration (MLSS), desired BOD removal efficiency, और wastewater biodegradability",
+        "Design parameters fixed होते हैं sabhi plants के लिए",
         "Sirf influent flow rate",
         "Sirf temperature",
-        "Design parameters fixed होते हैं sabhi plants के लिए"
+        "BOD loading, biomass concentration (MLSS), desired BOD removal efficiency, और wastewater biodegradability"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Activated sludge design factors: (1) BOD loading, (2) F/M ratio, (3) HRT, (4) SVI, (5) MLSS level।"
     },
     {
@@ -464,60 +464,60 @@
       "id": "chem_water_quality_index_q39",
       "question": "Water treatment में UV (ultraviolet) disinfection use करते time कौन से precautions important होते हैं?",
       "options": [
-        "Pre-filtration zaroori है क्योंकि suspended solids UV penetration reduce करते हैं; secondary chlorination UV के बाद add करना पड़ता है",
-        "UV sirf color remove करता है",
         "UV secondary protection bhi provide करता है",
+        "UV sirf color remove करता है",
+        "Pre-filtration zaroori है क्योंकि suspended solids UV penetration reduce करते हैं; secondary chlorination UV के बाद add करना पड़ता है",
         "Pre-filtration UV के लिए unnecessary है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "UV disinfection mechanism: UV-C photons microorganism DNA को damage करते हैं। Disadvantages: no residual, high turbidity reduces effectiveness।"
     },
     {
       "id": "chem_water_quality_index_q40",
       "question": "River water quality assessment में turbidity और BOD में क्या difference होता है?",
       "options": [
-        "Turbidity sirf suspended particles indicate करता है; BOD organic matter का indicator है। दोनों different information देते हैं",
         "Turbidity और BOD same हैं",
+        "Turbidity sirf suspended particles indicate करता है; BOD organic matter का indicator है। दोनों different information देते हैं",
         "Turbidity important है lekin BOD नहीं करना chahiye",
         "BOD important है lekin turbidity नहीं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Turbidity (NTU) suspended solids measure करता है। BOD (mg/L) biodegradable organic matter measure करता है। दोनों different parameters हैं।"
     },
     {
       "id": "chem_water_quality_index_q41",
       "question": "IS standards के अनुसार drinking water में turbidity का maximum allowed limit क्या होता है?",
       "options": [
-        "1 NTU ya usse kam, ideally < 0.5 NTU",
-        "5 NTU तक allowed है",
         "10 NTU तक allowed है",
+        "5 NTU तक allowed है",
+        "1 NTU ya usse kam, ideally < 0.5 NTU",
         "Turbidity limit important नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "IS 10500 के अनुसार turbidity 1 NTU से कम होना चाहिए। ज़्यादा turbidity unsafe है।"
     },
     {
       "id": "chem_water_quality_index_q42",
       "question": "Water body में hydrogen sulfide (H2S) का generation कब होता है?",
       "options": [
-        "H2S anoxic/anaerobic conditions में sulfate-reducing bacteria द्वारा generate होता है; यह bad smell create करता है",
         "Aerobic conditions में",
+        "H2S anoxic/anaerobic conditions में sulfate-reducing bacteria द्वारा generate होता है; यह bad smell create करता है",
         "High pH में",
         "H2S generation important नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "H2S anoxic conditions में form होता है। Mechanism: Organic matter + sulfate → anaerobic bacteria → H2S + CO2।"
     },
     {
       "id": "chem_water_quality_index_q43",
       "question": "IS standards के अनुसार drinking water के लिए Fluoride का maximum allowable limit क्या होता है?",
       "options": [
-        "1.0 mg/L; excess fluoride से dental fluorosis हो सकता है",
-        "5 mg/L है",
         "10 mg/L है",
+        "5 mg/L है",
+        "1.0 mg/L; excess fluoride से dental fluorosis हो सकता है",
         "कोई limit नहीं है, सभी levels safe हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "IS 10500 में Fluoride maximum 1.0 mg/L allowed है। Excess से dental fluorosis और skeletal fluorosis हो सकते हैं।"
     },
     {
@@ -536,12 +536,12 @@
       "id": "chem_water_quality_index_q45",
       "question": "Numerical Problem: Ek water sample में BOD after 3 days (BOD3) = 4.2 mg/L है और rate constant k = 0.2 per day है। BOD5 का value क्या होगा?",
       "options": [
-        "Approximately 5.6-5.8 mg/L",
+        "3.0 mg/L",
         "4.2 mg/L",
         "7.0 mg/L",
-        "3.0 mg/L"
+        "Approximately 5.6-5.8 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Step 1: L0 = 4.2 / 0.4512 ≈ 9.3 mg/L। Step 2: BOD5 = 9.3 × 0.6321 ≈ 5.88 mg/L।"
     },
     {
@@ -560,36 +560,36 @@
       "id": "chem_water_quality_index_q47",
       "question": "IS standards में drinking water के लिए Nitrate (NO3-) का maximum allowable concentration क्या है?",
       "options": [
-        "45 mg/L; excess से blue baby syndrome हो सकता है",
         "100 mg/L है",
+        "45 mg/L; excess से blue baby syndrome हो सकता है",
         "200 mg/L है",
         "Nitrate concentration important नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "IS 10500 में Nitrate maximum 45 mg/L allowed है। Excess से methemoglobinemia हो सकता है।"
     },
     {
       "id": "chem_water_quality_index_q48",
       "question": "Water pollution में point source और non-point source में क्या difference होता है?",
       "options": [
-        "Point source: specific location से discharge - trackable; non-point source: diffuse sources - difficult to trace",
-        "Point और non-point source same होते हैं",
         "Sirf point sources important होते हैं",
+        "Point और non-point source same होते हैं",
+        "Point source: specific location से discharge - trackable; non-point source: diffuse sources - difficult to trace",
         "Non-point sources कोई effect नहीं देते"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Point sources identifiable होते हैं। Non-point sources diffuse होते हैं। दोनों water quality को degrade करते हैं।"
     },
     {
       "id": "chem_water_quality_index_q49",
       "question": "Numerical Problem: एक water body पर location A पर BOD = 50 mg/L, location B (5 km downstream) पर BOD = 35 mg/L measure किया गया। BOD reduction क्या है?",
       "options": [
-        "15 mg/L (30% reduction)",
         "85 mg/L",
+        "15 mg/L (30% reduction)",
         "5 mg/L",
         "25 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "BOD reduction = 50 - 35 = 15 mg/L। Reduction percentage = (50-35)/50 × 100 = 30%।"
     },
     {
@@ -608,60 +608,60 @@
       "id": "chem_water_quality_index_q51",
       "question": "IS standards में drinking water के लिए कौन से pathogenic organisms का absence required होता है?",
       "options": [
-        "E. coli zero CFU/100mL, Vibrio cholerae absent, coliform bacteria negligible होनी चाहिए",
         "Sirf color testing zaroori है",
+        "E. coli zero CFU/100mL, Vibrio cholerae absent, coliform bacteria negligible होनी चाहिए",
         "Bacterial test important नहीं है",
         "Pathogenic organisms present हो सकते हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "IS 10500 microbiological standards: E. coli zero, coliform ≤5% samples, Vibrio absent। E. coli/coliform fecal contamination indicators होते हैं।"
     },
     {
       "id": "chem_water_quality_index_q52",
       "question": "Water hardness को classify करते time कौन से concentration levels use होते हैं?",
       "options": [
-        "Soft: <75 mg/L, Moderately hard: 75-150, Hard: 150-300, Very hard: >300 (CaCO3 equivalent)",
         "Hardness measurement simple color observation से होता है",
+        "Soft: <75 mg/L, Moderately hard: 75-150, Hard: 150-300, Very hard: >300 (CaCO3 equivalent)",
         "Hardness fixed value नहीं होता, har country apne limit rakhta है",
         "Hardness measure करना possible नहीं है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Water hardness international standard classification: Soft <75 ppm, Moderately hard 75-150, Hard 150-300, Very hard >300।"
     },
     {
       "id": "chem_water_quality_index_q53",
       "question": "River water में natural algae growth की अच्छी वृद्धि सामान्यतः कब होती है?",
       "options": [
-        "गर्मियों में जब water का temperature zyada होता है, sunlight zyada होता है, oxygen अच्छी होती है",
-        "सर्दियों में",
         "रात के समय",
+        "सर्दियों में",
+        "गर्मियों में जब water का temperature zyada होता है, sunlight zyada होता है, oxygen अच्छी होती है",
         "High turbidity में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Algae growth depend करता है light, temperature, और nutrients पर। Optimal conditions गर्मियों में होते हैं।"
     },
     {
       "id": "chem_water_quality_index_q54",
       "question": "Numerical Problem: एक water sample का ultimate BOD (L0) = 250 mg/L है और k = 0.1 per day है। 10 days बाद BOD कितना बचा होगा?",
       "options": [
-        "Approximately 92 mg/L (37% remaining)",
+        "50 mg/L",
         "250 mg/L",
         "125 mg/L",
-        "50 mg/L"
+        "Approximately 92 mg/L (37% remaining)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "BOD remaining = 250 × e^(-0.1×10) = 250 × 0.368 = 92 mg/L।"
     },
     {
       "id": "chem_water_quality_index_q55",
       "question": "IS standards के अनुसार drinking water के लिए Copper (Cu) का maximum allowable concentration क्या है?",
       "options": [
-        "1.5 mg/L (या कभी-कभी 1.3 mg/L)",
-        "0.01 mg/L",
         "5 mg/L",
+        "0.01 mg/L",
+        "1.5 mg/L (या कभी-कभी 1.3 mg/L)",
         "10 mg/L"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "IS 10500 में Copper maximum 1.5 mg/L allowed है। यह limit aesthetic reasons के लिए है।"
     },
     {
@@ -680,36 +680,36 @@
       "id": "chem_water_quality_index_q57",
       "question": "Water में oil/grease का presence कैसे detect किया जा सकता है?",
       "options": [
-        "Slick/oily appearance और smell से; oil/grease surface पर layer बनाता है जो oxygen transfer को prevent करता है",
+        "Color se automatically detect हो जाता है",
         "Taste measure करके",
         "BOD measure करके",
-        "Color se automatically detect हो जाता है"
+        "Slick/oily appearance और smell से; oil/grease surface पर layer बनाता है जो oxygen transfer को prevent करता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Oil/grease visual inspection, smell, aur lab tests से detect होते हैं। Effects: surface layer, toxic effect, bioaccumulation।"
     },
     {
       "id": "chem_water_quality_index_q58",
       "question": "Water treatment में flocculation process के बाद क्या होता है?",
       "options": [
-        "Sedimentation/settling होता है - flocculation small particles को big flocs बनाता है जो settle कर सकते हैं",
-        "Disinfection direct होता है",
         "Turbidity increase होता है",
+        "Disinfection direct होता है",
+        "Sedimentation/settling होता है - flocculation small particles को big flocs बनाता है जो settle कर सकते हैं",
         "pH adjust होता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Water treatment process: Coagulation → Flocculation → Sedimentation → Filtration → Disinfection।"
     },
     {
       "id": "chem_water_quality_index_q59",
       "question": "Water quality assessment के लिए कौन से additional tests BOD, COD, DO के अलावा important होती हैं?",
       "options": [
-        "pH, turbidity, heavy metals, microbiological tests, TDS, hardness, nutrients - complete profile के लिए zaroori हैं",
         "Sirf BOD test kaafi होता है",
+        "pH, turbidity, heavy metals, microbiological tests, TDS, hardness, nutrients - complete profile के लिए zaroori हैं",
         "Sirf color check करना chahiye",
         "Sirf temperature measure करना chahiye"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Comprehensive water quality assessment के लिए multiple parameters test करने chahiye।"
     },
     {
@@ -728,12 +728,12 @@
       "id": "chem_water_quality_index_q61",
       "question": "Water quality parameter Suspended Solids (SS) और Total Dissolved Solids (TDS) में क्या difference है?",
       "options": [
-        "SS: particles filter paper पर retain होते हैं (>0.45 µm); TDS: filterable solids dissolved form में होते हैं (<0.45 µm)",
+        "TDS important है lekin SS नहीं",
         "SS और TDS same होते हैं",
         "SS important है lekin TDS नहीं करना चाहिए",
-        "TDS important है lekin SS नहीं"
+        "SS: particles filter paper पर retain होते हैं (>0.45 µm); TDS: filterable solids dissolved form में होते हैं (<0.45 µm)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "SS vs TDS: SS suspended solids measure करता है, TDS dissolved solids measure करता है। दोनों different parameters हैं।"
     },
     {
@@ -752,24 +752,24 @@
       "id": "chem_water_quality_index_q63",
       "question": "River water का self-purification capacity कब diminish हो जाता है?",
       "options": [
-        "जब BOD load bohot high हो तो oxygen quickly consume होता है, DO critically low हो जाती है, anaerobic conditions develop होती है",
-        "High BOD से कोई problem नहीं होता",
         "Self-purification permanently lost हो जाता है",
+        "High BOD से कोई problem नहीं होता",
+        "जब BOD load bohot high हो तो oxygen quickly consume होता है, DO critically low हो जाती है, anaerobic conditions develop होती है",
         "Temperature से self-purification affected होता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Self-purification mechanism aerobic biodegradation पर depend करता है। High BOD → oxygen depletion → anaerobic conditions।"
     },
     {
       "id": "chem_water_quality_index_q64",
       "question": "Numerical Problem: एक water body पर location A पर DO = 2 mg/L, location B (downstream) पर DO = 5 mg/L measure किया गया। इससे क्या conclusion निकलता है?",
       "options": [
-        "Water self-purify हो रहा है - DO recovery हो रहा है reaeration और biodegradation से",
         "Water quality worse हो रहा है",
+        "Water self-purify हो रहा है - DO recovery हो रहा है reaeration और biodegradation से",
         "DO constant रहता है",
         "Temperature affect कर रहा है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "DO recovery दर्शाता है कि self-purification occur हो रहा है। यह classical oxygen sag curve का recovery phase है।"
     },
     {
@@ -788,84 +788,84 @@
       "id": "chem_water_quality_index_q66",
       "question": "Wastewater में high BOD होने का क्या मतलब है?",
       "options": [
-        "Water में bohot सारे biodegradable organic matter हैं जो microorganisms को zyada oxygen consume करने के लिए force करेंगे",
         "Water bilkul pure है",
+        "Water में bohot सारे biodegradable organic matter हैं जो microorganisms को zyada oxygen consume करने के लिए force करेंगे",
         "Water में कोई organic matter नहीं है",
         "Water का pH bohot high है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "High BOD indicate करता है कि water में organic pollution load bohot zyada है। Microorganisms इसे degrade करने के लिए bohot oxygen consume करेंगे।"
     },
     {
       "id": "chem_water_quality_index_q67",
       "question": "Water treatment के primary, secondary, aur tertiary stages me kya remove hota hai?",
       "options": [
-        "Primary: suspended solids; Secondary: biodegradable organics (BOD); Tertiary: color, fine particles, remaining contaminants",
-        "Primary: sabhi organics remove hote hain",
         "Secondary: sirf color remove hota hai",
+        "Primary: sabhi organics remove hote hain",
+        "Primary: suspended solids; Secondary: biodegradable organics (BOD); Tertiary: color, fine particles, remaining contaminants",
         "Tertiary: disinfection hota hai"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Water treatment stages: Primary (screening, sedimentation - suspended solids), Secondary (activated sludge - BOD), Tertiary (advanced treatment)।"
     },
     {
       "id": "chem_water_quality_index_q68",
       "question": "Numerical Problem: एक water sample में COD = 250 mg/L measure किया गया। Agaar BOD = 190 mg/L हो तो BOD/COD ratio क्या होगा?",
       "options": [
-        "0.76",
+        "0.076",
         "1.32",
         "0.24",
-        "0.076"
+        "0.76"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "BOD/COD ratio = 190/250 = 0.76। यह high ratio दर्शाता है कि अधिकांश matter biodegradable है।"
     },
     {
       "id": "chem_water_quality_index_q69",
       "question": "Water में photosynthesis का dissolved oxygen पर क्या effect होता है?",
       "options": [
-        "Daytime में photosynthesis se oxygen produce होती है जिससे DO level increase होता है; nighttime में photosynthesis नहीं होता तो DO level decrease होता है",
+        "Photosynthesis sirf BOD को affect करता है",
         "Photosynthesis का कोई effect नहीं होता",
         "Photosynthesis sirf temperature को affect करता है",
-        "Photosynthesis sirf BOD को affect करता है"
+        "Daytime में photosynthesis se oxygen produce होती है जिससे DO level increase होता है; nighttime में photosynthesis नहीं होता तो DO level decrease होता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Photosynthesis (algae, aquatic plants) daytime में oxygen produce करता है जिससे DO increase होता है। Nighttime में respiration होता है जिससे DO decrease होता है।"
     },
     {
       "id": "chem_water_quality_index_q70",
       "question": "River water का health check करने के लिए कौन से aquatic organisms का biodiversity examine करना चाहिए?",
       "options": [
-        "Fish, aquatic insects, algae diversity - जब BOD high और DO low होता है तो sensitive species disappear हो जाते हैं, sirf tolerant species रहते हैं",
         "Sirf bacteria की संख्या",
+        "Fish, aquatic insects, algae diversity - जब BOD high और DO low होता है तो sensitive species disappear हो जाते हैं, sirf tolerant species रहते हैं",
         "Sirf plants की growth",
         "Sirf temperature measure करना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Biomonitoring/biodiversity assessment water quality का integrated indicator होता है। Sensitive species (mayflies, stoneflies) high DO prefer करते हैं। Low biodiversity = poor water quality।"
     },
     {
       "id": "chem_water_quality_index_q71",
       "question": "Water treatment में सर्वोत्तम निष्कर्षण (best management practices) क्या होते हैं?",
       "options": [
-        "Wastewater को पूरी तरह treat करना, pollution sources को prevent करना, regular monitoring करना, standards को follow करना",
+        "Koi monitoring की जरoorat नहीं है",
         "कोई particular practice नहीं है",
         "Sirf expensive treatment करना",
-        "Koi monitoring की जरoorat नहीं है"
+        "Wastewater को पूरी तरह treat करना, pollution sources को prevent करना, regular monitoring करना, standards को follow करना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Best management practices include treatment optimization, source prevention, monitoring, regulation compliance, community awareness।"
     },
     {
       "id": "chem_water_quality_index_q72",
       "question": "Numerical Problem: Ek water treatment को BOD loading = 0.2 kg/m³/day measure किया गया aur MLSS = 4000 mg/L है। F/M ratio क्या होगा?",
       "options": [
-        "0.05 day^-1 (approximately)",
-        "0.2 day^-1",
         "0.8 day^-1",
+        "0.2 day^-1",
+        "0.05 day^-1 (approximately)",
         "2.0 day^-1"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "F/M ratio = BOD loading / MLSS = 0.2 / 4 = 0.05 day^-1। यह reasonable F/M ratio है activated sludge के लिए।"
     },
     {
@@ -896,72 +896,72 @@
       "id": "chem_water_quality_index_q75",
       "question": "Water treatment में reverse osmosis (RO) क्या है और कैसे काम करता है?",
       "options": [
-        "High pressure apply करके water molecules को semi-permeable membrane से force करना, dissolved salts/ions को reject करना - desalination और polishing के लिए use होता है",
         "Sirf bacteria को remove करता है",
+        "High pressure apply करके water molecules को semi-permeable membrane से force करना, dissolved salts/ions को reject करना - desalination और polishing के लिए use होता है",
         "Sirf color को remove करता है",
         "Sirf thermal method है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "RO high-pressure (15-20 atm) application से osmotic pressure को overcome करता है। 95-99% dissolved salts remove करता है।"
     },
     {
       "id": "chem_water_quality_index_q76",
       "question": "Numerical Problem: एक water body में 2 days बाद BOD का कितना fraction degraded हुआ होगा अगर k = 0.1 per day है?",
       "options": [
-        "Approximately 18.1% (L0 × (1 - e^(-0.2)) ≈ L0 × 0.181)",
-        "50%",
         "100%",
+        "50%",
+        "Approximately 18.1% (L0 × (1 - e^(-0.2)) ≈ L0 × 0.181)",
         "10%"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "BOD degraded = L0 × (1 - e^(-0.1×2)) = L0 × (1 - e^(-0.2)) = L0 × (1 - 0.819) = L0 × 0.181 ≈ 18.1%।"
     },
     {
       "id": "chem_water_quality_index_q77",
       "question": "Water quality index (WQI) का value 50-75 के बीच होने का क्या मतलब है?",
       "options": [
-        "Poor water quality - drinking के लिए suitable नहीं है, treatment/monitoring required है",
         "Excellent water quality",
+        "Poor water quality - drinking के लिए suitable नहीं है, treatment/monitoring required है",
         "Good water quality",
         "Very poor water quality"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "WQI classification: 0-25 Excellent, 25-50 Good, 50-75 Poor, 75-100 Very Poor। WQI 50-75 = Poor category।"
     },
     {
       "id": "chem_water_quality_index_q78",
       "question": "Drinking water में chlorine residual 0.2-0.5 mg/L maintain करने का purpose क्या है?",
       "options": [
-        "Distribution system में pipes में secondary contamination से protect करना - अगर residual नहीं हो तो pathogens grow कर सकते हैं",
-        "Taste improve करने के लिए",
         "Color remove करने के लिए",
+        "Taste improve करने के लिए",
+        "Distribution system में pipes में secondary contamination से protect करना - अगर residual नहीं हो तो pathogens grow कर सकते हैं",
         "BOD remove करने के लिए"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Treatment plant से consumer तक पहुँचने में time लगता है। Residual 0.2-0.5 mg/L maintain किया जाता है distribution protection के लिए।"
     },
     {
       "id": "chem_water_quality_index_q79",
       "question": "Water treatment में flocculation से पहले coagulation क्यों आवश्यक होता है?",
       "options": [
-        "Coagulation colloidal particles को destabilize करता है ताकि वे aggregate हो सकें और flocculation में big flocs बन सकें",
         "Coagulation bacteria को kill करता है",
+        "Coagulation colloidal particles को destabilize करता है ताकि वे aggregate हो सकें और flocculation में big flocs बन सकें",
         "Coagulation color remove करता है",
         "Coagulation sirf temperature control करता है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Coagulation में chemicals (alum) add करके colloidal particles को destabilize किया जाता है। फिर flocculation में slow mixing से flocs form होते हैं।"
     },
     {
       "id": "chem_water_quality_index_q80",
       "question": "River water में self-purification की capacity को कैसे improve किया जा सकता है?",
       "options": [
-        "Point source pollution को control करना, wastewater treatment को improve करना, dam/weirs बनाकर water residence time बढ़ाना, riparian zones को restore करना - ये सभी factors capacity को enhance करते हैं",
+        "Capacity को improve नहीं किया जा सकता",
         "Sirf dam बनाना काफी है",
         "Sirf treatment करना काफी है",
-        "Capacity को improve नहीं किया जा सकता"
+        "Point source pollution को control करना, wastewater treatment को improve करना, dam/weirs बनाकर water residence time बढ़ाना, riparian zones को restore करना - ये सभी factors capacity को enhance करते हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Self-purification capacity improve करने के लिए integrated approach: pollution control, treatment efficiency, residence time, ecological restoration।"
     }
   ]

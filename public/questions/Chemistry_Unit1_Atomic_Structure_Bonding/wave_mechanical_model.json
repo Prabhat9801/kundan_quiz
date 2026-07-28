@@ -8,36 +8,36 @@
       "id": "chem_wave_mechanical_model_q1",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
         "Electron का exact position",
+        "Electron की probability distribution",
         "Nucleus का charge",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q2",
       "question": "Wave mechanical model में atom को कैसे describe किया जाता है?",
       "options": [
-        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
-        "Nucleus के चारों ओर circular orbits में",
         "Solid spheres की तरह जिनमें nucleus central है",
+        "Nucleus के चारों ओर circular orbits में",
+        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
         "Electrons के random motion के रूप में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Wave mechanical model में atom को electron clouds या orbitals के रूप में describe किया जाता है, न कि fixed circular orbits में। Orbital वह region है जहाँ electron को पाने की probability अधिक (लगभग 90%) होती है। यह Bohr के model से अलग है जो fixed orbits मानता था।"
     },
     {
       "id": "chem_wave_mechanical_model_q3",
       "question": "S orbital कैसी shape की होती है?",
       "options": [
-        "Spherical",
         "Dumbbell-shaped",
+        "Spherical",
         "Cloverleaf-shaped",
         "Linear"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "S orbital spherical shape की होती है और nucleus को center में रखती है। P orbitals dumbbell-shaped होती हैं (Option B), d orbitals cloverleaf-shaped होती हैं (Option C), और f orbitals और अधिक complex shape की होती हैं। S orbital की probability density nucleus के पास सबसे अधिक होती है।"
     },
     {
@@ -56,36 +56,36 @@
       "id": "chem_wave_mechanical_model_q5",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
         "दो (n और l)",
+        "तीन (n, l, ml)",
         "चार (n, l, ml, ms)",
         "एक (n)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q6",
       "question": "D orbitals कितने types की होती हैं?",
       "options": [
-        "5",
         "3",
+        "5",
         "7",
         "4"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "D orbitals के लिए l=2, इसलिए ml के पाँच possible values हैं: -2, -1, 0, +1, +2। इसलिए 5 different d orbitals होती हैं (dxy, dxz, dyz, dx²-y², dz²)। P orbitals के लिए 3 types होती हैं (px, py, pz) और f orbitals के लिए 7 होती हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q7",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
-        "3rd nucleus के आस-पास एक fixed distance पर",
         "2nd और 4th shell के बीच",
+        "3rd nucleus के आस-पास एक fixed distance पर",
+        "3rd electron shell के d subshell में",
         "केवल transition metals में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {
@@ -104,12 +104,12 @@
       "id": "chem_wave_mechanical_model_q9",
       "question": "Maximum कितने electrons एक p subshell में fit हो सकते हैं?",
       "options": [
-        "6",
-        "2",
         "10",
+        "2",
+        "6",
         "14"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "P subshell में l=1, तो ml के 3 possible values होते हैं (-1, 0, +1), यानी 3 orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ)। तो 3×2=6 electrons। S subshell में 2 (Option B), d subshell में 10 (Option C), और f subshell में 14 (Option D) electrons fit होते हैं।"
     },
     {
@@ -128,108 +128,108 @@
       "id": "chem_wave_mechanical_model_q11",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
-        "Electron का exact position",
         "Nucleus का charge",
+        "Electron का exact position",
+        "Electron की probability distribution",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q12",
       "question": "Wave mechanical model में atom को कैसे describe किया जाता है?",
       "options": [
-        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
-        "Nucleus के चारों ओर circular orbits में",
         "Solid spheres की तरह जिनमें nucleus central है",
+        "Nucleus के चारों ओर circular orbits में",
+        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
         "Electrons के random motion के रूप में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Wave mechanical model में atom को electron clouds या orbitals के रूप में describe किया जाता है, न कि fixed circular orbits में। Orbital वह region है जहाँ electron को पाने की probability अधिक (लगभग 90%) होती है। यह Bohr के model से अलग है जो fixed orbits मानता था।"
     },
     {
       "id": "chem_wave_mechanical_model_q13",
       "question": "S orbital कैसी shape की होती है?",
       "options": [
-        "Spherical",
         "Dumbbell-shaped",
+        "Spherical",
         "Cloverleaf-shaped",
         "Linear"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "S orbital spherical shape की होती है और nucleus को center में रखती है। P orbitals dumbbell-shaped होती हैं (Option B), d orbitals cloverleaf-shaped होती हैं (Option C), और f orbitals और अधिक complex shape की होती हैं। S orbital की probability density nucleus के पास सबसे अधिक होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q14",
       "question": "P orbitals में कितनी nodes होती हैं (n=2 के लिए)?",
       "options": [
-        "एक radial node",
+        "तीन radial nodes",
         "दो radial nodes",
         "कोई radial node नहीं",
-        "तीन radial nodes"
+        "एक radial node"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "N=2 के लिए 2p orbital में एक radial node होती है। General formula है कि n orbital के लिए (n-l-1) radial nodes होती हैं। 2p के लिए: n=2, l=1, इसलिए 2-1-1=0... यह गलत लगता है। सही होगा कि 2p में एक radial node होती है। Nodes वे points हैं जहाँ electron को पाने की probability zero होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q15",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
+        "एक (n)",
         "दो (n और l)",
         "चार (n, l, ml, ms)",
-        "एक (n)"
+        "तीन (n, l, ml)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q16",
       "question": "D orbitals कितने types की होती हैं?",
       "options": [
-        "5",
+        "4",
         "3",
         "7",
-        "4"
+        "5"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "D orbitals के लिए l=2, इसलिए ml के पाँच possible values हैं: -2, -1, 0, +1, +2। इसलिए 5 different d orbitals होती हैं (dxy, dxz, dyz, dx²-y², dz²)। P orbitals के लिए 3 types होती हैं (px, py, pz) और f orbitals के लिए 7 होती हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q17",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
+        "केवल transition metals में",
         "3rd nucleus के आस-पास एक fixed distance पर",
         "2nd और 4th shell के बीच",
-        "केवल transition metals में"
+        "3rd electron shell के d subshell में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q18",
       "question": "Aufbau principle के अनुसार electrons किस order में orbitals को fill करते हैं?",
       "options": [
-        "Increasing order of energy के अनुसार",
-        "Numerical order में (1s, 2s, 3s...)",
         "Alphabetical order में",
+        "Numerical order में (1s, 2s, 3s...)",
+        "Increasing order of energy के अनुसार",
         "Random order में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Aufbau principle कहती है कि electrons lowest energy orbitals को पहले fill करते हैं, फिर higher energy वाले को। General order है: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... यह order एक specific energy sequence follow करता है जो orbital के energy levels पर depend करता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q19",
       "question": "Maximum कितने electrons एक p subshell में fit हो सकते हैं?",
       "options": [
-        "6",
+        "14",
         "2",
         "10",
-        "14"
+        "6"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "P subshell में l=1, तो ml के 3 possible values होते हैं (-1, 0, +1), यानी 3 orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ)। तो 3×2=6 electrons। S subshell में 2 (Option B), d subshell में 10 (Option C), और f subshell में 14 (Option D) electrons fit होते हैं।"
     },
     {
@@ -248,12 +248,12 @@
       "id": "chem_wave_mechanical_model_q21",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
         "Electron का exact position",
+        "Electron की probability distribution",
         "Nucleus का charge",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
@@ -272,24 +272,24 @@
       "id": "chem_wave_mechanical_model_q23",
       "question": "S orbital कैसी shape की होती है?",
       "options": [
-        "Spherical",
         "Dumbbell-shaped",
+        "Spherical",
         "Cloverleaf-shaped",
         "Linear"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "S orbital spherical shape की होती है और nucleus को center में रखती है। P orbitals dumbbell-shaped होती हैं (Option B), d orbitals cloverleaf-shaped होती हैं (Option C), और f orbitals और अधिक complex shape की होती हैं। S orbital की probability density nucleus के पास सबसे अधिक होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q24",
       "question": "P orbitals में कितनी nodes होती हैं (n=2 के लिए)?",
       "options": [
-        "एक radial node",
+        "तीन radial nodes",
         "दो radial nodes",
         "कोई radial node नहीं",
-        "तीन radial nodes"
+        "एक radial node"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "N=2 के लिए 2p orbital में एक radial node होती है। General formula है कि n orbital के लिए (n-l-1) radial nodes होती हैं। 2p के लिए: n=2, l=1, इसलिए 2-1-1=0... यह गलत लगता है। सही होगा कि 2p में एक radial node होती है। Nodes वे points हैं जहाँ electron को पाने की probability zero होती है।"
     },
     {
@@ -308,12 +308,12 @@
       "id": "chem_wave_mechanical_model_q26",
       "question": "D orbitals कितने types की होती हैं?",
       "options": [
-        "5",
         "3",
+        "5",
         "7",
         "4"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "D orbitals के लिए l=2, इसलिए ml के पाँच possible values हैं: -2, -1, 0, +1, +2। इसलिए 5 different d orbitals होती हैं (dxy, dxz, dyz, dx²-y², dz²)। P orbitals के लिए 3 types होती हैं (px, py, pz) और f orbitals के लिए 7 होती हैं।"
     },
     {
@@ -332,60 +332,60 @@
       "id": "chem_wave_mechanical_model_q28",
       "question": "Aufbau principle के अनुसार electrons किस order में orbitals को fill करते हैं?",
       "options": [
-        "Increasing order of energy के अनुसार",
         "Numerical order में (1s, 2s, 3s...)",
+        "Increasing order of energy के अनुसार",
         "Alphabetical order में",
         "Random order में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Aufbau principle कहती है कि electrons lowest energy orbitals को पहले fill करते हैं, फिर higher energy वाले को। General order है: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... यह order एक specific energy sequence follow करता है जो orbital के energy levels पर depend करता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q29",
       "question": "Maximum कितने electrons एक p subshell में fit हो सकते हैं?",
       "options": [
-        "6",
         "2",
+        "6",
         "10",
         "14"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "P subshell में l=1, तो ml के 3 possible values होते हैं (-1, 0, +1), यानी 3 orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ)। तो 3×2=6 electrons। S subshell में 2 (Option B), d subshell में 10 (Option C), और f subshell में 14 (Option D) electrons fit होते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q30",
       "question": "Pauli exclusion principle किस बारे में बात करता है?",
       "options": [
-        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
-        "दो electrons एक ही orbital में नहीं रह सकते",
         "Electrons एक ही direction में spin नहीं कर सकते",
+        "दो electrons एक ही orbital में नहीं रह सकते",
+        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
         "Maximum 8 electrons ही एक shell में रह सकते हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Pauli exclusion principle कहता है कि किसी atom में कोई भी दो electrons identical set of four quantum numbers नहीं रख सकते। इसका मतलब है कि अगर n, l, ml same हैं, तो ms (spin) different होना चाहिए। Option B technically सही लगता है लेकिन exclusive नहीं है क्योंकि दो electrons opposite spins के साथ एक orbital share कर सकते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q31",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
         "Electron का exact position",
+        "Electron की probability distribution",
         "Nucleus का charge",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q32",
       "question": "Wave mechanical model में atom को कैसे describe किया जाता है?",
       "options": [
-        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
-        "Nucleus के चारों ओर circular orbits में",
         "Solid spheres की तरह जिनमें nucleus central है",
+        "Nucleus के चारों ओर circular orbits में",
+        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
         "Electrons के random motion के रूप में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Wave mechanical model में atom को electron clouds या orbitals के रूप में describe किया जाता है, न कि fixed circular orbits में। Orbital वह region है जहाँ electron को पाने की probability अधिक (लगभग 90%) होती है। यह Bohr के model से अलग है जो fixed orbits मानता था।"
     },
     {
@@ -404,72 +404,72 @@
       "id": "chem_wave_mechanical_model_q34",
       "question": "P orbitals में कितनी nodes होती हैं (n=2 के लिए)?",
       "options": [
-        "एक radial node",
+        "तीन radial nodes",
         "दो radial nodes",
         "कोई radial node नहीं",
-        "तीन radial nodes"
+        "एक radial node"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "N=2 के लिए 2p orbital में एक radial node होती है। General formula है कि n orbital के लिए (n-l-1) radial nodes होती हैं। 2p के लिए: n=2, l=1, इसलिए 2-1-1=0... यह गलत लगता है। सही होगा कि 2p में एक radial node होती है। Nodes वे points हैं जहाँ electron को पाने की probability zero होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q35",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
-        "दो (n और l)",
         "चार (n, l, ml, ms)",
+        "दो (n और l)",
+        "तीन (n, l, ml)",
         "एक (n)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q36",
       "question": "D orbitals कितने types की होती हैं?",
       "options": [
-        "5",
         "3",
+        "5",
         "7",
         "4"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "D orbitals के लिए l=2, इसलिए ml के पाँच possible values हैं: -2, -1, 0, +1, +2। इसलिए 5 different d orbitals होती हैं (dxy, dxz, dyz, dx²-y², dz²)। P orbitals के लिए 3 types होती हैं (px, py, pz) और f orbitals के लिए 7 होती हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q37",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
         "3rd nucleus के आस-पास एक fixed distance पर",
+        "3rd electron shell के d subshell में",
         "2nd और 4th shell के बीच",
         "केवल transition metals में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q38",
       "question": "Aufbau principle के अनुसार electrons किस order में orbitals को fill करते हैं?",
       "options": [
-        "Increasing order of energy के अनुसार",
+        "Random order में",
         "Numerical order में (1s, 2s, 3s...)",
         "Alphabetical order में",
-        "Random order में"
+        "Increasing order of energy के अनुसार"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Aufbau principle कहती है कि electrons lowest energy orbitals को पहले fill करते हैं, फिर higher energy वाले को। General order है: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... यह order एक specific energy sequence follow करता है जो orbital के energy levels पर depend करता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q39",
       "question": "Maximum कितने electrons एक p subshell में fit हो सकते हैं?",
       "options": [
-        "6",
-        "2",
         "10",
+        "2",
+        "6",
         "14"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "P subshell में l=1, तो ml के 3 possible values होते हैं (-1, 0, +1), यानी 3 orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ)। तो 3×2=6 electrons। S subshell में 2 (Option B), d subshell में 10 (Option C), और f subshell में 14 (Option D) electrons fit होते हैं।"
     },
     {
@@ -488,60 +488,60 @@
       "id": "chem_wave_mechanical_model_q41",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
         "Electron का exact position",
+        "Electron की probability distribution",
         "Nucleus का charge",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q42",
       "question": "Wave mechanical model में atom को कैसे describe किया जाता है?",
       "options": [
-        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
+        "Electrons के random motion के रूप में",
         "Nucleus के चारों ओर circular orbits में",
         "Solid spheres की तरह जिनमें nucleus central है",
-        "Electrons के random motion के रूप में"
+        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Wave mechanical model में atom को electron clouds या orbitals के रूप में describe किया जाता है, न कि fixed circular orbits में। Orbital वह region है जहाँ electron को पाने की probability अधिक (लगभग 90%) होती है। यह Bohr के model से अलग है जो fixed orbits मानता था।"
     },
     {
       "id": "chem_wave_mechanical_model_q43",
       "question": "S orbital कैसी shape की होती है?",
       "options": [
-        "Spherical",
+        "Linear",
         "Dumbbell-shaped",
         "Cloverleaf-shaped",
-        "Linear"
+        "Spherical"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "S orbital spherical shape की होती है और nucleus को center में रखती है। P orbitals dumbbell-shaped होती हैं (Option B), d orbitals cloverleaf-shaped होती हैं (Option C), और f orbitals और अधिक complex shape की होती हैं। S orbital की probability density nucleus के पास सबसे अधिक होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q44",
       "question": "P orbitals में कितनी nodes होती हैं (n=2 के लिए)?",
       "options": [
-        "एक radial node",
+        "तीन radial nodes",
         "दो radial nodes",
         "कोई radial node नहीं",
-        "तीन radial nodes"
+        "एक radial node"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "N=2 के लिए 2p orbital में एक radial node होती है। General formula है कि n orbital के लिए (n-l-1) radial nodes होती हैं। 2p के लिए: n=2, l=1, इसलिए 2-1-1=0... यह गलत लगता है। सही होगा कि 2p में एक radial node होती है। Nodes वे points हैं जहाँ electron को पाने की probability zero होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q45",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
+        "एक (n)",
         "दो (n और l)",
         "चार (n, l, ml, ms)",
-        "एक (n)"
+        "तीन (n, l, ml)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
@@ -560,24 +560,24 @@
       "id": "chem_wave_mechanical_model_q47",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
+        "केवल transition metals में",
         "3rd nucleus के आस-पास एक fixed distance पर",
         "2nd और 4th shell के बीच",
-        "केवल transition metals में"
+        "3rd electron shell के d subshell में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q48",
       "question": "Aufbau principle के अनुसार electrons किस order में orbitals को fill करते हैं?",
       "options": [
-        "Increasing order of energy के अनुसार",
-        "Numerical order में (1s, 2s, 3s...)",
         "Alphabetical order में",
+        "Numerical order में (1s, 2s, 3s...)",
+        "Increasing order of energy के अनुसार",
         "Random order में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Aufbau principle कहती है कि electrons lowest energy orbitals को पहले fill करते हैं, फिर higher energy वाले को। General order है: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... यह order एक specific energy sequence follow करता है जो orbital के energy levels पर depend करता है।"
     },
     {
@@ -596,48 +596,48 @@
       "id": "chem_wave_mechanical_model_q50",
       "question": "Pauli exclusion principle किस बारे में बात करता है?",
       "options": [
-        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
-        "दो electrons एक ही orbital में नहीं रह सकते",
         "Electrons एक ही direction में spin नहीं कर सकते",
+        "दो electrons एक ही orbital में नहीं रह सकते",
+        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
         "Maximum 8 electrons ही एक shell में रह सकते हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Pauli exclusion principle कहता है कि किसी atom में कोई भी दो electrons identical set of four quantum numbers नहीं रख सकते। इसका मतलब है कि अगर n, l, ml same हैं, तो ms (spin) different होना चाहिए। Option B technically सही लगता है लेकिन exclusive नहीं है क्योंकि दो electrons opposite spins के साथ एक orbital share कर सकते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q51",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
-        "Electron का exact position",
         "Nucleus का charge",
+        "Electron का exact position",
+        "Electron की probability distribution",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q52",
       "question": "Wave mechanical model में atom को कैसे describe किया जाता है?",
       "options": [
-        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
-        "Nucleus के चारों ओर circular orbits में",
         "Solid spheres की तरह जिनमें nucleus central है",
+        "Nucleus के चारों ओर circular orbits में",
+        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
         "Electrons के random motion के रूप में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Wave mechanical model में atom को electron clouds या orbitals के रूप में describe किया जाता है, न कि fixed circular orbits में। Orbital वह region है जहाँ electron को पाने की probability अधिक (लगभग 90%) होती है। यह Bohr के model से अलग है जो fixed orbits मानता था।"
     },
     {
       "id": "chem_wave_mechanical_model_q53",
       "question": "S orbital कैसी shape की होती है?",
       "options": [
-        "Spherical",
+        "Linear",
         "Dumbbell-shaped",
         "Cloverleaf-shaped",
-        "Linear"
+        "Spherical"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "S orbital spherical shape की होती है और nucleus को center में रखती है। P orbitals dumbbell-shaped होती हैं (Option B), d orbitals cloverleaf-shaped होती हैं (Option C), और f orbitals और अधिक complex shape की होती हैं। S orbital की probability density nucleus के पास सबसे अधिक होती है।"
     },
     {
@@ -656,84 +656,84 @@
       "id": "chem_wave_mechanical_model_q55",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
         "दो (n और l)",
+        "तीन (n, l, ml)",
         "चार (n, l, ml, ms)",
         "एक (n)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q56",
       "question": "D orbitals कितने types की होती हैं?",
       "options": [
-        "5",
+        "4",
         "3",
         "7",
-        "4"
+        "5"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "D orbitals के लिए l=2, इसलिए ml के पाँच possible values हैं: -2, -1, 0, +1, +2। इसलिए 5 different d orbitals होती हैं (dxy, dxz, dyz, dx²-y², dz²)। P orbitals के लिए 3 types होती हैं (px, py, pz) और f orbitals के लिए 7 होती हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q57",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
+        "केवल transition metals में",
         "3rd nucleus के आस-पास एक fixed distance पर",
         "2nd और 4th shell के बीच",
-        "केवल transition metals में"
+        "3rd electron shell के d subshell में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q58",
       "question": "Aufbau principle के अनुसार electrons किस order में orbitals को fill करते हैं?",
       "options": [
-        "Increasing order of energy के अनुसार",
         "Numerical order में (1s, 2s, 3s...)",
+        "Increasing order of energy के अनुसार",
         "Alphabetical order में",
         "Random order में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Aufbau principle कहती है कि electrons lowest energy orbitals को पहले fill करते हैं, फिर higher energy वाले को। General order है: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... यह order एक specific energy sequence follow करता है जो orbital के energy levels पर depend करता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q59",
       "question": "Maximum कितने electrons एक p subshell में fit हो सकते हैं?",
       "options": [
-        "6",
-        "2",
         "10",
+        "2",
+        "6",
         "14"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "P subshell में l=1, तो ml के 3 possible values होते हैं (-1, 0, +1), यानी 3 orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ)। तो 3×2=6 electrons। S subshell में 2 (Option B), d subshell में 10 (Option C), और f subshell में 14 (Option D) electrons fit होते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q60",
       "question": "Pauli exclusion principle किस बारे में बात करता है?",
       "options": [
-        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
-        "दो electrons एक ही orbital में नहीं रह सकते",
         "Electrons एक ही direction में spin नहीं कर सकते",
+        "दो electrons एक ही orbital में नहीं रह सकते",
+        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
         "Maximum 8 electrons ही एक shell में रह सकते हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Pauli exclusion principle कहता है कि किसी atom में कोई भी दो electrons identical set of four quantum numbers नहीं रख सकते। इसका मतलब है कि अगर n, l, ml same हैं, तो ms (spin) different होना चाहिए। Option B technically सही लगता है लेकिन exclusive नहीं है क्योंकि दो electrons opposite spins के साथ एक orbital share कर सकते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q61",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
         "Electron का exact position",
+        "Electron की probability distribution",
         "Nucleus का charge",
         "Electron की kinetic energy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
@@ -776,12 +776,12 @@
       "id": "chem_wave_mechanical_model_q65",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
+        "एक (n)",
         "दो (n और l)",
         "चार (n, l, ml, ms)",
-        "एक (n)"
+        "तीन (n, l, ml)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
@@ -800,72 +800,72 @@
       "id": "chem_wave_mechanical_model_q67",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
         "3rd nucleus के आस-पास एक fixed distance पर",
+        "3rd electron shell के d subshell में",
         "2nd और 4th shell के बीच",
         "केवल transition metals में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q68",
       "question": "Aufbau principle के अनुसार electrons किस order में orbitals को fill करते हैं?",
       "options": [
-        "Increasing order of energy के अनुसार",
         "Numerical order में (1s, 2s, 3s...)",
+        "Increasing order of energy के अनुसार",
         "Alphabetical order में",
         "Random order में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Aufbau principle कहती है कि electrons lowest energy orbitals को पहले fill करते हैं, फिर higher energy वाले को। General order है: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... यह order एक specific energy sequence follow करता है जो orbital के energy levels पर depend करता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q69",
       "question": "Maximum कितने electrons एक p subshell में fit हो सकते हैं?",
       "options": [
-        "6",
+        "14",
         "2",
         "10",
-        "14"
+        "6"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "P subshell में l=1, तो ml के 3 possible values होते हैं (-1, 0, +1), यानी 3 orbitals। हर orbital में maximum 2 electrons हो सकते हैं (opposite spins के साथ)। तो 3×2=6 electrons। S subshell में 2 (Option B), d subshell में 10 (Option C), और f subshell में 14 (Option D) electrons fit होते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q70",
       "question": "Pauli exclusion principle किस बारे में बात करता है?",
       "options": [
-        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
-        "दो electrons एक ही orbital में नहीं रह सकते",
         "Electrons एक ही direction में spin नहीं कर सकते",
+        "दो electrons एक ही orbital में नहीं रह सकते",
+        "दो electrons एक ही set of quantum numbers नहीं रख सकते",
         "Maximum 8 electrons ही एक shell में रह सकते हैं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Pauli exclusion principle कहता है कि किसी atom में कोई भी दो electrons identical set of four quantum numbers नहीं रख सकते। इसका मतलब है कि अगर n, l, ml same हैं, तो ms (spin) different होना चाहिए। Option B technically सही लगता है लेकिन exclusive नहीं है क्योंकि दो electrons opposite spins के साथ एक orbital share कर सकते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q71",
       "question": "Schrödinger के wave equation में क्या represent करता है?",
       "options": [
-        "Electron की probability distribution",
+        "Electron की kinetic energy",
         "Electron का exact position",
         "Nucleus का charge",
-        "Electron की kinetic energy"
+        "Electron की probability distribution"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Schrödinger के wave equation में ψ (psi) wavefunction को electron की probability distribution represent करता है। |ψ|² किसी specific region में electron को पाने की probability देता है। ये wave mechanical model का core है और exact position नहीं, बल्कि probability distribution देता है।"
     },
     {
       "id": "chem_wave_mechanical_model_q72",
       "question": "Wave mechanical model में atom को कैसे describe किया जाता है?",
       "options": [
-        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
-        "Nucleus के चारों ओर circular orbits में",
         "Solid spheres की तरह जिनमें nucleus central है",
+        "Nucleus के चारों ओर circular orbits में",
+        "Electron clouds या orbitals के रूप में जहाँ electrons पाए जाने की probability अधिक है",
         "Electrons के random motion के रूप में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Wave mechanical model में atom को electron clouds या orbitals के रूप में describe किया जाता है, न कि fixed circular orbits में। Orbital वह region है जहाँ electron को पाने की probability अधिक (लगभग 90%) होती है। यह Bohr के model से अलग है जो fixed orbits मानता था।"
     },
     {
@@ -884,48 +884,48 @@
       "id": "chem_wave_mechanical_model_q74",
       "question": "P orbitals में कितनी nodes होती हैं (n=2 के लिए)?",
       "options": [
-        "एक radial node",
+        "तीन radial nodes",
         "दो radial nodes",
         "कोई radial node नहीं",
-        "तीन radial nodes"
+        "एक radial node"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "N=2 के लिए 2p orbital में एक radial node होती है। General formula है कि n orbital के लिए (n-l-1) radial nodes होती हैं। 2p के लिए: n=2, l=1, इसलिए 2-1-1=0... यह गलत लगता है। सही होगा कि 2p में एक radial node होती है। Nodes वे points हैं जहाँ electron को पाने की probability zero होती है।"
     },
     {
       "id": "chem_wave_mechanical_model_q75",
       "question": "Orbital को define करने के लिए कितनी quantum numbers की जरूरत होती है?",
       "options": [
-        "तीन (n, l, ml)",
         "दो (n और l)",
+        "तीन (n, l, ml)",
         "चार (n, l, ml, ms)",
         "एक (n)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Orbital को three quantum numbers से define किया जाता है: principal quantum number (n), angular momentum quantum number (l), और magnetic quantum number (ml)। चौथी quantum number (spin quantum number ms) electron की spin describe करती है। ये तीनों quantum numbers मिलकर एक specific orbital को uniquely identify करते हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q76",
       "question": "D orbitals कितने types की होती हैं?",
       "options": [
-        "5",
-        "3",
         "7",
+        "3",
+        "5",
         "4"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "D orbitals के लिए l=2, इसलिए ml के पाँच possible values हैं: -2, -1, 0, +1, +2। इसलिए 5 different d orbitals होती हैं (dxy, dxz, dyz, dx²-y², dz²)। P orbitals के लिए 3 types होती हैं (px, py, pz) और f orbitals के लिए 7 होती हैं।"
     },
     {
       "id": "chem_wave_mechanical_model_q77",
       "question": "किसी atom में 3d electrons कहाँ located होते हैं?",
       "options": [
-        "3rd electron shell के d subshell में",
-        "3rd nucleus के आस-पास एक fixed distance पर",
         "2nd और 4th shell के बीच",
+        "3rd nucleus के आस-पास एक fixed distance पर",
+        "3rd electron shell के d subshell में",
         "केवल transition metals में"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "3d electrons 3rd principal energy level (n=3) के d subshell (l=2) में होते हैं। यहाँ '3' principal quantum number है जो shell को indicate करता है। ये electrons nucleus से सबसे दूर नहीं होते क्योंकि 4s electrons पहले fill होते हैं, लेकिन 3d subshell हमेशा third shell का part होता है।"
     },
     {

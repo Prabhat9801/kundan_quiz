@@ -5,964 +5,964 @@
   "topicName": "Distance, Midpoint, Slope & Equations of Lines",
   "questions": [
     {
-      "id": "distance_midpoint_slope_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "id": "math_distance_midpoint_slope_lines_q1",
+      "question": "बिंदु (3, 4) और (7, 1) के बीच की distance ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4",
+        "6",
+        "7",
+        "5"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Distance formula: d = √[(x₂-x₁)² + (y₂-y₁)²] = √[(7-3)² + (1-4)²] = √[16 + 9] = √25 = 5 units।"
     },
     {
-      "id": "distance_midpoint_slope_q2",
-      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "id": "math_distance_midpoint_slope_lines_q2",
+      "question": "बिंदु (2, -3) और (2, 5) के बीच की distance क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "8",
+        "4",
+        "10"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यहाँ x-coordinates समान हैं, अतः यह vertical line segment है। d = |y₂ - y₁| = |5 - (-3)| = 8 units। Distance formula से भी: √[0 + 64] = 8।"
     },
     {
-      "id": "distance_midpoint_slope_q3",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "id": "math_distance_midpoint_slope_lines_q3",
+      "question": "बिंदुओं A(1, 2) और B(4, 6) का midpoint क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(2.5, 4)",
+        "(5, 8)",
+        "(3, 4)",
+        "(2, 3)"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Midpoint formula: M = ((x₁+x₂)/2, (y₁+y₂)/2) = ((1+4)/2, (2+6)/2) = (5/2, 8/2) = (2.5, 4)।"
     },
     {
-      "id": "distance_midpoint_slope_q4",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q4",
+      "question": "यदि किसी line segment के endpoints (-2, 3) और (6, -1) हैं, तो उसका midpoint क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(2, 1)",
+        "(4, 2)",
+        "(2, -1)",
+        "(-2, 1)"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "M = ((-2+6)/2, (3+(-1))/2) = (4/2, 2/2) = (2, 1)।"
     },
     {
-      "id": "distance_midpoint_slope_q5",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "id": "math_distance_midpoint_slope_lines_q5",
+      "question": "बिंदु (2, 3) और (5, 7) से गुजरने वाली line का slope ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2/3",
+        "3/4",
+        "7/5",
+        "4/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Slope m = (y₂-y₁)/(x₂-x₁) = (7-3)/(5-2) = 4/3।"
     },
     {
-      "id": "distance_midpoint_slope_q6",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_distance_midpoint_slope_lines_q6",
+      "question": "line 2x + 3y = 6 का slope क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2/3",
+        "-2/3",
+        "3/2",
+        "-3/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण को y = mx + c रूप में लिखें: 3y = -2x + 6 ⇒ y = (-2/3)x + 2। अतः slope m = -2/3।"
     },
     {
-      "id": "distance_midpoint_slope_q7",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "id": "math_distance_midpoint_slope_lines_q7",
+      "question": "यदि line horizontal (x-अक्ष के समांतर) है, तो उसका slope क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "undefined",
+        "1",
+        "0",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Horizontal line पर y-coordinate नहीं बदलता, अतः y₂-y₁ = 0, इसलिए slope m = 0/(x₂-x₁) = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q8",
-      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q8",
+      "question": "यदि line vertical (y-अक्ष के समांतर) है, तो उसका slope क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "undefined",
+        "1",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Vertical line पर x-coordinate नहीं बदलता, अतः x₂-x₁ = 0, इसलिए slope = (y₂-y₁)/0 जो undefined (अपरिभाषित) होता है।"
     },
     {
-      "id": "distance_midpoint_slope_q9",
-      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q9",
+      "question": "बिंदु (1, 2) से गुजरने वाली और slope 3 रखने वाली line का point-slope form equation क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 3x + 2",
+        "y - 1 = 3(x - 2)",
+        "y + 2 = 3(x + 1)",
+        "y - 2 = 3(x - 1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Point-slope form: y - y₁ = m(x - x₁)। यहाँ (x₁,y₁) = (1,2), m = 3, अतः y - 2 = 3(x - 1)।"
     },
     {
-      "id": "distance_midpoint_slope_q10",
-      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "id": "math_distance_midpoint_slope_lines_q10",
+      "question": "बिंदु (0, 4) और (2, 0) से गुजरने वाली line का equation (two-point form से) क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x - 2y = 4",
+        "x + 2y = 4",
+        "2x - y = 4",
+        "2x + y = 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Slope m = (0-4)/(2-0) = -2। Point-slope form से: y - 4 = -2(x - 0) ⇒ y = -2x + 4 ⇒ 2x + y = 4।"
     },
     {
-      "id": "distance_midpoint_slope_q11",
-      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "id": "math_distance_midpoint_slope_lines_q11",
+      "question": "x-अक्ष पर intercept 3 और y-अक्ष पर intercept 4 रखने वाली line का intercept form equation क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x/4 + y/3 = 1",
+        "x/3 + y/4 = 1",
+        "3x + 4y = 1",
+        "4x + 3y = 12"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Intercept form: x/a + y/b = 1, यहाँ a = 3 (x-intercept), b = 4 (y-intercept), अतः x/3 + y/4 = 1।"
     },
     {
-      "id": "distance_midpoint_slope_q12",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q12",
+      "question": "दो lines y = 2x + 3 और y = 2x - 5 के बारे में क्या सत्य है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वे coincident हैं",
+        "वे perpendicular हैं",
+        "वे intersecting हैं (parallel नहीं)",
+        "वे parallel हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दोनों lines का slope m = 2 समान है परंतु intercepts (3 और -5) भिन्न हैं, अतः ये parallel lines हैं जो कभी नहीं मिलतीं।"
     },
     {
-      "id": "distance_midpoint_slope_q13",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_distance_midpoint_slope_lines_q13",
+      "question": "यदि line y = 3x + 1 है, तो इसके perpendicular line का slope क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-3",
+        "1/3",
+        "-1/3",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Perpendicular lines के लिए m₁ × m₂ = -1। यहाँ m₁ = 3, अतः m₂ = -1/3।"
     },
     {
-      "id": "distance_midpoint_slope_q14",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_distance_midpoint_slope_lines_q14",
+      "question": "दो lines के slopes m₁ = 4 और m₂ = -1/4 हैं। ये lines एक-दूसरे से क्या संबंध रखती हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Parallel",
+        "Perpendicular",
+        "Coincident",
+        "कोई संबंध नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "m₁ × m₂ = 4 × (-1/4) = -1, चूंकि यह शर्त पूरी होती है, अतः दोनों lines perpendicular हैं।"
     },
     {
-      "id": "distance_midpoint_slope_q15",
-      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "id": "math_distance_midpoint_slope_lines_q15",
+      "question": "line l₁ का slope m₁ = 1 और line l₂ का slope m₂ = √3 है। दोनों lines के बीच tan θ का मान ज्ञात करें (angle between lines formula से)।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "tan θ = √3",
+        "tan θ = √3 - 1",
+        "tan θ = 1/√3",
+        "tan θ = |(√3-1)/(1+√3)|"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दो lines के बीच angle का formula: tan θ = |(m₂-m₁)/(1+m₁m₂)| = |(√3-1)/(1+1×√3)| = |(√3-1)/(1+√3)|। इसे rationalize करने पर यह tan15° के बराबर सरल हो जाता है (θ=15° या 75°)।"
     },
     {
-      "id": "distance_midpoint_slope_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "id": "math_distance_midpoint_slope_lines_q16",
+      "question": "त्रिभुज के vertices A(0,0), B(4,0), C(0,3) हैं। भुजा BC की length distance formula से ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4",
+        "5",
+        "3",
+        "7"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "BC की length = √[(4-0)² + (0-3)²] = √[16+9] = √25 = 5 units। यह triangle का hypotenuse है (right angle at origin)।"
     },
     {
-      "id": "distance_midpoint_slope_q17",
-      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "id": "math_distance_midpoint_slope_lines_q17",
+      "question": "यदि बिंदु (x, 3) की दूरी बिंदु (2, 7) से 5 units है, तो x का धनात्मक मान क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "5",
+        "3",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "d² = (x-2)² + (3-7)² = 25 ⇒ (x-2)² + 16 = 25 ⇒ (x-2)² = 9 ⇒ x-2 = ±3 ⇒ x = 5 या x = -1। धनात्मक मान x = 5 है।"
     },
     {
-      "id": "distance_midpoint_slope_q18",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "id": "math_distance_midpoint_slope_lines_q18",
+      "question": "line segment AB के endpoints A(-4, 2) और B(6, -8) हैं। इस segment को A से B की दिशा में 3:2 के ratio में विभाजित करने वाले बिंदु P के coordinates section formula से ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(-2, 4)",
+        "(2, -4)",
+        "(4, -2)",
+        "(0, 0)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Section formula: P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n)) जहाँ m:n = 3:2। P_x = (3×6 + 2×(-4))/5 = (18-8)/5 = 2। P_y = (3×(-8) + 2×2)/5 = (-24+4)/5 = -4। अतः P(2, -4)।"
     },
     {
-      "id": "distance_midpoint_slope_q19",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q19",
+      "question": "line 3x - 4y + 12 = 0 का slope और y-intercept क्रमशः क्या हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "m = 3/4, c = 3",
+        "m = -3/4, c = 3",
+        "m = 4/3, c = -3",
+        "m = 3/4, c = -3"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "3x - 4y + 12 = 0 ⇒ -4y = -3x - 12 ⇒ y = (3/4)x + 3। अतः slope m = 3/4 और y-intercept c = 3।"
     },
     {
-      "id": "distance_midpoint_slope_q20",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "id": "math_distance_midpoint_slope_lines_q20",
+      "question": "त्रिभुज के तीन vertices A(1,1), B(3,1), C(3,4) हैं। इसका centroid ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(7/3, 2)",
+        "(2, 7/3)",
+        "(3, 2)",
+        "(2, 2)"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Centroid formula: G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = ((1+3+3)/3, (1+1+4)/3) = (7/3, 6/3) = (7/3, 2)।"
     },
     {
-      "id": "distance_midpoint_slope_q21",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_distance_midpoint_slope_lines_q21",
+      "question": "GATE स्तर: एक line दो बिंदुओं P(2, 3) और Q(-1, -3) से गुजरती है। इस line का equation general form (ax+by+c=0) में ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x - y - 1 = 0",
+        "2x + y - 1 = 0",
+        "x - 2y + 1 = 0",
+        "2x - y + 1 = 0"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Slope m = (-3-3)/(-1-2) = -6/-3 = 2। Point-slope form से: y - 3 = 2(x - 2) ⇒ y - 3 = 2x - 4 ⇒ 2x - y - 1 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q22",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "id": "math_distance_midpoint_slope_lines_q22",
+      "question": "GATE स्तर: बिंदु (3, -2) से line 4x - 3y + 5 = 0 पर perpendicular distance ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "19/5",
+        "5/23",
+        "23/5",
+        "13/5"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Perpendicular distance formula: d = |ax₁+by₁+c|/√(a²+b²) = |4(3)-3(-2)+5|/√(16+9) = |12+6+5|/5 = 23/5 units।"
     },
     {
-      "id": "distance_midpoint_slope_q23",
-      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q23",
+      "question": "GATE स्तर: दो parallel lines 3x + 4y = 7 और 3x + 4y = 12 के बीच की दूरी ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "12/5",
+        "5/7",
+        "1",
+        "5"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Parallel lines के बीच distance formula: d = |c₁-c₂|/√(a²+b²) = |12-7|/√(9+16) = 5/5 = 1 unit।"
     },
     {
-      "id": "distance_midpoint_slope_q24",
-      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q24",
+      "question": "GATE स्तर: एक line x-अक्ष से 45° का angle बनाती है और बिंदु (2, 3) से गुजरती है। इसका equation ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + y - 5 = 0",
+        "x - y + 1 = 0",
+        "x - y - 1 = 0",
+        "2x - y - 1 = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "45° angle पर slope m = tan45° = 1। Point-slope form: y - 3 = 1(x - 2) ⇒ y - 3 = x - 2 ⇒ x - y + 1 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q25",
-      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "id": "math_distance_midpoint_slope_lines_q25",
+      "question": "GATE स्तर: यदि तीन बिंदु A(1,2), B(3,4) और C(5,6) collinear हैं, तो इसे कैसे सिद्ध किया जाता है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "distance(AB) = distance(BC)",
+        "slope(AB) = slope(BC)",
+        "midpoint(AB) = midpoint(BC)",
+        "AB perpendicular to BC"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "तीन बिंदु collinear होते हैं यदि उनके बीच के slopes बराबर हों। slope(AB) = (4-2)/(3-1) = 1, slope(BC) = (6-4)/(5-3) = 1। दोनों बराबर हैं, अतः बिंदु collinear हैं।"
     },
     {
-      "id": "distance_midpoint_slope_q26",
-      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "id": "math_distance_midpoint_slope_lines_q26",
+      "question": "GATE स्तर: line 5x - 12y + 26 = 0 और origin के बीच की perpendicular distance ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "13/26",
+        "26/13",
+        "2",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "d = |a(0)+b(0)+c|/√(a²+b²) = |26|/√(25+144) = 26/√169 = 26/13 = 2 units।"
     },
     {
-      "id": "distance_midpoint_slope_q27",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q27",
+      "question": "GATE स्तर: एक चतुर्भुज के vertices A(0,0), B(4,0), C(6,4), D(2,4) हैं। AB और CD की slopes की तुलना करके बताएं यह किस प्रकार का चतुर्भुज है।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kite",
+        "Trapezium",
+        "Parallelogram (AB ∥ CD)",
+        "कोई विशेष आकृति नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "slope(AB) = (0-0)/(4-0) = 0, slope(CD) = (4-4)/(2-6) = 0। दोनों slopes बराबर (0) हैं इसलिए AB ∥ CD। साथ ही AD और BC की slopes की जांच से यह parallelogram सिद्ध होता है।"
     },
     {
-      "id": "distance_midpoint_slope_q28",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_distance_midpoint_slope_lines_q28",
+      "question": "GATE स्तर: यदि बिंदु (1, 2) को line 2x + y - 4 = 0 में रखा जाए, तो क्या यह बिंदु उस line पर स्थित है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हाँ, बिंदु line पर स्थित है (2(1)+2-4=0)",
+        "नहीं, बिंदु line पर नहीं है",
+        "बिंदु origin के बराबर है",
+        "पर्याप्त जानकारी नहीं है"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "बिंदु (1,2) को line में रखें: 2(1)+2-4 = 2+2-4 = 0, यह शर्त संतुष्ट होती है। अतः बिंदु line पर स्थित है।"
     },
     {
-      "id": "distance_midpoint_slope_q29",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_distance_midpoint_slope_lines_q29",
+      "question": "GATE स्तर: line ax + by + c = 0 और bx - ay + d = 0 के बीच क्या संबंध है (a, b ≠ 0)?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई निश्चित संबंध नहीं",
+        "वे parallel हैं",
+        "वे समान हैं",
+        "वे perpendicular हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "पहली line का slope m₁ = -a/b, दूसरी line का slope m₂ = b/a। m₁×m₂ = (-a/b)×(b/a) = -1, अतः दोनों lines perpendicular हैं।"
     },
     {
-      "id": "distance_midpoint_slope_q30",
-      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "id": "math_distance_midpoint_slope_lines_q30",
+      "question": "GATE स्तर: बिंदु A(2,3) और B(6,7) को जोड़ने वाली line का perpendicular bisector equation ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + y - 5 = 0",
+        "x - y + 1 = 0",
+        "x + y - 9 = 0",
+        "x - y - 9 = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Midpoint M = (4,5)। slope(AB) = (7-3)/(6-2) = 1, अतः perpendicular bisector का slope = -1। Equation: y - 5 = -1(x - 4) ⇒ y - 5 = -x + 4 ⇒ x + y - 9 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "id": "math_distance_midpoint_slope_lines_q31",
+      "question": "JEE Mains स्तर: line xcos30° + ysin30° = 4 (normal form) के x-अक्ष व y-अक्ष intercepts a और b क्रमशः कितने हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a = 8, b = 8/√3",
+        "a = 4√3, b = 4",
+        "a = 8/√3, b = 8",
+        "a = 4, b = 4√3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Normal form xcosα + ysinα = p से x-intercept a = p/cosα = 4/cos30° = 4/(√3/2) = 8/√3, y-intercept b = p/sinα = 4/sin30° = 4/(1/2) = 8।"
     },
     {
-      "id": "distance_midpoint_slope_q32",
-      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "id": "math_distance_midpoint_slope_lines_q32",
+      "question": "JEE Mains स्तर: lines 2x+3y=5 और 3x-2y=1 के intersection point को हल करें। x का मान क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "2",
+        "0",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण (1)×2: 4x+6y=10, समीकरण (2)×3: 9x-6y=3। दोनों जोड़ने पर: 13x=13 ⇒ x=1। फिर समीकरण (1) में रखें: 2(1)+3y=5 ⇒ y=1। अतः intersection point (1,1) है।"
     },
     {
-      "id": "distance_midpoint_slope_q33",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "id": "math_distance_midpoint_slope_lines_q33",
+      "question": "JEE Mains स्तर: बिंदु (1,2) से होकर जाने वाली और x-अक्ष, y-अक्ष पर बराबर intercepts (equal intercepts) बनाने वाली line ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + y = 3",
+        "x + y = 1",
+        "x - y = 3",
+        "2x + y = 4"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Equal intercepts वाली line का equation x/a + y/a = 1 अर्थात x+y=a होता है। बिंदु (1,2) को रखने पर 1+2=a ⇒ a=3, अतः line x+y=3 है।"
     },
     {
-      "id": "distance_midpoint_slope_q34",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q34",
+      "question": "JEE Mains स्तर: line 3x + 4y - 12 = 0, x-अक्ष और y-अक्ष को क्रमशः किन बिंदुओं पर काटती है, उन दो बिंदुओं के बीच की दूरी ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "7",
+        "5",
+        "3",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x-intercept: y=0 पर 3x=12 ⇒ x=4, बिंदु (4,0)। y-intercept: x=0 पर 4y=12 ⇒ y=3, बिंदु (0,3)। दूरी = √(4²+3²) = √(16+9) = 5।"
     },
     {
-      "id": "distance_midpoint_slope_q35",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "id": "math_distance_midpoint_slope_lines_q35",
+      "question": "JEE Mains स्तर: त्रिभुज के vertices (0,0), (6,0), (0,8) हैं। इसका centroid distance formula से origin से कितनी दूरी पर है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10/3",
+        "14/3",
+        "इनमें से A और C समान हैं",
+        "√(100)/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Centroid G = (6/3, 8/3) = (2, 8/3)। Origin से distance = √(2² + (8/3)²) = √(4 + 64/9) = √(100/9) = 10/3। अतः विकल्प A (10/3) और C (√100/3 = 10/3) दोनों समान परिणाम देते हैं, सही विकल्प D है।"
     },
     {
-      "id": "distance_midpoint_slope_q36",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_distance_midpoint_slope_lines_q36",
+      "question": "board स्तर: बिंदु (0,0) और (6,8) के बीच की distance क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10",
+        "14",
+        "8",
+        "6"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "d = √[(6-0)² + (8-0)²] = √[36+64] = √100 = 10 units।"
     },
     {
-      "id": "distance_midpoint_slope_q37",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "id": "math_distance_midpoint_slope_lines_q37",
+      "question": "board स्तर: बिंदु (-3, 5) और (-3, -2) के बीच की distance क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "5",
+        "3",
+        "7"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x-coordinates समान हैं (vertical line), d = |5-(-2)| = 7 units।"
     },
     {
-      "id": "distance_midpoint_slope_q38",
-      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q38",
+      "question": "board स्तर: बिंदु (4, -6) और (8, -6) के मध्य बिंदु (midpoint) क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(6, 0)",
+        "(4, -6)",
+        "(6, -6)",
+        "(12, -12)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "M = ((4+8)/2, (-6+-6)/2) = (6, -6)।"
     },
     {
-      "id": "distance_midpoint_slope_q39",
-      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q39",
+      "question": "board स्तर: बिंदु (1, 1) और (5, 5) से गुजरने वाली line का slope क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5",
+        "0",
+        "1",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "m = (5-1)/(5-1) = 4/4 = 1।"
     },
     {
-      "id": "distance_midpoint_slope_q40",
-      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "id": "math_distance_midpoint_slope_lines_q40",
+      "question": "board स्तर: line y = 5x - 3 का slope और y-intercept क्या हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "m=3, c=5",
+        "m=-3, c=5",
+        "m=5, c=3",
+        "m=5, c=-3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "y = mx + c के standard form से तुलना करने पर m = 5 और c = -3।"
     },
     {
-      "id": "distance_midpoint_slope_q41",
-      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "id": "math_distance_midpoint_slope_lines_q41",
+      "question": "board स्तर: बिंदु (2, 5) से गुजरने वाली और slope 0 रखने वाली line (horizontal line) का equation क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 2",
+        "x = 2",
+        "y = 5",
+        "x = 5"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब slope 0 हो तो line horizontal होती है और y = constant के रूप में लिखी जाती है। यहाँ y = 5।"
     },
     {
-      "id": "distance_midpoint_slope_q42",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q42",
+      "question": "board स्तर: बिंदु (3, -2) से गुजरने वाली vertical line का equation क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 3",
+        "y = -2",
+        "x = -2",
+        "x = 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Vertical line का slope undefined होता है और वह x = constant रूप में लिखी जाती है। यहाँ x = 3।"
     },
     {
-      "id": "distance_midpoint_slope_q43",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_distance_midpoint_slope_lines_q43",
+      "question": "board स्तर: line x/4 + y/6 = 1 के x-intercept और y-intercept क्रमशः क्या हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4, 6",
+        "6, 4",
+        "1, 1",
+        "4/6, 6/4"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Intercept form x/a + y/b = 1 से तुलना करने पर a = 4 (x-intercept), b = 6 (y-intercept)।"
     },
     {
-      "id": "distance_midpoint_slope_q44",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_distance_midpoint_slope_lines_q44",
+      "question": "board स्तर: दो lines y = 4x + 2 और y = 4x - 7 एक-दूसरे से क्या संबंध रखती हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Intersecting (परस्पर स्वतंत्र)",
+        "Perpendicular",
+        "समान line",
+        "Parallel"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दोनों lines का slope 4 समान है परंतु intercept भिन्न है, अतः वे parallel हैं।"
     },
     {
-      "id": "distance_midpoint_slope_q45",
-      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "id": "math_distance_midpoint_slope_lines_q45",
+      "question": "board स्तर: line y = 2x + 1 के perpendicular line का slope क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "1/2",
+        "-2",
+        "-1/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "m₁ × m₂ = -1 से m₂ = -1/m₁ = -1/2।"
     },
     {
-      "id": "distance_midpoint_slope_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "id": "math_distance_midpoint_slope_lines_q46",
+      "question": "board स्तर: बिंदु (0, 0) और (a, a) के बीच की slope क्या है (a ≠ 0)?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "a",
+        "undefined"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "m = (a-0)/(a-0) = a/a = 1, यह line y=x के समान होती है जो 45° का कोण बनाती है।"
     },
     {
-      "id": "distance_midpoint_slope_q47",
-      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "id": "math_distance_midpoint_slope_lines_q47",
+      "question": "board स्तर: point-slope form का सामान्य equation क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ax + by + c = 0",
+        "y = mx + c",
+        "x/a + y/b = 1",
+        "y - y₁ = m(x - x₁)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब किसी line का एक बिंदु (x₁,y₁) और slope m ज्ञात हो, तो उसका equation point-slope form y - y₁ = m(x - x₁) से लिखा जाता है।"
     },
     {
-      "id": "distance_midpoint_slope_q48",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "id": "math_distance_midpoint_slope_lines_q48",
+      "question": "board स्तर: दो बिंदुओं (x₁,y₁) और (x₂,y₂) से गुजरने वाली line का two-point form equation क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "xcosα + ysinα = p",
+        "y = mx + c",
+        "x/a + y/b = 1",
+        "y - y₁ = [(y₂-y₁)/(x₂-x₁)](x - x₁)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Two-point form में पहले slope m = (y₂-y₁)/(x₂-x₁) निकाला जाता है, फिर इसे point-slope form में डाल दिया जाता है।"
     },
     {
-      "id": "distance_midpoint_slope_q49",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q49",
+      "question": "board स्तर: line 4x - 2y + 6 = 0 को slope-intercept form में बदलें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 2x + 3",
+        "y = -2x + 3",
+        "y = 2x - 3",
+        "y = 4x + 6"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "4x - 2y + 6 = 0 ⇒ -2y = -4x - 6 ⇒ y = 2x + 3।"
     },
     {
-      "id": "distance_midpoint_slope_q50",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "id": "math_distance_midpoint_slope_lines_q50",
+      "question": "board स्तर: बिंदु (a, 0) और (0, b) के बीच की distance formula से length ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a-b",
+        "a+b",
+        "√(a²+b²)",
+        "ab"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "d = √[(a-0)² + (0-b)²] = √(a²+b²)।"
     },
     {
-      "id": "distance_midpoint_slope_q51",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_distance_midpoint_slope_lines_q51",
+      "question": "board स्तर: बिंदु (7, -3) और (7, 5) के बीच की distance क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8",
+        "10",
+        "4",
+        "12"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "x-coordinates समान होने से यह vertical segment है, d = |5-(-3)| = 8 units।"
     },
     {
-      "id": "distance_midpoint_slope_q52",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "id": "math_distance_midpoint_slope_lines_q52",
+      "question": "GATE स्तर: line 3x + 4y + 5 = 0 के समांतर और बिंदु (1, 2) से गुजरने वाली line का equation ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3x + 4y - 11 = 0",
+        "3x + 4y + 11 = 0",
+        "4x - 3y + 2 = 0",
+        "3x - 4y + 5 = 0"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Parallel line का equation 3x + 4y + k = 0 रूप में होगा। बिंदु (1,2) रखने पर: 3(1)+4(2)+k=0 ⇒ 3+8+k=0 ⇒ k=-11। अतः equation: 3x + 4y - 11 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q53",
-      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q53",
+      "question": "GATE स्तर: line 2x - 5y + 3 = 0 के लंबवत (perpendicular) और बिंदु (2, -1) से गुजरने वाली line का equation ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x + 5y + 1 = 0",
+        "5x - 2y - 12 = 0",
+        "5x + 2y - 8 = 0",
+        "5x + 2y + 8 = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "दी गई line का slope m₁ = 2/5। Perpendicular line का slope m₂ = -5/2। Point-slope form: y-(-1) = (-5/2)(x-2) ⇒ 2(y+1) = -5(x-2) ⇒ 2y+2 = -5x+10 ⇒ 5x+2y-8=0।"
     },
     {
-      "id": "distance_midpoint_slope_q54",
-      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q54",
+      "question": "GATE स्तर: एक समकोण त्रिभुज के vertices A(0,0), B(5,0), C(0,12) हैं। hypotenuse BC की length distance formula से ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "60",
+        "17",
+        "7",
+        "13"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "BC = √[(5-0)² + (0-12)²] = √[25+144] = √169 = 13 units। यह Pythagoras triplet (5,12,13) है।"
     },
     {
-      "id": "distance_midpoint_slope_q55",
-      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "id": "math_distance_midpoint_slope_lines_q55",
+      "question": "GATE स्तर: बिंदु (x, y) समान दूरी पर बिंदु A(3,6) और B(-3,4) से हैं। इस locus का equation ज्ञात करें (perpendicular bisector विधि से)।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + y = 5",
+        "3x + y - 5 = 0",
+        "3x - y = 5",
+        "x - 3y = 5"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "PA = PB शर्त से: (x-3)²+(y-6)² = (x+3)²+(y-4)²। विस्तार करने पर: -6x+9-12y+36 = 6x+9-8y+16 ⇒ -12x-4y+20=0 ⇒ 3x+y-5=0।"
     },
     {
-      "id": "distance_midpoint_slope_q56",
-      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "id": "math_distance_midpoint_slope_lines_q56",
+      "question": "GATE स्तर: line ऐसी है कि वह बिंदु (2,3) से गुजरती है और x-अक्ष व y-अक्ष पर बराबर परंतु विपरीत चिन्ह वाले intercepts बनाती है। इसका equation ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + y - 5 = 0",
+        "x - y + 1 = 0",
+        "x - y - 1 = 0",
+        "2x - y - 1 = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Intercepts बराबर परंतु विपरीत चिन्ह के हों तो line x/a + y/(-a) = 1 अर्थात x - y = a रूप की होगी। बिंदु (2,3) रखने पर: 2-3 = a ⇒ a = -1। अतः x - y = -1 ⇒ x - y + 1 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q57",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q57",
+      "question": "GATE स्तर: line 4x + 3y = 12 पर origin से डाले गए perpendicular की length ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "12/5",
+        "4/5",
+        "3/5",
+        "5/12"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Perpendicular distance formula: d = |a(0)+b(0)+c|/√(a²+b²) जहाँ line को 4x+3y-12=0 लिखें। d = |0+0-12|/√(16+9) = 12/5 units।"
     },
     {
-      "id": "distance_midpoint_slope_q58",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_distance_midpoint_slope_lines_q58",
+      "question": "GATE स्तर: चार बिंदु A(1,2), B(4,2), C(4,6), D(1,6) से बना चतुर्भुज ABCD किस प्रकार का है (slopes व distances जांचकर)?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अनियमित चतुर्भुज",
+        "Rhombus",
+        "Trapezium",
+        "Rectangle"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "AB व CD horizontal (slope 0) हैं और BC व AD vertical (slope undefined) हैं, अतः सभी कोण 90° हैं। AB=3, BC=4, CD=3, AD=4 — सम्मुख भुजाएं बराबर हैं। यह Rectangle है।"
     },
     {
-      "id": "distance_midpoint_slope_q59",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_distance_midpoint_slope_lines_q59",
+      "question": "JEE Mains स्तर: line 2x - 3y = 6 पर स्थित बिंदुओं में से कौन सा बिंदु line को संतुष्ट करता है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(3, 0) को छोड़कर सभी असंतुष्ट",
+        "(2, 6)",
+        "(0, 3)",
+        "(6, 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "बिंदु (6,2) को line में रखें: 2(6)-3(2) = 12-6 = 6, यह समीकरण को संतुष्ट करता है। शेष विकल्प (2,6): 4-18=-14≠6 और (0,3): 0-9=-9≠6, संतुष्ट नहीं करते।"
     },
     {
-      "id": "distance_midpoint_slope_q60",
-      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "id": "math_distance_midpoint_slope_lines_q60",
+      "question": "JEE Mains स्तर: यदि line x-अक्ष के साथ 60° का angle बनाती है, तो उसका slope क्या होगा?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "√3",
+        "1/√3",
+        "-√3",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "slope m = tanθ = tan60° = √3।"
     },
     {
-      "id": "distance_midpoint_slope_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "id": "math_distance_midpoint_slope_lines_q61",
+      "question": "JEE Mains स्तर: बिंदु (2,3) और (4,7) को मिलाने वाला line segment, बढ़ाने पर y-अक्ष से किस बिंदु पर मिलता है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(0, 5)",
+        "(0, 1)",
+        "(0, -1)",
+        "(0, -5)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "slope m = (7-3)/(4-2) = 2। Equation: y-3 = 2(x-2) ⇒ y = 2x - 1। जब x=0, y = -1। अतः बिंदु (0,-1)।"
     },
     {
-      "id": "distance_midpoint_slope_q62",
-      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "id": "math_distance_midpoint_slope_lines_q62",
+      "question": "JEE Mains स्तर: line segment का एक end point (2,-1) है और midpoint (5,3) है। दूसरे end point के coordinates ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(7, 8)",
+        "(3.5, 1)",
+        "(8, 7)",
+        "(-1, 7)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Midpoint formula से: 5 = (2+x₂)/2 ⇒ x₂ = 8। 3 = (-1+y₂)/2 ⇒ y₂ = 7। अतः दूसरा end point (8,7) है।"
     },
     {
-      "id": "distance_midpoint_slope_q63",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "id": "math_distance_midpoint_slope_lines_q63",
+      "question": "JEE Mains स्तर: एक line x-अक्ष को (4,0) पर और y-अक्ष को (0,-3) पर काटती है। इस line का equation ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3x - 4y + 12 = 0",
+        "3x + 4y - 12 = 0",
+        "4x - 3y - 12 = 0",
+        "3x - 4y - 12 = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Intercept form: x/4 + y/(-3) = 1 ⇒ 3x - 4y = 12 ⇒ 3x - 4y - 12 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q64",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q64",
+      "question": "board स्तर: बिंदु (5, 2), (2, -2), और (-2, 1) से बने त्रिभुज की भुजाओं AB और BC की length की तुलना करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AB = BC = 5 (isosceles त्रिभुज)",
+        "AB > BC",
+        "AB < BC",
+        "AB और BC की length ज्ञात नहीं हो सकती"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "AB = √[(5-2)²+(2+2)²] = √[9+16] = 5। BC = √[(2+2)²+(-2-1)²] = √[16+9] = 5। AB=BC=5, अतः यह isosceles त्रिभुज है।"
     },
     {
-      "id": "distance_midpoint_slope_q65",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "id": "math_distance_midpoint_slope_lines_q65",
+      "question": "board स्तर: यदि तीन बिंदु A, B, C इस प्रकार हैं कि AB + BC = AC, तो बिंदु B के बारे में क्या कहा जा सकता है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "B लम्ब समद्विभाजक पर है",
+        "B त्रिभुज का centroid है",
+        "B, A और C के बीच स्थित है (collinear)",
+        "कुछ नहीं कहा जा सकता"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब AB + BC = AC होता है, तो तीनों बिंदु एक ही सीधी रेखा पर होते हैं और B, A और C के बीच स्थित होता है।"
     },
     {
-      "id": "distance_midpoint_slope_q66",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_distance_midpoint_slope_lines_q66",
+      "question": "board स्तर: line 7x - y = 5 का slope क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/7",
+        "-7",
+        "7",
+        "-1/7"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "7x - y = 5 ⇒ y = 7x - 5, slope m = 7।"
     },
     {
-      "id": "distance_midpoint_slope_q67",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के मुख्य characteristics क्या हैं?",
+      "id": "math_distance_midpoint_slope_lines_q67",
+      "question": "board स्तर: बिंदु (-1, -1) और (2, 3) के बीच की दूरी क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "4",
+        "5",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "d = √[(2-(-1))² + (3-(-1))²] = √[9+16] = √25 = 5।"
     },
     {
-      "id": "distance_midpoint_slope_q68",
-      "question": "Distance, Midpoint, Slope & Equations of Lines के लिए सूत्र क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q68",
+      "question": "board स्तर: line y - 3 = 2(x - 1) को general form ax+by+c=0 में लिखें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x + y - 1 = 0",
+        "2x - y + 1 = 0",
+        "2x - y - 1 = 0",
+        "x - 2y + 5 = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "y - 3 = 2x - 2 ⇒ y = 2x + 1 ⇒ 2x - y + 1 = 0।"
     },
     {
-      "id": "distance_midpoint_slope_q69",
-      "question": "वास्तविक जीवन में Distance, Midpoint, Slope & Equations of Lines का उदाहरण क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q69",
+      "question": "board स्तर: बिंदु (3,3) और origin के बीच की दूरी क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3√2",
+        "6",
+        "9",
+        "3"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "d = √[(3-0)²+(3-0)²] = √[9+9] = √18 = 3√2।"
     },
     {
-      "id": "distance_midpoint_slope_q70",
-      "question": "यह किस प्रकार का Distance, Midpoint, Slope & Equations of Lines है?",
+      "id": "math_distance_midpoint_slope_lines_q70",
+      "question": "board स्तर: line 2y = 6 का equation किस प्रकार का है और slope क्या है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Vertical line, slope undefined",
+        "Horizontal line, slope = 0",
+        "y=3x, slope=3",
+        "इनमें से कोई नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "2y=6 ⇒ y=3, यह x-अक्ष के समांतर horizontal line है जिसका slope 0 होता है।"
     },
     {
-      "id": "distance_midpoint_slope_q71",
-      "question": "यह numerical problem Distance, Midpoint, Slope & Equations of Lines पर आधारित है:",
+      "id": "math_distance_midpoint_slope_lines_q71",
+      "question": "GATE स्तर: चतुर्भुज के diagonals के midpoint बराबर होने पर यह सिद्ध होता है कि चतुर्भुज है:",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Parallelogram",
+        "Rectangle",
+        "Square",
+        "Trapezium"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यह एक ज्ञात property है — यदि किसी चतुर्भुज के diagonals एक-दूसरे को समद्विभाजित करते हैं (यानी midpoint बराबर है), तो वह चतुर्भुज parallelogram होता है।"
     },
     {
-      "id": "distance_midpoint_slope_q72",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का औद्योगिक महत्व क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q72",
+      "question": "GATE स्तर: line 3x + 4y = 12 के x-अक्ष व y-अक्ष के साथ बने त्रिभुज का क्षेत्रफल ज्ञात करें (area = (1/2)|a×b|)।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 sq units",
+        "12 sq units",
+        "3 sq units",
+        "4 sq units"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "x-intercept a=4, y-intercept b=3। Area = (1/2)×a×b = (1/2)×4×3 = 6 sq units।"
     },
     {
-      "id": "distance_midpoint_slope_q73",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_distance_midpoint_slope_lines_q73",
+      "question": "GATE स्तर: दो बिंदु P(1,1) व Q(9,3) को मिलाने वाली line को P से शुरू करते हुए 1:3 के ratio में विभाजित करने वाला बिंदु ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(5, 2)",
+        "(7, 2.5)",
+        "(3, 1.5)",
+        "(2, 1.25)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Section formula: बिंदु = ((m·x₂+n·x₁)/(m+n), (m·y₂+n·y₁)/(m+n)) जहाँ m:n=1:3। x = (1×9+3×1)/4 = 12/4 = 3। y = (1×3+3×1)/4 = 6/4 = 1.5। अतः बिंदु (3, 1.5)।"
     },
     {
-      "id": "distance_midpoint_slope_q74",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_distance_midpoint_slope_lines_q74",
+      "question": "GATE स्तर: line x cos60° + y sin60° = 4 (normal form) से perpendicular distance from origin (p) तथा normal का angle (α) क्या हैं?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "p = 2, α = 30°",
+        "p = 4, α = 60°",
+        "p = 4, α = 30°",
+        "p = 8, α = 60°"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Normal form xcosα + ysinα = p में सीधे p perpendicular distance देता है और α वह angle है जो normal, x-अक्ष के साथ बनाता है। यहाँ p=4, α=60°।"
     },
     {
-      "id": "distance_midpoint_slope_q75",
-      "question": "Distance, Midpoint, Slope & Equations of Lines को कैसे लागू किया जाता है?",
+      "id": "math_distance_midpoint_slope_lines_q75",
+      "question": "GATE स्तर: line 5x + 12y = 60 और बिंदु (7,2) के बीच perpendicular distance ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "60/13",
+        "1/13",
+        "5/13",
+        "12/13"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Line को general form में लिखें: 5x+12y-60=0। d = |5(7)+12(2)-60|/√(25+144) = |35+24-60|/13 = |-1|/13 = 1/13 units।"
     },
     {
-      "id": "distance_midpoint_slope_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Distance, Midpoint, Slope & Equations of Lines' के संदर्भ में:",
+      "id": "math_distance_midpoint_slope_lines_q76",
+      "question": "JEE Mains स्तर: line xy-plane में बिंदु (1,2) और (3,2) से गुजरती है। यह किस प्रकार की line है और x-अक्ष से कौन सा angle बनाती है?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Vertical line, angle = 90°",
+        "Horizontal line, angle = 0°",
+        "45° angle की line",
+        "60° angle की line"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "दोनों बिंदुओं का y-coordinate समान (2) है, अतः यह horizontal line है (slope=0) जो x-अक्ष के साथ 0° का angle बनाती है।"
     },
     {
-      "id": "distance_midpoint_slope_q77",
-      "question": "यदि x = 5 है, तो Distance, Midpoint, Slope & Equations of Lines का मान क्या होगा?",
+      "id": "math_distance_midpoint_slope_lines_q77",
+      "question": "JEE Mains स्तर: line L₁: y=x+1 और L₂: y=-x+5 का intersection point ज्ञात करें।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(4, 1)",
+        "(3, 2)",
+        "(1, 4)",
+        "(2, 3)"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दोनों को बराबर करें: x+1 = -x+5 ⇒ 2x = 4 ⇒ x=2, y = 2+1 = 3। अतः intersection point (2,3)।"
     },
     {
-      "id": "distance_midpoint_slope_q78",
-      "question": "Distance, Midpoint, Slope & Equations of Lines का practical application कहां होता है?",
+      "id": "math_distance_midpoint_slope_lines_q78",
+      "question": "JEE Mains स्तर: line ax+by=1, origin से गुजरने वाली किस शर्त पर होगी?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह असंभव है (origin रखने पर 0=1 मिलता है)",
+        "a=b होने पर",
+        "a=0 होने पर",
+        "b=0 होने पर"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि line origin से गुजरे तो (0,0) संतुष्ट करना चाहिए: a(0)+b(0)=1 ⇒ 0=1 जो असंभव है। अतः यह line कभी origin से नहीं गुजर सकती जब तक RHS शून्य न हो।"
     },
     {
-      "id": "distance_midpoint_slope_q79",
-      "question": "'Distance, Midpoint, Slope & Equations of Lines' की परिभाषा क्या है?",
+      "id": "math_distance_midpoint_slope_lines_q79",
+      "question": "JEE Mains स्तर: line के दो बिंदु A(2,-3) व B(-4,5) हैं। AB को बढ़ाने पर वह line x-अक्ष को किस बिंदु पर काटेगी?",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(-0.25, 0)",
+        "(0.25, 0)",
+        "(1, 0)",
+        "(-1, 0)"
       ],
       "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "slope m = (5-(-3))/(-4-2) = 8/-6 = -4/3। Equation: y+3 = (-4/3)(x-2)। y=0 रखें: 3 = (-4/3)(x-2) ⇒ x-2 = -9/4 ⇒ x = -1/4 = -0.25। अतः बिंदु (-0.25, 0)।"
     },
     {
-      "id": "distance_midpoint_slope_q80",
-      "question": "Distance, Midpoint, Slope & Equations of Lines की गणना करें:",
+      "id": "math_distance_midpoint_slope_lines_q80",
+      "question": "JEE Mains स्तर: एक समलंब (trapezium) के vertices A(0,0), B(6,0), C(4,3), D(1,3) हैं। slope(AB) और slope(CD) की तुलना करके सिद्ध करें कि AB ∥ CD, तथा AB व CD की length बताएं।",
       "options": [
-        "विकल्प A: Distance, Midpoint, Slope & Equations of Lines से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AB व CD परस्पर लंब हैं",
+        "slope(AB)=slope(CD)=0; AB=6, CD=3",
+        "AB व CD की length बराबर है (parallelogram)",
+        "इनमें कोई संबंध नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Distance, Midpoint, Slope & Equations of Lines के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "slope(AB) = (0-0)/(6-0) = 0, slope(CD) = (3-3)/(1-4) = 0। दोनों slopes 0 हैं अतः AB ∥ CD। AB की length = √[(6-0)²+0²] = 6 units, CD = √[(1-4)²+0²] = 3 units। असमान होने से यह trapezium है, parallelogram नहीं।"
     }
   ]
 }

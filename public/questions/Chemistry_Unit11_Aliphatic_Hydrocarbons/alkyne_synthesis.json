@@ -5,964 +5,964 @@
   "topicName": "Synthesis of Alkynes",
   "questions": [
     {
-      "id": "alkyne_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Synthesis of Alkynes' के संदर्भ में:",
+      "id": "chem_alkyne_synthesis_q1",
+      "question": "Calcium carbide (CaC2) की जल के साथ अभिक्रिया से कौन-सी alkyne बनती है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Acetylene (ethyne)",
+        "Propyne",
+        "Butyne",
+        "Methane"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "CaC2 + 2H2O → Ca(OH)2 + C2H2 (acetylene)। यह industrial method है acetylene बनाने का, जिसमें calcium carbide का जल-अपघटन (hydrolysis) होता है। Ca(OH)2 (calcium hydroxide) side product के रूप में बनता है। Propyne, butyne या methane इस अभिक्रिया से नहीं बनते क्योंकि CaC2 की संरचना सिर्फ दो carbon triple bond वाला carbide ion (C2^2-) देती है।"
     },
     {
-      "id": "alkyne_q2",
-      "question": "यदि x = 5 है, तो Synthesis of Alkynes का मान क्या होगा?",
+      "id": "chem_alkyne_synthesis_q2",
+      "question": "Calcium carbide में carbon किस रूप में उपस्थित होता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C^4- ion",
+        "C4^4- ion",
+        "C2^2- (carbide ion, acetylide ion)",
+        "CO3^2- ion"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Calcium carbide (CaC2) में carbon, C2^2- (dicarbide या acetylide ion) के रूप में मौजूद होता है, जिसमें दो carbon atoms triple bond से जुड़े होते हैं। जल के साथ अभिक्रिया करने पर यह C2^2- ion, acetylene (HC≡CH) में convert हो जाता है क्योंकि प्रत्येक carbon को एक-एक H मिल जाता है। C^4- (methanide ion, जैसे Al4C3 में पाया जाता है) मीथेन देता है, इसलिए यह calcium carbide में उपस्थित carbon की सही अवस्था नहीं है। C4^4- और CO3^2- ions भी carbide में उपस्थित नहीं होते।"
     },
     {
-      "id": "alkyne_q3",
-      "question": "Synthesis of Alkynes का practical application कहां होता है?",
+      "id": "chem_alkyne_synthesis_q3",
+      "question": "Vicinal dihalide से alkyne बनाने के लिए dehalogenation में किस reagent का प्रयोग होता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Conc. H2SO4",
+        "Alcoholic KOH",
+        "Aqueous NaOH",
+        "Zn dust (zinc dust, alcohol में गर्म करके)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Vicinal dihalides (जिनमें दो halogen atoms adjacent carbons पर हों) से alkyne बनाने के लिए उन्हें Zn dust के साथ alcohol में गर्म किया जाता है। इस अभिक्रिया में Zn दोनों halogen atoms को हटा देता है (dehalogenation) और triple bond बनता है। Alcoholic KOH का उपयोग dehydrohalogenation (HX हटाने) के लिए होता है, न कि dehalogenation के लिए। Conc. H2SO4 और aqueous NaOH इस अभिक्रिया में प्रयुक्त नहीं होते।"
     },
     {
-      "id": "alkyne_q4",
-      "question": "'Synthesis of Alkynes' की परिभाषा क्या है?",
+      "id": "chem_alkyne_synthesis_q4",
+      "question": "1,2-dibromoethane को Zn dust के साथ गर्म करने पर कौन-सा उत्पाद प्राप्त होता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethene",
+        "Ethane",
+        "Ethanol",
+        "Ethyne (acetylene)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "1,2-dibromoethane (CH2Br-CH2Br) एक vicinal dihalide है। जब इसे Zn dust के साथ गर्म किया जाता है, तो दोनों Br atoms हट जाते हैं (dehalogenation) और दो carbon atoms के बीच triple bond बन जाता है, जिससे ethyne (HC≡CH) प्राप्त होता है। ZnBr2 side product के रूप में बनता है। यह vicinal dihalide से alkyne बनाने की standard method है।"
     },
     {
-      "id": "alkyne_q5",
-      "question": "Synthesis of Alkynes की गणना करें:",
+      "id": "chem_alkyne_synthesis_q5",
+      "question": "Alkyl halide से alkyne बनाने के लिए alcoholic KOH के साथ अभिक्रिया को क्या कहते हैं?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Hydrogenation",
+        "Hydrohalogenation",
+        "Dehalogenation",
+        "Dehydrohalogenation (β-elimination)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब geminal या vicinal dihalide (या alkyl halide) alcoholic KOH के साथ अभिक्रिया करता है, तो HX (hydrogen halide) elimination होता है — इसे dehydrohalogenation या β-elimination कहते हैं। दो बार elimination होने पर triple bond बन जाता है और alkyne प्राप्त होती है। Dehalogenation में दोनों halogen atoms सीधे हटते हैं (जैसे Zn dust से), न कि HX के रूप में।"
     },
     {
-      "id": "alkyne_q6",
-      "question": "Synthesis of Alkynes का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_alkyne_synthesis_q6",
+      "question": "1,1-dichloroethane (geminal dihalide) से alcoholic KOH द्वारा dehydrohalogenation करने पर क्या बनता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethyne (acetylene)",
+        "Ethene",
+        "Ethanol",
+        "Chloroethene"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1,1-dichloroethane (CH3-CHCl2) geminal dihalide है, इसमें दोनों Cl atoms एक ही carbon पर हैं। Excess alcoholic KOH के साथ दो बार HCl के elimination से पहले vinyl chloride (chloroethene) बनता है और फिर दूसरी बार elimination से ethyne (HC≡CH) प्राप्त होता है। यह double dehydrohalogenation की classic विधि है geminal dihalides से alkyne बनाने की।"
     },
     {
-      "id": "alkyne_q7",
-      "question": "'Synthesis of Alkynes' के मुख्य characteristics क्या हैं?",
+      "id": "chem_alkyne_synthesis_q7",
+      "question": "Vicinal dihalide और geminal dihalide में मुख्य अंतर क्या है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Vicinal में halogens adjacent carbons पर, geminal में same carbon पर होते हैं",
+        "दोनों में कोई अंतर नहीं है",
+        "Vicinal में halogens same carbon पर, geminal में adjacent carbons पर होते हैं",
+        "Vicinal केवल aromatic compounds में पाए जाते हैं"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Vicinal dihalides में दो halogen atoms दो adjacent (पास-पास वाले) carbon atoms पर होते हैं (जैसे CH2Br-CH2Br), जबकि geminal dihalides में दोनों halogen atoms एक ही carbon atom पर होते हैं (जैसे CH3-CHCl2)। दोनों प्रकार से alkyne synthesis संभव है परन्तु reagent और mechanism अलग होते हैं — vicinal के लिए Zn dust (dehalogenation) और geminal/vicinal दोनों के लिए alcoholic KOH (dehydrohalogenation) उपयोग होता है।"
     },
     {
-      "id": "alkyne_q8",
-      "question": "Synthesis of Alkynes के लिए सूत्र क्या है?",
+      "id": "chem_alkyne_synthesis_q8",
+      "question": "Calcium carbide बनाने के लिए industrial method में CaO को किसके साथ गर्म किया जाता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Water के साथ",
+        "Coke (कार्बन) के साथ electric furnace में",
+        "NaOH के साथ",
+        "H2SO4 के साथ"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Industrial method में calcium oxide (CaO) को coke (carbon) के साथ electric furnace में लगभग 2000°C पर गर्म किया जाता है: CaO + 3C → CaC2 + CO। इस प्रकार calcium carbide प्राप्त होता है, जिसे फिर जल के साथ अभिक्रिया करा कर acetylene बनाया जाता है। यह acetylene बनाने की classic industrial route है।"
     },
     {
-      "id": "alkyne_q9",
-      "question": "वास्तविक जीवन में Synthesis of Alkynes का उदाहरण क्या है?",
+      "id": "chem_alkyne_synthesis_q9",
+      "question": "Acetylene की औद्योगिक (industrial) तैयारी में calcium carbide विधि के अलावा कौन-सी अन्य विधि प्रचलित है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Fermentation",
+        "NaCl का electrolysis",
+        "Methane का partial combustion/pyrolysis",
+        "Haber process"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Modern industrial acetylene production में methane (natural gas) का partial oxidation या pyrolysis (उच्च ताप पर thermal cracking) एक महत्वपूर्ण विधि है: 2CH4 → C2H2 + 3H2 (उच्च तापमान पर)। यह calcium carbide विधि की तुलना में अधिक economical मानी जाती है क्योंकि यह प्राकृतिक गैस पर आधारित है। NaCl electrolysis, fermentation और Haber process का acetylene निर्माण से कोई संबंध नहीं है।"
     },
     {
-      "id": "alkyne_q10",
-      "question": "यह किस प्रकार का Synthesis of Alkynes है?",
+      "id": "chem_alkyne_synthesis_q10",
+      "question": "1,2-dibromopropane को alcoholic KOH के साथ गर्म करने पर कौन-सी alkyne बनती है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethyne",
+        "Propyne",
+        "Butyne",
+        "Propene"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "1,2-dibromopropane (CH3-CHBr-CH2Br) एक vicinal dihalide है जिसमें 3 carbon atoms हैं। Excess alcoholic KOH के साथ double dehydrohalogenation होने पर दो बार HBr elimination होता है और triple bond बनता है, जिससे propyne (CH3-C≡CH) प्राप्त होता है। तीन carbon atoms होने के कारण उत्पाद propyne (न कि ethyne) है।"
     },
     {
-      "id": "alkyne_q11",
-      "question": "यह numerical problem Synthesis of Alkynes पर आधारित है:",
+      "id": "chem_alkyne_synthesis_q11",
+      "question": "निम्न में से कौन-सा reagent केवल elimination (dehydrohalogenation) के लिए उपयुक्त है, dehalogenation के लिए नहीं?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Zn dust",
+        "Zn/Cu couple",
+        "Alcoholic KOH",
+        "Zn-Hg amalgam"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Alcoholic KOH एक strong base है जो β-hydrogen को हटाकर HX (dehydrohalogenation) elimination करता है। यह dihalide से HX हटाता है, halogen-halogen bond नहीं तोड़ता। इसके विपरीत, Zn dust, Zn/Cu couple, और Zn-Hg amalgam जैसे metals vicinal dihalides से सीधे दोनों halogen atoms को हटाते हैं (dehalogenation), जिससे triple bond बनता है।"
     },
     {
-      "id": "alkyne_q12",
-      "question": "Synthesis of Alkynes का औद्योगिक महत्व क्या है?",
+      "id": "chem_alkyne_synthesis_q12",
+      "question": "Acetylene (ethyne) की geometry क्या है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Linear (रेखीय), sp hybridized carbons",
+        "Tetrahedral, sp3 hybridized carbons",
+        "Bent, sp3d hybridized carbons",
+        "Trigonal planar, sp2 hybridized carbons"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Ethyne (HC≡CH) में प्रत्येक carbon atom sp hybridized होता है, जिसमें बॉन्ड angle 180° होता है, इसलिए यह पूर्णतः linear (रेखीय) अणु है। Triple bond में एक sigma bond और दो pi bonds होते हैं। sp2 hybridization alkenes में और sp3 hybridization alkanes में पाया जाता है, इसलिए options B, C, D गलत हैं।"
     },
     {
-      "id": "alkyne_q13",
-      "question": "'Synthesis of Alkynes' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_alkyne_synthesis_q13",
+      "question": "Ethylidene chloride (CH3CHCl2) को alcoholic KOH के साथ अधिक मात्रा में गर्म करने पर क्या बनता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethanal",
+        "Ethyne",
+        "Ethene",
+        "Vinyl alcohol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Ethylidene chloride (CH3-CHCl2, geminal dihalide) को excess alcoholic KOH के साथ गर्म करने पर दो क्रमिक dehydrohalogenation reactions होती हैं: पहले HCl हटने से vinyl chloride (CH2=CHCl) बनता है, फिर दूसरी बार HCl हटने से ethyne (HC≡CH) बनता है। यह geminal dihalide से alkyne बनाने की standard method है।"
     },
     {
-      "id": "alkyne_q14",
-      "question": "Synthesis of Alkynes की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_alkyne_synthesis_q14",
+      "question": "Acetylene gas का प्रयोग किस औद्योगिक कार्य में सबसे अधिक होता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Oxy-acetylene welding (धातु काटने और जोड़ने में)",
+        "Fertilizer उत्पादन में",
+        "Textile dyeing में",
+        "Photography में"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Acetylene (ethyne) की combustion से बहुत अधिक ऊष्मा उत्पन्न होती है (लगभग 3000°C तक flame temperature), इसलिए इसे oxygen के साथ मिलाकर oxy-acetylene welding और cutting torch में धातु काटने और जोड़ने के लिए प्रयोग किया जाता है। Fertilizer, textile dyeing और photography में acetylene का सीधा उपयोग नहीं होता।"
     },
     {
-      "id": "alkyne_q15",
-      "question": "Synthesis of Alkynes को कैसे लागू किया जाता है?",
+      "id": "chem_alkyne_synthesis_q15",
+      "question": "Vicinal dihalide से alkyne बनाने की अभिक्रिया में Zn dust किस प्रकार कार्य करता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह दोनों halogen atoms को हटाकर ZnX2 बनाता है (reducing agent)",
+        "यह केवल एक halogen को हटाता है",
+        "यह halogen atoms को oxidize करता है",
+        "यह hydrogen atoms जोड़ता है"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Zn dust एक reducing agent के रूप में कार्य करता है — यह vicinal dihalide के दोनों carbon-halogen bonds से halogen atoms को हटाकर zinc halide (ZnX2) बनाता है और दो carbon atoms के बीच triple bond स्थापित होता है (dehalogenation)। यह एक बार में दोनों halogens को हटाता है, इसलिए single elimination में ही alkyne बन जाता है।"
     },
     {
-      "id": "alkyne_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Synthesis of Alkynes' के संदर्भ में:",
+      "id": "chem_alkyne_synthesis_q16",
+      "question": "किस प्रकार के dihalide से Zn dust द्वारा dehalogenation करके सीधे alkyne प्राप्त की जा सकती है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Geminal dihalide (जैसे 1,1-dichloroethane)",
+        "Allylic halide",
+        "Vicinal dihalide (जैसे 1,2-dibromoethane)",
+        "Aryl halide"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Vicinal dihalides (जिनमें दोनों halogens adjacent carbons पर हों, जैसे 1,2-dibromoethane) से Zn dust के साथ dehalogenation करने पर सीधे triple bond बनता है और alkyne प्राप्त होती है। Geminal dihalides (एक ही carbon पर दोनों halogens) से Zn dust dehalogenation उपयुक्त नहीं है क्योंकि इसमें adjacent carbon से halogen हटाना संभव नहीं। Geminal dihalides के लिए alcoholic KOH (dehydrohalogenation) उपयुक्त विधि है।"
     },
     {
-      "id": "alkyne_q17",
-      "question": "यदि x = 5 है, तो Synthesis of Alkynes का मान क्या होगा?",
+      "id": "chem_alkyne_synthesis_q17",
+      "question": "निम्न में से कौन-सी अभिक्रिया 'Kolbe electrolysis' से संबंधित नहीं होकर पारंपरिक alkyne synthesis का हिस्सा है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Calcium carbide का जल-अपघटन",
+        "Sodium acetate का electrolysis",
+        "Wurtz reaction",
+        "Friedel-Crafts reaction"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Calcium carbide (CaC2) का जल-अपघटन (hydrolysis) acetylene बनाने की classical/traditional विधि है: CaC2 + 2H2O → Ca(OH)2 + C2H2। Sodium acetate का electrolysis, Wurtz reaction और Friedel-Crafts reaction अन्य प्रकार की organic अभिक्रियाएँ हैं, जो सीधे इस topic (vicinal dihalides/dehalogenation से alkyne synthesis) से संबंधित नहीं हैं।"
     },
     {
-      "id": "alkyne_q18",
-      "question": "Synthesis of Alkynes का practical application कहां होता है?",
+      "id": "chem_alkyne_synthesis_q18",
+      "question": "1,1,2,2-tetrabromoethane से alkyne बनाने के लिए किस reagent का उपयोग किया जा सकता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल dilute HCl",
+        "केवल जल",
+        "Zn dust (दो चरणों में दोनों जोड़ी halogens हटाकर)",
+        "केवल NaCl"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "1,1,2,2-tetrabromoethane (CHBr2-CHBr2) में चार Br atoms होते हैं (दो-दो प्रत्येक carbon पर)। Zn dust के साथ गर्म करने पर क्रमिक रूप से दोनों जोड़ी adjacent halogens हट जाती हैं (double dehalogenation), जिससे अंततः triple bond बनता है और ethyne (HC≡CH) प्राप्त होता है। Dilute HCl, जल और NaCl इस अभिक्रिया में उपयुक्त reagents नहीं हैं।"
     },
     {
-      "id": "alkyne_q19",
-      "question": "'Synthesis of Alkynes' की परिभाषा क्या है?",
+      "id": "chem_alkyne_synthesis_q19",
+      "question": "Ethyne के औद्योगिक उत्पादन में calcium carbide विधि की एक प्रमुख सीमा (limitation) क्या है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह विधि केवल gaseous halides के लिए काम करती है",
+        "इसमें उच्च ऊर्जा खपत वाली electric furnace की आवश्यकता होती है",
+        "इससे केवल alkenes बनते हैं",
+        "यह विधि जल का उपयोग नहीं करती"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Calcium carbide विधि में CaO और coke को electric furnace में लगभग 2000°C पर गर्म करना पड़ता है, जिससे बहुत अधिक विद्युत ऊर्जा खर्च होती है। यही कारण है कि आधुनिक उद्योगों में methane pyrolysis जैसी अधिक economical विधियों को प्राथमिकता दी जाती है। Options B, C, D गलत/असंगत statements हैं।"
     },
     {
-      "id": "alkyne_q20",
-      "question": "Synthesis of Alkynes की गणना करें:",
+      "id": "chem_alkyne_synthesis_q20",
+      "question": "Alcoholic KOH के स्थान पर aqueous KOH प्रयोग करने पर dihalide से मुख्यतः क्या प्राप्त होता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Alkyne (समान उत्पाद)",
+        "Alkane",
+        "Alcohol (substitution product, elimination की जगह)",
+        "कोई अभिक्रिया नहीं होती"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Aqueous KOH में OH- ion एक अच्छा nucleophile होता है और substitution (SN reaction) को प्राथमिकता देता है, जिससे alkyl halide से alcohol बनता है। इसके विपरीत, alcoholic KOH में ethoxide ion strong base के रूप में कार्य करता है और β-elimination (dehydrohalogenation) को प्राथमिकता देकर alkyne/alkene बनाता है। इसलिए alkyne synthesis के लिए हमेशा alcoholic KOH प्रयोग किया जाता है, aqueous नहीं।"
     },
     {
-      "id": "alkyne_q21",
-      "question": "Synthesis of Alkynes का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_alkyne_synthesis_q21",
+      "question": "Ethyne में कितने sigma (σ) और pi (π) बॉन्ड उपस्थित होते हैं?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3 sigma bonds और 2 pi bonds",
+        "2 sigma bonds और 3 pi bonds",
+        "5 sigma bonds और 0 pi bonds",
+        "1 sigma bond और 4 pi bonds"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Ethyne (HC≡CH) में कुल 3 sigma bonds (दो C-H sigma bonds और एक C-C sigma bond) और 2 pi bonds (C≡C त्रिबंध में) होते हैं। Triple bond हमेशा 1 sigma + 2 pi bonds से मिलकर बनता है। यही कारण है कि alkynes, alkenes (1 pi bond) से अधिक unsaturated होते हैं।"
     },
     {
-      "id": "alkyne_q22",
-      "question": "'Synthesis of Alkynes' के मुख्य characteristics क्या हैं?",
+      "id": "chem_alkyne_synthesis_q22",
+      "question": "2,3-dibromobutane से Zn dust द्वारा dehalogenation करने पर कौन-सी alkyne प्राप्त होती है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1-Butyne",
+        "Ethyne",
+        "Propyne",
+        "2-Butyne (CH3-C≡C-CH3)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "2,3-dibromobutane (CH3-CHBr-CHBr-CH3) एक vicinal dihalide है जिसमें Br atoms carbon 2 और 3 पर हैं। Zn dust के साथ dehalogenation से triple bond carbon 2 और 3 के बीच बनता है, जिससे 2-butyne (CH3-C≡C-CH3) प्राप्त होता है। यह एक symmetrical internal alkyne है।"
     },
     {
-      "id": "alkyne_q23",
-      "question": "Synthesis of Alkynes के लिए सूत्र क्या है?",
+      "id": "chem_alkyne_synthesis_q23",
+      "question": "Alkyne synthesis में 'double dehydrohalogenation' शब्द का क्या अर्थ है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "एक साथ दो अलग molecules से हाइड्रोजन निकलना",
+        "केवल हाइड्रोजन का addition होना",
+        "Halogen का halogen से replacement होना",
+        "Dihalide से क्रमिक रूप से दो बार HX का elimination होना"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Double dehydrohalogenation का अर्थ है कि dihalide (geminal या vicinal) से क्रमिक रूप से दो बार HX (hydrogen halide) का elimination होता है — पहली बार alkene/vinyl halide बनता है, और दूसरी बार triple bond बनकर alkyne प्राप्त होती है। यह प्रक्रिया alcoholic KOH के excess मात्रा और गर्म करने पर होती है।"
     },
     {
-      "id": "alkyne_q24",
-      "question": "वास्तविक जीवन में Synthesis of Alkynes का उदाहरण क्या है?",
+      "id": "chem_alkyne_synthesis_q24",
+      "question": "निम्न में से कौन-सा statement acetylene के भौतिक गुणों के संदर्भ में सही है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह एक तरल है सामान्य ताप पर",
+        "यह रंगहीन गैस है और शुद्ध रूप में लगभग गंधहीन होती है",
+        "यह ठोस अवस्था में पाया जाने वाला यौगिक है",
+        "यह जल में अत्यंत घुलनशील है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Acetylene (ethyne) सामान्य ताप और दाब पर रंगहीन गैस है। शुद्ध acetylene वास्तव में गंधहीन होती है, परन्तु impurities (जैसे phosphine) के कारण commercial acetylene में हल्की गंध होती है। यह जल में कम घुलनशील है और सामान्य परिस्थितियों में गैस अवस्था में रहती है, न कि तरल या ठोस।"
     },
     {
-      "id": "alkyne_q25",
-      "question": "यह किस प्रकार का Synthesis of Alkynes है?",
+      "id": "chem_alkyne_synthesis_q25",
+      "question": "1-bromopropane (मात्र एक halogen वाला monohalide) से alcoholic KOH द्वारा elimination करने पर क्या प्राप्त होगा, और क्यों यह alkyne नहीं है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1,2-dibromopropane बनेगा",
+        "Propyne बनेगा",
+        "Propane बनेगा",
+        "Propene (alkene) बनेगा, alkyne नहीं क्योंकि केवल एक HX elimination संभव है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Monohalide (जिसमें केवल एक halogen atom है, जैसे 1-bromopropane) से alcoholic KOH द्वारा केवल एक बार HX elimination संभव है, जिससे double bond बनता है और propene (alkene) प्राप्त होता है। Alkyne (triple bond) बनाने के लिए dihalide (दो halogens) की आवश्यकता होती है ताकि दो बार elimination हो सके। इसलिए monohalide से सीधे alkyne नहीं बन सकती।"
     },
     {
-      "id": "alkyne_q26",
-      "question": "यह numerical problem Synthesis of Alkynes पर आधारित है:",
+      "id": "chem_alkyne_synthesis_q26",
+      "question": "Vicinal dihalide से alkyne बनाने के लिए Zn dust की अभिक्रिया में temperature की भूमिका क्या है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Temperature का कोई प्रभाव नहीं है",
+        "कम temperature पर ही अभिक्रिया होती है, गर्म करने पर उत्पाद अलग बनता है",
+        "गर्म करना आवश्यक है ताकि dehalogenation क्रिया आगे बढ़े",
+        "Zn केवल ठंडे में सक्रिय होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Vicinal dihalide और Zn dust की अभिक्रिया को आगे बढ़ाने के लिए गर्म करना (heating) आवश्यक होता है — यह activation energy प्रदान करता है जिससे Zn, carbon-halogen bonds को तोड़कर halogen atoms को हटा सके और triple bond बना सके। सामान्य ताप पर यह अभिक्रिया प्रायः धीमी या नगण्य होती है।"
     },
     {
-      "id": "alkyne_q27",
-      "question": "Synthesis of Alkynes का औद्योगिक महत्व क्या है?",
+      "id": "chem_alkyne_synthesis_q27",
+      "question": "Calcium carbide के जल-अपघटन से बनने वाला acetylene गैस, यदि impure हो तो किस अशुद्धि की गंध देता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Phosphine (PH3) के कारण लहसुन जैसी गंध",
+        "Sulfur dioxide की गंध",
+        "Ammonia की गंध",
+        "Chlorine की गंध"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Industrial CaC2 में calcium phosphide (Ca3P2) जैसी अशुद्धियाँ होती हैं, जो जल के साथ अभिक्रिया करके phosphine (PH3) गैस बनाती हैं। यही कारण है कि impure acetylene में लहसुन जैसी अप्रिय गंध होती है, जबकि शुद्ध acetylene गंधहीन होती है।"
     },
     {
-      "id": "alkyne_q28",
-      "question": "'Synthesis of Alkynes' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_alkyne_synthesis_q28",
+      "question": "निम्न में से किस अभिक्रिया को 'Kolbe's method' कहा जाता है और यह किस category में आती है (alkyne synthesis के संदर्भ में इसकी अप्रासंगिकता समझने के लिए)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Yह calcium carbide से acetylene बनाने की विधि है",
+        "Sodium salts of carboxylic acids का electrolysis — यह मुख्यतः alkanes बनाने की विधि है, alkyne synthesis नहीं",
+        "यह alcoholic KOH से dehydrohalogenation विधि है",
+        "यह vicinal dihalide से dehalogenation विधि है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Kolbe's electrolysis विधि, sodium/potassium salts of carboxylic acids के electrolysis से symmetrical alkanes बनाने के लिए प्रयोग होती है, यह alkyne synthesis की विधि नहीं है। यह प्रश्न स्पष्ट करता है कि alkyne बनाने की सही विधियाँ हैं: calcium carbide हाइड्रोलिसिस, vicinal dihalide का Zn dehalogenation, और dihalide का alcoholic KOH dehydrohalogenation।"
     },
     {
-      "id": "alkyne_q29",
-      "question": "Synthesis of Alkynes की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_alkyne_synthesis_q29",
+      "question": "यदि 1,2-dichloroethane को alcoholic KOH की अधिक मात्रा (excess) के साथ गर्म किया जाए, तो अंतिम उत्पाद क्या होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Vinyl chloride (केवल एक बार elimination)",
+        "Ethyne (दो बार HCl elimination के बाद)",
+        "Ethanol",
+        "1,1-dichloroethane"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "1,2-dichloroethane (ClCH2-CH2Cl) एक vicinal dihalide है। Excess alcoholic KOH के साथ गर्म करने पर पहले एक बार HCl elimination से vinyl chloride (CH2=CHCl) बनता है, और फिर दूसरी बार HCl elimination से ethyne (HC≡CH) प्राप्त होता है। यह double dehydrohalogenation का उदाहरण है, इसीलिए excess KOH और prolonged heating आवश्यक है।"
     },
     {
-      "id": "alkyne_q30",
-      "question": "Synthesis of Alkynes को कैसे लागू किया जाता है?",
+      "id": "chem_alkyne_synthesis_q30",
+      "question": "Alkyne बनाने की तीन प्रमुख विधियों में से कौन-सी विधि केवल vicinal dihalides के लिए विशेष रूप से उपयुक्त है, geminal के लिए नहीं?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Alcoholic KOH द्वारा dehydrohalogenation",
+        "उपरोक्त सभी geminal और vicinal दोनों के लिए काम करती हैं",
+        "Calcium carbide का hydrolysis",
+        "Zn dust द्वारा dehalogenation"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Zn dust द्वारा dehalogenation विशेष रूप से vicinal dihalides (adjacent carbons पर halogens) के लिए उपयुक्त है क्योंकि यह दोनों halogen atoms को एक साथ हटाकर सीधे triple bond बनाता है। Geminal dihalides के लिए यह विधि उपयुक्त नहीं होती क्योंकि उनमें दोनों halogens एक ही carbon पर होते हैं। Alcoholic KOH (dehydrohalogenation) दोनों प्रकार के dihalides पर काम करता है (double elimination द्वारा)।"
     },
     {
-      "id": "alkyne_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Synthesis of Alkynes' के संदर्भ में:",
+      "id": "chem_alkyne_synthesis_q31",
+      "question": "Ethyne अणु में C≡C बॉन्ड की लंबाई (bond length) की तुलना C-C और C=C बॉन्ड लंबाई से कैसी होती है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C≡C सबसे बड़ा होता है",
+        "तीनों बॉन्ड लंबाई समान होती है",
+        "C-C सबसे छोटा होता है",
+        "C≡C सबसे छोटा (लगभग 1.20 Å), C=C मध्यम, C-C सबसे बड़ा"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Bond order बढ़ने के साथ bond length घटती है और bond strength बढ़ती है। C-C single bond की लंबाई लगभग 1.54 Å, C=C double bond की लगभग 1.34 Å, और C≡C triple bond की लगभग 1.20 Å होती है। अधिक electron density (2 pi bonds) के कारण triple bond के atoms एक-दूसरे के अधिक निकट खिंचे रहते हैं, इसलिए बॉन्ड सबसे छोटा होता है।"
     },
     {
-      "id": "alkyne_q32",
-      "question": "यदि x = 5 है, तो Synthesis of Alkynes का मान क्या होगा?",
+      "id": "chem_alkyne_synthesis_q32",
+      "question": "Propyne (CH3-C≡CH) बनाने के लिए किस vicinal dihalide का उपयोग Zn dust के साथ किया जा सकता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1,3-dibromopropane",
+        "1,1-dibromopropane",
+        "1,2-dibromopropane",
+        "2,2-dibromopropane"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Propyne (CH3-C≡CH) बनाने के लिए triple bond carbon 1 और 2 के बीच होना चाहिए। इसके लिए vicinal dihalide 1,2-dibromopropane (CH3-CHBr-CH2Br) उपयुक्त है, जिसमें Br atoms adjacent carbons (1,2-position) पर हैं। Zn dust dehalogenation से triple bond उन्हीं दो carbons के बीच बनेगा, propyne देगा। 1,3-dibromopropane में halogens adjacent नहीं (vicinal नहीं) हैं, और geminal dihalides (1,1- या 2,2-) पर Zn dust dehalogenation लागू नहीं होता।"
     },
     {
-      "id": "alkyne_q33",
-      "question": "Synthesis of Alkynes का practical application कहां होता है?",
+      "id": "chem_alkyne_synthesis_q33",
+      "question": "50 g calcium carbide (CaC2, molar mass = 64 g/mol) की जल के साथ पूर्ण अभिक्रिया से कितने ग्राम acetylene (C2H2, molar mass = 26 g/mol) प्राप्त होगी (मानें अभिक्रिया 100% yield से होती है)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50 g",
+        "26 g",
+        "20.3 g",
+        "12.8 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "अभिक्रिया: CaC2 + 2H2O → Ca(OH)2 + C2H2। Moles of CaC2 = 50/64 = 0.781 mol। Stoichiometry के अनुसार 1 mol CaC2 से 1 mol C2H2 बनता है, इसलिए moles of C2H2 = 0.781 mol। Mass of C2H2 = 0.781 × 26 = 20.3 g। इसलिए 50 g CaC2 से लगभग 20.3 g acetylene प्राप्त होगी।"
     },
     {
-      "id": "alkyne_q34",
-      "question": "'Synthesis of Alkynes' की परिभाषा क्या है?",
+      "id": "chem_alkyne_synthesis_q34",
+      "question": "अगर 64 g CaC2 को जल के साथ अभिक्रिया कराई जाए और प्राप्त acetylene gas का STP पर आयतन ज्ञात करना है, तो वह आयतन क्या होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "11.2 L",
+        "5.6 L",
+        "44.8 L",
+        "22.4 L"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "CaC2 + 2H2O → Ca(OH)2 + C2H2। Moles of CaC2 = 64/64 = 1 mol। 1 mol CaC2 से 1 mol C2H2 बनता है = 1 mol gas। STP पर 1 mol किसी भी gas का आयतन = 22.4 L (Avogadro's law के अनुसार)। इसलिए प्राप्त acetylene gas का आयतन = 22.4 L होगा।"
     },
     {
-      "id": "alkyne_q35",
-      "question": "Synthesis of Alkynes की गणना करें:",
+      "id": "chem_alkyne_synthesis_q35",
+      "question": "2,3-dibromo-2,3-dimethylbutane [(CH3)2CBr-CBr(CH3)2] में कुल कितने carbon atoms होते हैं, और Zn dust dehalogenation से सैद्धांतिक रूप से किस alkyne की अपेक्षा की जाती है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 carbon atoms; hex-3-yne",
+        "6 carbon atoms; 2,3-dimethylbut-2-yne",
+        "4 carbon atoms; but-1-yne",
+        "8 carbon atoms; oct-4-yne"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "(CH3)2CBr-CBr(CH3)2 में कुल 6 carbon atoms हैं (मुख्य chain के 2 carbons + 4 methyl groups के carbon)। दोनों Br atoms मुख्य chain के adjacent carbons (C2, C3) पर हैं, इसलिए यह vicinal dihalide है। Zn dust dehalogenation से triple bond इन्हीं दो carbons के बीच बनता है, जिससे 2,3-dimethylbut-2-yne [(CH3)-C≡C-(CH3), प्रत्येक triple-bond carbon पर एक अतिरिक्त methyl substituent] प्राप्त होता है। यह दर्शाता है कि अत्यधिक substituted (tertiary) vicinal dihalides पर भी mechanism सिद्धांततः वैसे ही लागू होता है जैसे simple dihalides पर।"
     },
     {
-      "id": "alkyne_q36",
-      "question": "Synthesis of Alkynes का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_alkyne_synthesis_q36",
+      "question": "1,2-dibromoethane और excess NaNH2 (sodamide, अत्यंत strong base) की अभिक्रिया से क्या प्राप्त होगा, और यह alcoholic KOH से किस प्रकार भिन्न परिणाम दे सकता है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल NaBr बनेगा, कोई organic उत्पाद नहीं",
+        "Ethyne बनेगा (dehydrohalogenation द्वारा), और NaNH2 इतना strong base है कि यह terminal alkyne के acidic H को भी deprotonate कर sodium acetylide बना सकता है",
+        "कोई अभिक्रिया नहीं होगी",
+        "Ethene बनेगा, alkyne नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "NaNH2 (sodamide) अत्यंत strong एवं bulky base है जो alcoholic KOH से भी अधिक प्रभावी ढंग से double dehydrohalogenation करा सकता है, जिससे 1,2-dibromoethane से ethyne बनता है। इसके अतिरिक्त, ethyne का terminal hydrogen (≡C-H) अपेक्षाकृत acidic होता है (pKa ≈ 25), इसलिए excess NaNH2 इसे deprotonate करके sodium acetylide (HC≡C-Na+) भी बना सकता है, जो alcoholic KOH जितना strong base नहीं होने के कारण नहीं कर पाता। यह GATE स्तर की acid-base concept को अभिक्रिया से जोड़ने वाली अवधारणा है।"
     },
     {
-      "id": "alkyne_q37",
-      "question": "'Synthesis of Alkynes' के मुख्य characteristics क्या हैं?",
+      "id": "chem_alkyne_synthesis_q37",
+      "question": "एक vicinal dihalide C4H8Br2 (जिसमें Br atoms n-butyl chain के 1,2-position पर हैं) से Zn dust dehalogenation द्वारा प्राप्त alkyne की molecular formula क्या होगी, और इसका कौन-सा isomer बनेगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C4H6; 2-butyne",
+        "C4H8; 1-butene",
+        "C4H10; butane",
+        "C4H6; 1-butyne (CH3-CH2-C≡CH)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "1,2-dibromobutane (CH3-CH2-CHBr-CH2Br) से Zn dust dehalogenation में triple bond carbon 1 और 2 के बीच बनेगा (जहाँ Br atoms थे), जिससे 1-butyne (CH3-CH2-C≡CH, molecular formula C4H6) प्राप्त होगा। General formula के अनुसार alkyne CnH2n-2 होता है, और n=4 के लिए C4H6 सही है। 2-butyne तब बनता जब dihalide 2,3-dibromobutane होता (यह प्रश्न में नहीं है)।"
     },
     {
-      "id": "alkyne_q38",
-      "question": "Synthesis of Alkynes के लिए सूत्र क्या है?",
+      "id": "chem_alkyne_synthesis_q38",
+      "question": "2 mol 1,2-dichloroethane को पूर्ण रूप से excess alcoholic KOH के साथ अभिक्रिया कराने पर कितने mol HCl निकलेगा (मानें पूर्ण double dehydrohalogenation होता है)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 mol",
+        "2 mol",
+        "1 mol",
+        "6 mol"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1,2-dichloroethane (ClCH2-CH2Cl) से ethyne बनने के लिए double dehydrohalogenation होता है, यानी प्रत्येक mol dihalide से 2 mol HCl निकलता है (पहले elimination से 1 mol HCl वाला vinyl chloride, फिर दूसरे elimination से 1 mol HCl वाला ethyne)। इसलिए 2 mol dichloroethane से कुल HCl = 2 × 2 = 4 mol निकलेगा।"
     },
     {
-      "id": "alkyne_q39",
-      "question": "वास्तविक जीवन में Synthesis of Alkynes का उदाहरण क्या है?",
+      "id": "chem_alkyne_synthesis_q39",
+      "question": "एक gaseous mixture में CaC2 की अशुद्धियों के रूप में Ca3P2 और CaS उपस्थित हैं। जल के साथ अभिक्रिया करने पर ये क्रमशः कौन-सी गैसें देंगे जो acetylene को अशुद्ध बनाती हैं?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NH3 और SO2",
+        "CO2 और N2",
+        "O2 और Cl2",
+        "PH3 (phosphine) और H2S (hydrogen sulfide)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Ca3P2 (calcium phosphide) जल के साथ अभिक्रिया करके PH3 (phosphine) गैस देता है: Ca3P2 + 6H2O → 3Ca(OH)2 + 2PH3। CaS (calcium sulfide) जल के साथ H2S (hydrogen sulfide) देता है: CaS + 2H2O → Ca(OH)2 + H2S। यही अशुद्धियाँ commercial acetylene में अप्रिय गंध का कारण बनती हैं, इसलिए industrial acetylene को अक्सर CuSO4 या acidified KMnO4 solution से गुजार कर शुद्ध किया जाता है।"
     },
     {
-      "id": "alkyne_q40",
-      "question": "यह किस प्रकार का Synthesis of Alkynes है?",
+      "id": "chem_alkyne_synthesis_q40",
+      "question": "एक अभिक्रिया में 1,1,2,2-tetrachloroethane को Zn dust के साथ गर्म किया गया। यदि यह अभिक्रिया दो चरणों (steps) में होती है, तो intermediate उत्पाद और अंतिम उत्पाद क्रमशः क्या होंगे?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Intermediate: ethanol; अंतिम उत्पाद: ethanal",
+        "Intermediate: ethene; अंतिम उत्पाद: ethane",
+        "Intermediate: 1,2-dichloroethene (vicinal dichloride से एक जोड़ी हटने पर); अंतिम उत्पाद: ethyne",
+        "कोई intermediate नहीं बनता, सीधे ethyne बनता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "1,1,2,2-tetrachloroethane (CHCl2-CHCl2) में दो carbon atoms पर 2-2 Cl हैं। Zn dust से पहली dehalogenation में एक जोड़ी adjacent Cl हटती है (एक-एक प्रत्येक carbon से), जिससे 1,2-dichloroethene (ClCH=CHCl, double bond) बनता है — यह intermediate है। इसके बाद दूसरी dehalogenation में शेष दोनों Cl हटते हैं, जिससे triple bond बनता है और अंतिम उत्पाद ethyne (HC≡CH) प्राप्त होता है। यह क्रमिक (stepwise) dehalogenation mechanism दिखाता है।"
     },
     {
-      "id": "alkyne_q41",
-      "question": "यह numerical problem Synthesis of Alkynes पर आधारित है:",
+      "id": "chem_alkyne_synthesis_q41",
+      "question": "यदि CaC2 की शुद्धता 80% है और 100 g अशुद्ध sample का जल के साथ अभिक्रिया करने पर प्राप्त acetylene की मात्रा ज्ञात करनी है, तो कितने ग्राम C2H2 प्राप्त होगी?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40 g",
+        "26 g",
+        "32.5 g",
+        "20.8 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "शुद्ध CaC2 की मात्रा = 100 g का 80% = 80 g। Moles of CaC2 = 80/64 = 1.25 mol। अभिक्रिया के अनुसार 1 mol CaC2 से 1 mol C2H2 बनता है, इसलिए moles of C2H2 = 1.25 mol। Mass of C2H2 = 1.25 × 26 = 32.5 g। इसलिए 80% शुद्ध 100 g CaC2 sample से 32.5 g acetylene प्राप्त होगी।"
     },
     {
-      "id": "alkyne_q42",
-      "question": "Synthesis of Alkynes का औद्योगिक महत्व क्या है?",
+      "id": "chem_alkyne_synthesis_q42",
+      "question": "किसी vicinal dihalide RCHBr-CH2Br (जहाँ R = CH3) से बनने वाली alkyne की atmospheric pressure पर boiling point, ethyne की तुलना में सामान्यतः कैसी होगी और क्यों?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कम होगी, क्योंकि triple bond कमजोर हो जाता है",
+        "अनिश्चित है, कोई trend नहीं है",
+        "समान होगी, कोई अंतर नहीं",
+        "अधिक होगी, क्योंकि molecular mass और van der Waals forces बढ़ने से boiling point बढ़ती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "RCHBr-CH2Br (R=CH3) से Zn dehalogenation करने पर propyne (CH3-C≡CH) बनता है। Propyne का molecular mass (40 g/mol) ethyne (26 g/mol) से अधिक है, और अधिक carbon chain के कारण van der Waals (London dispersion) forces भी अधिक होते हैं। सामान्यतः homologous series में molecular mass बढ़ने के साथ boiling point भी बढ़ता है, इसलिए propyne का boiling point ethyne से अधिक होगा (यह general trend alkynes में भी अन्य hydrocarbons जैसा ही है)।"
     },
     {
-      "id": "alkyne_q43",
-      "question": "'Synthesis of Alkynes' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_alkyne_synthesis_q43",
+      "question": "एक mixture में 1,2-dibromoethane और 1,1-dibromoethane दोनों मौजूद हैं। यदि इस mixture को Zn dust के साथ गर्म किया जाए, तो कौन-सा compound alkyne देगा और दूसरा क्या देगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1,2-dibromoethane → ethyne देगा (vicinal, dehalogenation से); 1,1-dibromoethane, Zn dust से सीधे dehalogenate नहीं होता (geminal होने के कारण adjacent carbon से halogen हटाने में असमर्थ)",
+        "दोनों ही ethene देंगे",
+        "दोनों ही ethyne देंगे",
+        "दोनों में कोई अभिक्रिया नहीं होगी"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1,2-dibromoethane एक vicinal dihalide है (Br atoms adjacent carbons पर), इसलिए Zn dust के साथ dehalogenation से सीधे triple bond बनकर ethyne प्राप्त होता है। इसके विपरीत, 1,1-dibromoethane (CH3-CHBr2) एक geminal dihalide है (दोनों Br एक ही carbon पर), और Zn dust dehalogenation mechanism के लिए दोनों halogens का adjacent carbons पर होना आवश्यक है — geminal dihalide के लिए यह mechanism सीधे लागू नहीं होता, इसके लिए alcoholic KOH (dehydrohalogenation) उचित reagent है।"
     },
     {
-      "id": "alkyne_q44",
-      "question": "Synthesis of Alkynes की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_alkyne_synthesis_q44",
+      "question": "500 mL, 2M alcoholic KOH solution, 1,2-dichloropropane के साथ पूर्णतः अभिक्रिया करके propyne बनाता है। इस अभिक्रिया में सीमान्त अभिकारक (limiting reagent) कौन होगा यदि 0.4 mol dichloropropane लिया गया हो?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों बराबर हैं, कोई limiting नहीं",
+        "Dichloropropane सीमान्त अभिकारक होगा",
+        "इसका निर्धारण संभव नहीं है",
+        "KOH सीमान्त अभिकारक होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Available moles of KOH = 0.5 L × 2 mol/L = 1 mol। Double dehydrohalogenation के लिए प्रत्येक mol dichloropropane को 2 mol KOH चाहिए (2 HCl elimination के लिए)। 0.4 mol dichloropropane के लिए आवश्यक KOH = 0.4 × 2 = 0.8 mol। उपलब्ध KOH (1 mol) आवश्यक मात्रा (0.8 mol) से अधिक है, इसलिए KOH excess में है और dichloropropane ही सीमान्त अभिकारक (limiting reagent) होगा। इस प्रकार की गणना सदैव उपलब्ध moles की आवश्यक moles से तुलना करके ही सीमान्त अभिकारक निर्धारित करती है।"
     },
     {
-      "id": "alkyne_q45",
-      "question": "Synthesis of Alkynes को कैसे लागू किया जाता है?",
+      "id": "chem_alkyne_synthesis_q45",
+      "question": "यदि किसी vicinal dihalide का Zn dust के साथ dehalogenation करने पर 89.6 L (STP पर) alkyne गैस प्राप्त होती है, तो प्रयुक्त dihalide के moles कितने थे?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 mol",
+        "4 mol",
+        "8 mol",
+        "1 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "STP पर 1 mol gas का आयतन = 22.4 L। Moles of alkyne gas = 89.6/22.4 = 4 mol। Stoichiometry के अनुसार 1 mol vicinal dihalide से 1 mol alkyne बनता है (Zn dehalogenation में 1:1 अनुपात), इसलिए प्रयुक्त dihalide के moles भी 4 mol थे।"
     },
     {
-      "id": "alkyne_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Synthesis of Alkynes' के संदर्भ में:",
+      "id": "chem_alkyne_synthesis_q46",
+      "question": "Propyne (CH3-C≡CH) और 2-butyne (CH3-C≡C-CH3) की acidity की तुलना करें और बताएं कि कौन-सा अधिक acidic होगा और क्यों (terminal vs internal alkyne के संदर्भ में)।",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2-butyne अधिक acidic है क्योंकि इसमें दो methyl groups हैं",
+        "दोनों समान रूप से acidic हैं",
+        "Propyne अधिक acidic है क्योंकि इसमें terminal ≡C-H बंध है जो sp hybridized carbon से सीधे जुड़ा है",
+        "कोई भी acidic नहीं है क्योंकि alkynes neutral compounds हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Propyne में एक terminal hydrogen (≡C-H) होता है जो sp hybridized carbon से सीधे जुड़ा है। sp carbon में s-character (50%) अधिक होने के कारण electronegativity अधिक होती है, जिससे C-H bond का electron pair carbon की ओर अधिक खिंचता है और H+ आसानी से निकल जाता है (pKa ≈ 25)। 2-butyne में कोई terminal H नहीं है (यह internal alkyne है, दोनों carbons पर methyl substituents हैं), इसलिए यह इस प्रकार से acidic नहीं है। यह अवधारणा GATE स्तर पर hybridization और acidity को जोड़ती है।"
     },
     {
-      "id": "alkyne_q47",
-      "question": "यदि x = 5 है, तो Synthesis of Alkynes का मान क्या होगा?",
+      "id": "chem_alkyne_synthesis_q47",
+      "question": "1,2,3,4-tetrabromobutane से पूर्ण dehalogenation (Zn dust द्वारा, दोनों जोड़ी halogens हटाकर) करने पर कौन-सा उत्पाद बनेगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1,3-Butadiyne (HC≡C-C≡CH, एक diyne)",
+        "2-Butyne",
+        "1-Butyne",
+        "Butane"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1,2,3,4-tetrabromobutane (BrCH2-CHBr-CHBr-CH2Br) में चार carbon atoms पर क्रमशः Br हैं 1,2,3,4 positions पर। Zn dust dehalogenation से दो जोड़ी adjacent halogens (1,2 और 3,4) हटती हैं, जिससे दो triple bonds बनते हैं: कार्बन 1-2 के बीच और कार्बन 3-4 के बीच। परिणामी उत्पाद 1,3-butadiyne (HC≡C-C≡CH) होगा, जो एक conjugated diyne है। यह प्रश्न बहु-halogen वाले substrates पर mechanism के extension को test करता है।"
     },
     {
-      "id": "alkyne_q48",
-      "question": "Synthesis of Alkynes का practical application कहां होता है?",
+      "id": "chem_alkyne_synthesis_q48",
+      "question": "किसी अभिक्रिया में CaC2 और D2O (heavy water) की अभिक्रिया कराई जाए, तो प्राप्त acetylene का सूत्र क्या होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C2H2 (सामान्य acetylene)",
+        "C2HD (मिश्रित)",
+        "कोई अभिक्रिया नहीं होगी",
+        "C2D2 (dideuterioacetylene)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "CaC2 + 2D2O → Ca(OD)2 + C2D2। D2O में deuterium (D) होता है जो hydrogen का isotope है। जब CaC2 (जिसमें C2^2- ion है) D2O के साथ अभिक्रिया करता है, तो carbide ion, D+ ions को capture करता है (H+ के स्थान पर), जिससे C2D2 (dideuterioacetylene, DC≡CD) बनता है। यह isotope labeling के concept को अभिक्रिया मार्ग से जोड़ता है, जो mechanism को समझने के लिए GATE स्तर पर प्रयुक्त होता है।"
     },
     {
-      "id": "alkyne_q49",
-      "question": "'Synthesis of Alkynes' की परिभाषा क्या है?",
+      "id": "chem_alkyne_synthesis_q49",
+      "question": "यदि किसी vicinal dihalide में दो भिन्न halogens (जैसे 1-bromo-2-chloroethane, BrCH2-CH2Cl) उपस्थित हों, तो Zn dust के साथ dehalogenation करने पर क्या प्राप्त होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल आधी अभिक्रिया होगी, alkene बनेगा",
+        "Ethyne (दोनों भिन्न halogens एक साथ हटते हैं, ZnBrCl जैसा mixed salt बन सकता है)",
+        "कोई अभिक्रिया नहीं होगी क्योंकि halogens भिन्न हैं",
+        "केवल Cl हटेगा, Br नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Mixed vicinal dihalide (BrCH2-CH2Cl) में भी दोनों halogens adjacent carbons पर हैं, इसलिए Zn dust dehalogenation mechanism वैसे ही कार्य करता है — दोनों halogens (Br और Cl दोनों) हट जाते हैं और triple bond बनता है, परिणाम ethyne प्राप्त होता है। Zn, दोनों halogens को साथ हटाकर mixed zinc halide salt (जैसे ZnBrCl या separately ZnBr2/ZnCl2 mixture) बना सकता है। यह दर्शाता है कि mechanism halogen identity पर नहीं, बल्कि उनकी relative (vicinal) स्थिति पर निर्भर करता है।"
     },
     {
-      "id": "alkyne_q50",
-      "question": "Synthesis of Alkynes की गणना करें:",
+      "id": "chem_alkyne_synthesis_q50",
+      "question": "150 g अशुद्ध calcium carbide sample से जल-अपघटन द्वारा 42 L acetylene gas (STP पर) प्राप्त होती है। sample में CaC2 की शुद्धता (% purity) ज्ञात करें।",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "approx 80%",
+        "60%",
+        "100%",
+        "50%"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Moles of C2H2 = 42/22.4 = 1.875 mol। Stoichiometry (CaC2 + 2H2O → Ca(OH)2 + C2H2) के अनुसार moles of CaC2 = 1.875 mol। Mass of pure CaC2 = 1.875 × 64 = 120 g। Purity % = (120/150) × 100 = 80%। इसलिए sample में CaC2 की शुद्धता लगभग 80% है।"
     },
     {
-      "id": "alkyne_q51",
-      "question": "Synthesis of Alkynes का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_alkyne_synthesis_q51",
+      "question": "3-methyl-1,2-dibromobutane [(CH3)2CH-CHBr-CH2Br] से Zn dust dehalogenation द्वारा प्राप्त alkyne का IUPAC नाम क्या होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "But-1-yne",
+        "3-Methylbut-2-yne",
+        "3-Methylbut-1-yne",
+        "Pent-1-yne"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "(CH3)2CH-CHBr-CH2Br में Br atoms carbon 1 और 2 पर हैं (मुख्य chain को butane मानते हुए, जिसमें carbon 3 पर एक methyl branch है)। Zn dust dehalogenation से triple bond carbon 1-2 के बीच बनेगा। परिणामी संरचना (CH3)2CH-C≡CH होगी, जिसका IUPAC नाम 3-methylbut-1-yne है (मुख्य chain 4 carbons, triple bond 1-position से शुरू, 3-position पर methyl branch)।"
     },
     {
-      "id": "alkyne_q52",
-      "question": "'Synthesis of Alkynes' के मुख्य characteristics क्या हैं?",
+      "id": "chem_alkyne_synthesis_q52",
+      "question": "एक अभिक्रिया में, 1 mol 1,2-dibromoethane को अलग-अलग दो सेटअप में लिया गया: (A) Zn dust के साथ, (B) alcoholic KOH (excess) के साथ। दोनों में अंतिम उत्पाद (major product) समान होगा या भिन्न, और क्यों?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों में अंतिम major उत्पाद ethyne ही होगा, परन्तु mechanism भिन्न है (A: direct dehalogenation, B: two-step dehydrohalogenation)",
+        "(A) से ethane और (B) से ethyne बनेगा",
+        "दोनों में अलग-अलग असंबंधित उत्पाद बनेंगे",
+        "(A) से ethyne और (B) से ethene बनेगा"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "दोनों reagents अंततः 1,2-dibromoethane से ethyne बना देते हैं, परन्तु mechanism भिन्न है: Zn dust सीधे दोनों Br atoms को हटाकर (single-step dehalogenation) triple bond बनाता है, जबकि alcoholic KOH क्रमिक रूप से दो बार HBr elimination (double dehydrohalogenation, पहले vinyl bromide बनाकर फिर ethyne) करके वही उत्पाद देता है। यह प्रश्न दो भिन्न reagents द्वारा समान उत्पाद तक पहुँचने के भिन्न रासायनिक पथों (mechanisms) को समझने के लिए है।"
     },
     {
-      "id": "alkyne_q53",
-      "question": "Synthesis of Alkynes के लिए सूत्र क्या है?",
+      "id": "chem_alkyne_synthesis_q53",
+      "question": "यदि किसी अभिक्रिया में alkyne की yield को अधिकतम करना हो और geminal dihalide का उपयोग किया जा रहा हो, तो कौन-सा reagent वरीयता (preference) से चुना जाएगा और क्यों Zn dust नहीं?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Zn dust, क्योंकि यह geminal के लिए विशेष रूप से बना है",
+        "Alcoholic KOH, क्योंकि geminal dihalide में दोनों halogen एक ही carbon पर हैं जिससे Zn dust का dehalogenation mechanism लागू नहीं होता (adjacent carbon-halogen bond की आवश्यकता)",
+        "दोनों समान रूप से प्रभावी हैं",
+        "कोई भी reagent geminal dihalide पर काम नहीं करता"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Geminal dihalide (जैसे CH3-CHCl2) में दोनों halogen atoms एक ही carbon पर होते हैं। Zn dust का dehalogenation mechanism दो adjacent carbon-halogen bonds के एक साथ टूटने पर आधारित है (vicinal dihalides के लिए उपयुक्त), जो geminal dihalides में संभव नहीं। इसके विपरीत, alcoholic KOH, β-hydrogen elimination (dehydrohalogenation) द्वारा कार्य करता है, जो geminal dihalide में भी दो क्रमिक elimination steps से alkyne बना सकता है (पहले vinyl halide, फिर alkyne)। इसलिए geminal dihalide के लिए alcoholic KOH उपयुक्त choice है।"
     },
     {
-      "id": "alkyne_q54",
-      "question": "वास्तविक जीवन में Synthesis of Alkynes का उदाहरण क्या है?",
+      "id": "chem_alkyne_synthesis_q54",
+      "question": "एक experiment में 0.5 mol CaC2 को stoichiometric जल के साथ अभिक्रिया कराई गई, लेकिन प्राप्त acetylene का केवल 85% ही collect हो सका (यानी वास्तविक yield 85% है)। STP पर प्राप्त acetylene का आयतन कितना होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "11.2 L",
+        "9.52 L",
+        "22.4 L",
+        "8.5 L"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Theoretical moles of C2H2 (100% yield पर) = 0.5 mol (1:1 stoichiometry से CaC2 के बराबर)। Theoretical volume at STP = 0.5 × 22.4 = 11.2 L। वास्तविक (actual) yield = 85% of theoretical = 0.85 × 11.2 = 9.52 L। इसलिए 85% yield पर वास्तव में प्राप्त acetylene का आयतन 9.52 L होगा।"
     },
     {
-      "id": "alkyne_q55",
-      "question": "यह किस प्रकार का Synthesis of Alkynes है?",
+      "id": "chem_alkyne_synthesis_q55",
+      "question": "किसी unknown vicinal dihalide CxH2xBr2 से Zn dust dehalogenation द्वारा प्राप्त alkyne का vapor density 20 है। इस alkyne का molecular formula क्या होगा (मानें आदर्श गैस व्यवहार)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C2H2 (ethyne), molar mass = 26",
+        "C4H6 (butyne), molar mass = 54",
+        "C3H4 (propyne), molar mass = 40",
+        "C5H8 (pentyne), molar mass = 68"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Vapor density = Molar mass / 2, इसलिए Molar mass = 2 × vapor density = 2 × 20 = 40 g/mol। Alkyne का general formula CnH2n-2 है। n=3 के लिए molar mass = 3(12) + 4(1) = 36 + 4 = 40 g/mol, जो propyne (C3H4) से मेल खाता है। इसलिए alkyne propyne है और मूल dihalide 1,2-dibromopropane (C3H6Br2) रहा होगा।"
     },
     {
-      "id": "alkyne_q56",
-      "question": "यह numerical problem Synthesis of Alkynes पर आधारित है:",
+      "id": "chem_alkyne_synthesis_q56",
+      "question": "निम्न में से किस कथन में calcium carbide विधि और methane pyrolysis विधि (दोनों acetylene बनाने की विधियाँ) की तुलना सही ढंग से की गई है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों विधियाँ बिल्कुल समान हैं",
+        "CaC2 विधि सस्ती और अधिक प्रचलित आधुनिक विधि है",
+        "CaC2 विधि में ठोस अभिकारक और उच्च ऊर्जा खपत वाली electric furnace लगती है, जबकि methane pyrolysis गैसीय hydrocarbon feedstock का उपयोग करती है और तुलनात्मक रूप से अधिक economical मानी जाती है",
+        "Methane pyrolysis में जल का उपयोग होता है, CaC2 विधि में नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "CaC2 विधि में CaO और coke को electric furnace में लगभग 2000°C पर गर्म करना पड़ता है (उच्च ऊर्जा खपत, ठोस अभिकारक), जबकि methane pyrolysis (2CH4 → C2H2 + 3H2, उच्च ताप पर thermal cracking) प्राकृतिक गैस feedstock का उपयोग करती है, जो आधुनिक petrochemical उद्योग में अधिक economical और widely-used विधि मानी जाती है। यह तुलना औद्योगिक रसायन विज्ञान की समझ को test करती है।"
     },
     {
-      "id": "alkyne_q57",
-      "question": "Synthesis of Alkynes का औद्योगिक महत्व क्या है?",
+      "id": "chem_alkyne_synthesis_q57",
+      "question": "1,2-dibromocyclohexane से Zn dust dehalogenation द्वारा क्या उत्पाद अपेक्षित है, और क्या यह एक stable/favourable अभिक्रिया है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई अभिक्रिया नहीं होगी",
+        "Cyclohexyne स्थिर रूप से बनेगा और सामान्य alkyne जैसा व्यवहार करेगा",
+        "Benzene बनेगा",
+        "Cyclohexyne बनने की कोशिश होगी, परन्तु यह अत्यंत unstable (highly strained) होता है क्योंकि ring में triple bond के लिए linear geometry (180°) की आवश्यकता होती है जो छोटे ring में संभव नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Alkyne के triple bond में sp hybridized carbons को 180° bond angle चाहिए (linear geometry)। Cyclohexane ring जैसे छोटे cyclic systems में यह geometry बनाना अत्यंत कठिन है क्योंकि ring की ज्यामिति triple bond के रेखीय स्वरूप के विपरीत होती है, जिससे अत्यधिक ring strain उत्पन्न होता है। इसलिए cyclohexyne जैसे छोटे cyclic alkynes अत्यंत अस्थिर (highly reactive intermediate) होते हैं और सामान्य परिस्थितियों में isolate नहीं किए जा सकते। यह concept ring size और hybridization geometry के बीच संबंध को समझने के लिए महत्वपूर्ण है (GATE स्तर की advanced अवधारणा)।"
     },
     {
-      "id": "alkyne_q58",
-      "question": "'Synthesis of Alkynes' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_alkyne_synthesis_q58",
+      "question": "यदि किसी अभिक्रिया मिश्रण में CaC2 के साथ अल्प मात्रा में Al4C3 (aluminium carbide) भी उपस्थित हो, तो जल के साथ अभिक्रिया करने पर Al4C3 से कौन-सी गैस बनेगी जो acetylene से भिन्न है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethyne, समान गैस",
+        "Propane",
+        "Ethene",
+        "Methane (CH4), क्योंकि Al4C3 में methanide ion (C^4-) होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Al4C3 (aluminium carbide) में carbon, methanide ion (C^4-) के रूप में उपस्थित होता है (CaC2 के C2^2- acetylide ion से भिन्न)। जल के साथ अभिक्रिया करने पर: Al4C3 + 12H2O → 4Al(OH)3 + 3CH4। इसलिए यह methane (CH4) गैस देता है, न कि acetylene। यह प्रश्न carbide ions की भिन्न प्रकृति (C^4- vs C2^2-) और उनसे बनने वाले भिन्न hydrocarbons को समझने के लिए महत्वपूर्ण है।"
     },
     {
-      "id": "alkyne_q59",
-      "question": "Synthesis of Alkynes की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_alkyne_synthesis_q59",
+      "question": "किसी प्रयोग में 250 mL, 4M alcoholic KOH को 1,2-dibromoethane के साथ अभिक्रिया कराने पर पूर्ण रूपांतरण के लिए अधिकतम कितने mol dibromoethane उपयोग किया जा सकता है (stoichiometric रूप से, double dehydrohalogenation मानते हुए)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 mol",
+        "0.25 mol",
+        "2 mol",
+        "0.5 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Available moles of KOH = 0.250 L × 4 mol/L = 1 mol। Double dehydrohalogenation के लिए प्रत्येक mol dibromoethane को 2 mol KOH चाहिए (2 HBr elimination steps के लिए)। इसलिए अधिकतम moles of dibromoethane जो पूर्ण रूप से react कर सकता है = 1/2 = 0.5 mol। यह stoichiometric limiting reagent calculation है।"
     },
     {
-      "id": "alkyne_q60",
-      "question": "Synthesis of Alkynes को कैसे लागू किया जाता है?",
+      "id": "chem_alkyne_synthesis_q60",
+      "question": "Acetylene के संदर्भ में 'linear triple bond geometry' के कारण किसी बड़े cyclic ring (जैसे cyclodecyne, 10-membered ring) में alkyne की स्थिरता, cyclohexyne की तुलना में कैसी होगी?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अधिक स्थिर होगी, क्योंकि बड़े ring में triple bond के लिए आवश्यक 180° geometry को accommodate करने के लिए पर्याप्त स्थान (flexibility) उपलब्ध होता है",
+        "और भी अधिक अस्थिर होगी",
+        "स्थिरता ring size पर निर्भर नहीं करती",
+        "समान रूप से अस्थिर होगी"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Ring strain, ring size घटने के साथ बढ़ता है जब triple bond जैसी rigid linear geometry को ring के अंदर fit करना हो। बड़े rings (जैसे cyclodecyne, 10 या अधिक carbons वाला ring) में पर्याप्त conformational flexibility होती है, जिससे triple bond की 180° geometry को बिना अत्यधिक strain के accommodate किया जा सकता है, इसलिए ऐसे बड़े cyclic alkynes अपेक्षाकृत अधिक stable होते हैं और isolate किए जा सकते हैं, जबकि cyclohexyne जैसे छोटे rings अत्यंत अस्थिर होते हैं।"
     },
     {
-      "id": "alkyne_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Synthesis of Alkynes' के संदर्भ में:",
+      "id": "chem_alkyne_synthesis_q61",
+      "question": "Meso-2,3-dibromobutane और (±)-2,3-dibromobutane (dl-pair) दोनों को Zn dust के साथ अलग-अलग गर्म किया जाए, तो दोनों से प्राप्त alkyne उत्पाद (2-butyne) की प्रकृति में क्या अंतर होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Meso से केवल cis-isomer और dl-pair से केवल trans-isomer बनेगा",
+        "कोई अंतर नहीं होगा — दोनों से समान 2-butyne (achiral, कोई stereocenter नहीं) प्राप्त होगा क्योंकि triple bond बनने पर stereocenters समाप्त हो जाते हैं",
+        "दोनों से भिन्न-भिन्न enantiomers प्राप्त होंगे",
+        "Meso से कोई अभिक्रिया नहीं होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब vicinal dihalide से dehalogenation द्वारा triple bond बनता है, तो दोनों carbon atoms जो पहले stereocenters थे (sp3, four different groups) अब sp hybridized हो जाते हैं (triple bond के कारण), और उनकी stereochemistry (chirality) समाप्त हो जाती है क्योंकि 2-butyne (CH3-C≡C-CH3) में कोई stereocenter नहीं बचता (सममित, achiral अणु)। इसलिए meso और dl दोनों diastereomers से Zn dehalogenation पर एक ही (identical) 2-butyne प्राप्त होगा। यह एक subtle stereochemistry-related अवधारणा है जो GATE स्तर पर पूछी जा सकती है।"
     },
     {
-      "id": "alkyne_q62",
-      "question": "यदि x = 5 है, तो Synthesis of Alkynes का मान क्या होगा?",
+      "id": "chem_alkyne_synthesis_q62",
+      "question": "यदि 3 mol CaC2, 3 mol H2O के साथ अभिक्रिया करता है (जबकि stoichiometric आवश्यकता 6 mol H2O है), तो सीमान्त अभिकारक (limiting reagent) कौन होगा और कितना C2H2 बनेगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CaC2 सीमान्त अभिकारक है; 3 mol C2H2 बनेगा",
+        "कोई सीमान्त अभिकारक नहीं, 3 mol C2H2 बनेगा",
+        "H2O सीमान्त अभिकारक है; 1.5 mol C2H2 बनेगा",
+        "H2O सीमान्त है; 3 mol C2H2 बनेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "अभिक्रिया: CaC2 + 2H2O → Ca(OH)2 + C2H2। स्टॉइकियोमेट्री के अनुसार 3 mol CaC2 के लिए आवश्यक H2O = 3 × 2 = 6 mol, परन्तु उपलब्ध केवल 3 mol H2O है, जो आवश्यकता से कम है। इसलिए H2O सीमान्त अभिकारक (limiting reagent) होगा। 3 mol H2O से बनने वाला C2H2 = 3/2 = 1.5 mol (क्योंकि 2 mol H2O से 1 mol C2H2 बनता है)। इसलिए अंतिम उत्पाद 1.5 mol C2H2 होगा।"
     },
     {
-      "id": "alkyne_q63",
-      "question": "Synthesis of Alkynes का practical application कहां होता है?",
+      "id": "chem_alkyne_synthesis_q63",
+      "question": "किसी संश्लेषण में target molecule pent-2-yne (CH3-C≡C-CH2-CH3) है। इसे vicinal dihalide से Zn dust dehalogenation द्वारा बनाने के लिए किस dihalide का चयन करना उपयुक्त होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1,2-dibromopentane",
+        "1,5-dibromopentane",
+        "3,4-dibromopentane",
+        "2,3-dibromopentane"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Pent-2-yne (CH3-C≡C-CH2-CH3) में triple bond carbon 2 और 3 के बीच है। इसे बनाने के लिए vicinal dihalide में Br atoms भी carbon 2 और 3 पर होने चाहिए, अर्थात 2,3-dibromopentane (CH3-CHBr-CHBr-CH2-CH3)। Zn dust dehalogenation से इन्हीं दो carbons के बीच triple bond बनेगा, जो pent-2-yne देगा। 3,4-dibromopentane से भी संरचनात्मक रूप से यह symmetric molecule में समान उत्पाद (pent-2-yne, numbering की दिशा बदलने पर) दे सकता है, परन्तु standard answer 2,3-dibromopentane है क्योंकि यह सीधे numbering से मेल खाता है।"
     },
     {
-      "id": "alkyne_q64",
-      "question": "'Synthesis of Alkynes' की परिभाषा क्या है?",
+      "id": "chem_alkyne_synthesis_q64",
+      "question": "अगर एक अभिक्रिया में KOH (alcoholic) की सांद्रता बहुत कम रखी जाए और तापमान भी कम हो, तो 1,2-dibromoethane से alkyne (ethyne) बनाने की अभिक्रिया की completion पर क्या प्रभाव पड़ेगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अभिक्रिया अपूर्ण रह सकती है, केवल vinyl bromide (मध्यवर्ती, मात्र एक HBr elimination का उत्पाद) major product के रूप में मिल सकता है",
+        "कोई प्रभाव नहीं पड़ेगा",
+        "उत्पाद पूर्णतः बदल कर ethanol बन जाएगा",
+        "अभिक्रिया पूर्ण तेजी से होगी और अधिक ethyne बनेगा"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Double dehydrohalogenation (दो बार HBr elimination) के लिए पर्याप्त सांद्रता वाला strong base और उच्च तापमान (reflux conditions) आवश्यक होते हैं ताकि दोनों elimination steps पूर्ण हो सकें। कम सांद्रता और कम तापमान पर अभिक्रिया की दर धीमी हो जाती है और केवल पहला elimination step (vinyl bromide/chloride बनना) पूर्ण हो पाता है, जिससे intermediate ही major product के रूप में मिल सकता है, अंतिम alkyne उत्पाद (ethyne) की yield कम हो जाती है। यह kinetics और reaction conditions के प्रभाव को दर्शाता है।"
     },
     {
-      "id": "alkyne_q65",
-      "question": "Synthesis of Alkynes की गणना करें:",
+      "id": "chem_alkyne_synthesis_q65",
+      "question": "10 g CaC2 (molar mass 64) की जल के साथ पूर्ण अभिक्रिया से प्राप्त C2H2 gas, NTP पर कितना आयतन (मिलीलीटर में, निकटतम पूर्णांक तक) घेरेगी?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3500 mL",
+        "2240 mL",
+        "5000 mL",
+        "1750 mL"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Moles of CaC2 = 10/64 = 0.15625 mol। Stoichiometry (1:1) से moles of C2H2 = 0.15625 mol। NTP पर आयतन = 0.15625 × 22400 mL = 3500 mL। इसलिए 10 g CaC2 से लगभग 3500 mL (3.5 L) acetylene gas प्राप्त होगी।"
     },
     {
-      "id": "alkyne_q66",
-      "question": "Synthesis of Alkynes का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_alkyne_synthesis_q66",
+      "question": "एक vicinal dihalide का 0.2 mol, Zn dust के साथ पूर्ण अभिक्रिया करके alkyne बनाता है। यदि प्राप्त alkyne को पूर्ण दहन (combustion) कराया जाए और alkyne का formula C3H4 है, तो कितने mol CO2 बनेगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.4 mol",
+        "0.2 mol",
+        "0.6 mol",
+        "0.8 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Combustion अभिक्रिया: C3H4 + 4O2 → 3CO2 + 2H2O। Stoichiometry के अनुसार 1 mol C3H4 (propyne) से 3 mol CO2 बनता है। इसलिए 0.2 mol propyne से CO2 = 0.2 × 3 = 0.6 mol बनेगा।"
     },
     {
-      "id": "alkyne_q67",
-      "question": "'Synthesis of Alkynes' के मुख्य characteristics क्या हैं?",
+      "id": "chem_alkyne_synthesis_q67",
+      "question": "1,2-dibromoethane के 5 mol से Zn dust dehalogenation द्वारा प्राप्त ethyne gas का द्रव्यमान (mass in grams) कितना होगा (मानें 100% yield)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "260 g",
+        "65 g",
+        "26 g",
+        "130 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "1,2-dibromoethane + Zn → ZnBr2 + C2H2 (1:1 stoichiometry)। Moles of C2H2 formed = 5 mol (dibromoethane के बराबर)। Molar mass of C2H2 = 26 g/mol। Mass of C2H2 = 5 × 26 = 130 g। इसलिए 5 mol dibromoethane से 130 g ethyne प्राप्त होगी।"
     },
     {
-      "id": "alkyne_q68",
-      "question": "Synthesis of Alkynes के लिए सूत्र क्या है?",
+      "id": "chem_alkyne_synthesis_q68",
+      "question": "किसी अभिक्रिया में 2,3-dibromobutane के 0.75 mol को alcoholic KOH के साथ पूर्ण dehydrohalogenation कराया जाता है। इस अभिक्रिया में कुल कितने mol HBr निकलेगा (double elimination मानते हुए)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.75 mol",
+        "3 mol",
+        "2.25 mol",
+        "1.5 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "2,3-dibromobutane से 2-butyne बनने के लिए double dehydrohalogenation होता है, यानी प्रत्येक mol dihalide से 2 mol HBr निकलता है। इसलिए 0.75 mol dibromobutane से कुल HBr = 0.75 × 2 = 1.5 mol निकलेगा।"
     },
     {
-      "id": "alkyne_q69",
-      "question": "वास्तविक जीवन में Synthesis of Alkynes का उदाहरण क्या है?",
+      "id": "chem_alkyne_synthesis_q69",
+      "question": "यदि 25.6 g CaC2 को पर्याप्त जल के साथ अभिक्रिया कराई जाए, तो बनने वाले Ca(OH)2 का द्रव्यमान (g में, molar mass Ca(OH)2 = 74) क्या होगा?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40 g",
+        "29.6 g",
+        "20 g",
+        "14.8 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Moles of CaC2 = 25.6/64 = 0.4 mol। Stoichiometry (CaC2 + 2H2O → Ca(OH)2 + C2H2) के अनुसार 1 mol CaC2 से 1 mol Ca(OH)2 बनता है, इसलिए moles of Ca(OH)2 = 0.4 mol। Mass of Ca(OH)2 = 0.4 × 74 = 29.6 g।"
     },
     {
-      "id": "alkyne_q70",
-      "question": "यह किस प्रकार का Synthesis of Alkynes है?",
+      "id": "chem_alkyne_synthesis_q70",
+      "question": "एक gas mixture में x mol ethyne है। यदि इसे पूर्ण रूप से जलाने पर (combustion) 8.8 g CO2 प्राप्त होती है (molar mass CO2 = 44), तो x का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.1 mol",
+        "0.15 mol",
+        "0.05 mol",
+        "0.025 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Combustion: C2H2 + 5/2 O2 → 2CO2 + H2O। Moles of CO2 = 8.8/44 = 0.2 mol। Stoichiometry के अनुसार 1 mol C2H2 से 2 mol CO2 बनता है, इसलिए moles of C2H2 (x) = 0.2/2 = 0.1 mol। पुनः ध्यान दें, यह प्रश्न विकल्पों में 'x' की गणना 0.1 mol बताता है — इसलिए सही उत्तर 0.1 mol है।"
     },
     {
-      "id": "alkyne_q71",
-      "question": "यह numerical problem Synthesis of Alkynes पर आधारित है:",
+      "id": "chem_alkyne_synthesis_q71",
+      "question": "1-chloropropane और 2-chloropropane के मिश्रण को छोड़कर, यदि केवल 1,2-dichloropropane (0.6 mol) को alcoholic KOH के साथ पूर्ण रूप से अभिक्रिया कराई जाए, तो बनने वाले propyne के moles क्या होंगे (मानें 100% conversion)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.3 mol",
+        "0.6 mol",
+        "1.2 mol",
+        "0.15 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "1,2-dichloropropane से propyne बनने की अभिक्रिया में 1:1 mole ratio होता है (double dehydrohalogenation के बावजूद, एक mol dihalide से एक mol alkyne बनता है, चाहे HCl के 2 mol निकलें)। इसलिए 0.6 mol dichloropropane से 0.6 mol propyne बनेगा (100% conversion मानते हुए)।"
     },
     {
-      "id": "alkyne_q72",
-      "question": "Synthesis of Alkynes का औद्योगिक महत्व क्या है?",
+      "id": "chem_alkyne_synthesis_q72",
+      "question": "यदि किसी प्रयोग में ethyne gas का घनत्व (density) STP पर मापा जाए, तो सैद्धांतिक density (g/L में) क्या होगी (molar mass C2H2 = 26)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.16 g/L",
+        "0.58 g/L",
+        "26 g/L",
+        "2.32 g/L"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "STP पर density = Molar mass / Molar volume = 26 g/mol ÷ 22.4 L/mol = 1.16 g/L। यह ideal gas behaviour मानते हुए calculation है, जो ethyne gas के लिए सामान्य density अनुमान देता है।"
     },
     {
-      "id": "alkyne_q73",
-      "question": "'Synthesis of Alkynes' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_alkyne_synthesis_q73",
+      "question": "3.2 g CaC2 के नमूने से प्राप्त acetylene गैस को completely जलाने पर बनने वाले H2O का द्रव्यमान (g में) ज्ञात करें (molar mass CaC2=64, H2O=18)।",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.45 g",
+        "1.8 g",
+        "0.9 g",
+        "3.6 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Moles of CaC2 = 3.2/64 = 0.05 mol → moles of C2H2 = 0.05 mol (1:1)। Combustion: C2H2 + 5/2O2 → 2CO2 + H2O। 1 mol C2H2 से 1 mol H2O बनता है, इसलिए moles of H2O = 0.05 mol। Mass of H2O = 0.05 × 18 = 0.9 g।"
     },
     {
-      "id": "alkyne_q74",
-      "question": "Synthesis of Alkynes की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_alkyne_synthesis_q74",
+      "question": "किसी अभिक्रिया में 1,2-dibromoethane का 40% भाग ही Zn dust के साथ react करता है (यानी 40% conversion efficiency), यदि प्रारंभिक मात्रा 2.5 mol है, तो वास्तव में बनने वाले ethyne के moles क्या होंगे?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2.5 mol",
+        "0.4 mol",
+        "1 mol",
+        "1.5 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Actual reacting moles of dibromoethane = 2.5 × 40/100 = 1 mol। Stoichiometry (1:1) के अनुसार moles of ethyne formed = 1 mol। इसलिए 40% conversion efficiency पर वास्तव में 1 mol ethyne बनेगा।"
     },
     {
-      "id": "alkyne_q75",
-      "question": "Synthesis of Alkynes को कैसे लागू किया जाता है?",
+      "id": "chem_alkyne_synthesis_q75",
+      "question": "एक vicinal dihalide, C5H10Br2 से Zn dust dehalogenation द्वारा बनने वाली alkyne (pentyne) का molar mass ज्ञात करें (C=12, H=1)।",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "70 g/mol",
+        "68 g/mol",
+        "66 g/mol",
+        "72 g/mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Pentyne का molecular formula C5H8 है (general alkyne formula CnH2n-2, n=5 के लिए: C5H(2×5-2) = C5H8)। Molar mass = 5(12) + 8(1) = 60 + 8 = 68 g/mol।"
     },
     {
-      "id": "alkyne_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Synthesis of Alkynes' के संदर्भ में:",
+      "id": "chem_alkyne_synthesis_q76",
+      "question": "यदि एक sample में CaC2 और अक्रिय (inert) अशुद्धि है, और 96 g sample से 33.6 L C2H2 (STP पर) प्राप्त होती है, तो sample में शुद्ध CaC2 का द्रव्यमान (g में) कितना है?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "80 g",
+        "64 g",
+        "48 g",
+        "96 g (यानी 100% शुद्ध है)"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Moles of C2H2 = 33.6/22.4 = 1.5 mol। Stoichiometry (1:1) से moles of CaC2 = 1.5 mol। Mass of pure CaC2 = 1.5 × 64 = 96 g। चूँकि यह sample के कुल द्रव्यमान (96 g) के बराबर है, अतः sample में CaC2 100% शुद्ध है (कोई अक्रिय अशुद्धि प्रभावी रूप से मात्रा में नहीं जुड़ी, या अशुद्धि की मात्रा नगण्य/शून्य है)।"
     },
     {
-      "id": "alkyne_q77",
-      "question": "यदि x = 5 है, तो Synthesis of Alkynes का मान क्या होगा?",
+      "id": "chem_alkyne_synthesis_q77",
+      "question": "एक अभिक्रिया में 1,1-dichloroethane (0.3 mol, geminal dihalide) को excess alcoholic KOH के साथ अभिक्रिया कराई जाती है ताकि पूर्ण रूप से ethyne बने। इस अभिक्रिया में कुल कितने mol KOH उपभोग होगा (मानें प्रत्येक HCl elimination के लिए 1 mol KOH चाहिए)?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.3 mol",
+        "0.6 mol",
+        "0.9 mol",
+        "1.2 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "1,1-dichloroethane से ethyne बनने के लिए double dehydrohalogenation होता है (2 बार HCl elimination), और प्रत्येक HCl elimination के लिए 1 mol KOH उपभोग होता है (KOH + HCl → KCl + H2O की तरह, यहाँ elimination में भी 1:1 आधार पर base उपभोग होता है)। इसलिए 0.3 mol dichloroethane के लिए कुल KOH = 0.3 × 2 = 0.6 mol उपभोग होगा।"
     },
     {
-      "id": "alkyne_q78",
-      "question": "Synthesis of Alkynes का practical application कहां होता है?",
+      "id": "chem_alkyne_synthesis_q78",
+      "question": "किसी sample में 12.8 g CaC2 है। इससे प्राप्त सम्पूर्ण acetylene गैस को यदि Br2 (bromine water) के साथ पूर्ण रूप से addition कराया जाए (triple bond के दोनों pi bonds पर 2 mol Br2 प्रति mol alkyne), तो आवश्यक Br2 के moles क्या होंगे?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.2 mol",
+        "0.4 mol",
+        "0.1 mol",
+        "0.8 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Moles of CaC2 = 12.8/64 = 0.2 mol → moles of C2H2 = 0.2 mol (1:1 stoichiometry)। Ethyne के triple bond में 2 pi bonds होते हैं, इसलिए प्रत्येक mol alkyne, 2 mol Br2 के साथ addition करके पूर्णतः saturated (tetrahalide) उत्पाद बनाता है: C2H2 + 2Br2 → C2H2Br4। इसलिए आवश्यक Br2 = 0.2 × 2 = 0.4 mol।"
     },
     {
-      "id": "alkyne_q79",
-      "question": "'Synthesis of Alkynes' की परिभाषा क्या है?",
+      "id": "chem_alkyne_synthesis_q79",
+      "question": "यदि 1,2-dibromopropane के 0.9 mol को Zn dust के साथ अभिक्रिया कराई जाए, और यह अभिक्रिया केवल 70% yield से होती है, तो वास्तव में प्राप्त propyne के moles क्या होंगे?",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.63 mol",
+        "0.7 mol",
+        "0.9 mol",
+        "0.27 mol"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Theoretical moles of propyne (100% yield पर, 1:1 stoichiometry) = 0.9 mol। Actual yield = 70% of theoretical = 0.9 × 0.70 = 0.63 mol। इसलिए 70% yield पर वास्तव में 0.63 mol propyne प्राप्त होगी।"
     },
     {
-      "id": "alkyne_q80",
-      "question": "Synthesis of Alkynes की गणना करें:",
+      "id": "chem_alkyne_synthesis_q80",
+      "question": "एक प्रयोगशाला अभिक्रिया में 6.4 g CaC2 का उपयोग करके प्राप्त C2H2 गैस को completely एक excess H2 के साथ hydrogenate किया जाए (पूर्ण hydrogenation से ethane बनता है, 2 mol H2 प्रति mol alkyne आवश्यक), तो आवश्यक H2 के moles ज्ञात करें।",
       "options": [
-        "विकल्प A: Synthesis of Alkynes से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.2 mol",
+        "0.4 mol",
+        "0.05 mol",
+        "0.1 mol"
       ],
       "correctIndex": 0,
-      "explanation": "Synthesis of Alkynes के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Moles of CaC2 = 6.4/64 = 0.1 mol → moles of C2H2 = 0.1 mol (1:1 stoichiometry)। Complete hydrogenation: C2H2 + 2H2 → C2H6 (triple bond के दोनों pi bonds saturate होने के लिए 2 mol H2 प्रति mol alkyne चाहिए)। इसलिए आवश्यक H2 = 0.1 × 2 = 0.2 mol।"
     }
   ]
 }

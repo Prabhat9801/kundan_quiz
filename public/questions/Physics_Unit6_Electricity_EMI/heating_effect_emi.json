@@ -5,964 +5,964 @@
   "topicName": "Heating Effect of Current & Electromagnetic Induction",
   "questions": [
     {
-      "id": "heating_effect_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Heating Effect of Current & Electromagnetic Induction' के संदर्भ में:",
+      "id": "phy_heating_effect_emi_q1",
+      "question": "Joule's law of heating के अनुसार, किसी resistor में उत्पन्न heat (H) का सही सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "H = IRt",
+        "H = IR²t",
+        "H = I²Rt",
+        "H = I²R/t"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Joule's law of heating के अनुसार H = I²Rt, जहाँ I current है, R resistance है और t समय है। यह सूत्र दर्शाता है कि heat, current के square के अनुक्रमानुपाती होती है।"
     },
     {
-      "id": "heating_effect_q2",
-      "question": "यदि x = 5 है, तो Heating Effect of Current & Electromagnetic Induction का मान क्या होगा?",
+      "id": "phy_heating_effect_emi_q2",
+      "question": "एक heater में 5A current 10Ω resistance से 2 मिनट तक प्रवाहित होता है। उत्पन्न heat (Joule में) कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "15000 J",
+        "6000 J",
+        "3000 J",
+        "30000 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "H = I²Rt = (5)² × 10 × (2×60) = 25 × 10 × 120 = 30000 J। यहाँ समय को seconds में convert करना आवश्यक है।"
     },
     {
-      "id": "heating_effect_q3",
-      "question": "Heating Effect of Current & Electromagnetic Induction का practical application कहां होता है?",
+      "id": "phy_heating_effect_emi_q3",
+      "question": "Electric power की SI unit क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Joule",
+        "Coulomb",
+        "Watt",
+        "Ampere"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Power की SI unit Watt है (P = VI = J/s)। Watt, energy के transfer होने की rate को दर्शाता है, जबकि Joule energy की unit है।"
     },
     {
-      "id": "heating_effect_q4",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' की परिभाषा क्या है?",
+      "id": "phy_heating_effect_emi_q4",
+      "question": "Faraday's first law of electromagnetic induction के अनुसार EMF कब induced होता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब circuit में resistance बदलता है",
+        "जब current constant रहता है",
+        "जब voltage constant रहता है",
+        "जब magnetic flux में परिवर्तन होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Faraday's first law कहता है कि जब भी किसी closed circuit से जुड़े magnetic flux में परिवर्तन होता है, तो circuit में EMF induced होता है।"
     },
     {
-      "id": "heating_effect_q5",
-      "question": "Heating Effect of Current & Electromagnetic Induction की गणना करें:",
+      "id": "phy_heating_effect_emi_q5",
+      "question": "Lenz's law किस conservation principle पर आधारित है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Conservation of mass",
+        "Conservation of momentum",
+        "Conservation of charge",
+        "Conservation of energy"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Lenz's law बताता है कि induced current की direction ऐसी होती है कि वह अपने कारण को विरोध करे, यह energy conservation के principle पर आधारित है क्योंकि induced current उत्पन्न करने के लिए बाहरी काम करना पड़ता है।"
     },
     {
-      "id": "heating_effect_q6",
-      "question": "Heating Effect of Current & Electromagnetic Induction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_heating_effect_emi_q6",
+      "question": "Self-inductance (L) की SI unit क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Weber",
+        "Tesla",
+        "Farad",
+        "Henry"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Self-inductance की SI unit Henry (H) है। 1 Henry वह self-inductance है जिसमें 1A/s की rate से current परिवर्तित होने पर 1V का EMF induced होता है।"
     },
     {
-      "id": "heating_effect_q7",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_heating_effect_emi_q7",
+      "question": "एक coil की self-inductance 2H है और उसमें current 0 से 5A तक 0.1s में बदलता है। induced EMF की magnitude कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50 V",
+        "10 V",
+        "25 V",
+        "100 V"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "EMF = L(di/dt) = 2 × (5-0)/0.1 = 2 × 50 = 100V (magnitude)। Negative sign Lenz's law के अनुसार direction दर्शाता है।"
     },
     {
-      "id": "heating_effect_q8",
-      "question": "Heating Effect of Current & Electromagnetic Induction के लिए सूत्र क्या है?",
+      "id": "phy_heating_effect_emi_q8",
+      "question": "Mutual inductance किन दो coils के बीच होती है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "एक ही coil के दो हिस्सों के बीच",
+        "केवल series में जुड़े resistors के बीच",
+        "केवल parallel circuits में",
+        "दो अलग-अलग coils के बीच जो magnetically coupled हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Mutual inductance दो coils के बीच होती है जब एक coil में current बदलने से दूसरे coil में EMF induced होता है, दोनों coils magnetic flux द्वारा coupled होती हैं।"
     },
     {
-      "id": "heating_effect_q9",
-      "question": "वास्तविक जीवन में Heating Effect of Current & Electromagnetic Induction का उदाहरण क्या है?",
+      "id": "phy_heating_effect_emi_q9",
+      "question": "Transformer किस principle पर कार्य करता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Joule heating",
+        "Static electricity",
+        "Mutual electromagnetic induction",
+        "Thermoelectric effect"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Transformer mutual electromagnetic induction के principle पर कार्य करता है — primary coil में AC current से बदलता हुआ magnetic flux secondary coil में EMF induced करता है।"
     },
     {
-      "id": "heating_effect_q10",
-      "question": "यह किस प्रकार का Heating Effect of Current & Electromagnetic Induction है?",
+      "id": "phy_heating_effect_emi_q10",
+      "question": "एक ideal step-up transformer में primary turns 100 और secondary turns 500 हैं। यदि primary voltage 20V है तो secondary voltage क्या होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4V",
+        "20V",
+        "500V",
+        "100V"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Ns/Np = Vs/Vp ⟹ 500/100 = Vs/20 ⟹ Vs = 5 × 20 = 100V। Step-up transformer में voltage बढ़ता है क्योंकि secondary turns अधिक हैं।"
     },
     {
-      "id": "heating_effect_q11",
-      "question": "यह numerical problem Heating Effect of Current & Electromagnetic Induction पर आधारित है:",
+      "id": "phy_heating_effect_emi_q11",
+      "question": "Electric power का सूत्र निम्न में से कौन सा सही है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "P = V/I",
+        "P = IR/V",
+        "P = VI = I²R = V²/R",
+        "P = V + I"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Electric power P = VI है, Ohm's law V=IR का उपयोग करके इसे P = I²R या P = V²/R के रूप में भी लिखा जा सकता है।"
     },
     {
-      "id": "heating_effect_q12",
-      "question": "Heating Effect of Current & Electromagnetic Induction का औद्योगिक महत्व क्या है?",
+      "id": "phy_heating_effect_emi_q12",
+      "question": "एक 100W का bulb 220V supply पर चलता है। बल्ब से प्रवाहित current कितना है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2.2 A",
+        "22 A",
+        "0.45 A",
+        "4.5 A"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "P = VI ⟹ I = P/V = 100/220 = 0.4545 A ≈ 0.45A।"
     },
     {
-      "id": "heating_effect_q13",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_heating_effect_emi_q13",
+      "question": "जब कोई conductor magnetic field में गति करता है, तो उसमें motional EMF का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e = B/vL",
+        "e = BL/v",
+        "e = BvL",
+        "e = vL/B"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब length L का कोई conductor velocity v से magnetic field B के लम्बवत गति करता है, तो motional EMF e = BvL होता है, यह Faraday's law से derive होता है।"
     },
     {
-      "id": "heating_effect_q14",
-      "question": "Heating Effect of Current & Electromagnetic Induction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_heating_effect_emi_q14",
+      "question": "एक rod 0.5m लंबी है और 2T के magnetic field में 4 m/s की velocity से लम्बवत गति करती है। induced EMF कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8 V",
+        "2 V",
+        "1 V",
+        "4 V"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "e = BvL = 2 × 4 × 0.5 = 4V। यह सूत्र motional EMF के लिए प्रयोग होता है जब rod field के perpendicular गति करती है।"
     },
     {
-      "id": "heating_effect_q15",
-      "question": "Heating Effect of Current & Electromagnetic Induction को कैसे लागू किया जाता है?",
+      "id": "phy_heating_effect_emi_q15",
+      "question": "Lenz's law induced current की direction के बारे में क्या कहता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Induced current हमेशा clockwise होता है",
+        "Induced current हमेशा source की direction में बहता है",
+        "Lenz's law केवल AC circuits पर लागू होता है",
+        "Induced current का direction ऐसा होता है कि वह magnetic flux के परिवर्तन का विरोध करे"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Lenz's law का मूल कथन है कि induced current इस प्रकार direction में होता है कि वह अपने उत्पत्ति के कारण (flux के परिवर्तन) का विरोध करे।"
     },
     {
-      "id": "heating_effect_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Heating Effect of Current & Electromagnetic Induction' के संदर्भ में:",
+      "id": "phy_heating_effect_emi_q16",
+      "question": "दो प्रकार के heating elements में समान current प्रवाहित करने पर, अधिक resistance वाले element में उत्पन्न heat कैसी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कम",
+        "बराबर",
+        "शून्य",
+        "अधिक"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "H = I²Rt में यदि I और t constant हैं, तो H, R के अनुक्रमानुपाती है, इसलिए अधिक resistance वाले element में अधिक heat उत्पन्न होगी।"
     },
     {
-      "id": "heating_effect_q17",
-      "question": "यदि x = 5 है, तो Heating Effect of Current & Electromagnetic Induction का मान क्या होगा?",
+      "id": "phy_heating_effect_emi_q17",
+      "question": "एक electric iron 1000W की rating का है और इसे 5 घंटे प्रतिदिन उपयोग किया जाता है। 30 दिनों में इसकी energy consumption (kWh में) कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "300 kWh",
+        "50 kWh",
+        "150 kWh",
+        "500 kWh"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Energy = Power × Time = 1kW × 5h × 30days = 150 kWh।"
     },
     {
-      "id": "heating_effect_q18",
-      "question": "Heating Effect of Current & Electromagnetic Induction का practical application कहां होता है?",
+      "id": "phy_heating_effect_emi_q18",
+      "question": "Faraday's second law of electromagnetic induction किससे संबंधित है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Induced EMF हमेशा constant रहता है",
+        "Flux हमेशा zero रहता है",
+        "Induced EMF की magnitude, flux के rate of change के अनुक्रमानुपाती होती है",
+        "Current हमेशा resistance से independent होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Faraday's second law कहता है कि induced EMF की magnitude, magnetic flux के time के साथ change की rate के बराबर होती है, अर्थात e = -dΦ/dt।"
     },
     {
-      "id": "heating_effect_q19",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' की परिभाषा क्या है?",
+      "id": "phy_heating_effect_emi_q19",
+      "question": "किसी coil से जुड़ा magnetic flux 0.02 Wb से 0.08 Wb में 0.06s में बदलता है। यदि coil में 100 turns हैं तो induced EMF कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 V",
+        "1 V",
+        "100 V",
+        "1000 V"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "EMF = N(dΦ/dt) = 100 × (0.08-0.02)/0.06 = 100 × 1 = 100V। यहाँ N turns की संख्या है जो EMF को multiply करती है।"
     },
     {
-      "id": "heating_effect_q20",
-      "question": "Heating Effect of Current & Electromagnetic Induction की गणना करें:",
+      "id": "phy_heating_effect_emi_q20",
+      "question": "Self-inductance का सूत्र flux linkage और current के संदर्भ में क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "L = I/NΦ",
+        "L = NΦI",
+        "L = NΦ/I",
+        "L = Φ/NI"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Self-inductance L = NΦ/I होता है, जहाँ N turns की संख्या, Φ प्रति turn magnetic flux, और I current है।"
     },
     {
-      "id": "heating_effect_q21",
-      "question": "Heating Effect of Current & Electromagnetic Induction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_heating_effect_emi_q21",
+      "question": "एक solenoid की self-inductance बढ़ाने के लिए कौन सा तरीका सही नहीं है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Turns की संख्या बढ़ाना",
+        "Core में soft iron डालना",
+        "Length बढ़ाना (turns constant रखते हुए)",
+        "Cross-sectional area बढ़ाना"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "L = μ₀N²A/l सूत्र के अनुसार, यदि turns constant रखकर length बढ़ाई जाए तो L कम होता है क्योंकि l denominator में है, अतः यह गलत तरीका है।"
     },
     {
-      "id": "heating_effect_q22",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_heating_effect_emi_q22",
+      "question": "Mutual inductance M किन factors पर निर्भर करती है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल primary coil के turns पर",
+        "केवल current पर",
+        "केवल resistance पर",
+        "दोनों coils के turns, geometry और उनके बीच की coupling पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Mutual inductance दोनों coils के turns (N1, N2), उनकी geometry, तथा उनके बीच coupling coefficient पर निर्भर करता है — M = k√(L1L2)।"
     },
     {
-      "id": "heating_effect_q23",
-      "question": "Heating Effect of Current & Electromagnetic Induction के लिए सूत्र क्या है?",
+      "id": "phy_heating_effect_emi_q23",
+      "question": "दो coils की mutual inductance 0.5H है। यदि primary में current 2A से 6A तक 0.2s में बदलता है, तो secondary में induced EMF कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "20 V",
+        "5 V",
+        "10 V",
+        "2 V"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "EMF = M(di/dt) = 0.5 × (6-2)/0.2 = 0.5 × 20 = 10V। यह mutual induction के कारण secondary coil में उत्पन्न EMF है।"
     },
     {
-      "id": "heating_effect_q24",
-      "question": "वास्तविक जीवन में Heating Effect of Current & Electromagnetic Induction का उदाहरण क्या है?",
+      "id": "phy_heating_effect_emi_q24",
+      "question": "Eddy currents किस कारण उत्पन्न होती हैं?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Static magnetic field के कारण",
+        "केवल DC current के कारण",
+        "केवल resistance के कारण",
+        "Changing magnetic flux के कारण conductor के bulk में induced circulating currents"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Eddy currents तब उत्पन्न होती हैं जब किसी conductor से गुजरने वाला magnetic flux परिवर्तित होता है, जिससे conductor के bulk में circulating induced currents बनती हैं।"
     },
     {
-      "id": "heating_effect_q25",
-      "question": "यह किस प्रकार का Heating Effect of Current & Electromagnetic Induction है?",
+      "id": "phy_heating_effect_emi_q25",
+      "question": "Transformer में laminated core का उपयोग मुख्यतः किसलिए किया जाता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Weight कम करने के लिए",
+        "Cost कम करने के लिए",
+        "Eddy current losses कम करने के लिए",
+        "Magnetic field बढ़ाने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Laminated core में thin insulated sheets होती हैं जो eddy currents के path में अधिक resistance उत्पन्न करती हैं, जिससे eddy current losses काफी कम हो जाती हैं।"
     },
     {
-      "id": "heating_effect_q26",
-      "question": "यह numerical problem Heating Effect of Current & Electromagnetic Induction पर आधारित है:",
+      "id": "phy_heating_effect_emi_q26",
+      "question": "एक ideal transformer में power की conservation के अनुसार कौन सा संबंध सही है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Vp/Ip = Vs/Is",
+        "VpIs = VsIp",
+        "VpIp = VsIs",
+        "Vp+Ip = Vs+Is"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Ideal transformer में कोई power loss नहीं होता, इसलिए input power = output power, अर्थात VpIp = VsIs, यह energy conservation का परिणाम है।"
     },
     {
-      "id": "heating_effect_q27",
-      "question": "Heating Effect of Current & Electromagnetic Induction का औद्योगिक महत्व क्या है?",
+      "id": "phy_heating_effect_emi_q27",
+      "question": "एक step-down transformer में turns ratio Np:Ns = 10:1 है। यदि secondary current 20A है, तो primary current कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "200 A",
+        "20 A",
+        "0.5 A",
+        "2 A"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Np/Ns = Is/Ip ⟹ 10/1 = 20/Ip ⟹ Ip = 20/10 = 2A। Step-down transformer में voltage कम होता है लेकिन primary current कम होगा (secondary current ज़्यादा)।"
     },
     {
-      "id": "heating_effect_q28",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_heating_effect_emi_q28",
+      "question": "किसी resistor के सिरों पर potential difference 12V है और उसमें से 3A current प्रवाहित होता है। resistor में प्रति सेकंड कितनी heat उत्पन्न होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 W",
+        "15 W",
+        "9 W",
+        "36 W"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "P = VI = 12 × 3 = 36W। यह प्रति सेकंड उत्पन्न heat energy है क्योंकि Power की unit Watt = Joule/second है।"
     },
     {
-      "id": "heating_effect_q29",
-      "question": "Heating Effect of Current & Electromagnetic Induction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_heating_effect_emi_q29",
+      "question": "AC generator किस principle पर आधारित है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Static electricity",
+        "Thermoelectric effect",
+        "Electromagnetic induction (coil का magnetic field में rotation)",
+        "Photoelectric effect"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "AC generator electromagnetic induction के principle पर कार्य करता है जिसमें coil को magnetic field में घुमाने से flux में परिवर्तन होता है और EMF induced होता है।"
     },
     {
-      "id": "heating_effect_q30",
-      "question": "Heating Effect of Current & Electromagnetic Induction को कैसे लागू किया जाता है?",
+      "id": "phy_heating_effect_emi_q30",
+      "question": "एक AC generator में coil की angular velocity ω और maximum flux Φ₀ है, तो induced EMF का instantaneous मान कौन सा सूत्र देता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e = Φ₀ cos(ωt)",
+        "e = Φ₀ω²sin(ωt)",
+        "e = Φ₀ω sin(ωt)",
+        "e = Φ₀/ω sin(ωt)"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यदि Φ = Φ₀cos(ωt), तो e = -dΦ/dt = Φ₀ω sin(ωt), यह instantaneous EMF का सूत्र है जो AC generator में उत्पन्न होता है।"
     },
     {
-      "id": "heating_effect_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Heating Effect of Current & Electromagnetic Induction' के संदर्भ में:",
+      "id": "phy_heating_effect_emi_q31",
+      "question": "किसी बल्ब के filament में high melting point वाला tungsten प्रयोग होता है क्योंकि:",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह सस्ता होता है",
+        "यह magnetic material है",
+        "यह insulator है",
+        "Joule heating से उच्च तापमान पर भी यह पिघलता नहीं और चमकता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Tungsten का melting point बहुत उच्च (लगभग 3422°C) होता है, जिससे Joule heating (H=I²Rt) से उत्पन्न उच्च तापमान पर भी filament पिघलता नहीं और incandescent light उत्पन्न करता है।"
     },
     {
-      "id": "heating_effect_q32",
-      "question": "यदि x = 5 है, तो Heating Effect of Current & Electromagnetic Induction का मान क्या होगा?",
+      "id": "phy_heating_effect_emi_q32",
+      "question": "दो resistors R1 और R2 series में जुड़े हैं और same current प्रवाहित होता है। किसमें अधिक heat उत्पन्न होगी यदि R1 > R2?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "R2 में अधिक",
+        "दोनों में बराबर",
+        "कोई heat उत्पन्न नहीं होगी",
+        "R1 में अधिक (क्योंकि H∝R जब I और t constant हैं)"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Series में current समान रहता है, H = I²Rt के अनुसार H∝R, इसलिए अधिक resistance R1 में अधिक heat उत्पन्न होगी।"
     },
     {
-      "id": "heating_effect_q33",
-      "question": "Heating Effect of Current & Electromagnetic Induction का practical application कहां होता है?",
+      "id": "phy_heating_effect_emi_q33",
+      "question": "दो resistors parallel में जुड़े हैं और same voltage पर हैं। किसमें अधिक heat उत्पन्न होगी यदि R1 > R2?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "R1 में अधिक",
+        "दोनों में बराबर",
+        "निर्धारित नहीं किया जा सकता",
+        "R2 में अधिक (क्योंकि H=V²t/R, कम R पर अधिक heat)"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Parallel में voltage समान रहता है, H = V²t/R के अनुसार H∝1/R, इसलिए कम resistance R2 में अधिक heat उत्पन्न होगी।"
     },
     {
-      "id": "heating_effect_q34",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' की परिभाषा क्या है?",
+      "id": "phy_heating_effect_emi_q34",
+      "question": "एक coil की self-inductance L है और उसमें stored magnetic energy का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "U = LI",
+        "U = (1/2)LI²",
+        "U = L²I",
+        "U = LI²"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Inductor में stored magnetic energy U = (1/2)LI² होती है, यह ठीक वैसे ही जैसे capacitor में U = (1/2)CV² होती है।"
     },
     {
-      "id": "heating_effect_q35",
-      "question": "Heating Effect of Current & Electromagnetic Induction की गणना करें:",
+      "id": "phy_heating_effect_emi_q35",
+      "question": "एक 4H की inductance वाली coil में 3A current प्रवाहित है। उसमें stored energy कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "12 J",
+        "18 J",
+        "36 J",
+        "6 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "U = (1/2)LI² = 0.5 × 4 × (3)² = 0.5 × 4 × 9 = 18 J। यह coil के magnetic field में संचित energy है।"
     },
     {
-      "id": "heating_effect_q36",
-      "question": "Heating Effect of Current & Electromagnetic Induction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_heating_effect_emi_q36",
+      "question": "GATE स्तर: एक long solenoid जिसकी length l, cross-section area A और turns N हैं, उसकी self-inductance का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "L = μ₀NA/l",
+        "L = μ₀N²A²/l",
+        "L = μ₀N/Al",
+        "L = μ₀N²A/l"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Long solenoid के लिए self-inductance L = μ₀N²A/l होती है, यह turns के square के अनुक्रमानुपाती और length के व्युत्क्रमानुपाती है।"
     },
     {
-      "id": "heating_effect_q37",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_heating_effect_emi_q37",
+      "question": "एक solenoid की length 0.5m, area 0.01m² और turns 1000 हैं। इसकी self-inductance (μ₀=4π×10⁻⁷) कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "12.57 mH",
+        "2.51 mH",
+        "251.3 mH",
+        "25.13 mH"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "L = μ₀N²A/l = (4π×10⁻⁷ × 10⁶ × 0.01)/0.5 = (4π×10⁻³)/0.5 = 8π×10⁻³ ≈ 25.13×10⁻³ H = 25.13 mH।"
     },
     {
-      "id": "heating_effect_q38",
-      "question": "Heating Effect of Current & Electromagnetic Induction के लिए सूत्र क्या है?",
+      "id": "phy_heating_effect_emi_q38",
+      "question": "दो coils श्रृंखला में जुड़ी हैं (बिना mutual coupling के, अलग-अलग magnetic fields में)। कुल self-inductance क्या होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "L1 + L2",
+        "L1 - L2",
+        "L1×L2/(L1+L2)",
+        "√(L1L2)"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब दो inductors बिना mutual coupling के series में जुड़ते हैं, तो उनकी कुल self-inductance L = L1 + L2 होती है, capacitors के विपरीत।"
     },
     {
-      "id": "heating_effect_q39",
-      "question": "वास्तविक जीवन में Heating Effect of Current & Electromagnetic Induction का उदाहरण क्या है?",
+      "id": "phy_heating_effect_emi_q39",
+      "question": "दो coils parallel में जुड़ी हैं (कोई mutual coupling नहीं)। equivalent inductance का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "L = L1 + L2",
+        "1/L = 1/L1 + 1/L2",
+        "L = L1 - L2",
+        "L = √(L1²+L2²)"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Parallel में जुड़े inductors के लिए, resistors की तरह, 1/L = 1/L1 + 1/L2 होता है (जब mutual coupling नहीं है)।"
     },
     {
-      "id": "heating_effect_q40",
-      "question": "यह किस प्रकार का Heating Effect of Current & Electromagnetic Induction है?",
+      "id": "phy_heating_effect_emi_q40",
+      "question": "Lenz's law को force के संदर्भ में देखा जाए तो, magnet को coil के पास लाने पर induced current कैसा force उत्पन्न करेगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Magnet को attract करने वाला force",
+        "Magnet की गति का विरोध करने वाला repulsive force",
+        "कोई force नहीं",
+        "केवल heat उत्पन्न होगी, force नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Lenz's law के अनुसार, यदि magnet को coil के पास लाया जाए, तो induced current इस प्रकार बहेगा कि वह magnet की गति का विरोध करे यानी repulsive force उत्पन्न होगा।"
     },
     {
-      "id": "heating_effect_q41",
-      "question": "यह numerical problem Heating Effect of Current & Electromagnetic Induction पर आधारित है:",
+      "id": "phy_heating_effect_emi_q41",
+      "question": "JEE स्तर: एक rod PQ जो लंबाई L की है, एक uniform magnetic field B में angular velocity ω से एक सिरे के इर्द-गिर्द घूमती है। rod के सिरों के बीच induced EMF का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e = BωL²",
+        "e = (1/2)BωL²",
+        "e = BωL",
+        "e = 2BωL²"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Rotating rod के लिए EMF = ∫Bωr dr from 0 to L = Bω[r²/2] from 0 to L = (1/2)BωL², यह rod के सिरे से घूमने पर उत्पन्न EMF है।"
     },
     {
-      "id": "heating_effect_q42",
-      "question": "Heating Effect of Current & Electromagnetic Induction का औद्योगिक महत्व क्या है?",
+      "id": "phy_heating_effect_emi_q42",
+      "question": "एक rod 1m लंबी है, B=0.5T में ω=4 rad/s से घूमती है। सिरों के बीच EMF कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 V",
+        "1 V",
+        "4 V",
+        "0.5 V"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "e = (1/2)BωL² = 0.5 × 0.5 × 4 × (1)² = 1V। यह सूत्र rotating rod के लिए है जिसमें एक सिरा axis of rotation है।"
     },
     {
-      "id": "heating_effect_q43",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_heating_effect_emi_q43",
+      "question": "दो समान current-carrying parallel wires में current समान दिशा में बहने पर आपस में कैसा बल लगता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Repulsive force",
+        "Attractive force",
+        "कोई force नहीं",
+        "केवल torque"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समान दिशा में current बहने वाले दो parallel wires के बीच attractive force लगता है, यह उनके magnetic fields की interaction का परिणाम है।"
     },
     {
-      "id": "heating_effect_q44",
-      "question": "Heating Effect of Current & Electromagnetic Induction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_heating_effect_emi_q44",
+      "question": "Domestic electric bill की गणना किस unit में की जाती है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Joule",
+        "Watt",
+        "kWh (kilowatt-hour)",
+        "Ampere-hour"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Domestic electric bill की गणना kWh (kilowatt-hour) में की जाती है, जो energy की practical unit है — 1 kWh = 3.6×10⁶ J।"
     },
     {
-      "id": "heating_effect_q45",
-      "question": "Heating Effect of Current & Electromagnetic Induction को कैसे लागू किया जाता है?",
+      "id": "phy_heating_effect_emi_q45",
+      "question": "एक घर में 4 बल्ब (60W प्रत्येक) और 1 पंखा (80W) 5 घंटे प्रतिदिन चलते हैं। 30 दिनों की कुल energy consumption कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "48 kWh",
+        "4.8 kWh",
+        "480 kWh",
+        "24 kWh"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "कुल power = 4×60 + 80 = 240+80 = 320W = 0.32kW। Energy = 0.32 × 5 × 30 = 48 kWh।"
     },
     {
-      "id": "heating_effect_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Heating Effect of Current & Electromagnetic Induction' के संदर्भ में:",
+      "id": "phy_heating_effect_emi_q46",
+      "question": "Faraday's law के अनुसार induced EMF का negative sign क्या दर्शाता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "EMF हमेशा negative होता है",
+        "यह Lenz's law को दर्शाता है कि induced EMF अपने कारण का विरोध करता है",
+        "Calculation में गलती",
+        "Current हमेशा opposite direction में बहता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "e = -dΦ/dt में negative sign, Lenz's law को mathematically व्यक्त करता है, जो बताता है कि induced EMF ऐसी दिशा में होता है जो अपने उत्पन्न करने वाले कारण (flux के परिवर्तन) का विरोध करे।"
     },
     {
-      "id": "heating_effect_q47",
-      "question": "यदि x = 5 है, तो Heating Effect of Current & Electromagnetic Induction का मान क्या होगा?",
+      "id": "phy_heating_effect_emi_q47",
+      "question": "किसी conducting loop को uniform magnetic field में constant velocity से गति दी जाए (field के भीतर पूरी तरह अंदर), तो induced EMF कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Maximum EMF",
+        "Zero EMF (क्योंकि flux constant रहता है)",
+        "EMF, velocity पर निर्भर करेगा",
+        "EMF, area पर निर्भर करेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यदि loop पूरी तरह field के अंदर है और field uniform है, तो flux में कोई परिवर्तन नहीं होता चाहे loop गति करे, अतः induced EMF zero होगा।"
     },
     {
-      "id": "heating_effect_q48",
-      "question": "Heating Effect of Current & Electromagnetic Induction का practical application कहां होता है?",
+      "id": "phy_heating_effect_emi_q48",
+      "question": "Transformer में core को laminated silicon steel से क्यों बनाया जाता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल decoration के लिए",
+        "Cost कम करने के लिए",
+        "High permeability के साथ eddy current losses कम करने के लिए",
+        "Weight बढ़ाने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Silicon steel में high magnetic permeability होती है और lamination से eddy current losses कम होती हैं, जिससे transformer की efficiency बढ़ती है।"
     },
     {
-      "id": "heating_effect_q49",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' की परिभाषा क्या है?",
+      "id": "phy_heating_effect_emi_q49",
+      "question": "किसी transformer में hysteresis loss मुख्यतः किस पर निर्भर करता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल current पर",
+        "केवल voltage पर",
+        "केवल resistance पर",
+        "Core material के गुणों (B-H curve area) और frequency पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Hysteresis loss core material की B-H curve की area (जो material के magnetic properties पर निर्भर करती है) और operating frequency पर निर्भर करता है।"
     },
     {
-      "id": "heating_effect_q50",
-      "question": "Heating Effect of Current & Electromagnetic Induction की गणना करें:",
+      "id": "phy_heating_effect_emi_q50",
+      "question": "एक 2200W का geyser 220V पर चलता है। इसका resistance कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 Ω",
+        "22 Ω",
+        "100 Ω",
+        "220 Ω"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "P = V²/R ⟹ R = V²/P = (220)²/2200 = 48400/2200 = 22Ω।"
     },
     {
-      "id": "heating_effect_q51",
-      "question": "Heating Effect of Current & Electromagnetic Induction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_heating_effect_emi_q51",
+      "question": "Electric kettle में पानी गर्म करने के लिए 1kW का heater 10 मिनट तक चलता है। कुल heat energy (kJ में) कितनी उत्पन्न होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "600 kJ",
+        "60 kJ",
+        "6000 kJ",
+        "10 kJ"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Heat energy = Power × time = 1000W × 600s = 600000 J = 600 kJ। यहाँ 10 मिनट = 600 सेकंड लिया गया है।"
     },
     {
-      "id": "heating_effect_q52",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_heating_effect_emi_q52",
+      "question": "JEE स्तर: दो समान coils जिनकी self-inductance L है, एक-दूसरे के इतने पास रखी गई हैं कि पूरा flux link हो जाता है (coupling coefficient k=1)। Mutual inductance M का मान क्या होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "M = L",
+        "M = L/2",
+        "M = 2L",
+        "M = L²"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "M = k√(L1L2), जब L1=L2=L और k=1, तो M = √(L×L) = L। यह perfect coupling की स्थिति है।"
     },
     {
-      "id": "heating_effect_q53",
-      "question": "Heating Effect of Current & Electromagnetic Induction के लिए सूत्र क्या है?",
+      "id": "phy_heating_effect_emi_q53",
+      "question": "किसी coil का time constant (L/R) क्या दर्शाता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वह समय जिसमें current maximum मान का 63.2% तक पहुँचता है",
+        "वह समय जिसमें current शून्य हो जाता है",
+        "वह समय जिसमें voltage शून्य हो जाता है",
+        "इसका कोई physical अर्थ नहीं है"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "L/R time constant τ है, जो वह समय दर्शाता है जिसमें LR circuit में current अपने steady-state मान के 63.2% (1-1/e) तक पहुँच जाता है जब switch on किया जाता है।"
     },
     {
-      "id": "heating_effect_q54",
-      "question": "वास्तविक जीवन में Heating Effect of Current & Electromagnetic Induction का उदाहरण क्या है?",
+      "id": "phy_heating_effect_emi_q54",
+      "question": "एक LR circuit में L=2H और R=4Ω है। समय स्थिरांक (time constant) कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.5 s",
+        "2 s",
+        "8 s",
+        "4 s"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "τ = L/R = 2/4 = 0.5s। यह समय स्थिरांक बताता है कि current कितनी तेजी से अपने steady-state मान की ओर बढ़ता है।"
     },
     {
-      "id": "heating_effect_q55",
-      "question": "यह किस प्रकार का Heating Effect of Current & Electromagnetic Induction है?",
+      "id": "phy_heating_effect_emi_q55",
+      "question": "GATE स्तर: दो inductors L1 और L2 series में जुड़े हैं और उनमें mutual inductance M भी है (currents एक ही दिशा में flux बना रहे हैं)। कुल inductance क्या होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "L1 + L2 + 2M",
+        "L1 + L2 - 2M",
+        "L1 + L2",
+        "L1×L2/M"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब दो coils series में जुड़े हैं और उनके mutual flux एक-दूसरे को support करते हैं (additive coupling), तो कुल inductance L = L1 + L2 + 2M होती है।"
     },
     {
-      "id": "heating_effect_q56",
-      "question": "यह numerical problem Heating Effect of Current & Electromagnetic Induction पर आधारित है:",
+      "id": "phy_heating_effect_emi_q56",
+      "question": "यदि दो inductors series में इस प्रकार जुड़े हैं कि mutual flux विरोध करता है, तो कुल inductance क्या होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "L1 + L2 + 2M",
+        "L1 + L2 - 2M",
+        "L1 - L2",
+        "2(L1+L2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब coupling subtractive होती है (mutual flux विरोध करता है), तो कुल inductance L = L1 + L2 - 2M होती है।"
     },
     {
-      "id": "heating_effect_q57",
-      "question": "Heating Effect of Current & Electromagnetic Induction का औद्योगिक महत्व क्या है?",
+      "id": "phy_heating_effect_emi_q57",
+      "question": "बिजली के तार गर्म होकर पिघल क्यों सकते हैं, जब उनसे अधिक current प्रवाहित होता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Joule heating (H=I²Rt) के कारण अत्यधिक heat उत्पन्न होती है",
+        "Voltage बढ़ने के कारण",
+        "Frequency बढ़ने के कारण",
+        "Magnetic field के कारण"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब तार से अधिक current प्रवाहित होता है, तो H=I²Rt के अनुसार heat, current के square के अनुक्रमानुपाती बढ़ती है, जिससे तार अत्यधिक गर्म होकर पिघल सकता है — यही fuse का सिद्धांत है।"
     },
     {
-      "id": "heating_effect_q58",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_heating_effect_emi_q58",
+      "question": "Fuse wire में किस प्रकार का material उपयोग होता है और क्यों?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High melting point वाला material जैसे tungsten",
+        "Low melting point वाला material जैसे tin-lead alloy, जो अधिक current पर पिघल जाए",
+        "Insulating material",
+        "Magnetic material"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Fuse wire में low melting point वाला material (tin-lead alloy) उपयोग होता है, जो अत्यधिक current प्रवाहित होने पर Joule heating से पिघलकर circuit को तोड़ देता है और उपकरणों की सुरक्षा करता है।"
     },
     {
-      "id": "heating_effect_q59",
-      "question": "Heating Effect of Current & Electromagnetic Induction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_heating_effect_emi_q59",
+      "question": "किसी resistor में heat उत्पन्न होने की दर (rate) को दर्शाने वाला सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dH/dt = I²R",
+        "dH/dt = IR",
+        "dH/dt = I²R²",
+        "dH/dt = IR²"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Heat उत्पन्न होने की rate power के बराबर होती है, dH/dt = P = I²R, यह Joule's law का differential रूप है।"
     },
     {
-      "id": "heating_effect_q60",
-      "question": "Heating Effect of Current & Electromagnetic Induction को कैसे लागू किया जाता है?",
+      "id": "phy_heating_effect_emi_q60",
+      "question": "JEE स्तर: एक conducting rod जो U-shaped rails पर रखी है, magnetic field B में velocity v से गति करती है (rails के बीच distance L)। यदि circuit का resistance R है, तो rod पर लगने वाला retarding force कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "F = B²L²v/R",
+        "F = BLv/R",
+        "F = B²Lv²/R",
+        "F = BL²v/R"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Induced EMF e=BLv, current I=e/R=BLv/R, force F=BIL=B×(BLv/R)×L = B²L²v/R। यह retarding force Lenz's law के अनुसार गति का विरोध करता है।"
     },
     {
-      "id": "heating_effect_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Heating Effect of Current & Electromagnetic Induction' के संदर्भ में:",
+      "id": "phy_heating_effect_emi_q61",
+      "question": "एक rod जिसकी length 0.2m है, B=1T में 5m/s से गति करती है, circuit resistance 2Ω है। rod पर retarding force कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.1 N",
+        "0.5 N",
+        "1 N",
+        "0.2 N"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "F = B²L²v/R = (1)² × (0.2)² × 5/2 = 1×0.04×5/2 = 0.2/2 = 0.1N।"
     },
     {
-      "id": "heating_effect_q62",
-      "question": "यदि x = 5 है, तो Heating Effect of Current & Electromagnetic Induction का मान क्या होगा?",
+      "id": "phy_heating_effect_emi_q62",
+      "question": "Induction cooktop किस principle पर कार्य करता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Direct resistive heating",
+        "Eddy currents द्वारा बर्तन में induced heating",
+        "Thermoelectric effect",
+        "Photoelectric effect"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Induction cooktop में high frequency alternating magnetic field, बर्तन के आधार में eddy currents उत्पन्न करता है, जिससे Joule heating के कारण बर्तन गर्म होता है।"
     },
     {
-      "id": "heating_effect_q63",
-      "question": "Heating Effect of Current & Electromagnetic Induction का practical application कहां होता है?",
+      "id": "phy_heating_effect_emi_q63",
+      "question": "GATE स्तर: एक ideal transformer की efficiency कितनी मानी जाती है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50%",
+        "90%",
+        "100%",
+        "0%"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Ideal transformer में कोई energy loss (copper loss, hysteresis loss, eddy current loss) नहीं होता, इसलिए इसकी efficiency 100% मानी जाती है, हालांकि practical transformers में यह लगभग 95-99% होती है।"
     },
     {
-      "id": "heating_effect_q64",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' की परिभाषा क्या है?",
+      "id": "phy_heating_effect_emi_q64",
+      "question": "एक practical transformer में input power 1000W है और output power 900W है। इसकी efficiency कितनी है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "90%",
+        "100%",
+        "10%",
+        "95%"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Efficiency = (Output Power/Input Power)×100 = (900/1000)×100 = 90%। यह transformer में हुई losses (copper और iron losses) को दर्शाता है।"
     },
     {
-      "id": "heating_effect_q65",
-      "question": "Heating Effect of Current & Electromagnetic Induction की गणना करें:",
+      "id": "phy_heating_effect_emi_q65",
+      "question": "Copper losses transformer में मुख्यतः किसके कारण होती हैं?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल core के कारण",
+        "Windings के resistance के कारण (I²R loss)",
+        "केवल frequency के कारण",
+        "केवल voltage के कारण"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Copper losses, primary और secondary windings के resistance में I²R heating के रूप में होती हैं, इन्हें windings की resistance कम करके कम किया जा सकता है।"
     },
     {
-      "id": "heating_effect_q66",
-      "question": "Heating Effect of Current & Electromagnetic Induction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_heating_effect_emi_q66",
+      "question": "AC transmission में उच्च voltage पर electricity भेजने का मुख्य कारण क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Current कम करके I²R losses कम करना",
+        "Voltage बढ़ाकर safety बढ़ाना",
+        "Frequency बढ़ाना",
+        "Resistance बढ़ाना"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "उच्च voltage पर transmission करने से समान power के लिए current कम होता है (P=VI), और I²R losses (P_loss=I²R) काफी कम हो जाती हैं, जिससे transmission अधिक efficient होता है।"
     },
     {
-      "id": "heating_effect_q67",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_heating_effect_emi_q67",
+      "question": "यदि transmission voltage को 10 गुना बढ़ा दिया जाए (समान power पर), तो line losses कितनी गुना कम होंगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 गुना",
+        "100 गुना",
+        "1000 गुना",
+        "कोई परिवर्तन नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "P=VI स्थिर रहने पर, यदि V 10 गुना बढ़े तो I, 10 गुना घटेगा। Line loss = I²R, इसलिए loss (1/10)² = 1/100 गुना यानी 100 गुना कम हो जाएगी।"
     },
     {
-      "id": "heating_effect_q68",
-      "question": "Heating Effect of Current & Electromagnetic Induction के लिए सूत्र क्या है?",
+      "id": "phy_heating_effect_emi_q68",
+      "question": "एक coil में flux linkage NΦ = 0.5 Wb-turns है और current 2A है। self-inductance कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 H",
+        "0.25 H",
+        "0.5 H",
+        "2 H"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "L = NΦ/I = 0.5/2 = 0.25 H। यह self-inductance flux linkage और current के अनुपात से प्राप्त होती है।"
     },
     {
-      "id": "heating_effect_q69",
-      "question": "वास्तविक जीवन में Heating Effect of Current & Electromagnetic Induction का उदाहरण क्या है?",
+      "id": "phy_heating_effect_emi_q69",
+      "question": "Electromagnetic induction में induced current की direction ज्ञात करने के लिए कौन सा rule प्रयोग होता है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Fleming's right hand rule",
+        "Fleming's left hand rule",
+        "Right hand thumb rule केवल",
+        "Ampere's circuital law"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Fleming's right hand rule का उपयोग electromagnetic induction में induced current की direction ज्ञात करने के लिए होता है, जबकि left hand rule motor effect (force) के लिए प्रयोग होता है।"
     },
     {
-      "id": "heating_effect_q70",
-      "question": "यह किस प्रकार का Heating Effect of Current & Electromagnetic Induction है?",
+      "id": "phy_heating_effect_emi_q70",
+      "question": "GATE स्तर: एक coil, जिसकी resistance R और self-inductance L है, को DC source से जोड़ा जाता है। स्टेडी स्टेट पर current का मान क्या होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "I = V/R (क्योंकि steady state में dI/dt=0, inductor का प्रभाव समाप्त हो जाता है)",
+        "I = V/L",
+        "I = VL/R",
+        "I = 0"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Steady state में current constant हो जाता है, अतः dI/dt=0, जिससे inductor में कोई back-EMF नहीं रहता, और current केवल resistance द्वारा सीमित होता है, I=V/R।"
     },
     {
-      "id": "heating_effect_q71",
-      "question": "यह numerical problem Heating Effect of Current & Electromagnetic Induction पर आधारित है:",
+      "id": "phy_heating_effect_emi_q71",
+      "question": "एक 12V battery, 3Ω resistance और 4H inductance वाली coil से जुड़ी है। स्टेडी स्टेट current कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 A",
+        "3 A",
+        "12 A",
+        "0.25 A"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Steady state में I = V/R = 12/3 = 4A। इस स्थिति में inductance का कोई प्रभाव नहीं रहता क्योंकि current में परिवर्तन नहीं हो रहा।"
     },
     {
-      "id": "heating_effect_q72",
-      "question": "Heating Effect of Current & Electromagnetic Induction का औद्योगिक महत्व क्या है?",
+      "id": "phy_heating_effect_emi_q72",
+      "question": "जब किसी coil में उसके स्वयं के current के परिवर्तन से EMF induced होता है, तो इसे क्या कहते हैं?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Mutual EMF",
+        "Back EMF (self-induced EMF)",
+        "Static EMF",
+        "Thermal EMF"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब किसी coil में उसके स्वयं के current के परिवर्तन से EMF induced होता है, तो इसे back EMF या self-induced EMF कहते हैं, जो Lenz's law के अनुसार current के परिवर्तन का विरोध करता है।"
     },
     {
-      "id": "heating_effect_q73",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_heating_effect_emi_q73",
+      "question": "DC motor में armature में उत्पन्न back EMF किस factor पर सीधे निर्भर नहीं करता?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Motor की speed पर",
+        "Magnetic field की strength पर",
+        "Armature के resistance पर",
+        "Number of turns पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Back EMF (e∝NBAω जैसे factors पर निर्भर) speed, magnetic field और turns पर निर्भर करता है, लेकिन armature resistance पर सीधे निर्भर नहीं करता — resistance केवल current निर्धारण में भूमिका निभाता है।"
     },
     {
-      "id": "heating_effect_q74",
-      "question": "Heating Effect of Current & Electromagnetic Induction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_heating_effect_emi_q74",
+      "question": "किसी circuit में दो heating elements श्रृंखला में जोड़े गए हैं जिनके resistance R1=10Ω और R2=20Ω हैं। यदि total current 2A है, तो R1 में उत्पन्न power कितनी है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40 W",
+        "80 W",
+        "20 W",
+        "10 W"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Series में current समान रहता है I=2A। P1 = I²R1 = (2)²×10 = 4×10 = 40W।"
     },
     {
-      "id": "heating_effect_q75",
-      "question": "Heating Effect of Current & Electromagnetic Induction को कैसे लागू किया जाता है?",
+      "id": "phy_heating_effect_emi_q75",
+      "question": "उपरोक्त प्रश्न (R1=10Ω, R2=20Ω, I=2A series में) में R2 में उत्पन्न power कितनी होगी?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40 W",
+        "80 W",
+        "160 W",
+        "20 W"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "P2 = I²R2 = (2)²×20 = 4×20 = 80W। यह दर्शाता है कि अधिक resistance वाले element में series circuit में अधिक heat उत्पन्न होती है।"
     },
     {
-      "id": "heating_effect_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Heating Effect of Current & Electromagnetic Induction' के संदर्भ में:",
+      "id": "phy_heating_effect_emi_q76",
+      "question": "JEE स्तर: एक circular loop जिसका radius r है, uniform magnetic field B में है जो समय के साथ dB/dt की rate से बढ़ रहा है। loop में induced EMF का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e = πr²(dB/dt)",
+        "e = 2πr(dB/dt)",
+        "e = πr(dB/dt)",
+        "e = r²(dB/dt)"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Loop का area A = πr², और Φ = BA, इसलिए e = -dΦ/dt = -A(dB/dt) = -πr²(dB/dt), magnitude = πr²(dB/dt)।"
     },
     {
-      "id": "heating_effect_q77",
-      "question": "यदि x = 5 है, तो Heating Effect of Current & Electromagnetic Induction का मान क्या होगा?",
+      "id": "phy_heating_effect_emi_q77",
+      "question": "एक circular loop का radius 0.1m है और उसमें magnetic field 0.5 T/s की rate से बढ़ रहा है। induced EMF कितना होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.0157 V",
+        "0.157 V",
+        "1.57 V",
+        "0.00157 V"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "e = πr²(dB/dt) = π×(0.1)²×0.5 = π×0.01×0.5 = π×0.005 ≈ 0.0157 V।"
     },
     {
-      "id": "heating_effect_q78",
-      "question": "Heating Effect of Current & Electromagnetic Induction का practical application कहां होता है?",
+      "id": "phy_heating_effect_emi_q78",
+      "question": "Regenerative braking, जो electric vehicles में उपयोग होता है, किस principle पर आधारित है?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Joule heating",
+        "Electromagnetic induction (motor को generator की तरह उपयोग करके kinetic energy को electrical energy में बदलना)",
+        "Photoelectric effect",
+        "Thermoelectric effect"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Regenerative braking में motor को generator mode में चलाया जाता है, जहाँ vehicle की kinetic energy, electromagnetic induction द्वारा electrical energy में बदलकर battery में वापस store होती है।"
     },
     {
-      "id": "heating_effect_q79",
-      "question": "'Heating Effect of Current & Electromagnetic Induction' की परिभाषा क्या है?",
+      "id": "phy_heating_effect_emi_q79",
+      "question": "GATE स्तर: एक LR circuit में switch on करने के बाद current i(t) = I₀(1-e^(-t/τ)) से बढ़ता है, जहाँ τ=L/R। समय t=τ पर current का मान steady-state मान का कितना प्रतिशत होगा?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50%",
+        "63.2%",
+        "36.8%",
+        "100%"
       ],
-      "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "t=τ पर, i = I₀(1-e^(-1)) = I₀(1-0.368) = I₀×0.632, अर्थात steady-state मान का 63.2%, यही time constant की परिभाषा है।"
     },
     {
-      "id": "heating_effect_q80",
-      "question": "Heating Effect of Current & Electromagnetic Induction की गणना करें:",
+      "id": "phy_heating_effect_emi_q80",
+      "question": "विद्युत उपकरणों में fuse को circuit के किस भाग में लगाया जाता है और क्यों?",
       "options": [
-        "विकल्प A: Heating Effect of Current & Electromagnetic Induction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Series में, live wire पर, ताकि अत्यधिक current पर यह पिघलकर circuit तोड़ दे",
+        "Parallel में, ताकि voltage regulate हो",
+        "Series में, neutral wire पर, ताकि voltage control हो",
+        "इसे कहीं भी लगाया जा सकता है"
       ],
       "correctIndex": 0,
-      "explanation": "Heating Effect of Current & Electromagnetic Induction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Fuse को हमेशा series में live wire पर लगाया जाता है ताकि जब circuit में अत्यधिक current (जो Joule heating H=I²Rt बढ़ाता है) प्रवाहित हो, तो fuse wire पिघलकर circuit को तोड़ दे और उपकरण व wiring सुरक्षित रहे।"
     }
   ]
 }

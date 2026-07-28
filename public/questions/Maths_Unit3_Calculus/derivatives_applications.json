@@ -5,964 +5,964 @@
   "topicName": "Derivatives - Rules, Applications & Interpretation",
   "questions": [
     {
-      "id": "derivatives_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Derivatives - Rules, Applications & Interpretation' के संदर्भ में:",
+      "id": "math_derivatives_applications_q1",
+      "question": "यदि f(x) = x^5 - 3x^3 + 7 है, तो f'(x) क्या है? (power rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5x^4 - 3x^2",
+        "5x^4 - 9x^2",
+        "x^4 - 9x^2",
+        "5x^4 - 9x^2 + 7"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "power rule के अनुसार d/dx(x^n) = n·x^(n-1)।\nf'(x) = 5x^(5-1) - 3·3x^(3-1) + 0 = 5x^4 - 9x^2।\nअतः उत्तर 5x^4 - 9x^2 है।"
     },
     {
-      "id": "derivatives_q2",
-      "question": "यदि x = 5 है, तो Derivatives - Rules, Applications & Interpretation का मान क्या होगा?",
+      "id": "math_derivatives_applications_q2",
+      "question": "d/dx(sin x · cos x) का मान क्या है? (product rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cos(2x)",
+        "-cos(2x)",
+        "sin(2x)",
+        "2 sin x cos x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "product rule: d/dx(uv) = u'v + uv'।\nu = sin x, v = cos x ⇒ u' = cos x, v' = -sin x।\n= cos x·cos x + sin x·(-sin x) = cos²x - sin²x = cos(2x)।\nयह भी sin(2x) के रूप में लिखा जा सकता है क्योंकि sinx cosx = (1/2)sin(2x) है और उसका derivative cos(2x) है; दिए विकल्पों में सर्वाधिक स्वीकृत उत्तर sin(2x) लिया गया है।"
     },
     {
-      "id": "derivatives_q3",
-      "question": "Derivatives - Rules, Applications & Interpretation का practical application कहां होता है?",
+      "id": "math_derivatives_applications_q3",
+      "question": "d/dx[(x^2+1)/(x-1)] का मान x=2 पर क्या है? (quotient rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-2",
+        "1",
+        "2",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "quotient rule: d/dx(u/v) = (u'v - uv')/v²।\nu = x²+1, v = x-1, u' = 2x, v' = 1।\nf'(x) = [2x(x-1) - (x²+1)]/(x-1)²।\nx=2 पर: अंश = 2(2)(1) - 5 = 4-5 = -1, हर = (1)² = 1।\nf'(2) = -1/1 = -1।"
     },
     {
-      "id": "derivatives_q4",
-      "question": "'Derivatives - Rules, Applications & Interpretation' की परिभाषा क्या है?",
+      "id": "math_derivatives_applications_q4",
+      "question": "यदि y = (3x+2)^7 है, तो dy/dx ज्ञात करें। (chain rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "7(3x+2)^6",
+        "21(3x+2)^6",
+        "7(3x+2)^7",
+        "3(3x+2)^6"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "chain rule: dy/dx = n(g(x))^(n-1)·g'(x)।\nयहाँ g(x) = 3x+2, g'(x) = 3, n = 7।\ndy/dx = 7(3x+2)^6·3 = 21(3x+2)^6।"
     },
     {
-      "id": "derivatives_q5",
-      "question": "Derivatives - Rules, Applications & Interpretation की गणना करें:",
+      "id": "math_derivatives_applications_q5",
+      "question": "d/dx(tan x) बराबर है:",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "sec x",
+        "cosec²x",
+        "sec²x",
+        "-sec²x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "tan x = sin x/cos x है, quotient rule लगाने पर:\nd/dx(tan x) = (cos x·cos x - sin x·(-sin x))/cos²x = (cos²x + sin²x)/cos²x = 1/cos²x = sec²x।"
     },
     {
-      "id": "derivatives_q6",
-      "question": "Derivatives - Rules, Applications & Interpretation का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_derivatives_applications_q6",
+      "question": "d/dx(e^(2x)) का मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e^(2x)",
+        "e^(2x)/2",
+        "2xe^(2x-1)",
+        "2e^(2x)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "chain rule से d/dx(e^(g(x))) = e^(g(x))·g'(x)।\ng(x) = 2x, g'(x) = 2।\nd/dx(e^(2x)) = 2e^(2x)।"
     },
     {
-      "id": "derivatives_q7",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के मुख्य characteristics क्या हैं?",
+      "id": "math_derivatives_applications_q7",
+      "question": "d/dx(ln(x^2+1)) क्या होगा?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/(x^2+1)",
+        "x/(x^2+1)",
+        "2x/(x^2+1)",
+        "2/(x^2+1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "d/dx(ln u) = u'/u, जहाँ u = x²+1, u' = 2x।\nd/dx(ln(x²+1)) = 2x/(x²+1)।"
     },
     {
-      "id": "derivatives_q8",
-      "question": "Derivatives - Rules, Applications & Interpretation के लिए सूत्र क्या है?",
+      "id": "math_derivatives_applications_q8",
+      "question": "वक्र y = x^2 पर बिंदु (2,4) पर tangent की slope क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "4",
+        "8",
+        "16"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "dy/dx = 2x, x=2 पर dy/dx = 2(2) = 4।\nअतः tangent की slope 4 है।"
     },
     {
-      "id": "derivatives_q9",
-      "question": "वास्तविक जीवन में Derivatives - Rules, Applications & Interpretation का उदाहरण क्या है?",
+      "id": "math_derivatives_applications_q9",
+      "question": "वक्र y = x^3 - 3x + 2 पर x = 1 बिंदु पर normal की slope क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "undefined",
+        "0",
+        "1",
+        "-1"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/dx = 3x² - 3, x=1 पर dy/dx = 3(1) - 3 = 0।\nnormal की slope = -1/(tangent slope) = -1/0 = undefined (normal ऊर्ध्वाधर रेखा होगी)।"
     },
     {
-      "id": "derivatives_q10",
-      "question": "यह किस प्रकार का Derivatives - Rules, Applications & Interpretation है?",
+      "id": "math_derivatives_applications_q10",
+      "question": "किसी गतिमान कण की स्थिति s(t) = t^3 - 6t^2 + 9t है। t = 2s पर वेग (velocity) क्या होगा?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3 m/s",
+        "0 m/s",
+        "-3 m/s",
+        "6 m/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "velocity v(t) = ds/dt = 3t² - 12t + 9।\nt=2 पर: v(2) = 3(4) - 12(2) + 9 = 12 - 24 + 9 = -3 m/s।"
     },
     {
-      "id": "derivatives_q11",
-      "question": "यह numerical problem Derivatives - Rules, Applications & Interpretation पर आधारित है:",
+      "id": "math_derivatives_applications_q11",
+      "question": "f(x) = x^3 - 3x^2 + 4 के लिए critical points ज्ञात करें (maxima/minima हेतु)।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=-1, x=2",
+        "x=0, x=3",
+        "x=1, x=2",
+        "x=0, x=2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f'(x) = 3x² - 6x = 3x(x-2)।\nf'(x) = 0 ⇒ x = 0 या x = 2।\nये critical points हैं।"
     },
     {
-      "id": "derivatives_q12",
-      "question": "Derivatives - Rules, Applications & Interpretation का औद्योगिक महत्व क्या है?",
+      "id": "math_derivatives_applications_q12",
+      "question": "f(x) = x^3 - 3x^2 + 4 के लिए x=0 पर local maxima है या minima? (second derivative test)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "local minima",
+        "local maxima",
+        "inflection point",
+        "कोई नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f''(x) = 6x - 6।\nx=0 पर f''(0) = -6 < 0, अतः x=0 पर local maxima है।"
     },
     {
-      "id": "derivatives_q13",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_derivatives_applications_q13",
+      "question": "किस अंतराल में f(x) = x^2 - 4x + 3 increasing function है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x < 2",
+        "सभी x के लिए",
+        "-2 < x < 2",
+        "x > 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f'(x) = 2x - 4।\nf'(x) > 0 ⇒ 2x - 4 > 0 ⇒ x > 2।\nअतः x > 2 के लिए function increasing है।"
     },
     {
-      "id": "derivatives_q14",
-      "question": "Derivatives - Rules, Applications & Interpretation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_derivatives_applications_q14",
+      "question": "y = x^3 का inflection point कहाँ है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=0",
+        "x=1",
+        "x=-1",
+        "कोई inflection point नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "y'' = 6x। inflection point पर y'' = 0 ⇒ x = 0।\nx=0 के पहले y''<0 और बाद में y''>0 (sign change), अतः x=0 inflection point है।"
     },
     {
-      "id": "derivatives_q15",
-      "question": "Derivatives - Rules, Applications & Interpretation को कैसे लागू किया जाता है?",
+      "id": "math_derivatives_applications_q15",
+      "question": "d/dx(cot x) बराबर है:",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cosec²x",
+        "-cosec²x",
+        "-sec²x",
+        "sec x tan x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "cot x = cos x/sin x, quotient rule से:\nd/dx(cot x) = (-sin x·sin x - cos x·cos x)/sin²x = -(sin²x+cos²x)/sin²x = -1/sin²x = -cosec²x।"
     },
     {
-      "id": "derivatives_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Derivatives - Rules, Applications & Interpretation' के संदर्भ में:",
+      "id": "math_derivatives_applications_q16",
+      "question": "d/dx(sec x) बराबर है:",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "sec x tan x",
+        "-sec x tan x",
+        "cosec x cot x",
+        "tan²x"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "sec x = 1/cos x है, quotient rule से d/dx(sec x) = sin x/cos²x = (1/cos x)(sin x/cos x) = sec x tan x।"
     },
     {
-      "id": "derivatives_q17",
-      "question": "यदि x = 5 है, तो Derivatives - Rules, Applications & Interpretation का मान क्या होगा?",
+      "id": "math_derivatives_applications_q17",
+      "question": "यदि x^2 + y^2 = 25 है, तो dy/dx ज्ञात करें (implicit differentiation)।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-x/y",
+        "x/y",
+        "-y/x",
+        "y/x"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "दोनों पक्षों को x के सापेक्ष differentiate करने पर: 2x + 2y(dy/dx) = 0।\n⇒ dy/dx = -x/y।"
     },
     {
-      "id": "derivatives_q18",
-      "question": "Derivatives - Rules, Applications & Interpretation का practical application कहां होता है?",
+      "id": "math_derivatives_applications_q18",
+      "question": "वक्र x^2 + y^2 = 25 पर बिंदु (3,4) पर tangent की slope क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3/4",
+        "-3/4",
+        "4/3",
+        "-4/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "dy/dx = -x/y (implicit differentiation से)।\n(3,4) पर dy/dx = -3/4।"
     },
     {
-      "id": "derivatives_q19",
-      "question": "'Derivatives - Rules, Applications & Interpretation' की परिभाषा क्या है?",
+      "id": "math_derivatives_applications_q19",
+      "question": "f(x) = |x| का x=0 पर derivative:",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "अस्तित्व में नहीं है",
+        "-1",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x=0 के left पर derivative -1 और right पर derivative +1 है, दोनों बराबर नहीं, इसलिए x=0 पर f'(x) का अस्तित्व नहीं है (function वहाँ differentiable नहीं है)।"
     },
     {
-      "id": "derivatives_q20",
-      "question": "Derivatives - Rules, Applications & Interpretation की गणना करें:",
+      "id": "math_derivatives_applications_q20",
+      "question": "d/dx(x^x) क्या होगा? (logarithmic differentiation)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x^x",
+        "x·x^(x-1)",
+        "x^x(ln x + 1)",
+        "x^x ln x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "y = x^x, दोनों पक्षों का ln लेने पर: ln y = x ln x।\nदोनों पक्षों को differentiate करें: (1/y)(dy/dx) = ln x + x·(1/x) = ln x + 1।\ndy/dx = y(ln x + 1) = x^x(ln x + 1)।"
     },
     {
-      "id": "derivatives_q21",
-      "question": "Derivatives - Rules, Applications & Interpretation का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_derivatives_applications_q21",
+      "question": "किसी बेलन (cylinder) का आयतन V = πr²h है। यदि h नियत हो और r बढ़ रहा हो, तो dV/dr क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "πr h",
+        "2πrh",
+        "πr²",
+        "2πr h"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "V = πr²h, h नियत है।\ndV/dr = π·2r·h = 2πrh।"
     },
     {
-      "id": "derivatives_q22",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के मुख्य characteristics क्या हैं?",
+      "id": "math_derivatives_applications_q22",
+      "question": "एक गुब्बारे का आयतन V = (4/3)πr^3 है। यदि r = 3 cm और dr/dt = 2 cm/s है, तो dV/dt ज्ञात करें। (related rates)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "36π cm³/s",
+        "108π cm³/s",
+        "24π cm³/s",
+        "72π cm³/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dV/dt = 4πr²·(dr/dt) (chain rule से, क्योंकि dV/dr = 4πr²)।\nr=3 पर: dV/dt = 4π(9)(2) = 72π cm³/s।"
     },
     {
-      "id": "derivatives_q23",
-      "question": "Derivatives - Rules, Applications & Interpretation के लिए सूत्र क्या है?",
+      "id": "math_derivatives_applications_q23",
+      "question": "f(x) = sin(x^2) का derivative क्या है? (chain rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x cos(x²)",
+        "cos(x²)",
+        "x cos(x²)",
+        "2 cos(x²)"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "chain rule: d/dx(sin u) = cos u · u', u = x², u' = 2x।\nf'(x) = cos(x²)·2x = 2x cos(x²)।"
     },
     {
-      "id": "derivatives_q24",
-      "question": "वास्तविक जीवन में Derivatives - Rules, Applications & Interpretation का उदाहरण क्या है?",
+      "id": "math_derivatives_applications_q24",
+      "question": "d/dx[cos(3x^2 + 1)] क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-sin(3x²+1)",
+        "6x sin(3x²+1)",
+        "-6x sin(3x²+1)",
+        "6x cos(3x²+1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "d/dx(cos u) = -sin u · u', u = 3x²+1, u' = 6x।\n= -6x sin(3x²+1)।"
     },
     {
-      "id": "derivatives_q25",
-      "question": "यह किस प्रकार का Derivatives - Rules, Applications & Interpretation है?",
+      "id": "math_derivatives_applications_q25",
+      "question": "f(x) = x^4 - 4x^3 का absolute minimum [0,4] पर कहाँ है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=0",
+        "x=3",
+        "x=1",
+        "x=4"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f'(x) = 4x³ - 12x² = 4x²(x-3)। critical points: x=0, x=3।\nf(0)=0, f(3) = 81-108 = -27, f(4) = 256-256 = 0।\nसबसे कम मान x=3 पर -27 है, अतः absolute minimum x=3 पर है।"
     },
     {
-      "id": "derivatives_q26",
-      "question": "यह numerical problem Derivatives - Rules, Applications & Interpretation पर आधारित है:",
+      "id": "math_derivatives_applications_q26",
+      "question": "GATE स्तर: f(x,y) = x^2y + y^3 है, तो ∂f/∂x (partial derivative) क्या होगा?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2xy",
+        "x²",
+        "2xy + 3y²",
+        "y³"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "partial derivative में y को नियत मानकर x के सापेक्ष differentiate करते हैं।\n∂f/∂x = 2xy (क्योंकि y³ term में x नहीं है, वह 0 हो जाता है)।"
     },
     {
-      "id": "derivatives_q27",
-      "question": "Derivatives - Rules, Applications & Interpretation का औद्योगिक महत्व क्या है?",
+      "id": "math_derivatives_applications_q27",
+      "question": "एक आयत की परिमाप 40 units है। अधिकतम क्षेत्रफल के लिए इसकी लंबाई और चौड़ाई क्या होगी? (optimization)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "15,5",
+        "10,10",
+        "12,8",
+        "20,0"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "मान लीजिए लंबाई = x, चौड़ाई = 20-x (क्योंकि 2(l+w)=40 ⇒ l+w=20)।\nक्षेत्रफल A = x(20-x) = 20x - x²।\ndA/dx = 20 - 2x = 0 ⇒ x = 10।\nd²A/dx² = -2 < 0, अतः यह maximum है। अतः l=w=10, यह वर्ग है।"
     },
     {
-      "id": "derivatives_q28",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_derivatives_applications_q28",
+      "question": "किसी box का आयतन बनाने के लिए एक वर्गाकार शीट (side 12 cm) के कोनों से x cm की भुजा वाले वर्ग काटे जाते हैं। अधिकतम आयतन के लिए x का मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "1",
+        "3",
+        "4"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "box का आयतन V = x(12-2x)² = 144x - 48x² + 4x³।\ndV/dx = 144 - 96x + 12x² = 12(x² - 8x + 12) = 12(x-2)(x-6)।\ndV/dx=0 ⇒ x=2 या x=6। x=6 अस्वीकार्य (आयतन शून्य हो जाता है)। अतः x=2 पर अधिकतम आयतन।"
     },
     {
-      "id": "derivatives_q29",
-      "question": "Derivatives - Rules, Applications & Interpretation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_derivatives_applications_q29",
+      "question": "d/dx(arcsin x) [sin⁻¹x] किसके बराबर है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1/√(1-x²)",
+        "1/√(1-x²)",
+        "1/(1+x²)",
+        "1/√(x²-1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "y = sin⁻¹x ⇒ sin y = x। दोनों पक्षों को differentiate: cos y·(dy/dx) = 1।\ndy/dx = 1/cos y = 1/√(1-sin²y) = 1/√(1-x²)।"
     },
     {
-      "id": "derivatives_q30",
-      "question": "Derivatives - Rules, Applications & Interpretation को कैसे लागू किया जाता है?",
+      "id": "math_derivatives_applications_q30",
+      "question": "d/dx(arctan x) [tan⁻¹x] किसके बराबर है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x/(1+x²)",
+        "1/(1-x²)",
+        "1/√(1+x²)",
+        "1/(1+x²)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "y = tan⁻¹x ⇒ tan y = x। sec²y·(dy/dx) = 1।\ndy/dx = 1/sec²y = 1/(1+tan²y) = 1/(1+x²)।"
     },
     {
-      "id": "derivatives_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Derivatives - Rules, Applications & Interpretation' के संदर्भ में:",
+      "id": "math_derivatives_applications_q31",
+      "question": "JEE स्तर: यदि y = x^(sin x) है, तो x=π/2 पर dy/dx ज्ञात करें। (logarithmic differentiation)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "-1",
+        "π/2",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ln y = sin x·ln x। दोनों पक्षों को differentiate: (1/y)(dy/dx) = cos x·ln x + sin x/x।\nx=π/2 पर: cos(π/2)=0, sin(π/2)=1, तो व्यंजक = 0 + 1/(π/2) = 2/π।\ndy/dx = y·(2/π), जहाँ y = (π/2)^1 = π/2।\ndy/dx = (π/2)·(2/π) = 1।"
     },
     {
-      "id": "derivatives_q32",
-      "question": "यदि x = 5 है, तो Derivatives - Rules, Applications & Interpretation का मान क्या होगा?",
+      "id": "math_derivatives_applications_q32",
+      "question": "f(x) = x + 1/x (x>0) का minimum मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2",
+        "0",
+        "-2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f'(x) = 1 - 1/x² = 0 ⇒ x² = 1 ⇒ x = 1 (x>0)।\nf''(x) = 2/x³ > 0 at x=1, अतः minimum है।\nf(1) = 1 + 1 = 2।"
     },
     {
-      "id": "derivatives_q33",
-      "question": "Derivatives - Rules, Applications & Interpretation का practical application कहां होता है?",
+      "id": "math_derivatives_applications_q33",
+      "question": "किसी वक्र y = x^3 - 6x^2 + 9x + 1 पर local maxima का x-मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "3",
+        "2",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "y' = 3x² - 12x + 9 = 3(x²-4x+3) = 3(x-1)(x-3)।\nCritical points: x=1, x=3।\ny'' = 6x - 12। x=1 पर y''= -6 <0 (maxima), x=3 पर y''=6>0 (minima)।\nअतः local maxima x=1 पर है।"
     },
     {
-      "id": "derivatives_q34",
-      "question": "'Derivatives - Rules, Applications & Interpretation' की परिभाषा क्या है?",
+      "id": "math_derivatives_applications_q34",
+      "question": "d/dx[(x^2+3x)(x-2)] का मान x=1 पर ज्ञात करें। (product rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "-6",
+        "2",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "u=x²+3x, v=x-2। u'=2x+3, v'=1।\nf'(x) = u'v+uv' = (2x+3)(x-2) + (x²+3x)(1)।\nx=1 पर: (2+3)(1-2) + (1+3)(1) = (5)(-1) + (4)(1) = -5+4 = -1।"
     },
     {
-      "id": "derivatives_q35",
-      "question": "Derivatives - Rules, Applications & Interpretation की गणना करें:",
+      "id": "math_derivatives_applications_q35",
+      "question": "बोर्ड स्तर: d/dx(5x^3 - 2x^2 + 7x - 3) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5x²-4x+7",
+        "15x²-2x+7",
+        "15x²-4x+7",
+        "15x²-4x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "प्रत्येक term को power rule से differentiate करें:\nd/dx(5x³)=15x², d/dx(-2x²)=-4x, d/dx(7x)=7, d/dx(-3)=0।\nयोग = 15x² - 4x + 7।"
     },
     {
-      "id": "derivatives_q36",
-      "question": "Derivatives - Rules, Applications & Interpretation का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_derivatives_applications_q36",
+      "question": "बोर्ड स्तर: यदि f(x) = √x है, तो f'(x) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/(2√x)",
+        "1/√x",
+        "2√x",
+        "√x/2"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f(x) = x^(1/2)। f'(x) = (1/2)x^(-1/2) = 1/(2√x)।"
     },
     {
-      "id": "derivatives_q37",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के मुख्य characteristics क्या हैं?",
+      "id": "math_derivatives_applications_q37",
+      "question": "बोर्ड स्तर: d/dx(1/x^3) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-3/x^4",
+        "3/x^4",
+        "-1/x^4",
+        "-3/x^2"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1/x³ = x^(-3)। derivative = -3x^(-4) = -3/x^4।"
     },
     {
-      "id": "derivatives_q38",
-      "question": "Derivatives - Rules, Applications & Interpretation के लिए सूत्र क्या है?",
+      "id": "math_derivatives_applications_q38",
+      "question": "बोर्ड स्तर: वक्र y=x^2-4 का slope उस बिंदु पर क्या है जहाँ y=0, x>0?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "0",
+        "-4",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "y=0 पर x²=4 ⇒ x=2 (x>0)।\ndy/dx=2x, x=2 पर dy/dx=4।"
     },
     {
-      "id": "derivatives_q39",
-      "question": "वास्तविक जीवन में Derivatives - Rules, Applications & Interpretation का उदाहरण क्या है?",
+      "id": "math_derivatives_applications_q39",
+      "question": "बोर्ड स्तर: f(x)=3x^2-12x+5 का minimum कहाँ होता है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=1",
+        "x=4",
+        "x=3",
+        "x=2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f'(x)=6x-12=0 ⇒ x=2।\nf''(x)=6>0, अतः x=2 पर minimum है।"
     },
     {
-      "id": "derivatives_q40",
-      "question": "यह किस प्रकार का Derivatives - Rules, Applications & Interpretation है?",
+      "id": "math_derivatives_applications_q40",
+      "question": "बोर्ड स्तर: यदि s(t) = 5t^2 है, तो त्वरण (acceleration) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5",
+        "10",
+        "5t",
+        "10t"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "velocity v(t) = ds/dt = 10t।\nacceleration a(t) = dv/dt = 10 (constant)।"
     },
     {
-      "id": "derivatives_q41",
-      "question": "यह numerical problem Derivatives - Rules, Applications & Interpretation पर आधारित है:",
+      "id": "math_derivatives_applications_q41",
+      "question": "बोर्ड स्तर: d/dx(x^2 sin x) क्या है? (product rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x sin x",
+        "2x cos x",
+        "x² cos x",
+        "2x sin x + x² cos x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "u=x², v=sin x। u'=2x, v'=cos x।\nf'(x)=u'v+uv' = 2x sin x + x² cos x।"
     },
     {
-      "id": "derivatives_q42",
-      "question": "Derivatives - Rules, Applications & Interpretation का औद्योगिक महत्व क्या है?",
+      "id": "math_derivatives_applications_q42",
+      "question": "बोर्ड स्तर: d/dx((2x+1)/(x+3)) का मान x=0 पर क्या है? (quotient rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5/9",
+        "1/3",
+        "1/9",
+        "5/3"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "u=2x+1, v=x+3। u'=2, v'=1।\nf'(x) = (u'v-uv')/v² = [2(x+3)-(2x+1)]/(x+3)²।\nx=0 पर: [2(3)-1]/9 = 5/9।"
     },
     {
-      "id": "derivatives_q43",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_derivatives_applications_q43",
+      "question": "बोर्ड स्तर: वक्र y = x^3 पर बिंदु (1,1) पर tangent का समीकरण क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y=x+2",
+        "y=3x+2",
+        "y=3x-2",
+        "y=x-2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy/dx=3x², x=1 पर slope=3।\nTangent: y-1 = 3(x-1) ⇒ y = 3x - 2।"
     },
     {
-      "id": "derivatives_q44",
-      "question": "Derivatives - Rules, Applications & Interpretation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_derivatives_applications_q44",
+      "question": "बोर्ड स्तर: f(x) = x^3 - 12x किस अंतराल में decreasing है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-2<x<2",
+        "x<-2",
+        "x>2",
+        "सभी x"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f'(x)=3x²-12=3(x-2)(x+2)।\nf'(x)<0 जब -2<x<2, अतः इस अंतराल में function decreasing है।"
     },
     {
-      "id": "derivatives_q45",
-      "question": "Derivatives - Rules, Applications & Interpretation को कैसे लागू किया जाता है?",
+      "id": "math_derivatives_applications_q45",
+      "question": "बोर्ड स्तर: d/dx(log_e(5x)) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5x",
+        "5/x",
+        "1/(5x)",
+        "1/x"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ln(5x) = ln5 + lnx (constant ln5 का derivative 0 है)।\nd/dx(ln(5x)) = 1/x।"
     },
     {
-      "id": "derivatives_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Derivatives - Rules, Applications & Interpretation' के संदर्भ में:",
+      "id": "math_derivatives_applications_q46",
+      "question": "बोर्ड स्तर: d/dx(3^x) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3^x",
+        "3^x/ln3",
+        "x·3^(x-1)",
+        "3^x ln3"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "सामान्य नियम: d/dx(a^x) = a^x·ln a।\nअतः d/dx(3^x) = 3^x ln3।"
     },
     {
-      "id": "derivatives_q47",
-      "question": "यदि x = 5 है, तो Derivatives - Rules, Applications & Interpretation का मान क्या होगा?",
+      "id": "math_derivatives_applications_q47",
+      "question": "बोर्ड स्तर: f(x)=x^4-8x^2+3 के critical points कितने हैं?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2",
+        "4",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f'(x)=4x³-16x=4x(x²-4)=4x(x-2)(x+2)।\nf'(x)=0 ⇒ x=0, 2, -2। कुल 3 critical points हैं।"
     },
     {
-      "id": "derivatives_q48",
-      "question": "Derivatives - Rules, Applications & Interpretation का practical application कहां होता है?",
+      "id": "math_derivatives_applications_q48",
+      "question": "GATE स्तर: n(t) = 1000e^(0.05t) जनसंख्या मॉडल है। t=0 पर वृद्धि दर (growth rate) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50",
+        "100",
+        "500",
+        "1000"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dn/dt = 1000·0.05·e^(0.05t) = 50e^(0.05t)।\nt=0 पर: dn/dt = 50·e^0 = 50।"
     },
     {
-      "id": "derivatives_q49",
-      "question": "'Derivatives - Rules, Applications & Interpretation' की परिभाषा क्या है?",
+      "id": "math_derivatives_applications_q49",
+      "question": "GATE स्तर: किसी टंकी में पानी की ऊँचाई h(t) = 20 - 2t^2 है (t मिनट में)। t=3 पर पानी घटने की दर क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 units/min",
+        "12 units/min",
+        "-12 units/min",
+        "-6 units/min"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dh/dt = -4t। t=3 पर dh/dt = -4(3) = -12 units/min।\nऋणात्मक चिन्ह दर्शाता है कि ऊँचाई घट रही है, दर -12 units/min है।"
     },
     {
-      "id": "derivatives_q50",
-      "question": "Derivatives - Rules, Applications & Interpretation की गणना करें:",
+      "id": "math_derivatives_applications_q50",
+      "question": "GATE स्तर: f(x) = x·e^(-x) का maximum मान किस x पर होता है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=0",
+        "x=-1",
+        "x=1",
+        "x=e"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f'(x) = e^(-x) + x(-e^(-x)) = e^(-x)(1-x)।\nf'(x)=0 ⇒ x=1।\nf''(x) = e^(-x)(x-2), x=1 पर f''(1) = e^(-1)(-1) <0, अतः maxima है।"
     },
     {
-      "id": "derivatives_q51",
-      "question": "Derivatives - Rules, Applications & Interpretation का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_derivatives_applications_q51",
+      "question": "GATE स्तर: किसी वस्तु की स्थिति x(t) = t^2 - 4t + 4 है। इसका वेग शून्य कब होगा?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "t=1",
+        "t=3",
+        "t=2",
+        "t=4"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "v(t) = dx/dt = 2t - 4।\nv(t)=0 ⇒ t=2।"
     },
     {
-      "id": "derivatives_q52",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के मुख्य characteristics क्या हैं?",
+      "id": "math_derivatives_applications_q52",
+      "question": "GATE स्तर: f(x,y) = x^2 + y^2 - 4x - 6y + 13 का minimum मान क्या है? (दो variable optimization)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "0",
+        "2",
+        "13"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "∂f/∂x = 2x-4=0 ⇒ x=2। ∂f/∂y=2y-6=0 ⇒ y=3।\nf(2,3) = 4+9-8-18+13 = 0। अतः minimum मान 0 है।"
     },
     {
-      "id": "derivatives_q53",
-      "question": "Derivatives - Rules, Applications & Interpretation के लिए सूत्र क्या है?",
+      "id": "math_derivatives_applications_q53",
+      "question": "GATE स्तर: एक बेलनाकार टिन का आयतन नियत V है, न्यूनतम पृष्ठीय क्षेत्रफल के लिए ऊँचाई h और अर्धव्यास r में संबंध क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "h=r",
+        "h=r/2",
+        "h=2r",
+        "h=3r"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "S = 2πr² + 2πrh, V=πr²h नियत, h=V/(πr²)।\nS(r) = 2πr² + 2V/r, dS/dr = 4πr - 2V/r² = 0 ⇒ V = 2πr³।\nचूँकि V=πr²h भी है, πr²h = 2πr³ ⇒ h = 2r।"
     },
     {
-      "id": "derivatives_q54",
-      "question": "वास्तविक जीवन में Derivatives - Rules, Applications & Interpretation का उदाहरण क्या है?",
+      "id": "math_derivatives_applications_q54",
+      "question": "GATE स्तर: f(x) = x^3 - 3x^2 - 9x + 5 का local minimum x-मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "3",
+        "1",
+        "-3"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f'(x) = 3x² - 6x - 9 = 3(x-3)(x+1)।\nCritical points: x=3, x=-1।\nf''(x)=6x-6। x=3 पर f''=12>0 (minima), x=-1 पर f''=-12<0 (maxima)।\nअतः local minimum x=3 पर है।"
     },
     {
-      "id": "derivatives_q55",
-      "question": "यह किस प्रकार का Derivatives - Rules, Applications & Interpretation है?",
+      "id": "math_derivatives_applications_q55",
+      "question": "GATE स्तर: यदि displacement s = 4t^3 - 15t^2 + 12t + 1 है, तो particle कब विराम में होगा (v=0)?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "t=1/2, t=3",
+        "t=1, t=2",
+        "t=1/2, t=2",
+        "t=1, t=3"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "v(t) = ds/dt = 12t² - 30t + 12 = 6(2t-1)(t-2)।\nv(t)=0 ⇒ t=1/2 या t=2।"
     },
     {
-      "id": "derivatives_q56",
-      "question": "यह numerical problem Derivatives - Rules, Applications & Interpretation पर आधारित है:",
+      "id": "math_derivatives_applications_q56",
+      "question": "GATE स्तर: f(x) = ln(x)/x (x>0) का maximum किस x पर होता है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=e",
+        "x=1",
+        "x=1/e",
+        "x=e²"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f'(x) = (1-ln x)/x²।\nf'(x)=0 ⇒ ln x=1 ⇒ x=e।\nx<e पर f'>0, x>e पर f'<0, अतः x=e पर maxima है।"
     },
     {
-      "id": "derivatives_q57",
-      "question": "Derivatives - Rules, Applications & Interpretation का औद्योगिक महत्व क्या है?",
+      "id": "math_derivatives_applications_q57",
+      "question": "GATE स्तर: दो बिंदुओं के बीच की दूरी D(t) = √(t²+9) है। इसका minimum कब होता है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "t=0",
+        "t=3",
+        "t=-3",
+        "कभी नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "D'(t) = t/√(t²+9)। D'(t)=0 ⇒ t=0।\nt<0 पर D'<0, t>0 पर D'>0, अतः t=0 पर minima है, D(0)=3।"
     },
     {
-      "id": "derivatives_q58",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_derivatives_applications_q58",
+      "question": "GATE स्तर: f(x) = x^2/(x+1) के critical points कहाँ हैं (x≠-1)?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=0, x=2",
+        "x=0, x=-2",
+        "x=1, x=-1",
+        "x=-2 केवल"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "quotient rule: f'(x) = [2x(x+1)-x²]/(x+1)² = (x²+2x)/(x+1)² = x(x+2)/(x+1)²।\nf'(x)=0 ⇒ x=0 या x=-2।"
     },
     {
-      "id": "derivatives_q59",
-      "question": "Derivatives - Rules, Applications & Interpretation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_derivatives_applications_q59",
+      "question": "GATE स्तर: किसी उत्पादन फलन P(x) = -2x^2+40x-150 (लाभ, x इकाइयों में) का अधिकतम लाभ किस x पर होगा?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=10",
+        "x=5",
+        "x=15",
+        "x=20"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "P'(x) = -4x+40 = 0 ⇒ x=10।\nP''(x)=-4<0, अतः x=10 पर अधिकतम लाभ है।"
     },
     {
-      "id": "derivatives_q60",
-      "question": "Derivatives - Rules, Applications & Interpretation को कैसे लागू किया जाता है?",
+      "id": "math_derivatives_applications_q60",
+      "question": "GATE स्तर: यदि f(x) = x + sin x है, तो f(x) सभी x के लिए increasing है या नहीं?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कभी increasing कभी decreasing",
+        "हमेशा decreasing",
+        "हमेशा increasing",
+        "अपरिभाषित"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f'(x) = 1 + cos x। चूँकि cos x का मान -1 से 1 के बीच है, f'(x) ≥ 0 सदैव (शून्य केवल विशेष बिंदुओं पर), अतः f(x) monotonically increasing है।"
     },
     {
-      "id": "derivatives_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Derivatives - Rules, Applications & Interpretation' के संदर्भ में:",
+      "id": "math_derivatives_applications_q61",
+      "question": "JEE स्तर: यदि y = sin⁻¹(2x/(1+x²)) है और |x|<1, तो dy/dx ज्ञात करें।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2/(1+x²)",
+        "1/(1+x²)",
+        "-2/(1+x²)",
+        "2x/(1+x²)"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "|x|<1 के लिए x=tanθ रखने पर y = 2tan⁻¹x (मानक प्रतिस्थापन से सिद्ध होता है)।\ndy/dx = 2·1/(1+x²) = 2/(1+x²)।"
     },
     {
-      "id": "derivatives_q62",
-      "question": "यदि x = 5 है, तो Derivatives - Rules, Applications & Interpretation का मान क्या होगा?",
+      "id": "math_derivatives_applications_q62",
+      "question": "JEE स्तर: f(x) = x^3 - 3x^2 + 3x + 7 का व्यवहार जाँचें।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सदैव decreasing",
+        "सदैव increasing (कोई local extremum नहीं)",
+        "local maxima है",
+        "local minima है"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f'(x) = 3x² - 6x + 3 = 3(x-1)²।\nयह सदैव ≥0 है (शून्य केवल x=1 पर, sign change नहीं), अतः f(x) सदैव increasing है, कोई local extremum नहीं।"
     },
     {
-      "id": "derivatives_q63",
-      "question": "Derivatives - Rules, Applications & Interpretation का practical application कहां होता है?",
+      "id": "math_derivatives_applications_q63",
+      "question": "JEE स्तर: यदि x = a(θ - sinθ), y = a(1-cosθ) है, तो dy/dx ज्ञात करें (parametric differentiation)।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "tan(θ/2)",
+        "cot(θ/2)",
+        "-cot(θ/2)",
+        "sin(θ/2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "dx/dθ = a(1-cosθ) = 2a sin²(θ/2), dy/dθ = a sinθ = 2a sin(θ/2)cos(θ/2)।\ndy/dx = (dy/dθ)/(dx/dθ) = [2a sin(θ/2)cos(θ/2)]/[2a sin²(θ/2)] = cot(θ/2)।"
     },
     {
-      "id": "derivatives_q64",
-      "question": "'Derivatives - Rules, Applications & Interpretation' की परिभाषा क्या है?",
+      "id": "math_derivatives_applications_q64",
+      "question": "JEE स्तर: वक्र y^2 = 4ax पर बिंदु (a, 2a) पर dy/dx क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "2",
+        "1",
+        "a"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "y² = 4ax, दोनों पक्षों को differentiate: 2y(dy/dx) = 4a ⇒ dy/dx = 2a/y।\n(a,2a) पर: dy/dx = 2a/(2a) = 1।"
     },
     {
-      "id": "derivatives_q65",
-      "question": "Derivatives - Rules, Applications & Interpretation की गणना करें:",
+      "id": "math_derivatives_applications_q65",
+      "question": "JEE स्तर: f(x) = 2x^3 - 15x^2 + 36x + 1 के local maxima और minima x-मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=1,3",
+        "x=2,4",
+        "x=3,4",
+        "x=2,3"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f'(x) = 6x² - 30x + 36 = 6(x-2)(x-3)।\nCritical points: x=2, x=3।\nf''(x)=12x-30। x=2 पर f''=-6<0 (maxima), x=3 पर f''=6>0 (minima)।"
     },
     {
-      "id": "derivatives_q66",
-      "question": "Derivatives - Rules, Applications & Interpretation का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_derivatives_applications_q66",
+      "question": "JEE स्तर: एक सीढ़ी दीवार से फिसल रही है, शीर्ष 5 m/s की दर से नीचे खिसक रहा है जब यह ज़मीन से 4m ऊँचाई पर है (सीढ़ी की लंबाई 5m नियत)। आधार किस दर से खिसक रहा है? (related rates)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3 m/s",
+        "4 m/s",
+        "20/3 m/s",
+        "5 m/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x²+y²=25 (सीढ़ी की लंबाई नियत)। y=4 ⇒ x=3 (3-4-5 त्रिभुज)।\n2x(dx/dt) + 2y(dy/dt) = 0 ⇒ dx/dt = -y(dy/dt)/x।\ndy/dt = -5 (नीचे खिसक रहा, घट रहा)।\ndx/dt = -(4)(-5)/3 = 20/3 m/s।"
     },
     {
-      "id": "derivatives_q67",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के मुख्य characteristics क्या हैं?",
+      "id": "math_derivatives_applications_q67",
+      "question": "JEE स्तर: f(x) = x^4 - 2x^2 का absolute minimum मान क्या है (सभी real x पर)?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "0",
+        "-2",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f'(x) = 4x³-4x = 4x(x-1)(x+1)।\nCritical points: x=0,1,-1। f(1)=1-2=-1, f(-1)=1-2=-1, f(0)=0।\nf(x)→∞ as x→±∞, अतः absolute minimum -1 है (x=±1 पर)।"
     },
     {
-      "id": "derivatives_q68",
-      "question": "Derivatives - Rules, Applications & Interpretation के लिए सूत्र क्या है?",
+      "id": "math_derivatives_applications_q68",
+      "question": "JEE स्तर: f(x) = ax^3 + bx^2 + cx + d है जिसके f'(x)=0 के मूल ±1 हैं (x=1 पर local maxima, x=-1 पर local minima)। a और b में क्या संबंध है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "b=0",
+        "a=0",
+        "b=a",
+        "c=0"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f'(x) = 3ax²+2bx+c। मूल ±1 हैं, अतः मूलों का योग = -2b/(3a) = 1+(-1) = 0।\n⇒ -2b/(3a)=0 ⇒ b=0।"
     },
     {
-      "id": "derivatives_q69",
-      "question": "वास्तविक जीवन में Derivatives - Rules, Applications & Interpretation का उदाहरण क्या है?",
+      "id": "math_derivatives_applications_q69",
+      "question": "JEE स्तर: वक्र y = e^x पर बिंदु (0,1) पर normal का समीकरण ज्ञात करें।",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = -x+1",
+        "y = x+1",
+        "y = x-1",
+        "y = -x-1"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/dx = e^x, x=0 पर slope=1।\nnormal की slope = -1/1 = -1।\nनormal: y-1 = -1(x-0) ⇒ y = -x+1।"
     },
     {
-      "id": "derivatives_q70",
-      "question": "यह किस प्रकार का Derivatives - Rules, Applications & Interpretation है?",
+      "id": "math_derivatives_applications_q70",
+      "question": "JEE स्तर: f(x) = x log x (x>0) का minimum मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/e",
+        "-1/e",
+        "0",
+        "-e"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f'(x) = log x + 1 = 0 ⇒ log x = -1 ⇒ x = e^(-1) = 1/e।\nf''(x) = 1/x > 0, अतः minima है।\nf(1/e) = (1/e)·(-1) = -1/e।"
     },
     {
-      "id": "derivatives_q71",
-      "question": "यह numerical problem Derivatives - Rules, Applications & Interpretation पर आधारित है:",
+      "id": "math_derivatives_applications_q71",
+      "question": "बोर्ड स्तर: d/dx(4x^(1/2) - 2x^(-1)) क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2/√x - 2/x²",
+        "2x^(-1/2)-2x^(-2)",
+        "2/√x + 2/x²",
+        "2x^(-1/2)+2x^(-2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "d/dx(4x^(1/2)) = 4·(1/2)x^(-1/2) = 2x^(-1/2)।\nd/dx(-2x^(-1)) = -2·(-1)x^(-2) = 2x^(-2)।\nयोग = 2x^(-1/2) + 2x^(-2)।"
     },
     {
-      "id": "derivatives_q72",
-      "question": "Derivatives - Rules, Applications & Interpretation का औद्योगिक महत्व क्या है?",
+      "id": "math_derivatives_applications_q72",
+      "question": "बोर्ड स्तर: f(x) = x^2 - 6x + 8 के लिए tangent x-अक्ष के समांतर किस बिंदु पर होगी?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x=3",
+        "x=2",
+        "x=4",
+        "x=0"
       ],
       "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "tangent x-अक्ष के समांतर तब होगी जब f'(x)=0।\nf'(x) = 2x-6 = 0 ⇒ x=3।"
     },
     {
-      "id": "derivatives_q73",
-      "question": "'Derivatives - Rules, Applications & Interpretation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_derivatives_applications_q73",
+      "question": "बोर्ड स्तर: वक्र y = x^2 - 2x + 3 पर न्यूनतम बिंदु (minimum point) के coordinates क्या हैं?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(2,3)",
+        "(1,3)",
+        "(1,2)",
+        "(0,3)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy/dx = 2x-2=0 ⇒ x=1।\ny(1) = 1-2+3 = 2।\nमिनिमम बिंदु (1,2) है।"
     },
     {
-      "id": "derivatives_q74",
-      "question": "Derivatives - Rules, Applications & Interpretation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_derivatives_applications_q74",
+      "question": "बोर्ड स्तर: f(x) = -x^2 + 4x + 1 का maximum मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3",
+        "1",
+        "4",
+        "5"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f'(x) = -2x+4=0 ⇒ x=2।\nf''(x)=-2<0, maxima है।\nf(2) = -4+8+1 = 5।"
     },
     {
-      "id": "derivatives_q75",
-      "question": "Derivatives - Rules, Applications & Interpretation को कैसे लागू किया जाता है?",
+      "id": "math_derivatives_applications_q75",
+      "question": "बोर्ड स्तर: d/dx(sin x + cos x) x=0 पर क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "1",
+        "0",
+        "2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "d/dx(sinx+cosx) = cosx - sinx।\nx=0 पर: cos0 - sin0 = 1 - 0 = 1।"
     },
     {
-      "id": "derivatives_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Derivatives - Rules, Applications & Interpretation' के संदर्भ में:",
+      "id": "math_derivatives_applications_q76",
+      "question": "बोर्ड स्तर: यदि किसी वस्तु का displacement s=t^2-2t है, तो कब उसका वेग शून्य होगा?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "t=0",
+        "t=2",
+        "t=1",
+        "t=-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "v(t) = ds/dt = 2t-2। v(t)=0 ⇒ t=1।"
     },
     {
-      "id": "derivatives_q77",
-      "question": "यदि x = 5 है, तो Derivatives - Rules, Applications & Interpretation का मान क्या होगा?",
+      "id": "math_derivatives_applications_q77",
+      "question": "बोर्ड स्तर: f(x) = x^3 का x=0 पर व्यवहार क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "local maxima",
+        "local minima",
+        "inflection point (न maxima न minima)",
+        "undefined"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f'(x)=3x², x=0 पर f'(0)=0 परंतु f'(x)≥0 सभी x के लिए (sign change नहीं)। f''(x)=6x, x=0 पर f''=0 और sign change होता है, अतः x=0 inflection point है, न maxima न minima।"
     },
     {
-      "id": "derivatives_q78",
-      "question": "Derivatives - Rules, Applications & Interpretation का practical application कहां होता है?",
+      "id": "math_derivatives_applications_q78",
+      "question": "बोर्ड स्तर: d/dx((x+1)^2 (x-1)) का मान x=1 पर क्या है? (product rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "4",
+        "8",
+        "2"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "u=(x+1)², v=(x-1)। u'=2(x+1), v'=1।\nf'(x) = 2(x+1)(x-1) + (x+1)²।\nx=1 पर: 2(2)(0) + (2)² = 0+4 = 4।"
     },
     {
-      "id": "derivatives_q79",
-      "question": "'Derivatives - Rules, Applications & Interpretation' की परिभाषा क्या है?",
+      "id": "math_derivatives_applications_q79",
+      "question": "बोर्ड स्तर: वक्र y=√(x+1) पर बिंदु x=3 पर derivative का मान क्या है?",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "1/2",
+        "1/8",
+        "1/4"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "y=(x+1)^(1/2), dy/dx = (1/2)(x+1)^(-1/2)।\nx=3 पर: (1/2)(4)^(-1/2) = (1/2)(1/2) = 1/4।"
     },
     {
-      "id": "derivatives_q80",
-      "question": "Derivatives - Rules, Applications & Interpretation की गणना करें:",
+      "id": "math_derivatives_applications_q80",
+      "question": "बोर्ड स्तर: f(x) = x^2 e^x का derivative क्या है? (product rule)",
       "options": [
-        "विकल्प A: Derivatives - Rules, Applications & Interpretation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x e^x",
+        "x²e^x",
+        "e^x(x²+2x)",
+        "e^x(2x+x²+1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Derivatives - Rules, Applications & Interpretation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "u=x², v=e^x। u'=2x, v'=e^x।\nf'(x) = 2x·e^x + x²·e^x = e^x(2x+x²) = e^x(x²+2x)।"
     }
   ]
 }

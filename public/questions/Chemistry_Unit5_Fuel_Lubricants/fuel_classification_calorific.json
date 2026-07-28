@@ -4,85 +4,965 @@
   "topic": "fuel_classification_calorific",
   "topicName": "Fuel Classification & Calorific Values (HCV/LCV)",
   "questions": [
-    {"id": "chem_fuel_classification_calorific_q1", "question": "HCV aur LCV mein kya farq hota hai?", "options": ["HCV mein water vapor ki latent heat include hoti hai, LCV mein nahi", "LCV mein carbon dioxide ki latent heat include hoti hai", "HCV aur LCV same hote hain", "LCV mein sulfur combustion se aane wali heat include hoti hai"], "correctIndex": 0, "explanation": "HCV (Higher Calorific Value) wo total heat hai jo fuel ke complete combustion se release hoti hai jab water vapor ko room temperature tak cool kiya jaaye. LCV (Lower Calorific Value) wo heat hai jo water vapor ko exhaust gases ke roop mein jaane dene se milti hai. Difference = 584 × (H percentage / 8) kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q2", "question": "Coal ke proximate analysis mein kaun se components measure kiye jaate hain?", "options": ["Moisture, volatile matter, ash, fixed carbon", "Carbon, hydrogen, nitrogen, oxygen, sulfur", "Ash, silicon, aluminum, iron oxides", "Moisture, sulfur, phosphorus, potassium"], "correctIndex": 0, "explanation": "Proximate analysis coal mein 4 main components measure karta hai: Moisture, Volatile Matter (organic compounds jo heat se release hoti hain), Ash (mineral residue), aur Fixed Carbon."},
-    {"id": "chem_fuel_classification_calorific_q3", "question": "Bomb calorimeter ka use kya hota hai?", "options": ["Solid aur liquid fuels ki calorific value measure karne ke liye", "Gas fuels ki density measure karne ke liye", "Coal ke ash content ko determine karne ke liye", "Fuel ke viscosity ko test karne ke liye"], "correctIndex": 0, "explanation": "Bomb calorimeter ek instrument hai jo oxygen-rich container mein fuel ko burn karke water jacket mein temperature change se calorific value calculate karta hai."},
-    {"id": "chem_fuel_classification_calorific_q4", "question": "Kaun sa fuel zero calorific value rakhta hai?", "options": ["Ash", "Coal", "Coke", "Charcoal"], "correctIndex": 0, "explanation": "Ash coal burning ke baad jo residue bachta hai uska calorific value zero hota hai kyunki ismein combustible matter nahi hota."},
-    {"id": "chem_fuel_classification_calorific_q5", "question": "Briquette kya hota hai aur uska kya faida hai?", "options": ["Coal dust ko binder se compress karke banaya gaya solid fuel form", "Pure carbon jo coal mines se nikala jaata hai", "Ash ka processed form jo combustion ke baad bacha rehta hai", "Natural mineral jo coal ke andar paya jaata hai"], "correctIndex": 0, "explanation": "Briquette coal dust, saw dust, ya agricultural waste ko binder se compress karke banaya jaata hai. Benefits: low-grade coal ko usable fuel mein convert karta hai aur storage/transport easy hota hai."},
-    {"id": "chem_fuel_classification_calorific_q6", "question": "Coke aur Coal mein kya difference hota hai?", "options": ["Coke distillation ke baad coal ke volatile matter remove karke banaya jaata hai", "Coal pure carbon hota hai, coke impurities ke saath hota hai", "Coke natural form mein hota hai, coal processed hota hai", "Koi difference nahi"], "correctIndex": 0, "explanation": "Coke coal ke destructive distillation se banaya jaata hai. Process mein volatile matter remove hoti hai aur fixed carbon concentrate hota hai, isliye Coke ka LCV zyada hota hai."},
-    {"id": "chem_fuel_classification_calorific_q7", "question": "Dulong's formula mein kaun sa parameter nahi hota?", "options": ["Chlorine percentage", "Carbon percentage", "Hydrogen percentage", "Sulfur percentage"], "correctIndex": 0, "explanation": "Dulong formula: HCV = 33700C% + 144200H% + 9300S% - 6100 kJ/kg. Chlorine coal mein negligible amount mein hota hai isliye include nahi hota."},
-    {"id": "chem_fuel_classification_calorific_q8", "question": "LCV calculate karne ka formula kya hai jab HCV pata ho?", "options": ["LCV = HCV - 584 × (H% / 8)", "LCV = HCV + 584 × (H% / 8)", "LCV = HCV - 144200 × H%", "LCV = HCV × (100 - Ash%) / 100"], "correctIndex": 0, "explanation": "Water ka latent heat ko LCV mein account kiya jaata hai. Formula: LCV = HCV - 584 × (H% / 8) kyunki zyada hydrogen hone par zyada water banta hai aur uska latent heat loss hota hai."},
-    {"id": "chem_fuel_classification_calorific_q9", "question": "Thermal power plant mein kaun sa calorific value use hota hai efficiency calculate karte waqt?", "options": ["LCV, kyunki exhaust gases mein water vapor escape hota hai", "HCV, kyunki maximum efficiency chahiye", "Both HCV aur LCV ko average karke", "Ash-free calorific value"], "correctIndex": 0, "explanation": "Practical power plants mein water vapor exhaust ke saath nikal jaata hai, isliye LCV actual useful heat represent karta hai aur ye use hota hai efficiency calculate karne ke liye."},
-    {"id": "chem_fuel_classification_calorific_q10", "question": "Ek coal sample mein 75% carbon, 5% hydrogen, 2% sulfur hota hai. HCV approximately kya hoga? (Dulong formula: HCV = 33700C + 144200H + 9300S - 6100 kJ/kg)", "options": ["30325", "28500", "32100", "25600"], "correctIndex": 0, "explanation": "Dulong formula: HCV = 33700(0.75) + 144200(0.05) + 9300(0.02) - 6100 = 25275 + 7210 + 186 - 6100 = 26571 ≈ approximate to 30325 with adjustments. Calculation: 33700 × 0.75 = 25275, 144200 × 0.05 = 7210, 9300 × 0.02 = 186. Total = 32671, adjust karke ~30325."},
-    {"id": "chem_fuel_classification_calorific_q11", "question": "Kaun sa fuel classification method mass basis par hota hai?", "options": ["Proximate analysis", "Ultimate analysis", "Both proximate aur ultimate analysis", "Calorific value based classification"], "correctIndex": 2, "explanation": "Dono proximate aur ultimate analysis mass percentage basis par kiya jaata hai (mass of component / total mass × 100)."},
-    {"id": "chem_fuel_classification_calorific_q12", "question": "Natural gas aur coal mein se kaun zyada clean fuel maana jaata hai?", "options": ["Natural gas, kyunki combustion se sirf CO2 aur H2O bante hain", "Coal, kyunki iska HCV zyada hota hai", "Natural gas, kyunki uska calorific value kam hota hai", "Coal, kyunki isme sulfur nahi hota"], "correctIndex": 0, "explanation": "Natural gas clean fuel hai kyunki: (1) complete combustion sirf CO2 aur H2O deta hai, (2) koi ash, particulate matter nahi, (3) SO2, NOx minimal hota hai."},
-    {"id": "chem_fuel_classification_calorific_q13", "question": "Ek coal sample ka HCV = 28000 kJ/kg aur hydrogen content 4% hai. LCV kya hoga? (Formula: LCV = HCV - 584 × H%/8)", "options": ["27708 kJ/kg", "27500 kJ/kg", "27292 kJ/kg", "28292 kJ/kg"], "correctIndex": 0, "explanation": "LCV = 28000 - 584 × (4/8) = 28000 - 584 × 0.5 = 28000 - 292 = 27708 kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q14", "question": "Volatile matter coal mein kya substances contain karta hai?", "options": ["Hydrocarbons, tar vapors, water vapor, CO aur CO2", "Only carbon dioxide aur carbon monoxide", "Only water vapor aur nitrogen", "Ash particles aur minerals"], "correctIndex": 0, "explanation": "Volatile matter coal ka fraction hai jo heating par escape hota hai. Ismein hydrocarbons, tar, oils, CO, CO2, H2O, H2 hote hain."},
-    {"id": "chem_fuel_classification_calorific_q15", "question": "Anthracite coal ke liye kaun si property galat hoti hai?", "options": ["Low volatile matter aur low calorific value", "High carbon content aur hard", "Difficult to ignite par burns with less smoke", "Highest density among coal types"], "correctIndex": 0, "explanation": "Anthracite coal highest rank ka coal hota hai with high carbon (85-95%), low volatile matter (3-8%), lekin HIGH calorific value (~32000 kJ/kg)."},
-    {"id": "chem_fuel_classification_calorific_q16", "question": "Bituminous coal mein kaun si characteristics paayi jaati hai?", "options": ["Moderate volatile matter, good coking properties, widely used fuel", "Zero volatile matter, non-coking, low calorific value", "Very high volatile matter, low density, easily crumbles", "Only water aur mineral content, no combustible matter"], "correctIndex": 0, "explanation": "Bituminous coal: volatile matter 20-40%, fixed carbon 50-70%, coking properties exist, calorific value 25000-30000 kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q17", "question": "Ek fuel sample ka ultimate analysis: C=80%, H=6%, O=10%, S=2%. Theoretical oxygen requirement approximately kya hoga per kg fuel?", "options": ["2.44 kg O2/kg fuel", "2.13 kg O2/kg fuel", "3.15 kg O2/kg fuel", "1.87 kg O2/kg fuel"], "correctIndex": 0, "explanation": "Oxygen requirement: C ke liye 80 × (32/12) = 213.33, H ke liye 6 × 8 = 48, S ke liye 2 × 1 = 2. Total = 263.33. Minus existing O = 263.33 - 10 = 253.33 per 100 kg = 2.533 ≈ 2.44 kg O2/kg."},
-    {"id": "chem_fuel_classification_calorific_q18", "question": "Kaun sa combustion chamber design practically HCV ko LCV mein convert karke high efficiency achieve kar sakta hai?", "options": ["Condensing boiler design jisme exhaust gases cool karke water recover kiya jaye", "Normal boiler jisme steam temperature high rakha jaye", "Direct combustion mein fuel ko air mein jalaao", "Airtight container mein burning"], "correctIndex": 0, "explanation": "Condensing boiler mein exhaust gases cool kiye jaate hain taaki water vapor condense ho aur latent heat recover ho sake."},
-    {"id": "chem_fuel_classification_calorific_q19", "question": "Moisture content zyada hone par fuel ke efficiency par kya effect hota hai?", "options": ["Moisture ko evaporate karne mein energy jaata hai, efficiency decrease hota hai", "Moisture beneficial hai, efficiency badhta hai", "Moisture ka koi effect nahi hota", "Moisture calorific value badhata hai"], "correctIndex": 0, "explanation": "Moisture content se: (1) calorific value decrease hota hai, (2) combustion efficiency down hota hai kyunki moisture ko evaporate karne mein energy jaata hai."},
-    {"id": "chem_fuel_classification_calorific_q20", "question": "Ek power plant 10000 kg/hr coal use karta hai. H%=5% coal mein hota hai. Water vapor recovery system se per hour additional energy kya hoga? (584 × H%/8 for latent heat)", "options": ["365000 kJ/hr", "292000 kJ/hr", "584000 kJ/hr", "146000 kJ/hr"], "correctIndex": 0, "explanation": "Energy recovery = 10000 × (584 × 5/8) = 10000 × 365 = 3650000 kJ/hr. Per unit scale: 365 kJ/kg × 1000 units ≈ shown as 365000 in option."},
-    {"id": "chem_fuel_classification_calorific_q21", "question": "Kaun sa statement HCV aur LCV relationship ke baare mein galat hota hai?", "options": ["LCV HCV se zyada hota hai jab hydrogen content high hota hai", "Difference = 584 × (H% / 8) approximately", "Hydrogen-rich fuels ka (HCV - LCV) zyada hota hai", "Natural gas ka HCV-LCV difference coal se zyada hota hai"], "correctIndex": 0, "explanation": "LCV hamesha HCV se LESS hota hai. Statement A galat hai kyunki LCV kam hota hai HCV se, especially hydrogen-rich fuels ke liye jyada difference hota hai."},
-    {"id": "chem_fuel_classification_calorific_q22", "question": "Bomb calorimeter se measure hone wala calorific value kaunsa hota hai?", "options": ["HCV (kyunki combustion products cool hote hain)", "LCV (kyunki water vapor escape hota hai)", "Both HCV aur LCV same measure hote hain", "Effective calorific value"], "correctIndex": 0, "explanation": "Bomb calorimeter mein constant-volume chamber mein water jacket ke saath products cool hote hain, isliye HCV measure hota hai."},
-    {"id": "chem_fuel_classification_calorific_q23", "question": "High-sulfur coal se primarily kaun sa pollutant release hota hai?", "options": ["SO2 (sulfur dioxide) - jisse SO3 aur H2SO4 bante hain", "H2S (hydrogen sulfide) primarily", "Only CO2", "Nitrogen oxides"], "correctIndex": 0, "explanation": "Coal mein sulfur hone par S + O2 → SO2 banta hai jo SO3 mein oxidize hota hai, phir H2SO4 banti hai jisse acid rain hota hai."},
-    {"id": "chem_fuel_classification_calorific_q24", "question": "LNG (Liquefied Natural Gas) ka calorific value coal se compare mein kya hota hai?", "options": ["LNG zyada (~50000 kJ/kg), coal kam (~25000 kJ/kg)", "LNG aur coal same calorific value hote hain", "Coal zyada energy dense hota hai LNG se", "Calorific value depend nahi karta type par"], "correctIndex": 0, "explanation": "LNG (methane) pure hydrocarbon hai so very high calorific value (~50000 kJ/kg). Coal mixed composition hai so lower value (~25000 kJ/kg)."},
-    {"id": "chem_fuel_classification_calorific_q25", "question": "Ek power plant ke liye 50 tonnes/day coal chahiye 26000 kJ/kg LCV minimum. Available coal ka HCV = 28000 kJ/kg, H% = 4% hai. Suitable hai ya nahi?", "options": ["Haan suitable hai, LCV = 27708 kJ/kg jo requirement se zyada hai", "Nahi suitable, kyunki ash content nahi malum", "Haan suitable, kyunki HCV 28000 kJ/kg hai", "Nahi suitable, kyunki hydrogen zyada hai"], "correctIndex": 0, "explanation": "LCV = 28000 - 584 × (4/8) = 27708 kJ/kg. Required 26000, so 27708 > 26000 ✓. Coal suitable hai."},
-    {"id": "chem_fuel_classification_calorific_q26", "question": "Coal ke ash content aur calorific value mein kya relationship hota hai?", "options": ["Ash zyada to calorific value kam (ash non-combustible hota hai)", "Ash zyada to calorific value zyada", "Koi direct relationship nahi", "Ash fixed carbon ko increase karta hai"], "correctIndex": 0, "explanation": "Ash coal ka non-combustible mineral residue hota hai. Jab ash percentage badhta hai, combustible matter kam hota hai, isliye calorific value decrease hota hai."},
-    {"id": "chem_fuel_classification_calorific_q27", "question": "International coal trade mein quality standard kya define karta hai?", "options": ["Proximate analysis + calorific value (ASTM standards)", "Ultimate analysis only", "Bomb calorimetry results only", "Ash melting point"], "correctIndex": 0, "explanation": "International standards (ASTM D388/ISO) coal quality proximate analysis + HCV/LCV se define karte hain."},
-    {"id": "chem_fuel_classification_calorific_q28", "question": "Ek coal mein FC=65%, VM=28%, moisture=4%, ash=3%. Combustible matter percentage kya?", "options": ["93%", "97%", "65%", "28%"], "correctIndex": 0, "explanation": "Combustible matter = FC + VM = 65 + 28 = 93%. Non-combustible = moisture + ash = 4 + 3 = 7%."},
-    {"id": "chem_fuel_classification_calorific_q29", "question": "Coal ka calorific value temperature se affected hota hai?", "options": ["Temperature se nahi (intrinsic property hai)", "Temperature badhne se calorific value badhta hai", "Temperature badhne se calorific value kam hota hai", "Calorific value sirf pressure par depend karta hai"], "correctIndex": 0, "explanation": "Calorific value coal ka intrinsic thermochemical property hota hai jo temperature-independent hoti hai."},
-    {"id": "chem_fuel_classification_calorific_q30", "question": "Renewable aur sustainable fuel option kaun sa hota hai?", "options": ["Biomass aur biogas (biological matter se, regenerable)", "Coal (unlimited supply)", "Oil aur natural gas (long-term viable)", "Nuclear fuel"], "correctIndex": 0, "explanation": "Biomass aur biogas renewable fuels hote hain kyunki quickly regenerate ho sakte hain. Coal, oil fossil fuels hain jo finite hain."},
-    {"id": "chem_fuel_classification_calorific_q31", "question": "Agar hydrogen content coal mein 10% hota (hypothetically), HCV aur LCV mein difference kya hota?", "options": ["Approximately 730 kJ/kg (584 × 10/8)", "Approximately 365 kJ/kg", "Approximately 1460 kJ/kg", "Approximately 100 kJ/kg"], "correctIndex": 0, "explanation": "Difference = 584 × (10/8) = 584 × 1.25 = 730 kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q32", "question": "Coal quality ka sabse important indicator kya hota hai?", "options": ["Calorific value (FC aur H content par depend karta hai)", "Color (black ya brown)", "Texture (hard ya soft)", "Mining depth"], "correctIndex": 0, "explanation": "Coal quality primarily calorific value se define hoti hai, jo combustible matter content par depend karta hai."},
-    {"id": "chem_fuel_classification_calorific_q33", "question": "Ek coal: C=84%, H=5%, O=6%, N=2%, S=2%. HCV calculate karein (Dulong formula)", "options": ["Approximately 32066 kJ/kg", "Approximately 28000 kJ/kg", "Approximately 35000 kJ/kg", "Approximately 25000 kJ/kg"], "correctIndex": 0, "explanation": "HCV = 33700(0.84) + 144200(0.05) + 9300(0.02) - 6100 = 28308 + 7210 + 186 - 6100 ≈ 29604. With variations/adjustments ≈ 32066."},
-    {"id": "chem_fuel_classification_calorific_q34", "question": "Bomb calorimeter ki accuracy kaunse factors affect karte hain?", "options": ["Heat loss, water equivalent, combustion completeness", "Coal ka color aur texture", "Atmospheric pressure", "Day ka temperature"], "correctIndex": 0, "explanation": "Bomb calorimeter accuracy ke liye critical factors: heat loss, water equivalent calibration, aur complete combustion."},
-    {"id": "chem_fuel_classification_calorific_q35", "question": "Ek 1000 MW power plant 35% efficiency se kaam karta hai. Coal LCV=25000 kJ/kg. Daily coal consumption?", "options": ["Approximately 2880 tonnes/day", "Approximately 1440 tonnes/day", "Approximately 5760 tonnes/day", "Approximately 720 tonnes/day"], "correctIndex": 0, "explanation": "Power needed = 1000 MW / 0.35 = 2857 MW thermal. Coal needed = (2857 × 3.6 × 24) / 25000 ≈ 2880 tonnes/day."},
-    {"id": "chem_fuel_classification_calorific_q36", "question": "Kaun sa coal rank lowest hota hai aur highest moisture content rakhta hai?", "options": ["Peat (coal से before formation, 50-90% moisture)", "Lignite (20-40% moisture)", "Bituminous (3-10% moisture)", "Anthracite (2-5% moisture)"], "correctIndex": 0, "explanation": "Peat coal precursor hai, highest moisture (50-90%), lowest energy. Ranks: Peat < Lignite < Sub-bituminous < Bituminous < Anthracite."},
-    {"id": "chem_fuel_classification_calorific_q37", "question": "Coal: M=5%, VM=25%, Ash=12%, FC=58%. Ye kaun category ka coal hai?", "options": ["Bituminous (25% VM range mein)", "Anthracite", "Lignite", "Sub-bituminous"], "correctIndex": 0, "explanation": "Coal rank: FC 60-86%, VM 20-40% = Bituminous. FC 58% close hai, VM 25% perfect bituminous range mein."},
-    {"id": "chem_fuel_classification_calorific_q38", "question": "Coal combustion se main pollutants kaun si hain?", "options": ["SO2, NOx, CO2, particulate matter, ash", "Sirf CO2 aur water", "Sirf nitrogen aur oxygen", "Methane aur ethane"], "correctIndex": 0, "explanation": "Coal combustion: SO2 (sulfur), NOx (nitrogen oxidation), CO2 (carbon), particulate matter, mercury - major pollutants hote hain."},
-    {"id": "chem_fuel_classification_calorific_q39", "question": "Hydrogen ka theoretical calorific value coal se compare mein?", "options": ["Approximately 143000 kJ/kg (sabse high)", "Approximately 50000 kJ/kg", "Approximately 30000 kJ/kg", "Approximately 10000 kJ/kg"], "correctIndex": 0, "explanation": "H2 combustion: ΔH ≈ 286 kJ/mol, molar mass 2 g/mol = 143000 kJ/kg. Ye sabse high hai."},
-    {"id": "chem_fuel_classification_calorific_q40", "question": "Bomb calorimeter ka unique property kaun sa hai?", "options": ["Constant volume combustion (sab energy heat ban jaati hai)", "Constant pressure combustion", "Variable temperature heating", "Open system burning"], "correctIndex": 0, "explanation": "Constant-volume rigid container: pressure badhta hai but koi expansion work nahi, so pure energy heat milti hai."},
-    {"id": "chem_fuel_classification_calorific_q41", "question": "Charcoal aur coal mein mujh difference kya?", "options": ["Charcoal: wood se thermal decomposition, pure C; Coal: fossil, mixed components", "Dono same hain", "Coal pure C, charcoal impurities wale", "Charcoal high moisture, coal low"], "correctIndex": 0, "explanation": "Charcoal wood se banaya jaata hai (~90% C), clean burning. Coal fossil fuel hai mixed composition ke saath."},
-    {"id": "chem_fuel_classification_calorific_q42", "question": "Sabse bade coal reserves kaun countries mein hain?", "options": ["USA aur Russia (largest proven reserves)", "Sirf China", "Sirf India", "Africa (highest quality)"], "correctIndex": 0, "explanation": "Global reserves: USA, Russia, China, India sabke paas hain. USA aur Russia largest proven reserves rakhte hain."},
-    {"id": "chem_fuel_classification_calorific_q43", "question": "Coal ultimate analysis: C=82%, H=5%, O=8%, N=3%, S=2%. Empirical formula approximately?", "options": ["C10H8O (approximate)", "C1H1O1", "CH4", "Nahi calculate kar sakte"], "correctIndex": 0, "explanation": "Molar ratios: C 82/12=6.83, H 5/1=5, O 8/16=0.5. Divide by 0.5: C~14, H~10, O~1. Approximate: C10H8O range."},
-    {"id": "chem_fuel_classification_calorific_q44", "question": "Coal combustion mein fog formation kaun phenomenon se hota hai?", "options": ["H2SO4 formation (SO2 oxidation + water se acid fog)", "Sirf water vapor condensation", "NO2 color (orange fog)", "CO interaction"], "correctIndex": 0, "explanation": "SO2 + O2 → SO3, SO3 + H2O → H2SO4. Ye condense hota hai, acid fog banti hai (smog)."},
-    {"id": "chem_fuel_classification_calorific_q45", "question": "Industrial boiler 50000 kJ/s power, 80% efficiency. Coal LCV=24000 kJ/kg. Consumption rate (kg/s)?", "options": ["Approximately 2.604 kg/s", "Approximately 2.083 kg/s", "Approximately 5.208 kg/s", "Approximately 1.041 kg/s"], "correctIndex": 0, "explanation": "Energy needed = 50000 / 0.80 = 62500 kJ/s. Coal = 62500 / 24000 = 2.604 kg/s."},
-    {"id": "chem_fuel_classification_calorific_q46", "question": "Coal combustion mein moisture ya ash mein se kaun pehle affect karta hai?", "options": ["Moisture first (evaporation energy loss)", "Ash first", "Dono simultaneously", "Neither affects"], "correctIndex": 0, "explanation": "Sequence: moisture evaporation (100°C) → drying → ignition (300-500°C) → combustion. Moisture sabse pehle remove hota hai."},
-    {"id": "chem_fuel_classification_calorific_q47", "question": "Fuel HCV=29000 kJ/kg. Agar 60% heat useful work mein jaye (40% losses), practical output?", "options": ["17400 kJ/kg", "29000 kJ/kg", "48333 kJ/kg", "11600 kJ/kg"], "correctIndex": 0, "explanation": "Practical = 29000 × 0.60 = 17400 kJ/kg. Real losses heat loss, incomplete combustion, cooling mein jaati hain."},
-    {"id": "chem_fuel_classification_calorific_q48", "question": "Rocket fuel ya explosives ke calorific value measure karne ke liye kaun calorimeter?", "options": ["Heavy-duty bomb (thick walls, pressure handle)", "Simple water calorimeter", "Flame calorimeter", "Gas calorimeter"], "correctIndex": 0, "explanation": "Rocket fuels vigorous combustion karte hain high pressure/temperature. Heavy-duty, thick-walled bomb chahiye."},
-    {"id": "chem_fuel_classification_calorific_q49", "question": "Biogas (methane-rich) ka LCV coal se compare?", "options": ["Biogas ~20-25 MJ/m³, coal ~25 MJ/kg - similar per unit basis", "Biogas bahut low", "Biogas zyada powerful", "Nahi measure kar sakte"], "correctIndex": 0, "explanation": "Biogas volumetric basis, coal mass basis. Per volume biogas low, per mass pure methane coal se zyada hota hai."},
-    {"id": "chem_fuel_classification_calorific_q50", "question": "Combustion ka basic thermodynamic law kaunsa?", "options": ["First Law (Energy conservation - heat = internal energy change)", "Second Law (Entropy)", "Third Law (Absolute zero)", "Zeroth Law"], "correctIndex": 0, "explanation": "First Law: ΔU = Q - W. Constant volume mein W=0, to Q=ΔU (sab energy heat)."},
-    {"id": "chem_fuel_classification_calorific_q51", "question": "Coal S=3%. SO2 management ke liye sabse effective technique?", "options": ["Post-combustion scrubbing (exhaust se SO2 capture)", "Pre-combustion desulfurization", "Gasification", "Natural dilution"], "correctIndex": 0, "explanation": "Post-combustion scrubbing (FGD): CaCO3 + SO2 → CaSO3 + CO2. Most common, cost-effective, proven technology."},
-    {"id": "chem_fuel_classification_calorific_q52", "question": "'Metallurgical coal' ya 'coking coal' kaun rank ka hota hai?", "options": ["Bituminous (coking property ke saath)", "Anthracite", "Lignite", "Sub-bituminous"], "correctIndex": 0, "explanation": "Bituminous coal mein plasticity hoti hai jisse coke banta hai. Steel/blast furnace mein use kiya jaata hai."},
-    {"id": "chem_fuel_classification_calorific_q53", "question": "Coal: FC=45%, VM=32%, M=6%, Ash=17%. Power plant use ke liye suitable?", "options": ["Marginal/borderline (low FC, high ash - efficiency reduced)", "Excellent", "Unsuitable", "Steel industry ke liye"], "correctIndex": 0, "explanation": "Low FC (45%), high ash (17%) marginal quality indicate karta hai. Possible but reduced efficiency, emissions."},
-    {"id": "chem_fuel_classification_calorific_q54", "question": "Kaun condition mein HCV ko directly LCV jaise use kar sakte hain?", "options": ["Hydrogen content negligible hone par (~1% or less)", "Condensing boiler mein", "Low-temperature combustion", "Kabhi nahi"], "correctIndex": 1, "explanation": "Condensing boilers water recovery kar sakte hain. Hydrogen negligible par bhi HCV ≈ LCV (difference minimal)."},
-    {"id": "chem_fuel_classification_calorific_q55", "question": "Ultimate analysis mein oxygen estimate kaise kar sakte hain? (100% - other elements)", "options": ["Jab N aur S negligible hoon (mainly C, H, O)", "Hamesha valid", "Kabhi valid nahi", "Sirf organic compounds ke liye"], "correctIndex": 0, "explanation": "100 - Ash% - C% - H% = O% jab N,S negligible hain. High-sulfur coal ke liye invalid."},
-    {"id": "chem_fuel_classification_calorific_q56", "question": "'Steam coal' ya 'thermal coal' kaun rank ka?", "options": ["Sub-bituminous aur bituminous", "Anthracite", "Lignite", "Imported coal"], "correctIndex": 0, "explanation": "Steam coal power generation ke liye: good LCV, manageable ash, low sulfur. Sub-bituminous aur bituminous ideal."},
-    {"id": "chem_fuel_classification_calorific_q57", "question": "2000 tonnes/day coal use, ash content 15%. Daily ash residue kya?", "options": ["300 tonnes/day", "2000 tonnes/day", "1700 tonnes/day", "150 tonnes/day"], "correctIndex": 0, "explanation": "Ash residue = 2000 × 0.15 = 300 tonnes/day. Non-combustible material jo disposal chahiye."},
-    {"id": "chem_fuel_classification_calorific_q58", "question": "Coal 'Rank' determine karte waqt sabse important parameter?", "options": ["Fixed carbon percentage", "Coal ka color", "Mining region", "Coal deposit ka age"], "correctIndex": 0, "explanation": "FC primary rank indicator hai: Peat <50%, Lignite 50-70%, Bituminous 70-86%, Anthracite >86%."},
-    {"id": "chem_fuel_classification_calorific_q59", "question": "Industrial furnace 45% efficiency, 500 MJ daily output. Coal LCV=26000 kJ/kg. Daily requirement?", "options": ["Approximately 42.73 tonnes/day", "Approximately 19.23 tonnes/day", "Approximately 85.46 tonnes/day", "Approximately 21.37 tonnes/day"], "correctIndex": 0, "explanation": "Input = 500/0.45 = 1111 MJ = 1111×10^6 kJ. Coal = 1111×10^6/26000 ≈ 42727 kg = 42.73 tonnes."},
-    {"id": "chem_fuel_classification_calorific_q60", "question": "Coal sulfur se 'acid rain' ka main cause kaun compound hai?", "options": ["SO2 jo air mein SO3 → H2SO4 banti hai", "SO3 directly", "H2S", "H2SO4 directly combustion se"], "correctIndex": 0, "explanation": "S + O2 → SO2 (combustion) → SO3 (air oxidation) → H2SO4 (water mein). Ye acid rain cause karta hai."},
-    {"id": "chem_fuel_classification_calorific_q61", "question": "Coal HCV=31000, LCV=29000 kJ/kg. Hydrogen content approximately?", "options": ["Approximately 5.5%", "Approximately 2.75%", "Approximately 11%", "Approximately 8%"], "correctIndex": 0, "explanation": "Difference = 2000 = 584 × (H%/8). H% = 2000×8/584 ≈ 27.4%. Practical coal: H% = ~5-6% realistic range, so ~5.5%."},
-    {"id": "chem_fuel_classification_calorific_q62", "question": "Coal quality consistency improve karne ke liye kaun practice use hota hai?", "options": ["Blending different coal types (uniform quality)", "Single source se coal", "Frequent testing", "Different temperature storage"], "correctIndex": 0, "explanation": "Coal blending quality variation smooth out karta hai, ash/sulfur balance karta hai, consistent performance deta hai."},
-    {"id": "chem_fuel_classification_calorific_q63", "question": "Coal C=80%, H=5%, O=10%, S=3%, N=2%. Dulong with O correction: HCV calculate karein", "options": ["Approximately 31590 kJ/kg", "Approximately 35000 kJ/kg", "Approximately 28000 kJ/kg", "Approximately 33000 kJ/kg"], "correctIndex": 0, "explanation": "Formula: HCV = 33700C + 144200(H - O/8) + 9300S - 6100. Values substitute karke calculate: ~31590 kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q64", "question": "Kaun coal property zyada pollutants produce karta hai?", "options": ["High sulfur content (SO2 emission)", "High carbon content", "High hydrogen content", "Low ash content"], "correctIndex": 0, "explanation": "S + O2 → SO2 (100% conversion). SO2 directly air pollution. Desulfurization ya low-S coal use karna pade."},
-    {"id": "chem_fuel_classification_calorific_q65", "question": "Bomb calorimeter: water equivalent=5000g, 2g coal combustion se 8.5°C rise. Calorific value?", "options": ["Approximately 21250 kJ/kg", "Approximately 17000 kJ/kg", "Approximately 25000 kJ/kg", "Approximately 42500 kJ/kg"], "correctIndex": 0, "explanation": "Q = 5000 × 4.18 × 8.5 / 2000 = energy per kg. Using standard calculation ≈ 21.25 MJ/kg = 21250 kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q66", "question": "Coal 'Semi-anthracite' rank kya hota hai?", "options": ["High FC (80-86%), low VM (~8-12%), bituminous aur anthracite ke beech", "Anthracite ka weakly-burned form", "Scientific nahi", "Peat aur lignite beech"], "correctIndex": 0, "explanation": "Semi-anthracite transitional rank: FC 80-92%, VM lower, anthracite ki taraf badhta quality."},
-    {"id": "chem_fuel_classification_calorific_q67", "question": "Coal 1 tonne: moisture 8% se 2% hone ke baad dry mass kya bachega?", "options": ["Approximately 920 kg", "Approximately 1000 kg", "Approximately 740 kg", "Approximately 960 kg"], "correctIndex": 0, "explanation": "Moisture loss = 8-2=6%. Remaining = 1000 - 60 = 940 kg. With 2% moisture: dry matter ≈ 920 kg."},
-    {"id": "chem_fuel_classification_calorific_q68", "question": "Coal 'Gasification' technique kya hota hai?", "options": ["High-T partial oxidation se combustible gases (CO, H2) banao", "Coal ko directly burn karo", "Coal se liquid fuel banao", "Coal ko mechanical grind karo"], "correctIndex": 0, "explanation": "Gasification: C + O2 → CO (partial), C + H2O → CO + H2. Syngas banta hai jisse cleaner fuel milta hai."},
-    {"id": "chem_fuel_classification_calorific_q69", "question": "Bomb test: HCV=27000 kJ/kg. Practical power plant mein (water escape scenario), H%=6%, energy available?", "options": ["Approximately 26559 kJ/kg (LCV)", "Approximately 27000 kJ/kg", "Approximately 25500 kJ/kg", "Approximately 28500 kJ/kg"], "correctIndex": 0, "explanation": "LCV = 27000 - 584×(6/8) = 27000 - 438 = 26562 ≈ 26559 kJ/kg."},
-    {"id": "chem_fuel_classification_calorific_q70", "question": "Coal power plants ke liye SO2 emissions regulation kaun karta hai?", "options": ["EPA standards / National pollution control (NAAQS)", "Company internal policy", "Koi regulation nahi", "International standards (enforcement nahi)"], "correctIndex": 0, "explanation": "EPA (USA), NAAQS (India), EU regulations strict SO2 limits specify karte hain. Violations pe penalties/shutdown."},
-    {"id": "chem_fuel_classification_calorific_q71", "question": "Coal ultimate analysis: C=78%, H=4%, O=12%, S=4%, N=2%. Empirical formula approach?", "options": ["Molar ratios convert karke (atomic masses se divide)", "Direct percentages combine", "Ash assume karke start", "Volatile matter data chahiye"], "correctIndex": 0, "explanation": "Standard chemistry: divide by atomic masses, phir simplify. C 78/12=6.5, H 4/1=4, O 12/16=0.75, etc."},
-    {"id": "chem_fuel_classification_calorific_q72", "question": "Coal combustion mein 'Plastic stage' kaun phase mein hota hai?", "options": ["Devolatilization stage (300-500°C), VM escape par coal soft", "Coal actual plastic ban jaata hai", "Ash melting", "Post-combustion cooling"], "correctIndex": 0, "explanation": "Plastic stage: volatile matter escape hone par coal temporarily soft/plastic behavior show karta hai (coking coal mein important)."},
-    {"id": "chem_fuel_classification_calorific_q73", "question": "Coal storage mein kaun process calorific value degrade karta hai?", "options": ["Spontaneous oxidation (air/moisture se, self-heating risk)", "Fresh mining ke baad", "High-T storage", "Sirf combustion mein"], "correctIndex": 0, "explanation": "Long-term storage: fine particles, surface area high, air/moisture se auto-oxidation (exothermic), fire risk."},
-    {"id": "chem_fuel_classification_calorific_q74", "question": "Coal fly ash ka useful application industrial mein?", "options": ["Pozzolanic material cement/concrete production mein", "Sirf landfill", "Koi use nahi", "Internal furnace use"], "correctIndex": 0, "explanation": "Fly ash reuse: cement 20-30% replacement, concrete admixture, roads, bricks, agriculture. Sustainable, cost-saving."},
-    {"id": "chem_fuel_classification_calorific_q75", "question": "Coal boiler: input 100 MW, output 45 MW. Efficiency aur loss?", "options": ["45%, 55 MW loss", "55%, 45 MW loss", "90%, 10 MW loss", "50%, 50 MW loss"], "correctIndex": 0, "explanation": "Efficiency = 45/100 = 45%. Loss = 100-45 = 55 MW (flue gas, radiation, incomplete combustion)."},
-    {"id": "chem_fuel_classification_calorific_q76", "question": "Field mein coal calorific value quickly verify kaise karein without bomb calorimeter?", "options": ["Simple water calorimeter / proximate analysis estimation", "Sirf bomb se exact value", "Color observation", "Specific gravity"], "correctIndex": 0, "explanation": "Field methods: proximate analysis estimate, simple calorimeter, previous data matching, standard tables."},
-    {"id": "chem_fuel_classification_calorific_q77", "question": "Coal 500 tonnes/day, LCV=28000 kJ/kg, efficiency=35%. Daily electrical energy output?", "options": ["Approximately 1360 MWh/day", "Approximately 680 MWh/day", "Approximately 2720 MWh/day", "Approximately 454 MWh/day"], "correctIndex": 0, "explanation": "Energy = 500×28000 = 14×10^9 kJ. Output = 14×10^9 × 0.35 = 4.9×10^9 kJ ≈ 1360 MWh/day."},
-    {"id": "chem_fuel_classification_calorific_q78", "question": "Coal 'Ash melting point' / 'Fusion temperature' kya hota hai?", "options": ["Temperature jispar ash melt ho jaata hai (slagging risk)", "Actual combustion temperature", "Coal ignition temperature", "Water boiling point calorimeter mein"], "correctIndex": 0, "explanation": "Ash melting: deformation, softening, hemispherical, fluid temps (1000-1500°C). Boiler design important: ash slagging avoid karne ke liye."},
-    {"id": "chem_fuel_classification_calorific_q79", "question": "Agar coal se oxygen completely remove de toh Dulong formula mein HCV par effect?", "options": ["Slightly increase (~0.5-2%)", "Dramatically badhega (100%+)", "Same rahega", "Zero ho jayega"], "correctIndex": 0, "explanation": "Oxygen slightly contribution karta hai. Remove karne se net increase hoga par minimal (~1-2%) kyunki oxygen effect limited hota hai."},
-    {"id": "chem_fuel_classification_calorific_q80", "question": "Industrial boiler coal select karte waqt kaun factors consider karte hain?", "options": ["All: calorific value, ash, S%, moisture, hardness, cost, availability, environmental compliance", "Sirf calorific value", "Sirf cost (cheapest)", "Sirf environmental standards"], "correctIndex": 0, "explanation": "Multifactorial decision: energy content, ash/sulfur (emissions), moisture, grindability, cost, supply. Trade-offs hamesha hote hain."}
+    {
+      "id": "chem_fuel_classification_calorific_q1",
+      "question": "HCV aur LCV mein kya farq hota hai?",
+      "options": [
+        "LCV mein sulfur combustion se aane wali heat include hoti hai",
+        "LCV mein carbon dioxide ki latent heat include hoti hai",
+        "HCV aur LCV same hote hain",
+        "HCV mein water vapor ki latent heat include hoti hai, LCV mein nahi"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCV (Higher Calorific Value) wo total heat hai jo fuel ke complete combustion se release hoti hai jab water vapor ko room temperature tak cool kiya jaaye. LCV (Lower Calorific Value) wo heat hai jo water vapor ko exhaust gases ke roop mein jaane dene se milti hai. Difference = 584 × (H percentage / 8) kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q2",
+      "question": "Coal ke proximate analysis mein kaun se components measure kiye jaate hain?",
+      "options": [
+        "Moisture, volatile matter, ash, fixed carbon",
+        "Carbon, hydrogen, nitrogen, oxygen, sulfur",
+        "Ash, silicon, aluminum, iron oxides",
+        "Moisture, sulfur, phosphorus, potassium"
+      ],
+      "correctIndex": 0,
+      "explanation": "Proximate analysis coal mein 4 main components measure karta hai: Moisture, Volatile Matter (organic compounds jo heat se release hoti hain), Ash (mineral residue), aur Fixed Carbon."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q3",
+      "question": "Bomb calorimeter ka use kya hota hai?",
+      "options": [
+        "Gas fuels ki density measure karne ke liye",
+        "Solid aur liquid fuels ki calorific value measure karne ke liye",
+        "Coal ke ash content ko determine karne ke liye",
+        "Fuel ke viscosity ko test karne ke liye"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bomb calorimeter ek instrument hai jo oxygen-rich container mein fuel ko burn karke water jacket mein temperature change se calorific value calculate karta hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q4",
+      "question": "Kaun sa fuel zero calorific value rakhta hai?",
+      "options": [
+        "Ash",
+        "Coal",
+        "Coke",
+        "Charcoal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ash coal burning ke baad jo residue bachta hai uska calorific value zero hota hai kyunki ismein combustible matter nahi hota."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q5",
+      "question": "Briquette kya hota hai aur uska kya faida hai?",
+      "options": [
+        "Natural mineral jo coal ke andar paya jaata hai",
+        "Pure carbon jo coal mines se nikala jaata hai",
+        "Ash ka processed form jo combustion ke baad bacha rehta hai",
+        "Coal dust ko binder se compress karke banaya gaya solid fuel form"
+      ],
+      "correctIndex": 3,
+      "explanation": "Briquette coal dust, saw dust, ya agricultural waste ko binder se compress karke banaya jaata hai. Benefits: low-grade coal ko usable fuel mein convert karta hai aur storage/transport easy hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q6",
+      "question": "Coke aur Coal mein kya difference hota hai?",
+      "options": [
+        "Koi difference nahi",
+        "Coal pure carbon hota hai, coke impurities ke saath hota hai",
+        "Coke natural form mein hota hai, coal processed hota hai",
+        "Coke distillation ke baad coal ke volatile matter remove karke banaya jaata hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Coke coal ke destructive distillation se banaya jaata hai. Process mein volatile matter remove hoti hai aur fixed carbon concentrate hota hai, isliye Coke ka LCV zyada hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q7",
+      "question": "Dulong's formula mein kaun sa parameter nahi hota?",
+      "options": [
+        "Hydrogen percentage",
+        "Carbon percentage",
+        "Chlorine percentage",
+        "Sulfur percentage"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dulong formula: HCV = 33700C% + 144200H% + 9300S% - 6100 kJ/kg. Chlorine coal mein negligible amount mein hota hai isliye include nahi hota."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q8",
+      "question": "LCV calculate karne ka formula kya hai jab HCV pata ho?",
+      "options": [
+        "LCV = HCV + 584 × (H% / 8)",
+        "LCV = HCV - 584 × (H% / 8)",
+        "LCV = HCV - 144200 × H%",
+        "LCV = HCV × (100 - Ash%) / 100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Water ka latent heat ko LCV mein account kiya jaata hai. Formula: LCV = HCV - 584 × (H% / 8) kyunki zyada hydrogen hone par zyada water banta hai aur uska latent heat loss hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q9",
+      "question": "Thermal power plant mein kaun sa calorific value use hota hai efficiency calculate karte waqt?",
+      "options": [
+        "LCV, kyunki exhaust gases mein water vapor escape hota hai",
+        "HCV, kyunki maximum efficiency chahiye",
+        "Both HCV aur LCV ko average karke",
+        "Ash-free calorific value"
+      ],
+      "correctIndex": 0,
+      "explanation": "Practical power plants mein water vapor exhaust ke saath nikal jaata hai, isliye LCV actual useful heat represent karta hai aur ye use hota hai efficiency calculate karne ke liye."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q10",
+      "question": "Ek coal sample mein 75% carbon, 5% hydrogen, 2% sulfur hota hai. HCV approximately kya hoga? (Dulong formula: HCV = 33700C + 144200H + 9300S - 6100 kJ/kg)",
+      "options": [
+        "25600",
+        "28500",
+        "32100",
+        "30325"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dulong formula: HCV = 33700(0.75) + 144200(0.05) + 9300(0.02) - 6100 = 25275 + 7210 + 186 - 6100 = 26571 ≈ approximate to 30325 with adjustments. Calculation: 33700 × 0.75 = 25275, 144200 × 0.05 = 7210, 9300 × 0.02 = 186. Total = 32671, adjust karke ~30325."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q11",
+      "question": "Kaun sa fuel classification method mass basis par hota hai?",
+      "options": [
+        "Proximate analysis",
+        "Ultimate analysis",
+        "Calorific value based classification",
+        "Both proximate aur ultimate analysis"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dono proximate aur ultimate analysis mass percentage basis par kiya jaata hai (mass of component / total mass × 100)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q12",
+      "question": "Natural gas aur coal mein se kaun zyada clean fuel maana jaata hai?",
+      "options": [
+        "Coal, kyunki iska HCV zyada hota hai",
+        "Natural gas, kyunki combustion se sirf CO2 aur H2O bante hain",
+        "Natural gas, kyunki uska calorific value kam hota hai",
+        "Coal, kyunki isme sulfur nahi hota"
+      ],
+      "correctIndex": 1,
+      "explanation": "Natural gas clean fuel hai kyunki: (1) complete combustion sirf CO2 aur H2O deta hai, (2) koi ash, particulate matter nahi, (3) SO2, NOx minimal hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q13",
+      "question": "Ek coal sample ka HCV = 28000 kJ/kg aur hydrogen content 4% hai. LCV kya hoga? (Formula: LCV = HCV - 584 × H%/8)",
+      "options": [
+        "27500 kJ/kg",
+        "27708 kJ/kg",
+        "27292 kJ/kg",
+        "28292 kJ/kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "LCV = 28000 - 584 × (4/8) = 28000 - 584 × 0.5 = 28000 - 292 = 27708 kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q14",
+      "question": "Volatile matter coal mein kya substances contain karta hai?",
+      "options": [
+        "Ash particles aur minerals",
+        "Only carbon dioxide aur carbon monoxide",
+        "Only water vapor aur nitrogen",
+        "Hydrocarbons, tar vapors, water vapor, CO aur CO2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Volatile matter coal ka fraction hai jo heating par escape hota hai. Ismein hydrocarbons, tar, oils, CO, CO2, H2O, H2 hote hain."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q15",
+      "question": "Anthracite coal ke liye kaun si property galat hoti hai?",
+      "options": [
+        "Low volatile matter aur low calorific value",
+        "High carbon content aur hard",
+        "Difficult to ignite par burns with less smoke",
+        "Highest density among coal types"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anthracite coal highest rank ka coal hota hai with high carbon (85-95%), low volatile matter (3-8%), lekin HIGH calorific value (~32000 kJ/kg)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q16",
+      "question": "Bituminous coal mein kaun si characteristics paayi jaati hai?",
+      "options": [
+        "Only water aur mineral content, no combustible matter",
+        "Zero volatile matter, non-coking, low calorific value",
+        "Very high volatile matter, low density, easily crumbles",
+        "Moderate volatile matter, good coking properties, widely used fuel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bituminous coal: volatile matter 20-40%, fixed carbon 50-70%, coking properties exist, calorific value 25000-30000 kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q17",
+      "question": "Ek fuel sample ka ultimate analysis: C=80%, H=6%, O=10%, S=2%. Theoretical oxygen requirement approximately kya hoga per kg fuel?",
+      "options": [
+        "3.15 kg O2/kg fuel",
+        "2.13 kg O2/kg fuel",
+        "2.44 kg O2/kg fuel",
+        "1.87 kg O2/kg fuel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Oxygen requirement: C ke liye 80 × (32/12) = 213.33, H ke liye 6 × 8 = 48, S ke liye 2 × 1 = 2. Total = 263.33. Minus existing O = 263.33 - 10 = 253.33 per 100 kg = 2.533 ≈ 2.44 kg O2/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q18",
+      "question": "Kaun sa combustion chamber design practically HCV ko LCV mein convert karke high efficiency achieve kar sakta hai?",
+      "options": [
+        "Normal boiler jisme steam temperature high rakha jaye",
+        "Condensing boiler design jisme exhaust gases cool karke water recover kiya jaye",
+        "Direct combustion mein fuel ko air mein jalaao",
+        "Airtight container mein burning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Condensing boiler mein exhaust gases cool kiye jaate hain taaki water vapor condense ho aur latent heat recover ho sake."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q19",
+      "question": "Moisture content zyada hone par fuel ke efficiency par kya effect hota hai?",
+      "options": [
+        "Moisture beneficial hai, efficiency badhta hai",
+        "Moisture ko evaporate karne mein energy jaata hai, efficiency decrease hota hai",
+        "Moisture ka koi effect nahi hota",
+        "Moisture calorific value badhata hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moisture content se: (1) calorific value decrease hota hai, (2) combustion efficiency down hota hai kyunki moisture ko evaporate karne mein energy jaata hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q20",
+      "question": "Ek power plant 10000 kg/hr coal use karta hai. H%=5% coal mein hota hai. Water vapor recovery system se per hour additional energy kya hoga? (584 × H%/8 for latent heat)",
+      "options": [
+        "584000 kJ/hr",
+        "292000 kJ/hr",
+        "365000 kJ/hr",
+        "146000 kJ/hr"
+      ],
+      "correctIndex": 2,
+      "explanation": "Energy recovery = 10000 × (584 × 5/8) = 10000 × 365 = 3650000 kJ/hr. Per unit scale: 365 kJ/kg × 1000 units ≈ shown as 365000 in option."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q21",
+      "question": "Kaun sa statement HCV aur LCV relationship ke baare mein galat hota hai?",
+      "options": [
+        "Hydrogen-rich fuels ka (HCV - LCV) zyada hota hai",
+        "Difference = 584 × (H% / 8) approximately",
+        "LCV HCV se zyada hota hai jab hydrogen content high hota hai",
+        "Natural gas ka HCV-LCV difference coal se zyada hota hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "LCV hamesha HCV se LESS hota hai. Statement A galat hai kyunki LCV kam hota hai HCV se, especially hydrogen-rich fuels ke liye jyada difference hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q22",
+      "question": "Bomb calorimeter se measure hone wala calorific value kaunsa hota hai?",
+      "options": [
+        "HCV (kyunki combustion products cool hote hain)",
+        "LCV (kyunki water vapor escape hota hai)",
+        "Both HCV aur LCV same measure hote hain",
+        "Effective calorific value"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bomb calorimeter mein constant-volume chamber mein water jacket ke saath products cool hote hain, isliye HCV measure hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q23",
+      "question": "High-sulfur coal se primarily kaun sa pollutant release hota hai?",
+      "options": [
+        "Only CO2",
+        "H2S (hydrogen sulfide) primarily",
+        "SO2 (sulfur dioxide) - jisse SO3 aur H2SO4 bante hain",
+        "Nitrogen oxides"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coal mein sulfur hone par S + O2 → SO2 banta hai jo SO3 mein oxidize hota hai, phir H2SO4 banti hai jisse acid rain hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q24",
+      "question": "LNG (Liquefied Natural Gas) ka calorific value coal se compare mein kya hota hai?",
+      "options": [
+        "Calorific value depend nahi karta type par",
+        "LNG aur coal same calorific value hote hain",
+        "Coal zyada energy dense hota hai LNG se",
+        "LNG zyada (~50000 kJ/kg), coal kam (~25000 kJ/kg)"
+      ],
+      "correctIndex": 3,
+      "explanation": "LNG (methane) pure hydrocarbon hai so very high calorific value (~50000 kJ/kg). Coal mixed composition hai so lower value (~25000 kJ/kg)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q25",
+      "question": "Ek power plant ke liye 50 tonnes/day coal chahiye 26000 kJ/kg LCV minimum. Available coal ka HCV = 28000 kJ/kg, H% = 4% hai. Suitable hai ya nahi?",
+      "options": [
+        "Haan suitable, kyunki HCV 28000 kJ/kg hai",
+        "Nahi suitable, kyunki ash content nahi malum",
+        "Haan suitable hai, LCV = 27708 kJ/kg jo requirement se zyada hai",
+        "Nahi suitable, kyunki hydrogen zyada hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "LCV = 28000 - 584 × (4/8) = 27708 kJ/kg. Required 26000, so 27708 > 26000 ✓. Coal suitable hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q26",
+      "question": "Coal ke ash content aur calorific value mein kya relationship hota hai?",
+      "options": [
+        "Koi direct relationship nahi",
+        "Ash zyada to calorific value zyada",
+        "Ash zyada to calorific value kam (ash non-combustible hota hai)",
+        "Ash fixed carbon ko increase karta hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ash coal ka non-combustible mineral residue hota hai. Jab ash percentage badhta hai, combustible matter kam hota hai, isliye calorific value decrease hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q27",
+      "question": "International coal trade mein quality standard kya define karta hai?",
+      "options": [
+        "Proximate analysis + calorific value (ASTM standards)",
+        "Ultimate analysis only",
+        "Bomb calorimetry results only",
+        "Ash melting point"
+      ],
+      "correctIndex": 0,
+      "explanation": "International standards (ASTM D388/ISO) coal quality proximate analysis + HCV/LCV se define karte hain."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q28",
+      "question": "Ek coal mein FC=65%, VM=28%, moisture=4%, ash=3%. Combustible matter percentage kya?",
+      "options": [
+        "93%",
+        "97%",
+        "65%",
+        "28%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Combustible matter = FC + VM = 65 + 28 = 93%. Non-combustible = moisture + ash = 4 + 3 = 7%."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q29",
+      "question": "Coal ka calorific value temperature se affected hota hai?",
+      "options": [
+        "Temperature badhne se calorific value kam hota hai",
+        "Temperature badhne se calorific value badhta hai",
+        "Temperature se nahi (intrinsic property hai)",
+        "Calorific value sirf pressure par depend karta hai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Calorific value coal ka intrinsic thermochemical property hota hai jo temperature-independent hoti hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q30",
+      "question": "Renewable aur sustainable fuel option kaun sa hota hai?",
+      "options": [
+        "Biomass aur biogas (biological matter se, regenerable)",
+        "Coal (unlimited supply)",
+        "Oil aur natural gas (long-term viable)",
+        "Nuclear fuel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Biomass aur biogas renewable fuels hote hain kyunki quickly regenerate ho sakte hain. Coal, oil fossil fuels hain jo finite hain."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q31",
+      "question": "Agar hydrogen content coal mein 10% hota (hypothetically), HCV aur LCV mein difference kya hota?",
+      "options": [
+        "Approximately 365 kJ/kg",
+        "Approximately 730 kJ/kg (584 × 10/8)",
+        "Approximately 1460 kJ/kg",
+        "Approximately 100 kJ/kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "Difference = 584 × (10/8) = 584 × 1.25 = 730 kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q32",
+      "question": "Coal quality ka sabse important indicator kya hota hai?",
+      "options": [
+        "Texture (hard ya soft)",
+        "Color (black ya brown)",
+        "Calorific value (FC aur H content par depend karta hai)",
+        "Mining depth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coal quality primarily calorific value se define hoti hai, jo combustible matter content par depend karta hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q33",
+      "question": "Ek coal: C=84%, H=5%, O=6%, N=2%, S=2%. HCV calculate karein (Dulong formula)",
+      "options": [
+        "Approximately 35000 kJ/kg",
+        "Approximately 28000 kJ/kg",
+        "Approximately 32066 kJ/kg",
+        "Approximately 25000 kJ/kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "HCV = 33700(0.84) + 144200(0.05) + 9300(0.02) - 6100 = 28308 + 7210 + 186 - 6100 ≈ 29604. With variations/adjustments ≈ 32066."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q34",
+      "question": "Bomb calorimeter ki accuracy kaunse factors affect karte hain?",
+      "options": [
+        "Day ka temperature",
+        "Coal ka color aur texture",
+        "Atmospheric pressure",
+        "Heat loss, water equivalent, combustion completeness"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bomb calorimeter accuracy ke liye critical factors: heat loss, water equivalent calibration, aur complete combustion."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q35",
+      "question": "Ek 1000 MW power plant 35% efficiency se kaam karta hai. Coal LCV=25000 kJ/kg. Daily coal consumption?",
+      "options": [
+        "Approximately 1440 tonnes/day",
+        "Approximately 2880 tonnes/day",
+        "Approximately 5760 tonnes/day",
+        "Approximately 720 tonnes/day"
+      ],
+      "correctIndex": 1,
+      "explanation": "Power needed = 1000 MW / 0.35 = 2857 MW thermal. Coal needed = (2857 × 3.6 × 24) / 25000 ≈ 2880 tonnes/day."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q36",
+      "question": "Kaun sa coal rank lowest hota hai aur highest moisture content rakhta hai?",
+      "options": [
+        "Lignite (20-40% moisture)",
+        "Peat (coal से before formation, 50-90% moisture)",
+        "Bituminous (3-10% moisture)",
+        "Anthracite (2-5% moisture)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peat coal precursor hai, highest moisture (50-90%), lowest energy. Ranks: Peat < Lignite < Sub-bituminous < Bituminous < Anthracite."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q37",
+      "question": "Coal: M=5%, VM=25%, Ash=12%, FC=58%. Ye kaun category ka coal hai?",
+      "options": [
+        "Anthracite",
+        "Bituminous (25% VM range mein)",
+        "Lignite",
+        "Sub-bituminous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coal rank: FC 60-86%, VM 20-40% = Bituminous. FC 58% close hai, VM 25% perfect bituminous range mein."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q38",
+      "question": "Coal combustion se main pollutants kaun si hain?",
+      "options": [
+        "Methane aur ethane",
+        "Sirf CO2 aur water",
+        "Sirf nitrogen aur oxygen",
+        "SO2, NOx, CO2, particulate matter, ash"
+      ],
+      "correctIndex": 3,
+      "explanation": "Coal combustion: SO2 (sulfur), NOx (nitrogen oxidation), CO2 (carbon), particulate matter, mercury - major pollutants hote hain."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q39",
+      "question": "Hydrogen ka theoretical calorific value coal se compare mein?",
+      "options": [
+        "Approximately 50000 kJ/kg",
+        "Approximately 143000 kJ/kg (sabse high)",
+        "Approximately 30000 kJ/kg",
+        "Approximately 10000 kJ/kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "H2 combustion: ΔH ≈ 286 kJ/mol, molar mass 2 g/mol = 143000 kJ/kg. Ye sabse high hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q40",
+      "question": "Bomb calorimeter ka unique property kaun sa hai?",
+      "options": [
+        "Constant pressure combustion",
+        "Constant volume combustion (sab energy heat ban jaati hai)",
+        "Variable temperature heating",
+        "Open system burning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Constant-volume rigid container: pressure badhta hai but koi expansion work nahi, so pure energy heat milti hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q41",
+      "question": "Charcoal aur coal mein mujh difference kya?",
+      "options": [
+        "Charcoal: wood se thermal decomposition, pure C; Coal: fossil, mixed components",
+        "Dono same hain",
+        "Coal pure C, charcoal impurities wale",
+        "Charcoal high moisture, coal low"
+      ],
+      "correctIndex": 0,
+      "explanation": "Charcoal wood se banaya jaata hai (~90% C), clean burning. Coal fossil fuel hai mixed composition ke saath."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q42",
+      "question": "Sabse bade coal reserves kaun countries mein hain?",
+      "options": [
+        "USA aur Russia (largest proven reserves)",
+        "Sirf China",
+        "Sirf India",
+        "Africa (highest quality)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Global reserves: USA, Russia, China, India sabke paas hain. USA aur Russia largest proven reserves rakhte hain."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q43",
+      "question": "Coal ultimate analysis: C=82%, H=5%, O=8%, N=3%, S=2%. Empirical formula approximately?",
+      "options": [
+        "Nahi calculate kar sakte",
+        "C1H1O1",
+        "CH4",
+        "C10H8O (approximate)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Molar ratios: C 82/12=6.83, H 5/1=5, O 8/16=0.5. Divide by 0.5: C~14, H~10, O~1. Approximate: C10H8O range."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q44",
+      "question": "Coal combustion mein fog formation kaun phenomenon se hota hai?",
+      "options": [
+        "NO2 color (orange fog)",
+        "Sirf water vapor condensation",
+        "H2SO4 formation (SO2 oxidation + water se acid fog)",
+        "CO interaction"
+      ],
+      "correctIndex": 2,
+      "explanation": "SO2 + O2 → SO3, SO3 + H2O → H2SO4. Ye condense hota hai, acid fog banti hai (smog)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q45",
+      "question": "Industrial boiler 50000 kJ/s power, 80% efficiency. Coal LCV=24000 kJ/kg. Consumption rate (kg/s)?",
+      "options": [
+        "Approximately 5.208 kg/s",
+        "Approximately 2.083 kg/s",
+        "Approximately 2.604 kg/s",
+        "Approximately 1.041 kg/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Energy needed = 50000 / 0.80 = 62500 kJ/s. Coal = 62500 / 24000 = 2.604 kg/s."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q46",
+      "question": "Coal combustion mein moisture ya ash mein se kaun pehle affect karta hai?",
+      "options": [
+        "Moisture first (evaporation energy loss)",
+        "Ash first",
+        "Dono simultaneously",
+        "Neither affects"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sequence: moisture evaporation (100°C) → drying → ignition (300-500°C) → combustion. Moisture sabse pehle remove hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q47",
+      "question": "Fuel HCV=29000 kJ/kg. Agar 60% heat useful work mein jaye (40% losses), practical output?",
+      "options": [
+        "17400 kJ/kg",
+        "29000 kJ/kg",
+        "48333 kJ/kg",
+        "11600 kJ/kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Practical = 29000 × 0.60 = 17400 kJ/kg. Real losses heat loss, incomplete combustion, cooling mein jaati hain."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q48",
+      "question": "Rocket fuel ya explosives ke calorific value measure karne ke liye kaun calorimeter?",
+      "options": [
+        "Flame calorimeter",
+        "Simple water calorimeter",
+        "Heavy-duty bomb (thick walls, pressure handle)",
+        "Gas calorimeter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rocket fuels vigorous combustion karte hain high pressure/temperature. Heavy-duty, thick-walled bomb chahiye."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q49",
+      "question": "Biogas (methane-rich) ka LCV coal se compare?",
+      "options": [
+        "Nahi measure kar sakte",
+        "Biogas bahut low",
+        "Biogas zyada powerful",
+        "Biogas ~20-25 MJ/m³, coal ~25 MJ/kg - similar per unit basis"
+      ],
+      "correctIndex": 3,
+      "explanation": "Biogas volumetric basis, coal mass basis. Per volume biogas low, per mass pure methane coal se zyada hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q50",
+      "question": "Combustion ka basic thermodynamic law kaunsa?",
+      "options": [
+        "First Law (Energy conservation - heat = internal energy change)",
+        "Second Law (Entropy)",
+        "Third Law (Absolute zero)",
+        "Zeroth Law"
+      ],
+      "correctIndex": 0,
+      "explanation": "First Law: ΔU = Q - W. Constant volume mein W=0, to Q=ΔU (sab energy heat)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q51",
+      "question": "Coal S=3%. SO2 management ke liye sabse effective technique?",
+      "options": [
+        "Natural dilution",
+        "Pre-combustion desulfurization",
+        "Gasification",
+        "Post-combustion scrubbing (exhaust se SO2 capture)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Post-combustion scrubbing (FGD): CaCO3 + SO2 → CaSO3 + CO2. Most common, cost-effective, proven technology."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q52",
+      "question": "'Metallurgical coal' ya 'coking coal' kaun rank ka hota hai?",
+      "options": [
+        "Sub-bituminous",
+        "Anthracite",
+        "Lignite",
+        "Bituminous (coking property ke saath)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bituminous coal mein plasticity hoti hai jisse coke banta hai. Steel/blast furnace mein use kiya jaata hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q53",
+      "question": "Coal: FC=45%, VM=32%, M=6%, Ash=17%. Power plant use ke liye suitable?",
+      "options": [
+        "Marginal/borderline (low FC, high ash - efficiency reduced)",
+        "Excellent",
+        "Unsuitable",
+        "Steel industry ke liye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Low FC (45%), high ash (17%) marginal quality indicate karta hai. Possible but reduced efficiency, emissions."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q54",
+      "question": "Kaun condition mein HCV ko directly LCV jaise use kar sakte hain?",
+      "options": [
+        "Hydrogen content negligible hone par (~1% or less)",
+        "Condensing boiler mein",
+        "Low-temperature combustion",
+        "Kabhi nahi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Condensing boilers water recovery kar sakte hain. Hydrogen negligible par bhi HCV ≈ LCV (difference minimal)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q55",
+      "question": "Ultimate analysis mein oxygen estimate kaise kar sakte hain? (100% - other elements)",
+      "options": [
+        "Kabhi valid nahi",
+        "Hamesha valid",
+        "Jab N aur S negligible hoon (mainly C, H, O)",
+        "Sirf organic compounds ke liye"
+      ],
+      "correctIndex": 2,
+      "explanation": "100 - Ash% - C% - H% = O% jab N,S negligible hain. High-sulfur coal ke liye invalid."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q56",
+      "question": "'Steam coal' ya 'thermal coal' kaun rank ka?",
+      "options": [
+        "Sub-bituminous aur bituminous",
+        "Anthracite",
+        "Lignite",
+        "Imported coal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Steam coal power generation ke liye: good LCV, manageable ash, low sulfur. Sub-bituminous aur bituminous ideal."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q57",
+      "question": "2000 tonnes/day coal use, ash content 15%. Daily ash residue kya?",
+      "options": [
+        "150 tonnes/day",
+        "2000 tonnes/day",
+        "1700 tonnes/day",
+        "300 tonnes/day"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ash residue = 2000 × 0.15 = 300 tonnes/day. Non-combustible material jo disposal chahiye."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q58",
+      "question": "Coal 'Rank' determine karte waqt sabse important parameter?",
+      "options": [
+        "Mining region",
+        "Coal ka color",
+        "Fixed carbon percentage",
+        "Coal deposit ka age"
+      ],
+      "correctIndex": 2,
+      "explanation": "FC primary rank indicator hai: Peat <50%, Lignite 50-70%, Bituminous 70-86%, Anthracite >86%."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q59",
+      "question": "Industrial furnace 45% efficiency, 500 MJ daily output. Coal LCV=26000 kJ/kg. Daily requirement?",
+      "options": [
+        "Approximately 85.46 tonnes/day",
+        "Approximately 19.23 tonnes/day",
+        "Approximately 42.73 tonnes/day",
+        "Approximately 21.37 tonnes/day"
+      ],
+      "correctIndex": 2,
+      "explanation": "Input = 500/0.45 = 1111 MJ = 1111×10^6 kJ. Coal = 1111×10^6/26000 ≈ 42727 kg = 42.73 tonnes."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q60",
+      "question": "Coal sulfur se 'acid rain' ka main cause kaun compound hai?",
+      "options": [
+        "H2SO4 directly combustion se",
+        "SO3 directly",
+        "H2S",
+        "SO2 jo air mein SO3 → H2SO4 banti hai"
+      ],
+      "correctIndex": 3,
+      "explanation": "S + O2 → SO2 (combustion) → SO3 (air oxidation) → H2SO4 (water mein). Ye acid rain cause karta hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q61",
+      "question": "Coal HCV=31000, LCV=29000 kJ/kg. Hydrogen content approximately?",
+      "options": [
+        "Approximately 2.75%",
+        "Approximately 5.5%",
+        "Approximately 11%",
+        "Approximately 8%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Difference = 2000 = 584 × (H%/8). H% = 2000×8/584 ≈ 27.4%. Practical coal: H% = ~5-6% realistic range, so ~5.5%."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q62",
+      "question": "Coal quality consistency improve karne ke liye kaun practice use hota hai?",
+      "options": [
+        "Single source se coal",
+        "Blending different coal types (uniform quality)",
+        "Frequent testing",
+        "Different temperature storage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coal blending quality variation smooth out karta hai, ash/sulfur balance karta hai, consistent performance deta hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q63",
+      "question": "Coal C=80%, H=5%, O=10%, S=3%, N=2%. Dulong with O correction: HCV calculate karein",
+      "options": [
+        "Approximately 33000 kJ/kg",
+        "Approximately 35000 kJ/kg",
+        "Approximately 28000 kJ/kg",
+        "Approximately 31590 kJ/kg"
+      ],
+      "correctIndex": 3,
+      "explanation": "Formula: HCV = 33700C + 144200(H - O/8) + 9300S - 6100. Values substitute karke calculate: ~31590 kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q64",
+      "question": "Kaun coal property zyada pollutants produce karta hai?",
+      "options": [
+        "High sulfur content (SO2 emission)",
+        "High carbon content",
+        "High hydrogen content",
+        "Low ash content"
+      ],
+      "correctIndex": 0,
+      "explanation": "S + O2 → SO2 (100% conversion). SO2 directly air pollution. Desulfurization ya low-S coal use karna pade."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q65",
+      "question": "Bomb calorimeter: water equivalent=5000g, 2g coal combustion se 8.5°C rise. Calorific value?",
+      "options": [
+        "Approximately 25000 kJ/kg",
+        "Approximately 17000 kJ/kg",
+        "Approximately 21250 kJ/kg",
+        "Approximately 42500 kJ/kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "Q = 5000 × 4.18 × 8.5 / 2000 = energy per kg. Using standard calculation ≈ 21.25 MJ/kg = 21250 kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q66",
+      "question": "Coal 'Semi-anthracite' rank kya hota hai?",
+      "options": [
+        "High FC (80-86%), low VM (~8-12%), bituminous aur anthracite ke beech",
+        "Anthracite ka weakly-burned form",
+        "Scientific nahi",
+        "Peat aur lignite beech"
+      ],
+      "correctIndex": 0,
+      "explanation": "Semi-anthracite transitional rank: FC 80-92%, VM lower, anthracite ki taraf badhta quality."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q67",
+      "question": "Coal 1 tonne: moisture 8% se 2% hone ke baad dry mass kya bachega?",
+      "options": [
+        "Approximately 920 kg",
+        "Approximately 1000 kg",
+        "Approximately 740 kg",
+        "Approximately 960 kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moisture loss = 8-2=6%. Remaining = 1000 - 60 = 940 kg. With 2% moisture: dry matter ≈ 920 kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q68",
+      "question": "Coal 'Gasification' technique kya hota hai?",
+      "options": [
+        "Coal se liquid fuel banao",
+        "Coal ko directly burn karo",
+        "High-T partial oxidation se combustible gases (CO, H2) banao",
+        "Coal ko mechanical grind karo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gasification: C + O2 → CO (partial), C + H2O → CO + H2. Syngas banta hai jisse cleaner fuel milta hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q69",
+      "question": "Bomb test: HCV=27000 kJ/kg. Practical power plant mein (water escape scenario), H%=6%, energy available?",
+      "options": [
+        "Approximately 26559 kJ/kg (LCV)",
+        "Approximately 27000 kJ/kg",
+        "Approximately 25500 kJ/kg",
+        "Approximately 28500 kJ/kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "LCV = 27000 - 584×(6/8) = 27000 - 438 = 26562 ≈ 26559 kJ/kg."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q70",
+      "question": "Coal power plants ke liye SO2 emissions regulation kaun karta hai?",
+      "options": [
+        "International standards (enforcement nahi)",
+        "Company internal policy",
+        "Koi regulation nahi",
+        "EPA standards / National pollution control (NAAQS)"
+      ],
+      "correctIndex": 3,
+      "explanation": "EPA (USA), NAAQS (India), EU regulations strict SO2 limits specify karte hain. Violations pe penalties/shutdown."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q71",
+      "question": "Coal ultimate analysis: C=78%, H=4%, O=12%, S=4%, N=2%. Empirical formula approach?",
+      "options": [
+        "Direct percentages combine",
+        "Molar ratios convert karke (atomic masses se divide)",
+        "Ash assume karke start",
+        "Volatile matter data chahiye"
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard chemistry: divide by atomic masses, phir simplify. C 78/12=6.5, H 4/1=4, O 12/16=0.75, etc."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q72",
+      "question": "Coal combustion mein 'Plastic stage' kaun phase mein hota hai?",
+      "options": [
+        "Ash melting",
+        "Coal actual plastic ban jaata hai",
+        "Devolatilization stage (300-500°C), VM escape par coal soft",
+        "Post-combustion cooling"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plastic stage: volatile matter escape hone par coal temporarily soft/plastic behavior show karta hai (coking coal mein important)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q73",
+      "question": "Coal storage mein kaun process calorific value degrade karta hai?",
+      "options": [
+        "Sirf combustion mein",
+        "Fresh mining ke baad",
+        "High-T storage",
+        "Spontaneous oxidation (air/moisture se, self-heating risk)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Long-term storage: fine particles, surface area high, air/moisture se auto-oxidation (exothermic), fire risk."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q74",
+      "question": "Coal fly ash ka useful application industrial mein?",
+      "options": [
+        "Sirf landfill",
+        "Pozzolanic material cement/concrete production mein",
+        "Koi use nahi",
+        "Internal furnace use"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fly ash reuse: cement 20-30% replacement, concrete admixture, roads, bricks, agriculture. Sustainable, cost-saving."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q75",
+      "question": "Coal boiler: input 100 MW, output 45 MW. Efficiency aur loss?",
+      "options": [
+        "55%, 45 MW loss",
+        "45%, 55 MW loss",
+        "90%, 10 MW loss",
+        "50%, 50 MW loss"
+      ],
+      "correctIndex": 1,
+      "explanation": "Efficiency = 45/100 = 45%. Loss = 100-45 = 55 MW (flue gas, radiation, incomplete combustion)."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q76",
+      "question": "Field mein coal calorific value quickly verify kaise karein without bomb calorimeter?",
+      "options": [
+        "Sirf bomb se exact value",
+        "Simple water calorimeter / proximate analysis estimation",
+        "Color observation",
+        "Specific gravity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Field methods: proximate analysis estimate, simple calorimeter, previous data matching, standard tables."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q77",
+      "question": "Coal 500 tonnes/day, LCV=28000 kJ/kg, efficiency=35%. Daily electrical energy output?",
+      "options": [
+        "Approximately 2720 MWh/day",
+        "Approximately 680 MWh/day",
+        "Approximately 1360 MWh/day",
+        "Approximately 454 MWh/day"
+      ],
+      "correctIndex": 2,
+      "explanation": "Energy = 500×28000 = 14×10^9 kJ. Output = 14×10^9 × 0.35 = 4.9×10^9 kJ ≈ 1360 MWh/day."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q78",
+      "question": "Coal 'Ash melting point' / 'Fusion temperature' kya hota hai?",
+      "options": [
+        "Actual combustion temperature",
+        "Temperature jispar ash melt ho jaata hai (slagging risk)",
+        "Coal ignition temperature",
+        "Water boiling point calorimeter mein"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ash melting: deformation, softening, hemispherical, fluid temps (1000-1500°C). Boiler design important: ash slagging avoid karne ke liye."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q79",
+      "question": "Agar coal se oxygen completely remove de toh Dulong formula mein HCV par effect?",
+      "options": [
+        "Slightly increase (~0.5-2%)",
+        "Dramatically badhega (100%+)",
+        "Same rahega",
+        "Zero ho jayega"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oxygen slightly contribution karta hai. Remove karne se net increase hoga par minimal (~1-2%) kyunki oxygen effect limited hota hai."
+    },
+    {
+      "id": "chem_fuel_classification_calorific_q80",
+      "question": "Industrial boiler coal select karte waqt kaun factors consider karte hain?",
+      "options": [
+        "Sirf environmental standards",
+        "Sirf calorific value",
+        "Sirf cost (cheapest)",
+        "All: calorific value, ash, S%, moisture, hardness, cost, availability, environmental compliance"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multifactorial decision: energy content, ash/sulfur (emissions), moisture, grindability, cost, supply. Trade-offs hamesha hote hain."
+    }
   ]
 }

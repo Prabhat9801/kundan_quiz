@@ -5,964 +5,964 @@
   "topicName": "Vectors, Matrices & Determinants",
   "questions": [
     {
-      "id": "vectors_matrices_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "id": "math_vectors_matrices_determinants_q1",
+      "question": "यदि vector a = 2i + 3j - k और vector b = i - j + 2k हैं, तो a + b का मान क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2i + j + k",
+        "3i + 2j - k",
+        "3i + 2j + k",
+        "i + 4j - 3k"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Vector addition component-wise: a + b = (2+1)i + (3-1)j + (-1+2)k = 3i + 2j + k।"
     },
     {
-      "id": "vectors_matrices_q2",
-      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "id": "math_vectors_matrices_determinants_q2",
+      "question": "दो vectors a = 3i + 4j और b = 4i - 3j के बीच dot product ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "12",
+        "24",
+        "-12"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "a·b = (3×4) + (4×-3) = 12 - 12 = 0, अर्थात दोनों vectors perpendicular हैं।"
     },
     {
-      "id": "vectors_matrices_q3",
-      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "id": "math_vectors_matrices_determinants_q3",
+      "question": "Vector a = i + 2j + 2k का magnitude क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "3",
+        "4",
+        "5"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "|a| = √(1² + 2² + 2²) = √(1+4+4) = √9 = 3।"
     },
     {
-      "id": "vectors_matrices_q4",
-      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "id": "math_vectors_matrices_determinants_q4",
+      "question": "यदि a = 2i - j + k और b = i + j - 2k हैं, तो a × b (cross product) क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "i + 5j - 3k",
+        "i + 5j + 3k",
+        "-i - 5j - 3k",
+        "2i - j - 2k"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a × b = |i j k; 2 -1 1; 1 1 -2| = i((-1)(-2)-(1)(1)) - j((2)(-2)-(1)(1)) + k((2)(1)-(-1)(1)) = i(2-1) - j(-4-1) + k(2+1) = i + 5j + 3k।"
     },
     {
-      "id": "vectors_matrices_q5",
-      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "id": "math_vectors_matrices_determinants_q5",
+      "question": "दो unit vectors के बीच का कोण θ है। यदि उनका dot product 1/2 है, तो θ का मान क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30°",
+        "60°",
+        "45°",
+        "90°"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a·b = |a||b|cosθ = 1×1×cosθ = 1/2, इसलिए cosθ = 1/2, θ = 60°।"
     },
     {
-      "id": "vectors_matrices_q6",
-      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_vectors_matrices_determinants_q6",
+      "question": "Matrix A = [[1,2],[3,4]] का transpose A^T क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[1,3],[2,4]]",
+        "[[4,3],[2,1]]",
+        "[[1,2],[3,4]]",
+        "[[2,1],[4,3]]"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Transpose में rows को columns बना देते हैं: A^T = [[1,3],[2,4]]।"
     },
     {
-      "id": "vectors_matrices_q7",
-      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "id": "math_vectors_matrices_determinants_q7",
+      "question": "2×2 matrix A = [[3,1],[2,4]] का determinant ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "12",
+        "14",
+        "-10",
+        "10"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "det(A) = (3×4) - (1×2) = 12 - 2 = 10।"
     },
     {
-      "id": "vectors_matrices_q8",
-      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "id": "math_vectors_matrices_determinants_q8",
+      "question": "A = [[1,2],[3,4]] और B = [[2,0],[1,3]] हैं, तो A + B क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[3,2],[4,7]]",
+        "[[2,2],[3,7]]",
+        "[[3,2],[4,4]]",
+        "[[1,2],[2,1]]"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Matrix addition element-wise होती है: A+B = [[1+2,2+0],[3+1,4+3]] = [[3,2],[4,7]]।"
     },
     {
-      "id": "vectors_matrices_q9",
-      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "id": "math_vectors_matrices_determinants_q9",
+      "question": "A = [[1,2],[3,4]] और B = [[2,0],[1,3]] हैं, तो AB (matrix multiplication) क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[4,6],[10,12]]",
+        "[[4,6],[10,10]]",
+        "[[2,4],[3,12]]",
+        "[[6,4],[12,10]]"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "AB का row-column multiplication: (1,1)=1×2+2×1=4; (1,2)=1×0+2×3=6; (2,1)=3×2+4×1=10; (2,2)=3×0+4×3=12। अतः AB=[[4,6],[10,12]]।"
     },
     {
-      "id": "vectors_matrices_q10",
-      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "id": "math_vectors_matrices_determinants_q10",
+      "question": "किस प्रकार की matrix के लिए A^T = A होता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Skew-symmetric matrix",
+        "Null matrix",
+        "Diagonal matrix केवल",
+        "Symmetric matrix"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Symmetric matrix की परिभाषा यही है कि उसका transpose स्वयं के बराबर होता है, A^T = A।"
     },
     {
-      "id": "vectors_matrices_q11",
-      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "id": "math_vectors_matrices_determinants_q11",
+      "question": "यदि A एक 3×3 matrix है और det(A) = 5 है, तो det(2A) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40",
+        "20",
+        "10",
+        "5"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "n×n matrix के लिए det(kA) = kⁿ det(A)। यहाँ n=3, k=2, अतः det(2A) = 2³×5 = 40।"
     },
     {
-      "id": "vectors_matrices_q12",
-      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "id": "math_vectors_matrices_determinants_q12",
+      "question": "3×3 matrix A = [[1,0,0],[0,2,0],[0,0,3]] (diagonal matrix) का determinant क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "5",
+        "0",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Diagonal matrix का determinant उसके diagonal elements के product के बराबर होता है: 1×2×3 = 6।"
     },
     {
-      "id": "vectors_matrices_q13",
-      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_vectors_matrices_determinants_q13",
+      "question": "Matrix A = [[2,3],[1,4]] का inverse A⁻¹ क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(1/5)[[4,3],[1,2]]",
+        "(1/5)[[4,-3],[-1,2]]",
+        "(1/5)[[2,-3],[-1,4]]",
+        "[[4,-3],[-1,2]]"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "det(A) = 2×4 - 3×1 = 5। A⁻¹ = (1/det(A)) × adjugate = (1/5)[[4,-3],[-1,2]]।"
     },
     {
-      "id": "vectors_matrices_q14",
-      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_vectors_matrices_determinants_q14",
+      "question": "यदि किसी square matrix A का determinant 0 है, तो A को क्या कहा जाता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Non-singular matrix",
+        "Singular matrix",
+        "Identity matrix",
+        "Symmetric matrix"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "det(A) = 0 होने पर matrix invertible नहीं होती और इसे singular matrix कहते हैं।"
     },
     {
-      "id": "vectors_matrices_q15",
-      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "id": "math_vectors_matrices_determinants_q15",
+      "question": "किसी 3×3 matrix के rank का maximum मान क्या हो सकता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "3",
+        "2",
+        "9"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "n×n matrix का rank अधिकतम n हो सकता है, इसलिए 3×3 matrix के लिए maximum rank 3 है।"
     },
     {
-      "id": "vectors_matrices_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "id": "math_vectors_matrices_determinants_q16",
+      "question": "Matrix A = [[1,2],[2,4]] का rank ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "2",
+        "अनिर्धारित"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "दूसरी row पहली row का 2 गुना है (rows linearly dependent हैं), det(A) = 4-4 = 0, अतः rank पूरा 2 नहीं है, rank = 1 (एक non-zero row है)।"
     },
     {
-      "id": "vectors_matrices_q17",
-      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "id": "math_vectors_matrices_determinants_q17",
+      "question": "Cramer's rule का उपयोग किस प्रकार की समस्याओं में होता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Differential equations हल करने में",
+        "Matrix का rank निकालने में",
+        "Vectors का cross product निकालने में",
+        "Linear equations की system हल करने में"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Cramer's rule determinants का उपयोग करके linear equations की system (जितने unknowns उतने equations) हल करने की विधि है।"
     },
     {
-      "id": "vectors_matrices_q18",
-      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "id": "math_vectors_matrices_determinants_q18",
+      "question": "Cramer's rule से समीकरण x + 2y = 5, 3x - y = 1 हल करें, x का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "2",
+        "3",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "D = |1 2; 3 -1| = -1-6 = -7। Dx = |5 2; 1 -1| = -5-2 = -7। x = Dx/D = -7/-7 = 1।"
     },
     {
-      "id": "vectors_matrices_q19",
-      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "id": "math_vectors_matrices_determinants_q19",
+      "question": "यदि a और b दो vectors समरेखीय (parallel) हैं, तो a × b का मान क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a·b के बराबर",
+        "शून्य vector",
+        "अपरिभाषित",
+        "इकाई vector"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब दो vectors parallel होते हैं तो उनके बीच का कोण 0° या 180° होता है, sin θ = 0, अतः cross product magnitude शून्य होता है, यानी शून्य vector।"
     },
     {
-      "id": "vectors_matrices_q20",
-      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "id": "math_vectors_matrices_determinants_q20",
+      "question": "Identity matrix I का किसी भी matrix A (उपयुक्त आकार) के साथ गुणनफल AI क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A",
+        "शून्य matrix",
+        "I",
+        "A का transpose"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Identity matrix के गुणधर्म के अनुसार AI = IA = A होता है।"
     },
     {
-      "id": "vectors_matrices_q21",
-      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_vectors_matrices_determinants_q21",
+      "question": "GATE स्तर: यदि matrix A का rank r है और A एक m×n matrix है, तो null space (kernel) का dimension क्या होगा (rank-nullity theorem)?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "r",
+        "n - r",
+        "m - r",
+        "m + n - r"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Rank-nullity theorem के अनुसार dimension of null space = n - rank(A) = n - r, जहाँ n columns की संख्या है।"
     },
     {
-      "id": "vectors_matrices_q22",
-      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "id": "math_vectors_matrices_determinants_q22",
+      "question": "GATE स्तर: 3×3 matrix A = [[2,-1,0],[-1,2,-1],[0,-1,2]] का determinant ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4",
+        "2",
+        "6",
+        "8"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Expansion along first row: det = 2[(2×2)-(-1×-1)] - (-1)[(-1×2)-(-1×0)] + 0 = 2(4-1) +1(-2-0) = 6 - 2 = 4।"
     },
     {
-      "id": "vectors_matrices_q23",
-      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "id": "math_vectors_matrices_determinants_q23",
+      "question": "GATE स्तर: यदि vectors a, b, c coplanar हैं तो scalar triple product a·(b×c) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "-1",
+        "अनिर्धारित",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Coplanar vectors के लिए scalar triple product (जो parallelepiped का volume दर्शाता है) शून्य होता है क्योंकि volume शून्य होता है।"
     },
     {
-      "id": "vectors_matrices_q24",
-      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "id": "math_vectors_matrices_determinants_q24",
+      "question": "GATE स्तर: यदि A एक orthogonal matrix है, तो A का inverse क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A",
+        "-A",
+        "A^T",
+        "शून्य matrix"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Orthogonal matrix की परिभाषा के अनुसार A·A^T = I, इसलिए A⁻¹ = A^T होता है।"
     },
     {
-      "id": "vectors_matrices_q25",
-      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "id": "math_vectors_matrices_determinants_q25",
+      "question": "GATE स्तर: n×n identity matrix के सभी eigenvalues क्या होंगे?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 (सभी n eigenvalues 1 होंगे)",
+        "0",
+        "n",
+        "-1"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Identity matrix के लिए (I - λI) = 0 से (1-λ)ⁿ = 0, इसलिए सभी n eigenvalues 1 के बराबर होते हैं।"
     },
     {
-      "id": "vectors_matrices_q26",
-      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "id": "math_vectors_matrices_determinants_q26",
+      "question": "GATE स्तर: matrix A = [[4,1],[2,3]] के eigenvalues ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3, 4",
+        "1, 6",
+        "2, 5",
+        "2, 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Characteristic equation: (4-λ)(3-λ)-2 = 0 → λ²-7λ+10=0 → (λ-2)(λ-5)=0, अतः λ = 2, 5।"
     },
     {
-      "id": "vectors_matrices_q27",
-      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "id": "math_vectors_matrices_determinants_q27",
+      "question": "GATE स्तर: यदि A एक invertible matrix है, तो (A⁻¹)⁻¹ का मान क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A",
+        "I",
+        "A^T",
+        "शून्य matrix"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Inverse की inverse मूल matrix ही होती है: (A⁻¹)⁻¹ = A।"
     },
     {
-      "id": "vectors_matrices_q28",
-      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_vectors_matrices_determinants_q28",
+      "question": "GATE स्तर: दो matrices A (m×n) और B (n×p) के गुणनफल AB का आकार क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n×n",
+        "m×n",
+        "p×m",
+        "m×p"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Matrix multiplication में परिणामी matrix का आकार पहले matrix की rows × दूसरे matrix की columns होता है, अर्थात m×p।"
     },
     {
-      "id": "vectors_matrices_q29",
-      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_vectors_matrices_determinants_q29",
+      "question": "GATE स्तर: यदि matrix A सिंगुलर (singular) है, तो निम्न में से क्या सत्य है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Rank(A) पूर्ण rank के बराबर है",
+        "A एक identity matrix है",
+        "A का inverse उपस्थित है",
+        "det(A) = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Singular matrix की परिभाषा के अनुसार उसका determinant शून्य होता है, इसलिए उसका inverse नहीं होता।"
     },
     {
-      "id": "vectors_matrices_q30",
-      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "id": "math_vectors_matrices_determinants_q30",
+      "question": "GATE स्तर: यदि A और B दोनों n×n invertible matrices हैं, तो (AB)⁻¹ क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "B⁻¹A⁻¹",
+        "A⁻¹B⁻¹",
+        "AB",
+        "(A+B)⁻¹"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Matrix inverse property के अनुसार (AB)⁻¹ = B⁻¹A⁻¹ (क्रम उलटा जाता है)।"
     },
     {
-      "id": "vectors_matrices_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "id": "math_vectors_matrices_determinants_q31",
+      "question": "GATE स्तर: यदि det(A) = 3 है (A, 3×3 matrix), तो det(A⁻¹) क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3",
+        "-3",
+        "1/3",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "det(A⁻¹) = 1/det(A) = 1/3।"
     },
     {
-      "id": "vectors_matrices_q32",
-      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "id": "math_vectors_matrices_determinants_q32",
+      "question": "GATE स्तर: matrix A = [[1,2,3],[0,1,4],[0,0,1]] (upper triangular) का determinant ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "6",
+        "8",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Triangular matrix का determinant उसके diagonal elements के product के बराबर होता है: 1×1×1 = 1।"
     },
     {
-      "id": "vectors_matrices_q33",
-      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "id": "math_vectors_matrices_determinants_q33",
+      "question": "GATE स्तर: यदि किसी matrix A की दो rows समान हैं, तो det(A) क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "-1",
+        "1",
+        "अनिर्धारित"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Determinant की property के अनुसार, यदि दो rows (या columns) समान हों, तो determinant शून्य होता है।"
     },
     {
-      "id": "vectors_matrices_q34",
-      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "id": "math_vectors_matrices_determinants_q34",
+      "question": "GATE स्तर: A एक skew-symmetric matrix है (A^T = -A), n विषम (odd) है, तो det(A) क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "अनिश्चित सकारात्मक",
+        "1",
+        "-1"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Odd order skew-symmetric matrix के लिए det(A) = det(A^T) = det(-A) = (-1)ⁿdet(A), n विषम होने पर det(A) = -det(A), जिससे det(A) = 0।"
     },
     {
-      "id": "vectors_matrices_q35",
-      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "id": "math_vectors_matrices_determinants_q35",
+      "question": "GATE स्तर: दो vectors a और b के बीच का angle cos θ = (a·b)/(|a||b|) से मिलता है। यदि a=(1,0,0) और b=(1,1,0) हैं, तो θ ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30°",
+        "90°",
+        "60°",
+        "45°"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "a·b = 1, |a|=1, |b|=√2, cosθ = 1/√2, θ = 45°।"
     },
     {
-      "id": "vectors_matrices_q36",
-      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_vectors_matrices_determinants_q36",
+      "question": "GATE स्तर: यदि A एक idempotent matrix है (A² = A), और A invertible भी है, तो A क्या होगी?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "शून्य matrix",
+        "identity matrix",
+        "diagonal matrix (केवल)",
+        "skew-symmetric matrix"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "A² = A को A⁻¹ से गुणा करने पर A = I प्राप्त होता है, अतः invertible idempotent matrix सदैव identity matrix होती है।"
     },
     {
-      "id": "vectors_matrices_q37",
-      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "id": "math_vectors_matrices_determinants_q37",
+      "question": "GATE स्तर: 3 linearly independent vectors द्वारा बनने वाले किसी 3×3 matrix का rank क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2",
+        "3",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यदि सभी 3 rows/columns linearly independent हैं, तो matrix का rank पूर्ण order के बराबर यानी 3 होगा।"
     },
     {
-      "id": "vectors_matrices_q38",
-      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "id": "math_vectors_matrices_determinants_q38",
+      "question": "JEE Mains स्तर: a = 2i + 3j - 6k है। इसकी दिशा में unit vector ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(2i+3j-6k)/√11",
+        "(2i+3j-6k)/49",
+        "(2i+3j-6k)/6",
+        "(2i+3j-6k)/7"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "|a| = √(4+9+36) = √49 = 7। unit vector = a/|a| = (2i+3j-6k)/7।"
     },
     {
-      "id": "vectors_matrices_q39",
-      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "id": "math_vectors_matrices_determinants_q39",
+      "question": "JEE Mains स्तर: यदि a·b = 0 और दोनों non-zero vectors हैं, तो a और b के बीच सम्बन्ध क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Parallel",
+        "Perpendicular",
+        "समरेखीय (collinear)",
+        "समान (equal)"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Dot product शून्य होने का अर्थ है cosθ=0, यानी θ=90°, अतः vectors परस्पर लंब (perpendicular) हैं।"
     },
     {
-      "id": "vectors_matrices_q40",
-      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "id": "math_vectors_matrices_determinants_q40",
+      "question": "JEE Mains स्तर: a = 3i - j + 2k और b = i + j - k द्वारा बने parallelogram का area ज्ञात करें (|a×b| का उपयोग करते हुए)।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "√30",
+        "√42",
+        "6",
+        "√45"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a×b = i((-1)(-1)-(2)(1)) - j((3)(-1)-(2)(1)) + k((3)(1)-(-1)(1)) = i(1-2) - j(-3-2) + k(3+1) = -i+5j+4k। |a×b| = √(1+25+16) = √42।"
     },
     {
-      "id": "vectors_matrices_q41",
-      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "id": "math_vectors_matrices_determinants_q41",
+      "question": "JEE Mains स्तर: एक matrix A = [[cosθ, -sinθ],[sinθ, cosθ]] (rotation matrix) का determinant ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "cos2θ",
+        "sin2θ",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "det(A) = cosθ×cosθ - (-sinθ×sinθ) = cos²θ + sin²θ = 1।"
     },
     {
-      "id": "vectors_matrices_q42",
-      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "id": "math_vectors_matrices_determinants_q42",
+      "question": "JEE Mains स्तर: यदि A = [[1,2],[3,4]] है, तो A² ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[4,6],[9,16]]",
+        "[[1,4],[9,16]]",
+        "[[7,6],[9,22]]",
+        "[[7,10],[15,22]]"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "A² = A×A: (1,1)=1×1+2×3=7; (1,2)=1×2+2×4=10; (2,1)=3×1+4×3=15; (2,2)=3×2+4×4=22। अतः A²=[[7,10],[15,22]]।"
     },
     {
-      "id": "vectors_matrices_q43",
-      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_vectors_matrices_determinants_q43",
+      "question": "JEE Mains स्तर: 3×3 matrix A = [[1,2,3],[4,5,6],[7,8,9]] का determinant ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "-1",
+        "3"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "तीसरी row = 2×दूसरी row - पहली row (rows linearly dependent हैं), इसलिए det(A) = 0।"
     },
     {
-      "id": "vectors_matrices_q44",
-      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_vectors_matrices_determinants_q44",
+      "question": "बोर्ड स्तर: दो vectors a और b समान (equal) कब कहलाते हैं?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब उनका केवल magnitude समान हो",
+        "जब उनकी दिशा समान हो लेकिन magnitude भिन्न हो",
+        "कभी नहीं",
+        "जब उनका magnitude और दिशा दोनों समान हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दो vectors equal कहलाते हैं जब उनका magnitude और direction दोनों समान हों।"
     },
     {
-      "id": "vectors_matrices_q45",
-      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "id": "math_vectors_matrices_determinants_q45",
+      "question": "बोर्ड स्तर: null vector (zero vector) का magnitude कितना होता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "अपरिभाषित",
+        "0",
+        "∞"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Null vector का magnitude शून्य होता है और इसकी कोई निश्चित दिशा नहीं होती।"
     },
     {
-      "id": "vectors_matrices_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "id": "math_vectors_matrices_determinants_q46",
+      "question": "बोर्ड स्तर: i, j, k इन unit vectors में i·i का मान क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "i",
+        "1",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "i एक unit vector है इसलिए i·i = |i|² = 1²=1।"
     },
     {
-      "id": "vectors_matrices_q47",
-      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "id": "math_vectors_matrices_determinants_q47",
+      "question": "बोर्ड स्तर: i × j का मान क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-k",
+        "k",
+        "0",
+        "i"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Standard cross product नियम के अनुसार i × j = k।"
     },
     {
-      "id": "vectors_matrices_q48",
-      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "id": "math_vectors_matrices_determinants_q48",
+      "question": "बोर्ड स्तर: 1×n और m×1 matrix को क्रमशः क्या कहते हैं?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Null matrix और identity matrix",
+        "Square matrix और diagonal matrix",
+        "Column matrix और row matrix",
+        "Row matrix और column matrix"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "एक row वाली matrix को row matrix (1×n) और एक column वाली matrix को column matrix (m×1) कहते हैं।"
     },
     {
-      "id": "vectors_matrices_q49",
-      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "id": "math_vectors_matrices_determinants_q49",
+      "question": "बोर्ड स्तर: एक matrix जिसके सभी elements शून्य होते हैं उसे क्या कहते हैं?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Identity matrix",
+        "Null (zero) matrix",
+        "Diagonal matrix",
+        "Scalar matrix"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "सभी elements शून्य होने पर matrix को null matrix या zero matrix कहा जाता है।"
     },
     {
-      "id": "vectors_matrices_q50",
-      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "id": "math_vectors_matrices_determinants_q50",
+      "question": "बोर्ड स्तर: किन दो matrices को जोड़ा जा सकता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "समान order (rows और columns) वाली matrices को",
+        "किसी भी दो matrices को",
+        "केवल square matrices को",
+        "केवल diagonal matrices को"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Matrix addition केवल तब संभव है जब दोनों matrices का order (rows×columns) समान हो।"
     },
     {
-      "id": "vectors_matrices_q51",
-      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_vectors_matrices_determinants_q51",
+      "question": "बोर्ड स्तर: दो matrices A (m×n) और B (p×q) को गुणा करने के लिए क्या शर्त आवश्यक है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "m = p",
+        "n = q",
+        "m = q",
+        "n = p"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Matrix multiplication AB संभव तभी है जब पहली matrix के columns (n) दूसरी matrix के rows (p) के बराबर हों, अर्थात n = p।"
     },
     {
-      "id": "vectors_matrices_q52",
-      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "id": "math_vectors_matrices_determinants_q52",
+      "question": "बोर्ड स्तर: scalar k से matrix A = [[1,2],[3,4]] को गुणा करने पर 2A क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[4,8],[12,16]]",
+        "[[1,2],[3,4]]",
+        "[[2,2],[3,4]]",
+        "[[2,4],[6,8]]"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Scalar multiplication में हर element को k से गुणा किया जाता है: 2A = [[2×1,2×2],[2×3,2×4]] = [[2,4],[6,8]]।"
     },
     {
-      "id": "vectors_matrices_q53",
-      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "id": "math_vectors_matrices_determinants_q53",
+      "question": "बोर्ड स्तर: 2×2 matrix [[a,b],[c,d]] का determinant सामान्य रूप में क्या होता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ad - bc",
+        "ad + bc",
+        "ac - bd",
+        "a+b+c+d"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "2×2 matrix का determinant = ad - bc (मुख्य विकर्ण का गुणनफल घटा गौण विकर्ण का गुणनफल)।"
     },
     {
-      "id": "vectors_matrices_q54",
-      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "id": "math_vectors_matrices_determinants_q54",
+      "question": "बोर्ड स्तर: यदि matrix A का order 3×3 है, तो उसके elements की कुल संख्या कितनी होगी?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3",
+        "6",
+        "9",
+        "12"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "m×n matrix में कुल elements की संख्या m×n होती है, यहाँ 3×3=9।"
     },
     {
-      "id": "vectors_matrices_q55",
-      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "id": "math_vectors_matrices_determinants_q55",
+      "question": "बोर्ड स्तर: दो matrices A और B (समान order की) के लिए A - B कैसे परिभाषित होता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A×B⁻¹",
+        "A+(-B), अर्थात corresponding elements घटाना",
+        "केवल diagonal elements घटाना",
+        "परिभाषित नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Matrix subtraction में corresponding elements को घटाया जाता है, अर्थात A-B = A+(-1)B।"
     },
     {
-      "id": "vectors_matrices_q56",
-      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "id": "math_vectors_matrices_determinants_q56",
+      "question": "बोर्ड स्तर: identity matrix I के diagonal elements क्या होते हैं और बाकी सभी elements क्या होते हैं?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "diagonal 1, बाकी सभी 0",
+        "सभी elements 1",
+        "diagonal 0, बाकी सभी 1",
+        "सभी elements 0"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Identity matrix में diagonal elements 1 होते हैं और non-diagonal सभी elements शून्य होते हैं।"
     },
     {
-      "id": "vectors_matrices_q57",
-      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "id": "math_vectors_matrices_determinants_q57",
+      "question": "बोर्ड स्तर: matrix A = [[1,2],[3,4]] और B = [[1,0],[0,1]] (identity) के लिए A×B क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[4,3],[2,1]]",
+        "[[0,0],[0,0]]",
+        "[[1,2],[3,4]]",
+        "[[1,0],[0,1]]"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "किसी भी matrix A को identity matrix से गुणा करने पर वह अपरिवर्तित रहती है: AI = A = [[1,2],[3,4]]।"
     },
     {
-      "id": "vectors_matrices_q58",
-      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_vectors_matrices_determinants_q58",
+      "question": "बोर्ड स्तर: minor और cofactor के बीच क्या मुख्य अंतर होता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई अंतर नहीं होता",
+        "cofactor = minor × (-1)^(i+j)",
+        "minor = cofactor × 2",
+        "minor हमेशा शून्य होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "किसी element का cofactor उसके minor को (-1)^(i+j) से गुणा करके प्राप्त होता है, जहाँ i,j उसकी row और column position हैं।"
     },
     {
-      "id": "vectors_matrices_q59",
-      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_vectors_matrices_determinants_q59",
+      "question": "बोर्ड स्तर: matrix A = [[2,3],[1,4]] में element a₁₂=3 का minor ज्ञात करें (उस row-column को हटाकर बचे element)।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4",
+        "1",
+        "2",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a₁₂ का minor उस row(1) और column(2) को हटाकर बचे determinant से मिलता है, जो केवल element '1' रहता है, अतः minor M₁₂ = 1।"
     },
     {
-      "id": "vectors_matrices_q60",
-      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "id": "math_vectors_matrices_determinants_q60",
+      "question": "बोर्ड स्तर: दो vectors a और b के परिणामी (resultant) vector की दिशा और magnitude ज्ञात करने की विधि को क्या कहते हैं?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Scalar multiplication",
+        "Cross product rule",
+        "Dot product rule",
+        "Triangle/Parallelogram law of vector addition"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दो vectors के जोड़ का परिणामी vector triangle law या parallelogram law of vector addition से ज्ञात किया जाता है।"
     },
     {
-      "id": "vectors_matrices_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "id": "math_vectors_matrices_determinants_q61",
+      "question": "a = 5i - 2j + k और b = -3i + j + 4k हैं। a - b ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8i + 3j + 3k",
+        "2i - j + 5k",
+        "8i - 3j - 3k",
+        "-8i + 3j - 3k"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "a - b = (5-(-3))i + (-2-1)j + (1-4)k = 8i - 3j - 3k।"
     },
     {
-      "id": "vectors_matrices_q62",
-      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "id": "math_vectors_matrices_determinants_q62",
+      "question": "किसी बल F = 3i + 4j (न्यूटन) द्वारा displacement d = 2i + j (मीटर) में किया गया कार्य (work = F·d) ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8 J",
+        "11 J",
+        "10 J",
+        "6 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Work = F·d = (3×2)+(4×1) = 6+4 = 10 जूल।"
     },
     {
-      "id": "vectors_matrices_q63",
-      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "id": "math_vectors_matrices_determinants_q63",
+      "question": "a = 2i + 3j + k और b = 4i - j + 2k हैं। दोनों vectors के बीच cos θ का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "14/(√14×√21)",
+        "7/(14×21)",
+        "7/(√14×√21)",
+        "7/(√14+√21)"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "a·b = 8-3+2=7। |a|=√(4+9+1)=√14, |b|=√(16+1+4)=√21। cosθ = 7/(√14×√21)।"
     },
     {
-      "id": "vectors_matrices_q64",
-      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "id": "math_vectors_matrices_determinants_q64",
+      "question": "matrix A = [[3,0,0],[0,3,0],[0,0,3]] (scalar matrix) का determinant ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "9",
+        "3",
+        "27",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "scalar diagonal matrix का determinant = 3×3×3 = 27।"
     },
     {
-      "id": "vectors_matrices_q65",
-      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "id": "math_vectors_matrices_determinants_q65",
+      "question": "matrix A = [[2,4],[1,3]] का adjoint (adjugate) ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "[[2,-4],[-1,3]]",
+        "[[3,4],[1,2]]",
+        "[[3,-4],[-1,2]]",
+        "[[-3,4],[1,-2]]"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Adjoint 2×2 matrix के लिए diagonal elements स्वैप होते हैं और off-diagonal elements का sign बदल जाता है: adj(A) = [[3,-4],[-1,2]]।"
     },
     {
-      "id": "vectors_matrices_q66",
-      "question": "Vectors, Matrices & Determinants का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_vectors_matrices_determinants_q66",
+      "question": "यदि det(A)=0 वाली किसी matrix के लिए system of equations Ax=b है, तो समीकरण के हल की प्रकृति क्या हो सकती है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सदैव unique solution",
+        "सदैव infinite solutions ही",
+        "सदैव शून्य solution",
+        "No solution या infinite solutions (unique नहीं)"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब det(A)=0 होता है, तो system का unique solution नहीं होता — यह either no solution या infinitely many solutions दे सकता है, यह b पर निर्भर करता है।"
     },
     {
-      "id": "vectors_matrices_q67",
-      "question": "'Vectors, Matrices & Determinants' के मुख्य characteristics क्या हैं?",
+      "id": "math_vectors_matrices_determinants_q67",
+      "question": "Cramer's rule से x + y = 3, 2x - y = 0 हल करने पर x का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "2",
+        "3",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "D = |1 1; 2 -1| = -1-2 = -3। Dx = |3 1; 0 -1| = -3-0 = -3। x = Dx/D = -3/-3 = 1।"
     },
     {
-      "id": "vectors_matrices_q68",
-      "question": "Vectors, Matrices & Determinants के लिए सूत्र क्या है?",
+      "id": "math_vectors_matrices_determinants_q68",
+      "question": "उपरोक्त प्रश्न (x+y=3, 2x-y=0) में y का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "3",
+        "2",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Dy = |1 3; 2 0| = 0-6 = -6। y = Dy/D = -6/-3 = 2। सत्यापन: x+y=1+2=3, 2x-y=2-2=0 दोनों सही हैं।"
     },
     {
-      "id": "vectors_matrices_q69",
-      "question": "वास्तविक जीवन में Vectors, Matrices & Determinants का उदाहरण क्या है?",
+      "id": "math_vectors_matrices_determinants_q69",
+      "question": "GATE स्तर: यदि A एक n×n matrix है जिसके सभी eigenvalues शून्य नहीं हैं, तो matrix A के बारे में क्या कहा जा सकता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A singular है",
+        "A symmetric है",
+        "A non-singular (invertible) है",
+        "A का rank 0 है"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "det(A) सभी eigenvalues के गुणनफल के बराबर होता है; यदि कोई eigenvalue शून्य नहीं है तो det(A)≠0, अतः A invertible होगी।"
     },
     {
-      "id": "vectors_matrices_q70",
-      "question": "यह किस प्रकार का Vectors, Matrices & Determinants है?",
+      "id": "math_vectors_matrices_determinants_q70",
+      "question": "GATE स्तर: trace of a matrix (trace(A)) किसे कहा जाता है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "diagonal elements का योग",
+        "केवल पहली row का योग",
+        "सभी elements का योग",
+        "determinant के बराबर"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "किसी square matrix का trace उसके प्रमुख विकर्ण (main diagonal) के elements का योग होता है, जो eigenvalues के योग के बराबर भी होता है।"
     },
     {
-      "id": "vectors_matrices_q71",
-      "question": "यह numerical problem Vectors, Matrices & Determinants पर आधारित है:",
+      "id": "math_vectors_matrices_determinants_q71",
+      "question": "GATE स्तर: matrix A = [[5,4],[1,2]] के लिए trace(A) और det(A) से eigenvalues ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2, 5",
+        "1, 6",
+        "3, 4",
+        "6, 7"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "trace=5+2=7=λ1+λ2, det=10-4=6=λ1λ2। λ²-7λ+6=0 → (λ-1)(λ-6)=0, अतः λ=1,6।"
     },
     {
-      "id": "vectors_matrices_q72",
-      "question": "Vectors, Matrices & Determinants का औद्योगिक महत्व क्या है?",
+      "id": "math_vectors_matrices_determinants_q72",
+      "question": "तीन vectors a, b, c coplanar होने की शर्त क्या है (scalar triple product के रूप में)?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a·(b×c) = 0",
+        "a·(b×c) = 1",
+        "a×(b×c) = 0",
+        "a·b = a·c"
       ],
       "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "तीन vectors coplanar होते हैं यदि उनका scalar triple product a·(b×c) = 0 हो (parallelepiped का volume शून्य)।"
     },
     {
-      "id": "vectors_matrices_q73",
-      "question": "'Vectors, Matrices & Determinants' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_vectors_matrices_determinants_q73",
+      "question": "a=(1,2,3), b=(0,1,4), c=(2,3,1) दिए गए हैं। जाँच करें कि ये coplanar हैं या नहीं (a·(b×c) का चिन्ह/मान क्या है)?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0, coplanar हैं",
+        "अनिर्धारित",
+        "गैर-शून्य, coplanar नहीं हैं",
+        "केवल a और b coplanar हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "b×c = (1×1-4×3, 4×2-0×1, 0×3-1×2) = (1-12, 8-0, 0-2) = (-11,8,-2)। a·(b×c) = 1(-11)+2(8)+3(-2) = -11+16-6 = -1, जो गैर-शून्य है, अतः coplanar नहीं हैं।"
     },
     {
-      "id": "vectors_matrices_q74",
-      "question": "Vectors, Matrices & Determinants की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_vectors_matrices_determinants_q74",
+      "question": "बोर्ड स्तर: position vectors से किसी बिंदु A(2,3) और B(5,7) के बीच displacement vector AB ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-3i-4j",
+        "7i+10j",
+        "3i-4j",
+        "3i+4j"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "AB = B - A = (5-2)i + (7-3)j = 3i + 4j।"
     },
     {
-      "id": "vectors_matrices_q75",
-      "question": "Vectors, Matrices & Determinants को कैसे लागू किया जाता है?",
+      "id": "math_vectors_matrices_determinants_q75",
+      "question": "JEE Mains स्तर: यदि |a|=3, |b|=4 और a·b=6 है, तो a और b के बीच का कोण ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30°",
+        "45°",
+        "60°",
+        "90°"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "cosθ = (a·b)/(|a||b|) = 6/(3×4) = 6/12 = 0.5, अतः θ = 60°।"
     },
     {
-      "id": "vectors_matrices_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Vectors, Matrices & Determinants' के संदर्भ में:",
+      "id": "math_vectors_matrices_determinants_q76",
+      "question": "JEE Mains स्तर: एक त्रिभुज के शीर्ष A(1,1), B(3,2), C(2,4) हैं। इसका क्षेत्रफल vector cross product की सहायता से ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3 वर्ग इकाई",
+        "5 वर्ग इकाई",
+        "2.5 वर्ग इकाई",
+        "4.5 वर्ग इकाई"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "AB=(2,1), AC=(1,3)। Area = (1/2)|AB×AC| = (1/2)|2×3-1×1| = (1/2)|6-1| = 2.5 वर्ग इकाई।"
     },
     {
-      "id": "vectors_matrices_q77",
-      "question": "यदि x = 5 है, तो Vectors, Matrices & Determinants का मान क्या होगा?",
+      "id": "math_vectors_matrices_determinants_q77",
+      "question": "GATE स्तर: matrix A = [[0,1],[1,0]] के eigenvalues ज्ञात करें।",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0, 0",
+        "-1, -1",
+        "1, 1",
+        "1, -1"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Characteristic equation: (0-λ)(0-λ)-1=0 → λ²-1=0 → λ=±1, अतः eigenvalues 1 और -1 हैं।"
     },
     {
-      "id": "vectors_matrices_q78",
-      "question": "Vectors, Matrices & Determinants का practical application कहां होता है?",
+      "id": "math_vectors_matrices_determinants_q78",
+      "question": "GATE स्तर: यदि A = [[1,2],[0,3]] (upper triangular) है, तो इसके eigenvalues सीधे कैसे ज्ञात किए जा सकते हैं?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Column sum से: 1, 5",
+        "Row sum से: 3, 3",
+        "Diagonal elements ही eigenvalues हैं: 1, 3",
+        "Determinant से: 3, 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Triangular matrix के लिए eigenvalues सीधे diagonal elements होते हैं क्योंकि characteristic polynomial (1-λ)(3-λ)=0 से λ=1,3 मिलता है।"
     },
     {
-      "id": "vectors_matrices_q79",
-      "question": "'Vectors, Matrices & Determinants' की परिभाषा क्या है?",
+      "id": "math_vectors_matrices_determinants_q79",
+      "question": "GATE स्तर: rank of a matrix की परिभाषा सबसे सटीक रूप में क्या है?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Matrix की rows की संख्या",
+        "Matrix के linearly independent rows (या columns) की अधिकतम संख्या",
+        "Matrix के non-zero elements की संख्या",
+        "Matrix का determinant"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "किसी matrix का rank उसके linearly independent rows या columns की अधिकतम संख्या के बराबर होता है।"
     },
     {
-      "id": "vectors_matrices_q80",
-      "question": "Vectors, Matrices & Determinants की गणना करें:",
+      "id": "math_vectors_matrices_determinants_q80",
+      "question": "GATE स्तर: 4×4 identity matrix I₄ का rank क्या होगा?",
       "options": [
-        "विकल्प A: Vectors, Matrices & Determinants से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "4",
+        "3",
+        "2"
       ],
-      "correctIndex": 0,
-      "explanation": "Vectors, Matrices & Determinants के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Identity matrix की सभी rows linearly independent होती हैं, इसलिए n×n identity matrix का rank पूरा n होता है, अतः I₄ का rank 4 है।"
     }
   ]
 }

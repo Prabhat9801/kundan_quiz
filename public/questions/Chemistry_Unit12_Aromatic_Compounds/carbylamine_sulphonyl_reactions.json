@@ -5,964 +5,964 @@
   "topicName": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction",
   "questions": [
     {
-      "id": "carbylamine_sulphonyl_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के संदर्भ में:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q1",
+      "question": "Carbylamine reaction (isocyanide test) में कौन सा amine positive test देता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल primary (1°) amine",
+        "केवल secondary (2°) amine",
+        "केवल tertiary (3°) amine",
+        "सभी प्रकार के amines"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Carbylamine reaction primary amines (1°) की एक विशिष्ट पहचान (identification) test है। इसमें R-NH2 या Ar-NH2, CHCl3 और alcoholic KOH के साथ गर्म करने पर foul-smelling isocyanide (R-NC) बनाता है। Secondary और tertiary amines में N-H bond कम या नहीं होने के कारण यह reaction नहीं होती, इसलिए यह test केवल primary amine के लिए positive होता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q2",
-      "question": "यदि x = 5 है, तो Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का मान क्या होगा?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q2",
+      "question": "Carbylamine reaction में उपयोग होने वाले दो मुख्य reagents कौन से हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CH3Cl और NaOH",
+        "CHCl3 और alcoholic KOH",
+        "CCl4 और KOH",
+        "CHCl3 और H2SO4"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Carbylamine reaction (isocyanide test) में primary amine को chloroform (CHCl3) तथा alcoholic potassium hydroxide (KOH) के साथ गर्म किया जाता है। यह संयोजन (combination) carbene intermediate (:CCl2) उत्पन्न करता है जो amine के nitrogen पर आक्रमण (attack) करता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q3",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का practical application कहां होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q3",
+      "question": "Aniline (C6H5NH2) पर carbylamine reaction करने से कौन सा उत्पाद बनता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C6H5NO2",
+        "C6H5NH2·HCl",
+        "C6H5NC (phenyl isocyanide)",
+        "C6H5CN"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Aniline (primary aromatic amine) को CHCl3 और alcoholic KOH के साथ गर्म करने पर phenyl isocyanide (C6H5-N=C, अर्थात् C6H5NC) बनता है जिसमें बहुत तेज़ अप्रिय गंध (foul smell) होती है। यह carbylamine reaction का classic उदाहरण है: C6H5NH2 + CHCl3 + 3KOH → C6H5NC + 3KCl + 3H2O।"
     },
     {
-      "id": "carbylamine_sulphonyl_q4",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' की परिभाषा क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q4",
+      "question": "Carbylamine reaction में बनने वाले isocyanide (R-NC) की गंध किस प्रकार की होती है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "फूलों जैसी सुगंध",
+        "मीठी सुगंध (sweet aroma)",
+        "गंधहीन (odourless)",
+        "तीव्र अप्रिय (foul/offensive) गंध"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Isocyanides (carbylamines, R-NC) की एक विशेषता यह है कि इनमें बहुत तीव्र, अप्रिय (foul/offensive) गंध होती है। यही गुण carbylamine reaction को primary amine की एक सरल गुणात्मक (qualitative) पहचान test बनाता है — गंध से ही 1° amine की उपस्थिति confirm हो जाती है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q5",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की गणना करें:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q5",
+      "question": "N-methylaniline (secondary amine) पर carbylamine test करने पर क्या परिणाम मिलेगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "No reaction (negative test)",
+        "Foul-smelling isocyanide बनेगा",
+        "Sulphonamide बनेगा",
+        "Nitrosamine बनेगा"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "N-methylaniline एक secondary (2°) amine है जिसमें N-H bond होते हुए भी carbylamine reaction के लिए आवश्यक mechanism (–NH2 group का carbene से direct addition तथा dehydrohalogenation) संभव नहीं है क्योंकि यह mechanism specifically primary amine के N पर दो H atoms की आवश्यकता रखता है। इसलिए secondary amine negative test देता है — कोई isocyanide नहीं बनता।"
     },
     {
-      "id": "carbylamine_sulphonyl_q6",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q6",
+      "question": "Triethylamine (tertiary amine) को CHCl3 और alcoholic KOH के साथ गर्म करने पर क्या होगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Isocyanide बनेगा",
+        "कोई प्रतिक्रिया नहीं होगी (negative test)",
+        "Amide बनेगा",
+        "Diazonium salt बनेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Tertiary amine (जैसे triethylamine, (C2H5)3N) में nitrogen पर कोई भी replaceable H atom नहीं होता, इसलिए carbylamine reaction का mechanism शुरू ही नहीं हो सकता। यह carbylamine test negative देता है, जो इसे 1° amine से distinguish करने में मदद करता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q7",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q7",
+      "question": "Carbylamine reaction का प्रथम चरण (first step) में alcoholic KOH, CHCl3 से क्या intermediate बनाता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Trichloromethide radical",
+        "Chloroform anion (CCl3⁻)",
+        "Dichlorocarbene (:CCl2)",
+        "Phosgene (COCl2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Mechanism: KOH, chloroform से एक proton (α-H) निकालकर trichloromethyl anion (CCl3⁻) बनाता है, जो तुरंत α-elimination द्वारा Cl⁻ छोड़कर highly reactive dichlorocarbene (:CCl2) intermediate बनाता है। यही carbene intermediate primary amine के nitrogen पर nucleophilic attack के लिए ज़िम्मेदार होता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q8",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के लिए सूत्र क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q8",
+      "question": "Carbylamine reaction mechanism में dichlorocarbene, primary amine (R-NH2) पर attack करने के बाद कौन सा intermediate बनता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "R-NH-CCl3",
+        "R-N=CCl2 सीधे final product",
+        "R-NHCl",
+        "R-NH-CHCl2 (dichloromethylamine intermediate)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Dichlorocarbene (:CCl2), primary amine के N पर nucleophilic nitrogen electrons द्वारा आक्रमण किए जाने पर R-NH-CHCl2 (N-substituted dichloromethylamine) intermediate बनता है। इसके बाद दो बार dehydrohalogenation (dual base-mediated HCl elimination, alcoholic KOH द्वारा) होकर अंतिम उत्पाद R-N≡C (isocyanide) बनता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q9",
-      "question": "वास्तविक जीवन में Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उदाहरण क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q9",
+      "question": "R-NH-CHCl2 intermediate से final isocyanide (R-NC) बनने के लिए कितनी बार HCl का elimination (dehydrohalogenation) होता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दो बार (twice)",
+        "एक बार (once)",
+        "तीन बार (thrice)",
+        "elimination नहीं होता"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "R-NH-CHCl2 intermediate में दो C-Cl bonds और एक N-H bond होता है। Alcoholic KOH की उपस्थिति में क्रमिक रूप से दो बार dehydrohalogenation (HCl का निष्कासन) होता है — पहले R-N=CHCl बनता है, फिर दूसरी बार HCl हटकर triple bond वाला final product R-N≡C (isocyanide) बनता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q10",
-      "question": "यह किस प्रकार का Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q10",
+      "question": "Carbylamine reaction के लिए संतुलित समीकरण (balanced equation) में KOH के कितने moles प्रति mole amine की आवश्यकता होती है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 mole KOH",
+        "3 moles KOH",
+        "2 moles KOH",
+        "4 moles KOH"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "पूर्ण संतुलित समीकरण: R-NH2 + CHCl3 + 3KOH → R-NC + 3KCl + 3H2O. एक mole KOH, chloroform से HCl निकालने के लिए (carbene बनाने हेतु) और बाकी दो moles KOH intermediate से क्रमिक दो HCl elimination के लिए उपयोग होते हैं, कुल मिलाकर 3 moles KOH चाहिए।"
     },
     {
-      "id": "carbylamine_sulphonyl_q11",
-      "question": "यह numerical problem Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction पर आधारित है:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q11",
+      "question": "यदि 0.1 mole aniline को carbylamine reaction में पूर्णतः प्रतिक्रिया कराया जाए, तो कितने moles KCl उत्पन्न होंगे?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.2 mole KCl",
+        "0.1 mole KCl",
+        "0.3 mole KCl",
+        "0.03 mole KCl"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण के अनुसार: C6H5NH2 + CHCl3 + 3KOH → C6H5NC + 3KCl + 3H2O. 1 mole aniline से 3 moles KCl बनते हैं (stoichiometric ratio 1:3)। दिया गया है 0.1 mole aniline, इसलिए KCl = 0.1 × 3 = 0.3 mole उत्पन्न होगा।"
     },
     {
-      "id": "carbylamine_sulphonyl_q12",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का औद्योगिक महत्व क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q12",
+      "question": "Methylamine (CH3NH2, मोलर द्रव्यमान = 31 g/mol) का 3.1 g नमूना carbylamine reaction में पूर्णतः उपयोग होता है। बने हुए methyl isocyanide (CH3NC) के moles ज्ञात करें (मान लें प्रतिक्रिया 100% yield देती है)।",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.05 mole",
+        "0.2 mole",
+        "0.3 mole",
+        "0.1 mole"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरण 1: methylamine के moles = दिया गया द्रव्यमान / molar mass = 3.1 g / 31 g/mol = 0.1 mole। चरण 2: समीकरण CH3NH2 + CHCl3 + 3KOH → CH3NC + 3KCl + 3H2O के अनुसार amine और isocyanide का mole ratio 1:1 है। इसलिए बने CH3NC के moles = 0.1 mole (100% yield मानते हुए)।"
     },
     {
-      "id": "carbylamine_sulphonyl_q13",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q13",
+      "question": "Carbylamine reaction में isocyanide (R-NC) में R और N के बीच बंधन (bond) की प्रकृति क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "R-N≡C (triple bond N और C के बीच, R नाइट्रोजन से जुड़ा)",
+        "R-C≡N (nitrile जैसा बंधन)",
+        "केवल single bond",
+        "double bond, कोई triple bond नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Isocyanide की संरचना R-N≡C होती है जिसमें R group nitrogen से जुड़ा होता है और nitrogen-carbon के बीच triple bond होता है (terminal carbon पर lone pair)। यह nitrile (R-C≡N, जिसमें R carbon से जुड़ा होता है) से संरचनात्मक रूप से भिन्न (isomeric परन्तु अलग connectivity वाला) है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q14",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q14",
+      "question": "Isocyanide (R-NC) और nitrile (R-CN) में मुख्य अंतर क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों में R हमेशा N से जुड़ा है",
+        "Isocyanide में R, N से जुड़ा है; nitrile में R, C से जुड़ा है",
+        "दोनों में R हमेशा C से जुड़ा है",
+        "इनमें कोई structural अंतर नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Isocyanide (carbylamine, R-N≡C) में alkyl/aryl group R nitrogen atom से bonded होता है, जबकि nitrile (R-C≡N) में R group carbon atom से bonded होता है। यही connectivity का अंतर इन दोनों functional groups को structurally अलग बनाता है, यद्यपि दोनों में एक triple bond और समान molecular formula (कभी-कभी) हो सकता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q15",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction को कैसे लागू किया जाता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q15",
+      "question": "Carbylamine reaction, किस class के compounds को test करने में सर्वाधिक उपयोगी है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल aliphatic tertiary amines",
+        "केवल aromatic secondary amines",
+        "Primary amines (aliphatic और aromatic दोनों)",
+        "Amides और imides"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Carbylamine reaction (isocyanide test) का सबसे बड़ा उपयोग primary amines — दोनों aliphatic (जैसे CH3NH2) और aromatic (जैसे C6H5NH2) — की उपस्थिति की पुष्टि (confirmation) करना है, क्योंकि दोनों प्रकार के 1° amines एक ही mechanism द्वारा foul-smelling isocyanide बनाते हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के संदर्भ में:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q16",
+      "question": "यदि किसी अज्ञात यौगिक पर carbylamine test negative आता है, तो निम्न में से क्या निश्चित रूप से कहा जा सकता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वह यौगिक निश्चित रूप से secondary amine है",
+        "वह यौगिक कोई भी amine नहीं है",
+        "वह यौगिक tertiary amine ही है",
+        "वह यौगिक primary amine नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbylamine test केवल primary amine के लिए positive होता है। यदि test negative आता है तो यह सिर्फ यह बताता है कि compound एक primary amine नहीं है — यह secondary amine, tertiary amine, या कोई और compound (जो amine ही नहीं है) हो सकता है। इसलिए दूसरा और तीसरा विकल्प निश्चित निष्कर्ष के रूप में गलत हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q17",
-      "question": "यदि x = 5 है, तो Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का मान क्या होगा?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q17",
+      "question": "Isocyanide (R-NC) को जल-अपघटन (hydrolysis) कराने पर क्या उत्पाद प्राप्त होते हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Primary amine + formic acid (RNH2 + HCOOH)",
+        "Carboxylic acid + ammonia",
+        "Alcohol + HCN",
+        "Amide + water"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Isocyanide (R-NC) का acidic hydrolysis कराने पर वह पुनः primary amine और formic acid में टूटता है: R-NC + 2H2O → RNH2 + HCOOH। यह प्रतिक्रिया दर्शाती है कि isocyanide, carbylamine reaction का उत्पाद, वापस अपने parent primary amine में परिवर्तित हो सकता है — यह इसका एक महत्वपूर्ण गुण है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q18",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का practical application कहां होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q18",
+      "question": "Benzene sulphonyl chloride (C6H5SO2Cl) का उपयोग किस प्रसिद्ध test में होता है जो amines को classify करता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Hinsberg test",
+        "Carbylamine test",
+        "Lucas test",
+        "Tollens test"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Benzene sulphonyl chloride (C6H5SO2Cl) का उपयोग Hinsberg test में होता है, जो primary, secondary तथा tertiary amines को उनकी अलग-अलग प्रतिक्रियाशीलता (reactivity) और उत्पादों की घुलनशीलता (solubility) के आधार पर पहचानने और वर्गीकृत करने की विधि है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q19",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' की परिभाषा क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q19",
+      "question": "Hinsberg test में benzene sulphonyl chloride के साथ primary amine (R-NH2) की प्रतिक्रिया से कौन सा उत्पाद बनता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C6H5SO2Cl·RNH3",
+        "C6H5SO2NR2",
+        "N-alkyl benzene sulphonamide (C6H5SO2NHR)",
+        "R-NH-SO2-NH-R"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Primary amine, benzene sulphonyl chloride के साथ प्रतिक्रिया करके N-alkyl (या N-aryl) benzene sulphonamide, C6H5SO2NHR, बनाता है: C6H5SO2Cl + RNH2 → C6H5SO2NHR + HCl. इस उत्पाद में एक N-H bond अभी भी शेष रहता है जो अगले चरण के लिए महत्वपूर्ण है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q20",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की गणना करें:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q20",
+      "question": "Hinsberg test के उत्पाद C6H5SO2NHR (N-alkyl sulphonamide) में उपस्थित N-H, aqueous KOH में क्यों घुल जाता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह घुलता नहीं है, बल्कि precipitate बनता है",
+        "यह basic N-H है इसलिए घुलता है",
+        "यह neutral compound है, बिना किसी विशेष कारण के घुलता है",
+        "इलेक्ट्रॉन-आकर्षी SO2 समूह के कारण N-H अम्लीय (acidic) हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Sulphonamide group (–SO2–) का strong electron-withdrawing प्रभाव (inductive effect) N-H bond के hydrogen को अधिक अम्लीय (acidic) बना देता है, जिससे यह aqueous KOH के साथ प्रतिक्रिया करके सोडियम/पोटैशियम salt (जल-विलेय, water-soluble anion) बना लेता है। इसी कारण primary amine से बना sulphonamide alkali में घुल जाता है (clear solution)।"
     },
     {
-      "id": "carbylamine_sulphonyl_q21",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q21",
+      "question": "Hinsberg test में secondary amine (R2NH) की benzene sulphonyl chloride से प्रतिक्रिया द्वारा बना उत्पाद, aqueous KOH में क्यों नहीं घुलता?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "उत्पाद C6H5SO2NR2 में कोई N-H bond नहीं बचता, अतः अम्लीय H उपलब्ध नहीं",
+        "यह उत्पाद क्षारीय (basic) है",
+        "यह उत्पाद बहुत अधिक घुलनशील ठोस है",
+        "secondary amine बिल्कुल प्रतिक्रिया ही नहीं करता"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Secondary amine (R2NH), C6H5SO2Cl के साथ प्रतिक्रिया करके N,N-dialkyl sulphonamide (C6H5SO2NR2) बनाता है, जिसमें nitrogen के दोनों hydrogen alkyl groups द्वारा प्रतिस्थापित (substituted) हो जाते हैं — कोई N-H शेष नहीं रहता। बिना अम्लीय N-H के यह अल्कली (KOH) में विलेय (soluble) salt नहीं बना सकता, इसलिए यह अवक्षेप (precipitate/insoluble) के रूप में रहता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q22",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q22",
+      "question": "Hinsberg test में tertiary amine (R3N) की benzene sulphonyl chloride के साथ क्या प्रतिक्रिया होती है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह पूर्ण रूप से sulphonamide में बदल जाता है",
+        "कोई स्थायी प्रतिक्रिया (permanent reaction) नहीं होती — tertiary amine sulphonyl chloride में अघुलनशील रहकर तैरता है",
+        "यह water-soluble salt बनाता है",
+        "यह precipitate के रूप में बैठ जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Tertiary amine (R3N) में nitrogen पर कोई replaceable hydrogen नहीं होता, इसलिए स्थायी sulphonamide बनाने के लिए आवश्यक N-H प्रतिस्थापन (substitution) संभव नहीं है। भले ही क्षणिक (momentary) quaternary ammonium salt बन सके, यह जल में जुड़ने पर पुनः वापस मूल tertiary amine और sulphonyl chloride में विघटित (hydrolyse) हो जाता है, और amine अपरिवर्तित (unreacted), अघुलनशील तेल की तरह ऊपर तैरता रहता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q23",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के लिए सूत्र क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q23",
+      "question": "Hinsberg test में उपयोग होने वाला मुख्य आधार (base), जिसकी उपस्थिति में benzene sulphonyl chloride amine से प्रतिक्रिया करता है, कौन सा है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Pyridine",
+        "Alcoholic KOH",
+        "Aqueous KOH (या NaOH)",
+        "Concentrated H2SO4"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Hinsberg test की प्रक्रिया में amine को benzene sulphonyl chloride के साथ aqueous KOH (या NaOH) की उपस्थिति में मिलाया जाता है। यह क्षार (base) HCl (जो प्रतिक्रिया के दौरान बनता है) को neutralize करता है और प्रतिक्रिया को आगे बढ़ाने में सहायक होता है, साथ ही यह primary amine के उत्पाद (N-H containing sulphonamide) को घोलने के लिए भी आवश्यक है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q24",
-      "question": "वास्तविक जीवन में Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उदाहरण क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q24",
+      "question": "Hinsberg test में यदि किसी amine के साथ प्रतिक्रिया के बाद clear solution (कोई precipitate नहीं) बनता है, तो वह amine किस प्रकार का है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Quaternary ammonium salt",
+        "Secondary amine",
+        "Tertiary amine",
+        "Primary amine"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Primary amine, benzene sulphonyl chloride से प्रतिक्रिया करके N-H युक्त sulphonamide बनाता है, जो अम्लीय N-H के कारण aqueous KOH में घुल जाता है और स्पष्ट विलयन (clear solution) देता है। यह Hinsberg test में primary amine की स्पष्ट पहचान (identification) है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q25",
-      "question": "यह किस प्रकार का Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q25",
+      "question": "Hinsberg test में यदि प्रतिक्रिया के बाद एक अवक्षेप (precipitate) बनता है जो aqueous KOH में अघुलनशील (insoluble) रहता है, तो amine किस प्रकार का है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Secondary amine",
+        "Primary amine",
+        "Tertiary amine",
+        "यह कुछ नहीं बताता"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Secondary amine, benzene sulphonyl chloride के साथ प्रतिक्रिया करके N,N-dialkyl sulphonamide बनाता है जिसमें कोई N-H नहीं बचता — यह अम्लीय नहीं है और अतः KOH में अघुलनशील precipitate के रूप में बना रहता है। यही Hinsberg test में secondary amine को पहचानने का मुख्य आधार है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q26",
-      "question": "यह numerical problem Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction पर आधारित है:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q26",
+      "question": "Hinsberg test में यदि amine, sulphonyl chloride के साथ अभिक्रिया नहीं करता (unreacted रहता है, केवल एक तैरती परत/तेल की तरह दिखता है), तो वह amine कौन सा है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Primary amine",
+        "Tertiary amine",
+        "Secondary amine",
+        "Ammonia"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Tertiary amine में N-H bond की अनुपस्थिति के कारण यह स्थायी रूप से sulphonyl chloride के साथ प्रतिक्रिया नहीं कर पाता। परिणामस्वरूप tertiary amine अप्रतिक्रियित (unreacted) रहकर विलयन में एक अलग तैरती परत (immiscible oily layer) के रूप में दिखाई देता है, जिससे इसकी पहचान होती है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q27",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का औद्योगिक महत्व क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q27",
+      "question": "Hinsberg test का व्यावहारिक (practical) महत्व क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह केवल carboxylic acids को detect करता है",
+        "यह केवल aromatic amines को detect करता है",
+        "यह primary, secondary और tertiary amines को अलग-अलग पहचानने तथा उन्हें अलग करने (separation) में सहायक है",
+        "यह amines को alcohols से distinguish करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Hinsberg test का मुख्य practical उपयोग यह है कि यह primary, secondary तथा tertiary amines के मिश्रण में उन्हें उनकी अलग-अलग solubility behaviour (घुलनशीलता व्यवहार) के आधार पर पहचानने के साथ-साथ, filtration और acidification जैसी सरल physical विधियों से इन्हें एक-दूसरे से पृथक (separate) करने में भी मदद करता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q28",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q28",
+      "question": "Hinsberg test में primary amine से बना sulphonamide, dilute HCl मिलाने पर क्या करता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "गैस उत्पन्न करता है",
+        "और अधिक घुल जाता है",
+        "कोई परिवर्तन नहीं होता",
+        "पुनः precipitate (अवक्षेपित) हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Primary amine के sulphonamide का पोटैशियम/सोडियम salt (जो alkali में घुला था) में dilute HCl मिलाने पर अम्लीकरण (acidification) होता है, जिससे free sulphonamide (नॉन-आयनिक रूप) पुनः precipitate के रूप में अलग हो जाता है। यह गुण Hinsberg test में primary amine के sulphonamide उत्पाद को पहचान और पृथक करने में उपयोगी है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q29",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q29",
+      "question": "Hinsberg reagent (C6H5SO2Cl) में sulphur की oxidation state क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "+6",
+        "+4",
+        "+2",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Benzene sulphonyl chloride, C6H5-SO2-Cl में sulphur, दो oxygen atoms (प्रत्येक -2), एक chlorine (-1) तथा एक carbon (aryl group, लगभग -1 योगदान मानते हुए संरचनात्मक गणना में) से जुड़ा होता है। Sulphonyl group (-SO2-) में S की oxidation state +6 होती है, जैसा कि sulphonic acids और उनके derivatives में सामान्यतः पाया जाता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q30",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction को कैसे लागू किया जाता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q30",
+      "question": "Aniline और N-methylaniline के मिश्रण को अलग करने के लिए कौन सी विधि सर्वाधिक उपयुक्त है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Carbylamine test",
+        "Hinsberg test (benzene sulphonyl chloride से प्रतिक्रिया कराकर घुलनशीलता के आधार पर पृथक्करण)",
+        "Distillation केवल",
+        "Sublimation"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Aniline (1° amine) benzene sulphonyl chloride से प्रतिक्रिया कर alkali-soluble sulphonamide बनाता है जबकि N-methylaniline (2° amine) alkali-insoluble sulphonamide बनाता है। इस अंतर के आधार पर filtration द्वारा दोनों को सरलता से पृथक किया जा सकता है — यही Hinsberg test का प्रमुख व्यावहारिक उपयोग है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के संदर्भ में:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q31",
+      "question": "GATE स्तर का प्रश्न: एक अज्ञात amine 'X' carbylamine test में negative परिणाम देता है परन्तु Hinsberg test में aqueous KOH में अघुलनशील precipitate देता है। 'X' किस प्रकार का amine है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Tertiary amine",
+        "Primary amine",
+        "Secondary amine",
+        "Quaternary ammonium salt"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Carbylamine test negative का अर्थ है कि X primary amine नहीं है। Hinsberg test में अघुलनशील precipitate बनना बताता है कि sulphonamide में N-H नहीं बचा (यानी nitrogen पूरी तरह disubstituted हो गया)। दोनों सूचनाओं को मिलाकर निष्कर्ष निकलता है कि X एक secondary amine है, जो दोनों hydrogen को alkyl/aryl groups से प्रतिस्थापित कर देता है परन्तु फिर भी primary की तरह carbylamine mechanism शुरू नहीं कर सकता।"
     },
     {
-      "id": "carbylamine_sulphonyl_q32",
-      "question": "यदि x = 5 है, तो Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का मान क्या होगा?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q32",
+      "question": "GATE स्तर: N,N-dimethylaniline को benzene sulphonyl chloride तथा aqueous KOH के साथ मिलाने पर मिश्रण में क्या अवलोकन (observation) होगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Isocyanide बनेगा",
+        "Alkali-soluble sulphonamide बनेगा",
+        "Alkali-insoluble precipitate तुरंत बनेगा",
+        "Amine unreacted रहकर तैरती परत (oily layer) के रूप में रहेगा, कोई स्थायी precipitate नहीं बनेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "N,N-dimethylaniline एक tertiary amine है (nitrogen पर दो methyl groups और एक phenyl group, कोई H नहीं)। इसमें कोई replaceable H नहीं होने के कारण यह benzene sulphonyl chloride के साथ स्थायी sulphonamide नहीं बना सकता। परिणामस्वरूप tertiary amine जलीय क्षारीय माध्यम में अपरिवर्तित रहकर एक अलग immiscible तैरती परत के रूप में दिखता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q33",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का practical application कहां होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q33",
+      "question": "JEE Mains स्तर: तीन flasks में क्रमशः ethylamine, diethylamine तथा triethylamine हैं। इन तीनों को अलग-अलग Hinsberg test कराने पर प्राप्त तीन अलग-अलग अवलोकनों को सही क्रम में सुमेलित (match) करें।",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ethylamine → clear solution; diethylamine → insoluble precipitate; triethylamine → unreacted oily layer",
+        "ethylamine → precipitate; diethylamine → clear solution; triethylamine → precipitate",
+        "सभी तीनों → clear solution",
+        "सभी तीनों → insoluble precipitate"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Ethylamine (1° amine, C2H5NH2): N-H युक्त sulphonamide बनाता है जो alkali में घुलकर clear solution देता है। Diethylamine (2° amine, (C2H5)2NH): N,N-disubstituted sulphonamide बनाता है जिसमें N-H नहीं बचता, अतः alkali-insoluble precipitate बनता है। Triethylamine (3° amine): कोई N-H न होने से स्थायी प्रतिक्रिया नहीं होती, अपरिवर्तित तैरती परत के रूप में रहता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q34",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' की परिभाषा क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q34",
+      "question": "बोर्ड स्तर: carbylamine reaction को अन्य किस नाम से जाना जाता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Hinsberg test",
+        "Isocyanide test",
+        "Hoffmann bromamide reaction",
+        "Gabriel phthalimide synthesis"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Carbylamine reaction को isocyanide test भी कहा जाता है क्योंकि इस प्रतिक्रिया में isocyanide (carbylamine, R-NC) समूह बनता है, जो अपनी तीव्र अप्रिय गंध के कारण easily पहचाना जाता है। यह primary amines की विशिष्ट पहचान परीक्षण (specific test) है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q35",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की गणना करें:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q35",
+      "question": "बोर्ड स्तर: निम्न में से कौन सा यौगिक carbylamine test में positive परिणाम देगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(CH3)3N (trimethylamine)",
+        "(CH3)2NH (dimethylamine)",
+        "CH3NH2 (methylamine)",
+        "CH3CONH2 (acetamide)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Methylamine (CH3NH2) एक primary amine है क्योंकि इसमें nitrogen से केवल एक alkyl group (CH3) जुड़ा है और दो hydrogen atoms शेष हैं। यह carbylamine reaction में CHCl3 और alcoholic KOH के साथ गर्म करने पर foul-smelling methyl isocyanide (CH3NC) बनाता है, अतः positive test देता है। Dimethylamine (2°) और trimethylamine (3°) negative test देते हैं; acetamide एक amide है, amine नहीं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q36",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q36",
+      "question": "बोर्ड स्तर: acetamide (CH3CONH2) पर carbylamine test करने पर क्या परिणाम होगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह Hinsberg test जैसा व्यवहार करेगा",
+        "Positive test, isocyanide बनेगा",
+        "यह sulphonamide बनाएगा",
+        "Negative test (कोई isocyanide नहीं बनेगा)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Acetamide (CH3CONH2) एक primary amide है, amine नहीं। Carbylamine reaction विशेष रूप से केवल free primary amine (R-NH2, जिसमें N sp3 तथा basic lone pair उपलब्ध हो) के लिए काम करती है। Amide में nitrogen का lone pair carbonyl group के साथ resonance में उलझा (delocalized) रहता है, जिससे यह nucleophile की तरह carbene से प्रतिक्रिया नहीं कर पाता। इसलिए acetamide carbylamine test में negative परिणाम देता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q37",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q37",
+      "question": "बोर्ड स्तर: Hinsberg test में प्रयुक्त benzene sulphonyl chloride का IUPAC नाम क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Benzenesulfonyl chloride",
+        "Benzoyl chloride",
+        "Phenyl chloride",
+        "Chlorobenzene sulfonic acid"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "C6H5SO2Cl का सही IUPAC नाम benzenesulfonyl chloride है, जिसमें benzene ring से sulfonyl (SO2) group जुड़ा होता है और उस पर एक chlorine atom होता है, जो अपने acyl-chloride जैसे व्यवहार के कारण amines के साथ आसानी से प्रतिक्रिया करता है (nucleophilic substitution)। Benzoyl chloride (C6H5COCl) एक भिन्न यौगिक है जिसका उपयोग अन्य acylation reactions में होता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q38",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के लिए सूत्र क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q38",
+      "question": "बोर्ड स्तर: Hinsberg test में benzene sulphonyl chloride, amine के साथ किस प्रकार की प्रतिक्रिया (reaction type) करता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Electrophilic aromatic substitution",
+        "Nucleophilic acyl substitution (amine, nucleophile की तरह Cl को प्रतिस्थापित करता है)",
+        "Free radical substitution",
+        "Addition reaction"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Benzene sulphonyl chloride में S-Cl bond अत्यंत प्रतिक्रियाशील (reactive) होता है। Amine का nitrogen (nucleophile) sulphonyl carbon-जैसे sulphur पर आक्रमण करके Cl⁻ को प्रतिस्थापित (substitute) कर देता है — यह essentially एक nucleophilic acyl (sulfonyl) substitution mechanism है, जो carboxylic acid chlorides के साथ amine की प्रतिक्रिया के समान है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q39",
-      "question": "वास्तविक जीवन में Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उदाहरण क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q39",
+      "question": "GATE स्तर: निम्नलिखित में से किस यौगिक में carbylamine test negative रहेगा भले ही उसमें N-H bond उपस्थित हो?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n-Butylamine (C4H9NH2)",
+        "Aniline (C6H5NH2)",
+        "Diphenylamine ((C6H5)2NH, secondary amine)",
+        "Benzylamine (C6H5CH2NH2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Diphenylamine, (C6H5)2NH एक secondary amine है जिसमें N-H bond उपस्थित है, फिर भी यह carbylamine test negative देता है क्योंकि mechanism के लिए nitrogen पर दो प्रतिस्थापन-योग्य (substitutable) hydrogens चाहिए, जो केवल primary amine में उपलब्ध होते हैं। मात्र N-H bond का होना पर्याप्त नहीं है — यह विशेष रूप से 1° amine के NH2 समूह पर निर्भर करता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q40",
-      "question": "यह किस प्रकार का Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q40",
+      "question": "GATE स्तर: p-toluidine (para-methylaniline) पर carbylamine reaction कराने पर बना उत्पाद क्या होगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई प्रतिक्रिया नहीं होगी",
+        "p-CH3-C6H4-CN (p-tolunitrile)",
+        "p-CH3-C6H4-NH-CHCl2 (stable final product)",
+        "p-CH3-C6H4-NC (p-tolyl isocyanide)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "p-toluidine एक primary aromatic amine है (CH3-C6H4-NH2)। CHCl3 और alcoholic KOH के साथ carbylamine reaction कराने पर यह p-tolyl isocyanide, p-CH3-C6H4-NC, बनाता है, जिसमें अभिलक्षणिक तीव्र गंध होती है। यह ठीक aniline से phenyl isocyanide बनने जैसी प्रक्रिया है, केवल para-methyl substituent के साथ।"
     },
     {
-      "id": "carbylamine_sulphonyl_q41",
-      "question": "यह numerical problem Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction पर आधारित है:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q41",
+      "question": "JEE Mains स्तर: 4.65 g aniline (molar mass 93 g/mol) को carbylamine reaction में पूर्ण रूप से प्रतिक्रिया कराया जाता है। बने phenyl isocyanide (C6H5NC, molar mass 103 g/mol) का सैद्धांतिक द्रव्यमान (theoretical mass, 100% yield पर) क्या होगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5.15 g",
+        "4.65 g",
+        "10.30 g",
+        "2.575 g"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "चरण 1: aniline के moles = 4.65 g / 93 g/mol = 0.05 mole। चरण 2: समीकरण C6H5NH2 + CHCl3 + 3KOH → C6H5NC + 3KCl + 3H2O के अनुसार mole ratio 1:1 है, इसलिए C6H5NC के moles = 0.05 mole। चरण 3: द्रव्यमान = moles × molar mass = 0.05 × 103 = 5.15 g।"
     },
     {
-      "id": "carbylamine_sulphonyl_q42",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का औद्योगिक महत्व क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q42",
+      "question": "JEE Mains स्तर: यदि 0.2 mole किसी primary amine को carbylamine reaction में उपयोग किया जाता है, तो कुल कितने moles chloroform (CHCl3) की आवश्यकता होगी (stoichiometric अनुसार)?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.6 mole",
+        "0.2 mole",
+        "0.4 mole",
+        "1 mole"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण R-NH2 + CHCl3 + 3KOH → R-NC + 3KCl + 3H2O के अनुसार amine और CHCl3 का mole ratio 1:1 है। इसलिए 0.2 mole amine के लिए 0.2 mole CHCl3 की आवश्यकता होगी।"
     },
     {
-      "id": "carbylamine_sulphonyl_q43",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q43",
+      "question": "बोर्ड स्तर: Carbylamine reaction primary amine को किस अन्य class के यौगिक से distinguish करने में उपयोगी है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Carboxylic acids से",
+        "Alcohols से",
+        "Secondary और tertiary amines से",
+        "Aldehydes से"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Carbylamine reaction का मुख्य उद्देश्य primary amine को secondary तथा tertiary amines से अलग पहचानना (distinguish करना) है, क्योंकि केवल primary amine में N-H2 group होता है जो carbene intermediate के साथ mechanism पूरा कर सकता है और isocyanide बना सकता है — secondary/tertiary amines इस test में negative रहते हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q44",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q44",
+      "question": "बोर्ड स्तर: निम्नलिखित में से कौन सा कथन carbylamine reaction के बारे में सही है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह केवल tertiary amine के लिए काम करता है",
+        "यह सभी amines के लिए सामान्य (general) test है",
+        "इसमें कोई गंध नहीं आती",
+        "यह primary amine की एक विशिष्ट (specific) पहचान test है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbylamine reaction विशेष रूप से primary amines के लिए एक विशिष्ट (specific) पहचान परीक्षण है — केवल 1° amine ही CHCl3 और alcoholic KOH के साथ गर्म करने पर foul-smelling isocyanide बनाता है। Secondary और tertiary amine इसमें भाग नहीं लेते, इसलिए यह test 'सामान्य' नहीं बल्कि 'विशिष्ट' है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q45",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction को कैसे लागू किया जाता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q45",
+      "question": "GATE स्तर: benzyl amine (C6H5CH2NH2) पर carbylamine test करने पर कौन सा product बनेगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C6H5CH2NC (benzyl isocyanide)",
+        "C6H5CH2CN (phenylacetonitrile)",
+        "C6H5CHO",
+        "कोई प्रतिक्रिया नहीं होगी"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Benzyl amine (C6H5CH2NH2) एक primary aliphatic amine है (NH2 group, benzylic carbon से जुड़ा, aromatic ring से सीधे नहीं)। यह carbylamine reaction में सामान्य mechanism से गुज़रता है और benzyl isocyanide, C6H5CH2NC, बनाता है, जिसमें भी वही अभिलक्षणिक अप्रिय गंध होती है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के संदर्भ में:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q46",
+      "question": "बोर्ड स्तर: Hinsberg test में तीन प्रकार के amines (1°, 2°, 3°) में से कौन सा alkali में clear solution देता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Secondary amine से बना sulphonamide",
+        "Primary amine से बना sulphonamide",
+        "Tertiary amine (unreacted)",
+        "सभी तीनों clear solution देते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "केवल primary amine से बने sulphonamide (C6H5SO2NHR) में अम्लीय N-H उपस्थित रहता है, जो aqueous KOH के साथ प्रतिक्रिया करके पानी में घुलनशील (soluble) salt बना लेता है, जिससे विलयन स्पष्ट (clear) रहता है। Secondary का sulphonamide अघुलनशील है और tertiary अप्रतिक्रियित रहता है (अलग परत)।"
     },
     {
-      "id": "carbylamine_sulphonyl_q47",
-      "question": "यदि x = 5 है, तो Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का मान क्या होगा?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q47",
+      "question": "GATE स्तर: यदि Hinsberg test में एक अज्ञात amine मिश्रण को benzene sulphonyl chloride और KOH के साथ अभिक्रिया कराने के बाद filter किया जाता है और filtrate को acidify करने पर precipitate मिलता है, तो मूल मिश्रण में कौन सा amine उपस्थित था?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Tertiary amine",
+        "Secondary amine",
+        "Primary amine",
+        "कोई amine नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Filtrate (छना हुआ स्पष्ट विलयन) में केवल घुले हुए घटक होते हैं — यानी primary amine से बने sulphonamide का पोटैशियम salt। जब इस filtrate को dilute acid से acidify किया जाता है, तो free sulphonamide पुनः precipitate के रूप में अलग हो जाता है। यह पुष्टि करता है कि मूल मिश्रण में primary amine उपस्थित था।"
     },
     {
-      "id": "carbylamine_sulphonyl_q48",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का practical application कहां होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q48",
+      "question": "बोर्ड स्तर: Aromatic primary amine (जैसे aniline) और aliphatic primary amine (जैसे methylamine), दोनों carbylamine test में क्या समान व्यवहार दिखाते हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों negative test देते हैं",
+        "केवल aliphatic amine positive test देता है",
+        "केवल aromatic amine positive test देता है",
+        "दोनों foul-smelling isocyanide बनाते हैं (positive test)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbylamine reaction, primary amine के NH2 group पर निर्भर करती है, चाहे वह aromatic ring से जुड़ा हो (जैसे aniline) या aliphatic chain से (जैसे methylamine)। दोनों ही मामलों में मुक्त (free) primary amino group, dichlorocarbene के साथ प्रतिक्रिया करके संबंधित isocyanide बनाता है, अतः दोनों positive test देते हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q49",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' की परिभाषा क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q49",
+      "question": "बोर्ड स्तर: Hinsberg test में benzene sulphonyl chloride, HCl के साथ किस उत्पाद के रूप में निकलता है (byproduct)?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "KCl (aqueous KOH माध्यम में)",
+        "NH4Cl",
+        "H2SO4",
+        "SO2 गैस"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Hinsberg test aqueous KOH की उपस्थिति में किया जाता है। प्रतिक्रिया के दौरान बनने वाला HCl तुरंत KOH के साथ neutralize होकर KCl और पानी बनाता है: C6H5SO2Cl + RNH2 + KOH → C6H5SO2NHR (या salt) + KCl + H2O। यह byproduct प्रतिक्रिया को आगे बढ़ने में सहायक होता है क्योंकि यह HCl को हटा देता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q50",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की गणना करें:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q50",
+      "question": "GATE स्तर: कौन सा factor यह निर्धारित करता है कि Hinsberg test का sulphonamide उत्पाद alkali में घुलेगा या नहीं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "उत्पाद का molecular weight",
+        "उत्पाद में N-H bond की उपस्थिति/अनुपस्थिति (जो N पर substituents की संख्या पर निर्भर करती है)",
+        "उत्पाद का रंग",
+        "उत्पाद की melting point"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Hinsberg test की solubility behaviour पूर्णतः इस बात पर निर्भर करती है कि sulphonamide उत्पाद में कोई acidic N-H bond शेष है या नहीं। Primary amine के उत्पाद में एक N-H बचता है (अम्लीय, अतः घुलनशील); secondary amine के उत्पाद में कोई N-H नहीं बचता (अघुलनशील); tertiary amine तो प्रतिक्रिया ही नहीं करता। यह nitrogen पर substituents की संख्या (0, 1, या 2 H atoms) पर निर्भर करता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q51",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q51",
+      "question": "JEE Mains स्तर: एक विद्यार्थी को तीन अज्ञात द्रव A, B, C दिए गए हैं। A, carbylamine test में positive तथा Hinsberg test में clear solution देता है। B, carbylamine test में negative तथा Hinsberg में insoluble precipitate देता है। C दोनों test में negative है और Hinsberg में unreacted तैरती परत बनाता है। A, B, C क्रमशः कौन से amine हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A = secondary, B = tertiary, C = primary",
+        "A = tertiary, B = primary, C = secondary",
+        "A = primary, B = secondary, C = tertiary",
+        "A = primary, B = tertiary, C = secondary"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "A: carbylamine positive + Hinsberg clear solution → primary amine (दोनों tests इस निष्कर्ष का समर्थन करते हैं)। B: carbylamine negative (1° नहीं) + Hinsberg insoluble precipitate (N-H नहीं बचा, यानी di-substituted) → secondary amine। C: दोनों negative + unreacted तैरती परत (कोई प्रतिक्रिया ही नहीं) → tertiary amine, जिसमें कोई replaceable H नहीं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q52",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q52",
+      "question": "बोर्ड स्तर: Carbylamine reaction में उपयोग होने वाला KOH, alcoholic माध्यम में क्यों लिया जाता है (aqueous नहीं)?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Aqueous KOH amine को नष्ट कर देता है",
+        "Alcoholic KOH अधिक सस्ता है",
+        "यह केवल परंपरा (tradition) है, कोई वास्तविक कारण नहीं",
+        "Alcoholic माध्यम में dichlorocarbene जैसे reactive intermediate का जलीय अपघटन (hydrolysis) रुकता है, जिससे reaction सही दिशा में आगे बढ़ती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbylamine reaction में alcoholic KOH का उपयोग महत्वपूर्ण है क्योंकि जलीय (aqueous) माध्यम में अत्यंत reactive dichlorocarbene intermediate जल्दी hydrolyse हो सकता है, जिससे desired reaction pathway बाधित होती और isocyanide की उत्पत्ति कम हो जाती। Alcoholic माध्यम इस अवांछित हस्तक्षेप (interference) को कम करता है और प्रतिक्रिया को सही दिशा में पूरा होने देता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q53",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के लिए सूत्र क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q53",
+      "question": "GATE स्तर: Ethylenediamine (H2N-CH2-CH2-NH2) पर carbylamine test कराने पर कितने isocyanide (-NC) समूह प्रति molecule बनेंगे (मानें दोनों NH2 groups समान रूप से प्रतिक्रिया करते हैं)?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 (di-isocyanide बनेगा)",
+        "1",
+        "3",
+        "0 (कोई प्रतिक्रिया नहीं)"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Ethylenediamine में दो स्वतंत्र (independent) primary amine (-NH2) groups उपस्थित हैं। प्रत्येक NH2 group carbylamine mechanism से गुजर कर -NC (isocyanide) में परिवर्तित हो सकता है, इस प्रकार पर्याप्त CHCl3 और alcoholic KOH की उपस्थिति में di-isocyanide, CN-CH2-CH2-NC, बनता है — यानी प्रति molecule 2 isocyanide समूह बनेंगे।"
     },
     {
-      "id": "carbylamine_sulphonyl_q54",
-      "question": "वास्तविक जीवन में Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उदाहरण क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q54",
+      "question": "बोर्ड स्तर: Isocyanide (R-NC) में carbon किस प्रकार का hybridization रखता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "sp2 hybridization",
+        "sp hybridization (triple bond, terminal carbon)",
+        "sp3 hybridization",
+        "इसमें कोई निश्चित hybridization नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Isocyanide (R-N≡C) में terminal carbon, nitrogen के साथ triple bond बनाता है (एक sigma तथा दो pi bonds के समान electron density) तथा एक lone pair रखता है। यह carbon monoxide (C≡O) की तरह sp hybridized होता है, जो इसकी रैखिक (linear) geometry और उच्च reactivity को स्पष्ट करता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q55",
-      "question": "यह किस प्रकार का Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q55",
+      "question": "बोर्ड स्तर: Hinsberg test के दौरान अभिक्रिया मिश्रण को गर्म करने या shake करने का क्या उद्देश्य है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अभिक्रिया को रोकना",
+        "केवल तापमान बढ़ाना, कोई विशेष उद्देश्य नहीं",
+        "Amine और benzene sulphonyl chloride के बीच अच्छा संपर्क (contact) सुनिश्चित करना जिससे प्रतिक्रिया पूर्ण हो सके",
+        "गैस उत्पन्न करना"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Hinsberg test में benzene sulphonyl chloride तथा amine के बीच प्रतिक्रिया को पूर्ण रूप से आगे बढ़ाने और सही अवलोकन (correct observation, clear solution या precipitate) प्राप्त करने के लिए मिश्रण को अच्छी तरह shake/गर्म किया जाता है, ताकि reactants के बीच पर्याप्त संपर्क (contact) हो और प्रतिक्रिया पूर्णता तक पहुँचे।"
     },
     {
-      "id": "carbylamine_sulphonyl_q56",
-      "question": "यह numerical problem Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction पर आधारित है:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q56",
+      "question": "GATE स्तर: sec-butylamine (CH3CH2CH(NH3)CH3, वास्तव में CH3-CH2-CH(NH2)-CH3) एक primary amine है। इस पर carbylamine test कराने पर बना उत्पाद क्या होगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CH3-CH2-CO-CH3",
+        "कोई प्रतिक्रिया नहीं होगी क्योंकि यह secondary की तरह दिखता है",
+        "CH3-CH2-CH(CN)-CH3",
+        "CH3-CH2-CH(NC)-CH3 (sec-butyl isocyanide)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यहाँ ध्यान देने योग्य बात यह है कि sec-butylamine नाम में 'sec' carbon chain की संरचना (branching) को दर्शाता है, न कि nitrogen पर substitution को — nitrogen पर अभी भी दो H atoms और एक alkyl group है, इसलिए यह वास्तव में एक primary amine है। यह सामान्य carbylamine mechanism से गुज़रकर sec-butyl isocyanide बनाता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q57",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का औद्योगिक महत्व क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q57",
+      "question": "बोर्ड स्तर: Hinsberg test में यदि तीनों तरह के amine (1°, 2°, 3°) का मिश्रण दिया जाए, तो benzene sulphonyl chloride और KOH के उपचार के बाद कुल कितने अलग-अलग observable phases/products बनेंगे?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तीन: clear solution (1°), insoluble precipitate (2°), unreacted oily layer (3°)",
+        "केवल एक: सभी clear solution में मिल जाएंगे",
+        "केवल दो: precipitate और solution",
+        "चार से अधिक अलग phases"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि तीनों प्रकार के amines एक साथ मौजूद हों, तो Hinsberg test के बाद तीन स्पष्ट रूप से अलग observation मिलेंगे: primary amine का sulphonamide alkali में घुलकर clear solution भाग बनाएगा, secondary amine का sulphonamide अघुलनशील precipitate के रूप में रहेगा, तथा tertiary amine अप्रतिक्रियित रहकर अलग तैरती परत बनाएगा। इन तीनों को filtration और अलग-अलग layer निकालकर पृथक किया जा सकता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q58",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q58",
+      "question": "बोर्ड स्तर: निम्नलिखित यौगिकों में से कौन सा Hinsberg test में insoluble precipitate देगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n-propylamine (primary amine)",
+        "N-ethylmethylamine (CH3-NH-C2H5, secondary amine)",
+        "trimethylamine (tertiary amine)",
+        "aniline (primary amine)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "N-ethylmethylamine, CH3-NH-C2H5, एक secondary amine है जिसमें nitrogen से दो अलग-अलग alkyl groups (methyl और ethyl) जुड़े हैं तथा एक H शेष है। Sulphonyl chloride से प्रतिक्रिया करके यह N,N-disubstituted sulphonamide बनाता है (nitrogen का शेष H भी sulphonyl group द्वारा प्रतिस्थापित हो जाता है), जिसमें कोई acidic N-H नहीं बचता — अतः यह alkali-insoluble precipitate देता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q59",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q59",
+      "question": "JEE Mains स्तर: 2.3 g ethylamine (molar mass 45 g/mol, C2H5NH2) को Hinsberg test में benzene sulphonyl chloride के साथ पूर्णतः प्रतिक्रिया कराया जाता है। बने N-ethylbenzenesulfonamide (C6H5SO2NHC2H5, molar mass 199 g/mol) का सैद्धांतिक द्रव्यमान क्या होगा (100% yield)?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "19.9 g",
+        "4.5 g",
+        "10.18 g (लगभग)",
+        "2.3 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "चरण 1: ethylamine के moles = 2.3 g / 45 g/mol = 0.0511 mole (लगभग)। चरण 2: समीकरण C2H5NH2 + C6H5SO2Cl → C6H5SO2NHC2H5 + HCl में mole ratio 1:1 है, इसलिए sulphonamide के moles ≈ 0.0511 mole। चरण 3: द्रव्यमान = 0.0511 × 199 ≈ 10.18 g।"
     },
     {
-      "id": "carbylamine_sulphonyl_q60",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction को कैसे लागू किया जाता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q60",
+      "question": "बोर्ड स्तर: carbylamine reaction और Hinsberg test दोनों किस प्रकार के यौगिकों के अध्ययन में उपयोगी हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल aldehydes और ketones में",
+        "केवल carboxylic acids में",
+        "केवल alcohols में",
+        "Amines (aliphatic और aromatic) के वर्गीकरण (classification) और पहचान में"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbylamine reaction और Hinsberg test दोनों ही organic chemistry में amines (primary, secondary, tertiary — aliphatic तथा aromatic दोनों) की पहचान, वर्गीकरण (classification) और उनके मिश्रण के पृथक्करण (separation) में महत्वपूर्ण गुणात्मक (qualitative) परीक्षण हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के संदर्भ में:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q61",
+      "question": "GATE स्तर: निम्न में से किस यौगिक में carbylamine test negative होगा भले ही उसमें nitrogen से जुड़े दो hydrogen हों?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Urea (NH2-CO-NH2), क्योंकि nitrogen lone pair carbonyl के साथ resonance में delocalized है",
+        "n-propylamine",
+        "isopropylamine",
+        "cyclohexylamine"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Urea में दो NH2 groups हैं, परन्तु ये carbonyl (C=O) group से सीधे जुड़े होने के कारण amide-प्रकार की resonance delocalization दर्शाते हैं, जिससे nitrogen का lone pair carbene के साथ nucleophilic प्रतिक्रिया के लिए पर्याप्त उपलब्ध नहीं रहता। इसलिए urea, अपने NH2 groups के बावजूद, carbylamine test negative देता है — जैसे amides भी negative देते हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q62",
-      "question": "यदि x = 5 है, तो Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का मान क्या होगा?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q62",
+      "question": "बोर्ड स्तर: Hinsberg test में primary amine sulphonamide के alkali salt से amine को पुनः प्राप्त (recover) करने के लिए क्या किया जाता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल गर्म करके",
+        "सांद्र HCl के साथ जल-अपघटन (hydrolysis) करके",
+        "पानी मिलाकर पतला करके",
+        "ठंडा करके"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यदि आवश्यक हो तो, primary amine के sulphonamide (या उसके salt) को सांद्र hydrochloric acid के साथ लंबे समय तक गर्म करके जल-अपघटित (hydrolyse) किया जा सकता है, जिससे मूल amine तथा benzene sulphonic acid अलग हो जाते हैं। यह sulphonamide bond की स्थिरता के बावजूद संभव acid-catalyzed hydrolysis प्रक्रिया है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q63",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का practical application कहां होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q63",
+      "question": "GATE स्तर: कौन सा कारण बताता है कि secondary amine का sulphonamide उत्पाद, tertiary amine (unreacted) से अलग है, भले ही दोनों alkali में अघुलनशील रहते हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "secondary amine घुल जाता है",
+        "दोनों एक जैसे दिखते हैं, कोई अंतर नहीं",
+        "Secondary amine वास्तव में प्रतिक्रिया करके ठोस उत्पाद बनाता है (precipitate), जबकि tertiary amine अप्रतिक्रियित तरल तैरती परत रहता है — physical रूप (solid vs oily layer) में अंतर होता है",
+        "tertiary amine ठोस precipitate देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यद्यपि दोनों 'alkali में अघुलनशील' दिखते हैं, वास्तविक अंतर उनकी physical अवस्था और रासायनिक इतिहास में है: secondary amine असल में benzene sulphonyl chloride के साथ प्रतिक्रिया करके एक नया ठोस sulphonamide (precipitate) बनाता है, जबकि tertiary amine बिल्कुल प्रतिक्रिया नहीं करता और अपने मूल रूप में अपरिवर्तित तरल तैरती परत के रूप में बना रहता है। सावधानीपूर्वक अवलोकन (careful observation, जैसे ठोस अवक्षेप बनाम तरल परत) से इन्हें अलग पहचाना जाता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q64",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' की परिभाषा क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q64",
+      "question": "बोर्ड स्तर: निम्नलिखित में से किस यौगिक पर carbylamine test सीधे लागू नहीं होता क्योंकि उसमें कोई free -NH2 समूह नहीं है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethylamine (C2H5NH2)",
+        "Aniline (C6H5NH2)",
+        "Methylamine (CH3NH2)",
+        "Acetanilide (C6H5NHCOCH3)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Acetanilide (C6H5NHCOCH3) एक amide है जिसमें nitrogen का lone pair carbonyl group के साथ resonance में delocalized रहता है, इसलिए यह free primary amine की तरह व्यवहार नहीं करता और carbylamine test negative देता है। Aniline, methylamine, ethylamine — सभी free primary amines हैं जो positive test देते हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q65",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की गणना करें:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q65",
+      "question": "बोर्ड स्तर: carbylamine reaction में chloroform (CHCl3) की भूमिका (role) क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह dichlorocarbene का स्रोत (source) है जो amine के nitrogen पर आक्रमण करता है",
+        "यह केवल solvent की तरह काम करता है",
+        "यह oxidizing agent है",
+        "यह केवल base की तरह काम करता है"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Chloroform (CHCl3), alcoholic KOH के साथ प्रतिक्रिया करके पहले CCl3⁻ anion तथा फिर highly reactive dichlorocarbene (:CCl2) बनाता है। यही carbene, mechanism का सक्रिय (active) intermediate है जो primary amine के nitrogen के lone pair पर nucleophilic attack द्वारा प्रतिक्रिया शुरू करता है, अंततः isocyanide बनाता है। यह केवल solvent नहीं बल्कि प्रतिक्रिया का key reagent है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q66",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q66",
+      "question": "GATE स्तर: यदि equimolar aniline और N-methylaniline का मिश्रण Hinsberg test से गुजरता है, फिर filtration और acidification के बाद कितने अलग-अलग यौगिक पुनः प्राप्त होंगे?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल एक यौगिक",
+        "दो: acidified filtrate से sulphonamide of aniline, तथा residue से N,N-substituted sulphonamide of N-methylaniline",
+        "तीन यौगिक",
+        "चार यौगिक"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Aniline (1°) alkali-soluble sulphonamide बनाता है जो filtrate में घुला रहता है; acidification पर यह precipitate के रूप में अलग निकलता है (aniline का sulphonamide derivative)। N-methylaniline (2°) अघुलनशील sulphonamide बनाता है जो filtration में ही residue के रूप में अलग हो जाता है। इस प्रकार दो अलग sulphonamide उत्पाद अलग-अलग चरणों में प्राप्त होते हैं (यद्यपि मूल amines नहीं बल्कि उनके sulphonamide derivatives)।"
     },
     {
-      "id": "carbylamine_sulphonyl_q67",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q67",
+      "question": "बोर्ड स्तर: benzene sulphonyl chloride में Cl atom, sulphonyl carbon-sulphur bond के मुकाबले क्यों प्रतिक्रियाशील (reactive) होता है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cl electron-donating है",
+        "S-Cl bond बहुत मजबूत (strong) है",
+        "S-Cl bond ध्रुवीय (polar) होता है और Cl good leaving group है, जिससे nucleophile (amine) आसानी से substitution कर सकता है",
+        "इसमें कोई विशेष reactivity नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Sulphonyl chloride group (-SO2Cl) में sulphur-chlorine bond अत्यंत ध्रुवीय (polar) होता है, और चूँकि Cl⁻ एक अच्छा leaving group है, nucleophile (जैसे amine का nitrogen) आसानी से sulphur पर आक्रमण करके Cl को प्रतिस्थापित कर सकता है। यही उच्च reactivity benzene sulphonyl chloride को amines के साथ तेज़ी से प्रतिक्रिया करने योग्य बनाती है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q68",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के लिए सूत्र क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q68",
+      "question": "JEE Mains स्तर: निम्नलिखित में से कौन सा amine, Hinsberg test में clear solution देगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "इनमें से कोई नहीं",
+        "N-methylcyclohexylamine (secondary amine)",
+        "N,N-dimethylcyclohexylamine (tertiary amine)",
+        "Cyclohexylamine (primary amine)"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Cyclohexylamine (C6H11NH2) एक primary amine है, जो benzene sulphonyl chloride से प्रतिक्रिया करके N-cyclohexyl sulphonamide (C6H5SO2NHC6H11) बनाता है, जिसमें एक N-H bond शेष रहता है। यह अम्लीय N-H, aqueous KOH में घुलकर clear solution देता है — यही primary amine की विशेष पहचान है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q69",
-      "question": "वास्तविक जीवन में Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का उदाहरण क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q69",
+      "question": "बोर्ड स्तर: isocyanide (R-NC) की तीव्र अप्रिय गंध किस प्रकार व्यावहारिक रूप से उपयोगी है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह primary amine की उपस्थिति को गंध द्वारा तुरंत पहचानने में मदद करती है (qualitative test)",
+        "इसका कोई व्यावहारिक उपयोग नहीं है",
+        "यह केवल औद्योगिक (industrial) उपयोग के लिए है",
+        "यह केवल perfume उद्योग में उपयोगी है"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Isocyanide की तीव्र, विशिष्ट (characteristic) अप्रिय गंध, carbylamine reaction को एक सरल तथा तुरंत पहचान योग्य (instant qualitative) परीक्षण बनाती है — बिना किसी जटिल उपकरण के, केवल गंध के आधार पर primary amine की उपस्थिति की पुष्टि हो जाती है, जो प्रयोगशाला (laboratory) में एक व्यावहारिक लाभ है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q70",
-      "question": "यह किस प्रकार का Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q70",
+      "question": "GATE स्तर: यदि किसी प्रयोग में carbylamine test सकारात्मक (positive) है परन्तु Hinsberg test में insoluble precipitate मिलता है (सामान्य primary amine के व्यवहार से भिन्न), तो सबसे संभावित त्रुटि (error) क्या हो सकती है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह सामान्य व्यवहार है, कोई त्रुटि नहीं",
+        "प्रायोगिक (experimental) त्रुटि — जैसे अपूर्ण प्रतिक्रिया, गलत reagent सांद्रता, या मिश्रित नमूना, क्योंकि विशुद्ध primary amine दोनों tests में सुसंगत (consistent) परिणाम देना चाहिए",
+        "यह दर्शाता है कि यौगिक tertiary amine है",
+        "यह दर्शाता है कि परीक्षण विधि गलत है और primary amine का ऐसा व्यवहार सामान्य ही है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "एक शुद्ध (pure) primary amine के लिए carbylamine test positive और Hinsberg test में clear (soluble) solution — दोनों संगत (consistent) परिणाम देने चाहिए, क्योंकि दोनों test उसी NH2 समूह की उपस्थिति पर निर्भर हैं। यदि परिणाम असंगत (inconsistent) हैं, तो यह संकेत देता है कि कहीं प्रायोगिक त्रुटि हुई है — जैसे अशुद्ध नमूना, अपूर्ण प्रतिक्रिया, या मिश्रण में secondary amine का संदूषण (contamination)।"
     },
     {
-      "id": "carbylamine_sulphonyl_q71",
-      "question": "यह numerical problem Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction पर आधारित है:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q71",
+      "question": "बोर्ड स्तर: दो परीक्षण नलियों में क्रमशः aniline और acetanilide हैं। इन्हें carbylamine test से distinguish किया जा सकता है क्योंकि:",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों समान negative test देते हैं",
+        "दोनों समान positive test देते हैं",
+        "Aniline positive test (foul smell) देता है जबकि acetanilide negative test देता है",
+        "यह test इन दोनों को distinguish नहीं कर सकता"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Aniline (C6H5NH2) एक free primary amine है और carbylamine test में positive (foul-smelling isocyanide) देता है। Acetanilide (C6H5NHCOCH3) एक amide है जिसमें nitrogen लोन पेयर, carbonyl के साथ resonance में delocalized है, इसलिए यह negative test देता है। इस स्पष्ट अंतर से दोनों यौगिकों को सरलता से distinguish किया जा सकता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q72",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का औद्योगिक महत्व क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q72",
+      "question": "GATE स्तर: 1-नैप्थाइलमीन (1-naphthylamine, primary aromatic amine) पर carbylamine reaction कराने पर उत्पाद की सामान्य पहचान विशेषता क्या रहेगी?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह nitro compound में बदल जाएगा",
+        "कोई प्रतिक्रिया नहीं होगी क्योंकि यह बड़ा aromatic ring है",
+        "यह केवल sulphonamide बनाएगा",
+        "तीव्र अप्रिय गंध वाला 1-naphthyl isocyanide बनेगा, ठीक aniline से phenyl isocyanide जैसे mechanism से"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "1-Naphthylamine एक primary aromatic amine है, चाहे उसका aromatic ring benzene से बड़ा (naphthalene) हो। Ring का आकार carbylamine mechanism को प्रभावित नहीं करता — महत्वपूर्ण केवल यह है कि NH2 group free primary amine के रूप में उपलब्ध हो। यह सामान्य mechanism से गुज़रकर 1-naphthyl isocyanide (तीव्र गंध वाला) बनाता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q73",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q73",
+      "question": "बोर्ड स्तर: Carbylamine reaction और cyanide (CN⁻) से संबंधित प्रतिक्रियाओं में मुख्य अंतर क्या है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Carbylamine reaction, amine के N पर होती है और isocyanide (R-NC) बनाती है; यह cyanide ion की nucleophilic substitution reactions से अलग mechanism है",
+        "दोनों एक ही प्रतिक्रिया हैं",
+        "Carbylamine reaction में कोई nitrogen शामिल नहीं होता",
+        "Cyanide reactions में carbene intermediate शामिल होता है"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Carbylamine reaction एक विशिष्ट प्रक्रिया है जिसमें primary amine का nitrogen, dichlorocarbene के साथ प्रतिक्रिया करके धीरे-धीरे isocyanide (R-NC) में परिवर्तित होता है — यह halide substrates पर cyanide ion (CN⁻) की सामान्य nucleophilic substitution reactions (जो R-CN नाइट्राइल बनाती हैं) से पूर्णतः भिन्न mechanism और पथ (pathway) है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q74",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q74",
+      "question": "GATE स्तर: यदि p-nitroaniline पर carbylamine test किया जाए, तो nitro group (-NO2, इलेक्ट्रॉन-आकर्षी) की उपस्थिति इस प्रतिक्रिया की दर (rate) को कैसे प्रभावित करेगी?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "प्रतिक्रिया की दर में कोई प्रभाव नहीं पड़ेगा",
+        "Nitro group amine के nitrogen की nucleophilicity को कम कर देगा, जिससे प्रतिक्रिया धीमी हो जाएगी (फिर भी test qualitatively positive रहेगा)",
+        "प्रतिक्रिया पूर्णतः रुक जाएगी और negative test देगा",
+        "प्रतिक्रिया की दर बहुत तेज़ हो जाएगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "p-Nitroaniline में para स्थिति पर electron-withdrawing nitro group, resonance तथा inductive प्रभाव द्वारा amine के nitrogen पर electron density कम कर देता है, जिससे nitrogen की nucleophilicity घट जाती है। इसका अर्थ है कि dichlorocarbene के साथ प्रतिक्रिया धीमी (slower) होगी, परन्तु यह पूर्ण रूप से नहीं रुकती — अंततः isocyanide बनता है, इसलिए test qualitatively positive रहता है, केवल दर प्रभावित होती है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q75",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction को कैसे लागू किया जाता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q75",
+      "question": "बोर्ड स्तर: Hinsberg test में उपयोग होने वाला benzene sulphonyl chloride एक ______ है।",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Reducing agent",
+        "Oxidizing agent",
+        "Sulphonylating agent (sulphonyl group स्थानांतरित करने वाला अभिकर्मक)",
+        "Dehydrating agent"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Benzene sulphonyl chloride (C6H5SO2Cl) एक sulphonylating agent है, जिसका कार्य amine के nitrogen पर sulphonyl group (C6H5SO2-) स्थानांतरित (transfer) करना है, जिससे sulphonamide बनता है। यह इसकी प्रमुख रासायनिक भूमिका है, जिस पर पूरा Hinsberg test आधारित है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' के संदर्भ में:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q76",
+      "question": "JEE Mains स्तर: किसी primary amine 'R-NH2' के carbylamine reaction में यदि 1 mole amine के लिए 3 moles KOH में से केवल 2 moles उपलब्ध हों (सीमित/limiting reagent), तो प्रतिक्रिया पर क्या प्रभाव पड़ेगा?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अतिरिक्त isocyanide बनेगा",
+        "प्रतिक्रिया पर कोई प्रभाव नहीं पड़ेगा, पूर्ण isocyanide बनेगा",
+        "amine ही अप्रतिक्रियित रहेगा",
+        "प्रतिक्रिया पूर्ण रूप से isocyanide तक नहीं पहुँच पाएगी; intermediate (जैसे R-N=CHCl) पर रुक सकती है क्योंकि KOH limiting reagent है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण R-NH2 + CHCl3 + 3KOH → R-NC + 3KCl + 3H2O के अनुसार पूर्ण प्रतिक्रिया के लिए 3 moles KOH आवश्यक है। यदि केवल 2 moles KOH उपलब्ध हैं (limiting reagent), तो प्रतिक्रिया पूर्ण दूसरे dehydrohalogenation चरण तक ठीक से नहीं पहुँच सकती और मिश्रण में intermediate (जैसे mono-dehydrohalogenated उत्पाद) तथा अपूर्ण उत्पाद रह सकते हैं, जिससे theoretical yield प्राप्त नहीं होगी।"
     },
     {
-      "id": "carbylamine_sulphonyl_q77",
-      "question": "यदि x = 5 है, तो Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का मान क्या होगा?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q77",
+      "question": "बोर्ड स्तर: निम्नलिखित में से कौन सा युग्म (pair) सही सुमेलित है — reagent और उसके test का नाम?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CHCl3 + alcoholic KOH → Carbylamine test; C6H5SO2Cl + aqueous KOH → Hinsberg test",
+        "CHCl3 + alcoholic KOH → Hinsberg test; C6H5SO2Cl → Carbylamine test",
+        "दोनों reagent एक ही test के लिए हैं",
+        "इनमें से कोई सही सुमेल नहीं है"
       ],
       "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Carbylamine test (isocyanide test) में CHCl3 और alcoholic KOH का उपयोग होता है, जो केवल primary amine के साथ प्रतिक्रिया करके foul-smelling isocyanide बनाते हैं। Hinsberg test में benzene sulphonyl chloride (C6H5SO2Cl) और aqueous KOH का उपयोग होता है, जो primary, secondary, tertiary amines को उनकी अलग solubility के आधार पर वर्गीकृत करता है। यही सही सुमेल है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q78",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction का practical application कहां होता है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q78",
+      "question": "GATE स्तर: यदि cyclohexylamine और dicyclohexylamine के मिश्रण को पहले carbylamine test से जाँचा जाए और फिर दोनों को Hinsberg test से भी जाँचा जाए, तो दोनों tests के परिणाम एक-दूसरे की पुष्टि (corroborate) कैसे करते हैं?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों tests समान सूचना देते हैं, कोई अतिरिक्त जानकारी नहीं",
+        "Carbylamine test सिर्फ यह बताएगा कि मिश्रण में primary amine (cyclohexylamine) है या नहीं; Hinsberg test अलग-अलग दोनों घटकों की उपस्थिति की पुष्टि करते हुए उन्हें भी पृथक कर सकता है",
+        "carbylamine test secondary amine की उपस्थिति भी बता देता है",
+        "Hinsberg test केवल carbylamine test जितनी ही जानकारी देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Carbylamine test केवल यह पुष्टि करता है कि मिश्रण में कम से कम एक primary amine मौजूद है (cyclohexylamine के कारण positive test), परन्तु secondary amine (dicyclohexylamine) के बारे में कोई सीधी सूचना नहीं देता। Hinsberg test अधिक विस्तृत जानकारी देता है — यह primary amine के sulphonamide को घुलनशील अंश में तथा secondary amine के sulphonamide को अघुलनशील precipitate में अलग करके दोनों घटकों की स्वतंत्र रूप से पुष्टि और पृथक्करण करता है। इस प्रकार दोनों tests एक साथ अधिक पूर्ण चित्र (comprehensive picture) देते हैं।"
     },
     {
-      "id": "carbylamine_sulphonyl_q79",
-      "question": "'Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction' की परिभाषा क्या है?",
+      "id": "chem_carbylamine_sulphonyl_reactions_q79",
+      "question": "बोर्ड स्तर: Carbylamine reaction को कभी-कभी 'isonitrile synthesis' भी कहा जाता है, क्योंकि:",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह nitrile (R-CN) synthesis की एक विधि है",
+        "इसमें nitro group बनता है",
+        "Isocyanide को isonitrile भी कहा जाता है, और यह प्रतिक्रिया इसी functional group को संश्लेषित (synthesize) करती है",
+        "इसमें nitrogen शामिल नहीं होता"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Isocyanide (R-N≡C) को rasायनिक साहित्य में 'isonitrile' भी कहा जाता है (nitrile, R-C≡N, के आइसोमेरिक विपरीत संरचना के कारण)। चूँकि carbylamine reaction विशेष रूप से इसी isocyanide/isonitrile functional group को primary amine से संश्लेषित करती है, इसे कभी-कभी 'isonitrile synthesis' भी कहा जाता है।"
     },
     {
-      "id": "carbylamine_sulphonyl_q80",
-      "question": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction की गणना करें:",
+      "id": "chem_carbylamine_sulphonyl_reactions_q80",
+      "question": "GATE स्तर: निम्नलिखित कथनों में से कौन सा carbylamine और Hinsberg दोनों tests के संयुक्त (combined) उपयोग के बारे में सबसे सटीक (accurate) है?",
       "options": [
-        "विकल्प A: Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल Hinsberg test पर्याप्त है, carbylamine test बेकार है",
+        "दोनों tests समान जानकारी देते हैं, इनमें से कोई एक ही पर्याप्त है",
+        "केवल carbylamine test पर्याप्त है, Hinsberg test की कोई आवश्यकता नहीं",
+        "दोनों tests मिलकर किसी अज्ञात amine को निर्णायक रूप से primary, secondary, या tertiary के रूप में वर्गीकृत करने में एक-दूसरे के पूरक (complementary) होते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbylamine test विशेष रूप से primary amine की पुष्टि (या अनुपस्थिति) बताता है, जबकि Hinsberg test एक ही प्रयोग में primary, secondary तथा tertiary — तीनों को अलग-अलग solubility patterns (clear solution, insoluble precipitate, unreacted layer) के आधार पर वर्गीकृत कर सकता है। दोनों tests एक-दूसरे के पूरक (complementary) हैं और साथ में उपयोग करने पर अधिक निश्चित (conclusive) पहचान तथा cross-verification संभव होता है, विशेष रूप से जटिल मिश्रणों में।"
     }
   ]
 }

@@ -5,964 +5,964 @@
   "topicName": "Transistors - PNP & NPN",
   "questions": [
     {
-      "id": "transistors_pnp_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Transistors - PNP & NPN' के संदर्भ में:",
+      "id": "phy_transistors_pnp_npn_q1",
+      "question": "एक transistor में कितनी p-n junctions होती हैं?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "1",
+        "3",
+        "4"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Transistor में दो p-n junctions होती हैं - एक emitter-base junction और दूसरी collector-base junction। इसलिए यह दो diodes के back-to-back जुड़ने जैसा behave करता है।"
     },
     {
-      "id": "transistors_pnp_q2",
-      "question": "यदि x = 5 है, तो Transistors - PNP & NPN का मान क्या होगा?",
+      "id": "phy_transistors_pnp_npn_q2",
+      "question": "NPN transistor में base किस प्रकार का semiconductor होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n-type",
+        "p-type",
+        "intrinsic",
+        "insulator"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "NPN transistor में n-type emitter और n-type collector के बीच p-type base होता है, जो बहुत thin और lightly doped होता है।"
     },
     {
-      "id": "transistors_pnp_q3",
-      "question": "Transistors - PNP & NPN का practical application कहां होता है?",
+      "id": "phy_transistors_pnp_npn_q3",
+      "question": "PNP transistor में base किस प्रकार का semiconductor होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "p-type",
+        "metal",
+        "intrinsic",
+        "n-type"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "PNP transistor में p-type emitter और p-type collector के बीच n-type base होता है, जो thin और lightly doped होता है।"
     },
     {
-      "id": "transistors_pnp_q4",
-      "question": "'Transistors - PNP & NPN' की परिभाषा क्या है?",
+      "id": "phy_transistors_pnp_npn_q4",
+      "question": "Transistor के तीन terminals कौन-कौन से हैं?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Anode, cathode, grid",
+        "Source, drain, gate",
+        "Emitter, base, collector",
+        "Input, output, ground"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Transistor के तीन terminals emitter (E), base (B) और collector (C) होते हैं। Emitter majority carriers inject करता है, base control करता है और collector उन्हें collect करता है।"
     },
     {
-      "id": "transistors_pnp_q5",
-      "question": "Transistors - PNP & NPN की गणना करें:",
+      "id": "phy_transistors_pnp_npn_q5",
+      "question": "Active region में operate करने के लिए emitter-base junction को कैसे bias किया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Reverse biased",
+        "Zero bias",
+        "Forward biased",
+        "Unbiased"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Active region में transistor को amplifier के रूप में use करने हेतु emitter-base junction forward biased और collector-base junction reverse biased होती है।"
     },
     {
-      "id": "transistors_pnp_q6",
-      "question": "Transistors - PNP & NPN का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_transistors_pnp_npn_q6",
+      "question": "Active region में collector-base junction को कैसे bias किया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Forward biased",
+        "Zero bias",
+        "Reverse biased",
+        "Short circuited"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Active region operation के लिए collector-base junction reverse biased होनी चाहिए जिससे collector minority carriers को collect कर सके।"
     },
     {
-      "id": "transistors_pnp_q7",
-      "question": "'Transistors - PNP & NPN' के मुख्य characteristics क्या हैं?",
+      "id": "phy_transistors_pnp_npn_q7",
+      "question": "Transistor में emitter को doping के अनुसार कैसे बनाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Lightly doped",
+        "Heavily doped",
+        "Undoped",
+        "Base से कम doped"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Emitter सबसे heavily doped region होता है ताकि वह अधिकतम संख्या में majority carriers inject कर सके, जो current के मुख्य स्रोत होते हैं।"
     },
     {
-      "id": "transistors_pnp_q8",
-      "question": "Transistors - PNP & NPN के लिए सूत्र क्या है?",
+      "id": "phy_transistors_pnp_npn_q8",
+      "question": "Transistor का base region किस प्रकार बनाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Thin और lightly doped",
+        "Thick और heavily doped",
+        "Thick और lightly doped",
+        "Thin और heavily doped"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Base thin (कुछ micron मोटाई) और lightly doped होता है जिससे carriers recombination कम से कम हो और अधिकतम carriers collector तक पहुँच सकें।"
     },
     {
-      "id": "transistors_pnp_q9",
-      "question": "वास्तविक जीवन में Transistors - PNP & NPN का उदाहरण क्या है?",
+      "id": "phy_transistors_pnp_npn_q9",
+      "question": "Current amplification factor α (alpha) को किस प्रकार परिभाषित किया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "IC/IE",
+        "IC/IB",
+        "IB/IE",
+        "IE/IC"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Common base current gain α = IC/IE (constant VCB पर), जो सामान्यतः 0.95 से 0.99 के बीच होता है क्योंकि IC, IE से थोड़ा कम होता है।"
     },
     {
-      "id": "transistors_pnp_q10",
-      "question": "यह किस प्रकार का Transistors - PNP & NPN है?",
+      "id": "phy_transistors_pnp_npn_q10",
+      "question": "Current amplification factor β (beta) को किस प्रकार परिभाषित किया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "IC/IE",
+        "IB/IC",
+        "IC/IB",
+        "IE/IB"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Common emitter current gain β = IC/IB (constant VCE पर), जो practical transistors में सामान्यतः 20 से 200 के बीच होता है।"
     },
     {
-      "id": "transistors_pnp_q11",
-      "question": "यह numerical problem Transistors - PNP & NPN पर आधारित है:",
+      "id": "phy_transistors_pnp_npn_q11",
+      "question": "α और β के बीच संबंध क्या है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "β = α/(1+α)",
+        "β = α/(1-α)",
+        "β = (1-α)/α",
+        "β = 1-α"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "संबंध β = α/(1-α) है। यह IE = IB + IC तथा α = IC/IE और β = IC/IB को combine करने से प्राप्त होता है।"
     },
     {
-      "id": "transistors_pnp_q12",
-      "question": "Transistors - PNP & NPN का औद्योगिक महत्व क्या है?",
+      "id": "phy_transistors_pnp_npn_q12",
+      "question": "यदि α = 0.98 है, तो β का मान कितना होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "98",
+        "39",
+        "49",
+        "0.98"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "β = α/(1-α) = 0.98/(1-0.98) = 0.98/0.02 = 49। अतः β = 49 होगा, जो transistor का current gain दर्शाता है।"
     },
     {
-      "id": "transistors_pnp_q13",
-      "question": "'Transistors - PNP & NPN' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_transistors_pnp_npn_q13",
+      "question": "यदि β = 99 है, तो α का मान कितना होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.95",
+        "0.90",
+        "0.99",
+        "0.999"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "α = β/(1+β) = 99/(1+99) = 99/100 = 0.99। इस प्रकार α का मान 1 के बहुत करीब होता है।"
     },
     {
-      "id": "transistors_pnp_q14",
-      "question": "Transistors - PNP & NPN की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_transistors_pnp_npn_q14",
+      "question": "Transistor में KCL के अनुसार तीन currents में संबंध क्या है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "IE = IB - IC",
+        "IE = IB + IC",
+        "IC = IE + IB",
+        "IB = IE + IC"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Kirchhoff's current law के अनुसार transistor में IE = IB + IC होता है, क्योंकि emitter current base और collector currents के योग के बराबर होता है।"
     },
     {
-      "id": "transistors_pnp_q15",
-      "question": "Transistors - PNP & NPN को कैसे लागू किया जाता है?",
+      "id": "phy_transistors_pnp_npn_q15",
+      "question": "यदि किसी transistor में IB = 0.1 mA और β = 99 है, तो IC का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 mA",
+        "0.99 mA",
+        "99 mA",
+        "9.9 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "IC = β × IB = 99 × 0.1 mA = 9.9 mA। यह दर्शाता है कि छोटे base current से बड़ा collector current नियंत्रित होता है।"
     },
     {
-      "id": "transistors_pnp_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Transistors - PNP & NPN' के संदर्भ में:",
+      "id": "phy_transistors_pnp_npn_q16",
+      "question": "पिछले प्रश्न में IE का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.1 mA",
+        "9.9 mA",
+        "10 mA",
+        "9.8 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "IE = IB + IC = 0.1 mA + 9.9 mA = 10 mA। यह total emitter current है जो base और collector currents का योग है।"
     },
     {
-      "id": "transistors_pnp_q17",
-      "question": "यदि x = 5 है, तो Transistors - PNP & NPN का मान क्या होगा?",
+      "id": "phy_transistors_pnp_npn_q17",
+      "question": "Common emitter configuration में voltage gain का सूत्र क्या है (AC signal के लिए)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AV = RL/RC",
+        "AV = α × RL",
+        "AV = β × (RL/Rin)",
+        "AV = IC/IB × RC"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Common emitter amplifier में voltage gain AV = β × (RL/Rin), जहाँ Rin input resistance और RL load resistance है। CE configuration में voltage और current दोनों gain मिलते हैं।"
     },
     {
-      "id": "transistors_pnp_q18",
-      "question": "Transistors - PNP & NPN का practical application कहां होता है?",
+      "id": "phy_transistors_pnp_npn_q18",
+      "question": "किस configuration में transistor की input resistance सबसे कम होती है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Common emitter",
+        "Common base",
+        "Common collector",
+        "सभी में बराबर"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Common base configuration में input resistance सबसे कम (लगभग 100 Ω) होती है क्योंकि emitter-base junction forward biased होकर low resistance path देती है।"
     },
     {
-      "id": "transistors_pnp_q19",
-      "question": "'Transistors - PNP & NPN' की परिभाषा क्या है?",
+      "id": "phy_transistors_pnp_npn_q19",
+      "question": "किस configuration में current gain सबसे अधिक होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Common base",
+        "Common base और collector बराबर",
+        "Common collector",
+        "Common emitter"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Common emitter configuration में current gain (β) सबसे अधिक होता है, इसलिए यह amplifier circuits में सर्वाधिक प्रचलित configuration है।"
     },
     {
-      "id": "transistors_pnp_q20",
-      "question": "Transistors - PNP & NPN की गणना करें:",
+      "id": "phy_transistors_pnp_npn_q20",
+      "question": "Common collector configuration को और किस नाम से जाना जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Emitter follower",
+        "Voltage follower",
+        "Base follower",
+        "Current follower"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Common collector configuration को emitter follower भी कहते हैं क्योंकि output voltage input voltage को follow करती है और यह high current gain तथा low output impedance देता है।"
     },
     {
-      "id": "transistors_pnp_q21",
-      "question": "Transistors - PNP & NPN का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_transistors_pnp_npn_q21",
+      "question": "Transistor का cut-off region किस स्थिति में होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों junctions forward biased",
+        "दोनों junctions reverse biased",
+        "केवल emitter junction forward biased",
+        "केवल collector junction forward biased"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Cut-off region में दोनों junctions (emitter-base और collector-base) reverse biased होती हैं, जिससे transistor OFF state में रहता है और यह switch के रूप में open switch जैसा behave करता है।"
     },
     {
-      "id": "transistors_pnp_q22",
-      "question": "'Transistors - PNP & NPN' के मुख्य characteristics क्या हैं?",
+      "id": "phy_transistors_pnp_npn_q22",
+      "question": "Transistor का saturation region किस स्थिति में होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों junctions reverse biased",
+        "केवल एक junction forward biased",
+        "दोनों junctions forward biased",
+        "कोई भी junction biased नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Saturation region में दोनों junctions forward biased होती हैं, जिससे transistor पूरी तरह ON रहता है और यह switch में closed switch की तरह behave करता है, अधिकतम current प्रवाहित होता है।"
     },
     {
-      "id": "transistors_pnp_q23",
-      "question": "Transistors - PNP & NPN के लिए सूत्र क्या है?",
+      "id": "phy_transistors_pnp_npn_q23",
+      "question": "Transistor को switch के रूप में उपयोग करते समय यह किन दो regions में operate करता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Active और breakdown",
+        "Cut-off और saturation",
+        "Active और cut-off",
+        "Saturation और breakdown"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Switching applications में transistor cut-off (OFF state) और saturation (ON state) के बीच switch होता है, active region को digital switching में avoid किया जाता है।"
     },
     {
-      "id": "transistors_pnp_q24",
-      "question": "वास्तविक जीवन में Transistors - PNP & NPN का उदाहरण क्या है?",
+      "id": "phy_transistors_pnp_npn_q24",
+      "question": "NPN transistor में majority current carriers कौन होते हैं?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Electrons",
+        "Holes",
+        "Photons",
+        "Protons"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "NPN transistor में n-type emitter से electrons majority carriers के रूप में base में inject होते हैं और collector तक पहुँचते हैं।"
     },
     {
-      "id": "transistors_pnp_q25",
-      "question": "यह किस प्रकार का Transistors - PNP & NPN है?",
+      "id": "phy_transistors_pnp_npn_q25",
+      "question": "PNP transistor में majority current carriers कौन होते हैं?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Electrons",
+        "Holes",
+        "Ions",
+        "Neutrons"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "PNP transistor में p-type emitter से holes majority carriers के रूप में base में inject होते हैं और collector द्वारा collect किए जाते हैं।"
     },
     {
-      "id": "transistors_pnp_q26",
-      "question": "यह numerical problem Transistors - PNP & NPN पर आधारित है:",
+      "id": "phy_transistors_pnp_npn_q26",
+      "question": "किसी transistor circuit के output characteristics में saturation region किस axis के पास होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "VCE अक्ष के दूर",
+        "केवल high VCE पर",
+        "IB = 0 के पास",
+        "VCE = 0 के पास"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Output characteristics (IC बनाम VCE) में saturation region low VCE values (VCE ≈ 0 के करीब) पर होता है जहाँ IC तेजी से VCE के साथ बढ़ता है।"
     },
     {
-      "id": "transistors_pnp_q27",
-      "question": "Transistors - PNP & NPN का औद्योगिक महत्व क्या है?",
+      "id": "phy_transistors_pnp_npn_q27",
+      "question": "Transistor amplifier में β = 50 है और IC = 5 mA है। IB का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.2 mA",
+        "0.1 mA",
+        "1 mA",
+        "10 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "IB = IC/β = 5 mA/50 = 0.1 mA। इस छोटे base current से बड़ा collector current नियंत्रित होता है, जो transistor की amplification क्षमता दर्शाता है।"
     },
     {
-      "id": "transistors_pnp_q28",
-      "question": "'Transistors - PNP & NPN' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_transistors_pnp_npn_q28",
+      "question": "Common base configuration में voltage gain सामान्यतः कैसा होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 से कम",
+        "शून्य",
+        "1 के बराबर",
+        "बहुत उच्च (सैकड़ों में)"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Common base configuration में current gain कम (α < 1) होते हुए भी input resistance कम और output resistance उच्च होने से voltage gain काफी उच्च (कई सौ) होता है।"
     },
     {
-      "id": "transistors_pnp_q29",
-      "question": "Transistors - PNP & NPN की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_transistors_pnp_npn_q29",
+      "question": "NPN transistor को circuit diagram में emitter arrow किस दिशा में दिखाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Base की ओर अंदर",
+        "हमेशा नीचे की ओर",
+        "हमेशा ऊपर की ओर",
+        "Base से बाहर की ओर"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "NPN transistor के symbol में emitter arrow base से बाहर की ओर (conventional current की दिशा में) दिखाया जाता है, जो electrons की विपरीत गति को इंगित करता है।"
     },
     {
-      "id": "transistors_pnp_q30",
-      "question": "Transistors - PNP & NPN को कैसे लागू किया जाता है?",
+      "id": "phy_transistors_pnp_npn_q30",
+      "question": "PNP transistor को circuit diagram में emitter arrow किस दिशा में दिखाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हमेशा बायीं ओर",
+        "Base से बाहर की ओर",
+        "हमेशा दायीं ओर",
+        "Base की ओर अंदर"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "PNP transistor के symbol में emitter arrow base की ओर अंदर दिखाया जाता है, जो conventional current की दिशा (holes के प्रवाह की दिशा में) दर्शाता है।"
     },
     {
-      "id": "transistors_pnp_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Transistors - PNP & NPN' के संदर्भ में:",
+      "id": "phy_transistors_pnp_npn_q31",
+      "question": "Transistor amplifier में यदि load resistance RL = 4 kΩ और input resistance Rin = 500 Ω, β = 100 है, तो voltage gain AV क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "800",
+        "600",
+        "500",
+        "100"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "AV = β × RL/Rin = 100 × 4000/500 = 100 × 8 = 800। यह common emitter amplifier की high voltage gain क्षमता दर्शाता है।"
     },
     {
-      "id": "transistors_pnp_q32",
-      "question": "यदि x = 5 है, तो Transistors - PNP & NPN का मान क्या होगा?",
+      "id": "phy_transistors_pnp_npn_q32",
+      "question": "Transistor characteristics में input characteristics किन दो quantities के बीच plot किए जाते हैं (CE configuration)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "IC बनाम VCE",
+        "VCE बनाम VBE",
+        "IC बनाम IB",
+        "IB बनाम VBE"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Common emitter input characteristics में base current IB को base-emitter voltage VBE के function के रूप में plot किया जाता है, जो diode की तरह curve देता है।"
     },
     {
-      "id": "transistors_pnp_q33",
-      "question": "Transistors - PNP & NPN का practical application कहां होता है?",
+      "id": "phy_transistors_pnp_npn_q33",
+      "question": "Transistor characteristics में output characteristics किन दो quantities के बीच plot किए जाते हैं (CE configuration)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "IC बनाम VCE",
+        "IB बनाम VBE",
+        "IE बनाम VCB",
+        "IC बनाम IE"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Common emitter output characteristics में collector current IC को collector-emitter voltage VCE के function के रूप में विभिन्न IB values पर plot किया जाता है।"
     },
     {
-      "id": "transistors_pnp_q34",
-      "question": "'Transistors - PNP & NPN' की परिभाषा क्या है?",
+      "id": "phy_transistors_pnp_npn_q34",
+      "question": "Transistor का उपयोग किस लिए मुख्यतः किया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल प्रकाश उत्पन्न करने के लिए",
+        "Amplification और switching के लिए",
+        "केवल ऊष्मा उत्पन्न करने के लिए",
+        "चुंबकीय क्षेत्र बनाने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Transistor का मुख्य उपयोग signal amplification (weak signal को बढ़ाने) और digital circuits में switch के रूप में किया जाता है।"
     },
     {
-      "id": "transistors_pnp_q35",
-      "question": "Transistors - PNP & NPN की गणना करें:",
+      "id": "phy_transistors_pnp_npn_q35",
+      "question": "किसी transistor में यदि α = 0.96, IE = 2 mA है, तो IC का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.92 mA",
+        "2.08 mA",
+        "0.08 mA",
+        "1.5 mA"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "IC = α × IE = 0.96 × 2 mA = 1.92 mA। यह छोटा IB (= IE - IC = 0.08 mA) दर्शाता है, जो common base में typical है।"
     },
     {
-      "id": "transistors_pnp_q36",
-      "question": "Transistors - PNP & NPN का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_transistors_pnp_npn_q36",
+      "question": "Transistor की base को thin क्यों बनाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cost कम करने के लिए",
+        "Size कम करने के लिए",
+        "Heat कम करने के लिए",
+        "Recombination कम करके अधिक carriers collector तक पहुँचाने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Base को thin और lightly doped बनाया जाता है जिससे base में carriers की recombination न्यूनतम हो और अधिकतम carriers collector तक पहुँच सकें, जिससे α का मान 1 के करीब रहे।"
     },
     {
-      "id": "transistors_pnp_q37",
-      "question": "'Transistors - PNP & NPN' के मुख्य characteristics क्या हैं?",
+      "id": "phy_transistors_pnp_npn_q37",
+      "question": "Transistor का collector base से बड़ा क्यों बनाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cost बढ़ाने के लिए",
+        "Heat dissipation बेहतर करने और carriers collect करने में सुविधा के लिए",
+        "Weight बढ़ाने के लिए",
+        "केवल appearance के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Collector emitter से बड़ा और moderately doped होता है ताकि वह अधिक heat dissipate कर सके और सभी injected carriers को प्रभावी रूप से collect कर सके।"
     },
     {
-      "id": "transistors_pnp_q38",
-      "question": "Transistors - PNP & NPN के लिए सूत्र क्या है?",
+      "id": "phy_transistors_pnp_npn_q38",
+      "question": "GATE स्तर पर: एक CE amplifier में β = 80, RC = 2 kΩ, Rin = 1 kΩ है। यदि input voltage vi = 10 mV है, तो output voltage vo का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.8 V",
+        "1.6 V",
+        "0.16 V",
+        "8 V"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "AV = β × RC/Rin = 80 × 2000/1000 = 160। vo = AV × vi = 160 × 10 mV = 1600 mV = 1.6 V। यह उच्च voltage gain को दर्शाता है।"
     },
     {
-      "id": "transistors_pnp_q39",
-      "question": "वास्तविक जीवन में Transistors - PNP & NPN का उदाहरण क्या है?",
+      "id": "phy_transistors_pnp_npn_q39",
+      "question": "Transistor को amplifier के रूप में उपयोग करने पर यह किस region में bias किया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cut-off region",
+        "Saturation region",
+        "Active region",
+        "Breakdown region"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Amplifier applications के लिए transistor को active region में bias किया जाता है जहाँ IC, IB के लगभग linear proportion में होता है।"
     },
     {
-      "id": "transistors_pnp_q40",
-      "question": "यह किस प्रकार का Transistors - PNP & NPN है?",
+      "id": "phy_transistors_pnp_npn_q40",
+      "question": "Transistor में base current IB का परिमाण IC और IE की तुलना में कैसा होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सबसे छोटा",
+        "सबसे बड़ा",
+        "IC के बराबर",
+        "IE के बराबर"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "IB सबसे छोटा current होता है (सामान्यतः µA range में) जबकि IC और IE mA range में होते हैं, क्योंकि base thin और lightly doped होने से recombination कम होती है।"
     },
     {
-      "id": "transistors_pnp_q41",
-      "question": "यह numerical problem Transistors - PNP & NPN पर आधारित है:",
+      "id": "phy_transistors_pnp_npn_q41",
+      "question": "JEE Mains स्तर: एक transistor में IE = 10 mA और IB = 0.2 mA है। इसका α ज्ञात करें।",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.98",
+        "0.95",
+        "0.90",
+        "0.99"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "IC = IE - IB = 10 - 0.2 = 9.8 mA। α = IC/IE = 9.8/10 = 0.98। यह दर्शाता है कि 98% emitter current collector तक पहुँचता है।"
     },
     {
-      "id": "transistors_pnp_q42",
-      "question": "Transistors - PNP & NPN का औद्योगिक महत्व क्या है?",
+      "id": "phy_transistors_pnp_npn_q42",
+      "question": "पिछले प्रश्न में β का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "45",
+        "49",
+        "40",
+        "50"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "β = IC/IB = 9.8/0.2 = 49। वैकल्पिक रूप से β = α/(1-α) = 0.98/0.02 = 49, जो दोनों तरीकों से समान परिणाम देता है।"
     },
     {
-      "id": "transistors_pnp_q43",
-      "question": "'Transistors - PNP & NPN' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_transistors_pnp_npn_q43",
+      "question": "Transistor के दो junctions में से कौन सी junction 'emitter junction' कहलाती है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Base-collector junction",
+        "कोई नहीं",
+        "Collector-emitter junction",
+        "Emitter-base junction"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Emitter और base के बीच की junction को emitter junction (JE) कहा जाता है, जो forward biased रहकर carriers को base में inject करती है।"
     },
     {
-      "id": "transistors_pnp_q44",
-      "question": "Transistors - PNP & NPN की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_transistors_pnp_npn_q44",
+      "question": "Transistor के दो junctions में से कौन सी junction 'collector junction' कहलाती है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Base-collector junction",
+        "Emitter-base junction",
+        "दोनों में से कोई नहीं",
+        "Emitter-collector junction"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Base और collector के बीच की junction को collector junction (JC) कहा जाता है, जो active region में reverse biased रहती है।"
     },
     {
-      "id": "transistors_pnp_q45",
-      "question": "Transistors - PNP & NPN को कैसे लागू किया जाता है?",
+      "id": "phy_transistors_pnp_npn_q45",
+      "question": "Digital electronics में transistor को switch के रूप में उपयोग करते समय high output (logic 1) किस region में मिलता है (NPN, common emitter, active low logic में)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Saturation region में",
+        "Cut-off region में",
+        "Active region में",
+        "Breakdown region में"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Cut-off region में transistor OFF रहता है, IC ≈ 0, इसलिए VCE ≈ VCC (high output), जबकि saturation में VCE ≈ 0 (low output) मिलता है।"
     },
     {
-      "id": "transistors_pnp_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Transistors - PNP & NPN' के संदर्भ में:",
+      "id": "phy_transistors_pnp_npn_q46",
+      "question": "किसी transistor में यदि RC = 1 kΩ, VCC = 10 V और transistor saturation में है (VCE(sat) ≈ 0), तो saturation collector current IC(sat) लगभग कितना होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 mA",
+        "1 mA",
+        "5 mA",
+        "20 mA"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Saturation में IC(sat) ≈ VCC/RC = 10 V/1 kΩ = 10 mA, क्योंकि VCE(sat) लगभग शून्य मानकर सारा VCC, RC पर drop होता है।"
     },
     {
-      "id": "transistors_pnp_q47",
-      "question": "यदि x = 5 है, तो Transistors - PNP & NPN का मान क्या होगा?",
+      "id": "phy_transistors_pnp_npn_q47",
+      "question": "Load line analysis में transistor का operating point (Q-point) कहाँ स्थित होना चाहिए amplifier के लिए?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Active region के मध्य में",
+        "Saturation के पास",
+        "Cut-off के पास",
+        "Load line से बाहर"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Amplifier के लिए Q-point को load line के active region के लगभग मध्य में रखा जाता है जिससे signal दोनों दिशाओं में symmetrically amplify हो सके बिना distortion के।"
     },
     {
-      "id": "transistors_pnp_q48",
-      "question": "Transistors - PNP & NPN का practical application कहां होता है?",
+      "id": "phy_transistors_pnp_npn_q48",
+      "question": "GATE स्तर: CE amplifier में यदि static IB = 1 mA पर IC = 50 mA है और IB = 2 mA पर IC = 100 mA है, तो β (AC) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50",
+        "25",
+        "100",
+        "75"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "βAC = ΔIC/ΔIB = (100-50)/(2-1) = 50/1 = 50 mA/mA। यह dynamic या small-signal current gain है, जो characteristics curve के slope से प्राप्त होता है।"
     },
     {
-      "id": "transistors_pnp_q49",
-      "question": "'Transistors - PNP & NPN' की परिभाषा क्या है?",
+      "id": "phy_transistors_pnp_npn_q49",
+      "question": "Transistor में early effect किससे संबंधित है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Collector area का बढ़ना",
+        "Emitter doping का बढ़ना",
+        "Base width का VCB बढ़ने से कम होना",
+        "Temperature का प्रभाव"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Early effect में collector-base reverse voltage बढ़ने से base की effective width कम हो जाती है, जिससे α और output resistance में परिवर्तन होता है।"
     },
     {
-      "id": "transistors_pnp_q50",
-      "question": "Transistors - PNP & NPN की गणना करें:",
+      "id": "phy_transistors_pnp_npn_q50",
+      "question": "Transistor में leakage current ICBO किस स्थिति में मापी जाती है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Emitter open रखकर",
+        "Base open रखकर",
+        "Collector open रखकर",
+        "सभी terminals shorted"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "ICBO, emitter को open रखकर collector-base junction में बहने वाला leakage current है, जो minority carriers के कारण उत्पन्न होता है और temperature के साथ बढ़ता है।"
     },
     {
-      "id": "transistors_pnp_q51",
-      "question": "Transistors - PNP & NPN का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_transistors_pnp_npn_q51",
+      "question": "Transistor के operation में तापमान बढ़ने से leakage current पर क्या प्रभाव पड़ता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "घटता है",
+        "अपरिवर्तित रहता है",
+        "बढ़ता है",
+        "शून्य हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "तापमान बढ़ने से minority carriers की संख्या बढ़ती है, जिससे leakage current (ICBO) exponentially बढ़ता है, यह transistor की thermal instability का कारण बनता है।"
     },
     {
-      "id": "transistors_pnp_q52",
-      "question": "'Transistors - PNP & NPN' के मुख्य characteristics क्या हैं?",
+      "id": "phy_transistors_pnp_npn_q52",
+      "question": "NPN transistor के लिए power supply में collector को किस polarity से जोड़ा जाता है (active mode में)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Positive",
+        "Negative",
+        "Ground से जोड़ना नहीं है",
+        "शून्य potential"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "NPN transistor में collector को positive supply से जोड़ा जाता है जिससे collector-base junction reverse biased रहे और electrons collector की ओर आकर्षित हों।"
     },
     {
-      "id": "transistors_pnp_q53",
-      "question": "Transistors - PNP & NPN के लिए सूत्र क्या है?",
+      "id": "phy_transistors_pnp_npn_q53",
+      "question": "PNP transistor के लिए power supply में collector को किस polarity से जोड़ा जाता है (active mode में)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Positive",
+        "Negative",
+        "Ground",
+        "AC supply"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "PNP transistor में collector को negative supply से जोड़ा जाता है जिससे collector-base junction reverse biased रहे और holes collector की ओर आकर्षित हों।"
     },
     {
-      "id": "transistors_pnp_q54",
-      "question": "वास्तविक जीवन में Transistors - PNP & NPN का उदाहरण क्या है?",
+      "id": "phy_transistors_pnp_npn_q54",
+      "question": "Transistor biasing में 'base bias' या 'fixed bias' circuit की मुख्य कमी क्या है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "बहुत जटिल circuit",
+        "कोई कमी नहीं",
+        "बहुत महंगा",
+        "Temperature के साथ अस्थिर operating point"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Fixed bias circuit सरल होते हुए भी temperature variations के प्रति संवेदनशील है, जिससे operating point अस्थिर हो जाता है और thermal runaway की संभावना रहती है।"
     },
     {
-      "id": "transistors_pnp_q55",
-      "question": "यह किस प्रकार का Transistors - PNP & NPN है?",
+      "id": "phy_transistors_pnp_npn_q55",
+      "question": "Voltage divider bias (potential divider bias) circuit को इतना लोकप्रिय क्यों माना जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह सबसे सस्ता है",
+        "यह सबसे stable bias circuit है (temperature independent operating point)",
+        "इसमें कोई resistor नहीं लगता",
+        "यह केवल PNP में काम करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Voltage divider bias में emitter resistor द्वारा negative feedback मिलता है, जिससे operating point temperature variations के प्रति सबसे अधिक stable रहता है।"
     },
     {
-      "id": "transistors_pnp_q56",
-      "question": "यह numerical problem Transistors - PNP & NPN पर आधारित है:",
+      "id": "phy_transistors_pnp_npn_q56",
+      "question": "किसी amplifier circuit में emitter resistor RE लगाने का मुख्य उद्देश्य क्या है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Gain बढ़ाना",
+        "Thermal stability प्रदान करना (negative feedback)",
+        "Power consumption बढ़ाना",
+        "केवल circuit को पूरा करना"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "RE negative feedback प्रदान करता है - यदि IC बढ़ता है तो IE बढ़ता है, VE बढ़ता है, जिससे VBE कम होकर IB और IC को कम करता है, यह self-stabilizing mechanism है।"
     },
     {
-      "id": "transistors_pnp_q57",
-      "question": "Transistors - PNP & NPN का औद्योगिक महत्व क्या है?",
+      "id": "phy_transistors_pnp_npn_q57",
+      "question": "Transistor amplifier में bypass capacitor CE का क्या कार्य है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "DC को pass करना",
+        "Circuit को गर्म रखना",
+        "AC signal के लिए RE को short-circuit करना ताकि gain कम न हो",
+        "Input impedance बढ़ाना"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "CE, RE के parallel में लगाया जाता है ताकि AC signal के लिए RE bypass हो जाए (low impedance path), जिससे AC voltage gain कम नहीं होता जबकि DC stability बनी रहती है।"
     },
     {
-      "id": "transistors_pnp_q58",
-      "question": "'Transistors - PNP & NPN' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_transistors_pnp_npn_q58",
+      "question": "Coupling capacitors का transistor amplifier में क्या कार्य है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल resistance बढ़ाना",
+        "AC को block करना",
+        "दोनों DC और AC को block करना",
+        "DC को block करना और AC signal को pass करना"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Coupling capacitors DC bias को block करते हैं (जिससे एक stage का DC दूसरे stage को प्रभावित न करे) परंतु AC signal को आगे pass करने देते हैं।"
     },
     {
-      "id": "transistors_pnp_q59",
-      "question": "Transistors - PNP & NPN की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_transistors_pnp_npn_q59",
+      "question": "Class A amplifier में operating point कहाँ रखा जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Active region के मध्य में",
+        "Saturation पर",
+        "Cut-off पर",
+        "Load line से बाहर"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Class A amplifier में Q-point active region के मध्य में रखा जाता है जिससे पूरे input cycle के दौरान output distortion-free रहे, हालांकि efficiency कम (अधिकतम 25-50%) होती है।"
     },
     {
-      "id": "transistors_pnp_q60",
-      "question": "Transistors - PNP & NPN को कैसे लागू किया जाता है?",
+      "id": "phy_transistors_pnp_npn_q60",
+      "question": "किसी transistor में अगर VBE < 0.7V (silicon transistor) है, तो transistor किस state में होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Saturation में",
+        "Cut-off के करीब/OFF",
+        "Active region में",
+        "Breakdown में"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Silicon transistor के लिए emitter-base junction को forward conduction हेतु लगभग 0.7V की आवश्यकता होती है; इससे कम VBE पर transistor cut-off के करीब या OFF रहता है।"
     },
     {
-      "id": "transistors_pnp_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Transistors - PNP & NPN' के संदर्भ में:",
+      "id": "phy_transistors_pnp_npn_q61",
+      "question": "GATE स्तर: एक transistor circuit में VCC = 12V, RC = 2kΩ, और transistor active region में IC = 3mA पर operate कर रहा है। VCE का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "12V",
+        "8V",
+        "6V",
+        "4V"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "KVL से VCC = IC×RC + VCE ⟹ VCE = VCC - IC×RC = 12 - (3×10⁻³ × 2×10³) = 12 - 6 = 6V।"
     },
     {
-      "id": "transistors_pnp_q62",
-      "question": "यदि x = 5 है, तो Transistors - PNP & NPN का मान क्या होगा?",
+      "id": "phy_transistors_pnp_npn_q62",
+      "question": "Common emitter transistor amplifier को 180° phase shift वाला amplifier क्यों कहा जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Input और output signal में कोई phase shift नहीं होता",
+        "Phase shift 360° होता है",
+        "Phase shift 90° होता है",
+        "Output signal input के विपरीत phase में होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "CE amplifier में जब input signal बढ़ता है तो IB बढ़ता है, IC बढ़ता है, जिससे IC×RC पर voltage drop बढ़ता है और VCE (output) घटता है — इस प्रकार output, input के विपरीत phase (180° shift) में होता है।"
     },
     {
-      "id": "transistors_pnp_q63",
-      "question": "Transistors - PNP & NPN का practical application कहां होता है?",
+      "id": "phy_transistors_pnp_npn_q63",
+      "question": "Common base और common collector amplifiers में phase shift कितना होता है (input और output के बीच)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "180°",
+        "90°",
+        "0° (कोई phase shift नहीं)",
+        "270°"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Common base और common collector configurations में input और output signal same phase में होते हैं, अर्थात कोई phase inversion नहीं होता, जबकि केवल CE configuration में 180° phase shift होता है।"
     },
     {
-      "id": "transistors_pnp_q64",
-      "question": "'Transistors - PNP & NPN' की परिभाषा क्या है?",
+      "id": "phy_transistors_pnp_npn_q64",
+      "question": "Transistor को एक valve की तुलना में क्यों बेहतर माना जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह अधिक बिजली खपत करता है",
+        "छोटा आकार, कम power consumption, अधिक जीवनकाल और instant operation",
+        "यह केवल AC पर काम करता है",
+        "इसकी लागत अधिक है"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Transistor छोटा, हल्का, कम power consume करने वाला, अधिक reliable, instant-on (कोई heating time नहीं) और सस्ता होता है, जबकि vacuum tubes में filament heating time लगता है।"
     },
     {
-      "id": "transistors_pnp_q65",
-      "question": "Transistors - PNP & NPN की गणना करें:",
+      "id": "phy_transistors_pnp_npn_q65",
+      "question": "JEE स्तर: transistor में α = 0.99 है। यदि IB में 0.01 mA का परिवर्तन होता है, तो IC में कितना परिवर्तन होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.01 mA",
+        "0.9 mA",
+        "1 mA",
+        "0.99 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "β = α/(1-α) = 0.99/0.01 = 99। ΔIC = β × ΔIB = 99 × 0.01 mA = 0.99 mA। यह दर्शाता है कि छोटे base current परिवर्तन से collector current में बड़ा परिवर्तन होता है।"
     },
     {
-      "id": "transistors_pnp_q66",
-      "question": "Transistors - PNP & NPN का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_transistors_pnp_npn_q66",
+      "question": "Push-pull amplifier में सामान्यतः किस प्रकार के transistor जोड़े का उपयोग होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दो NPN transistors",
+        "दो PNP transistors",
+        "केवल एक transistor",
+        "एक NPN और एक PNP (complementary pair)"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Push-pull amplifiers (जैसे Class B) में एक NPN और एक PNP transistor की complementary pair का उपयोग होता है जो signal के positive और negative half cycles को अलग-अलग amplify करते हैं।"
     },
     {
-      "id": "transistors_pnp_q67",
-      "question": "'Transistors - PNP & NPN' के मुख्य characteristics क्या हैं?",
+      "id": "phy_transistors_pnp_npn_q67",
+      "question": "Darlington pair में दो transistors को जोड़ने का मुख्य उद्देश्य क्या है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Current gain कम करना",
+        "Voltage gain कम करना",
+        "बहुत उच्च current gain (β1×β2) प्राप्त करना",
+        "Circuit को सस्ता बनाना"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Darlington pair में दो transistors cascade में जुड़े होते हैं जिससे कुल current gain βtotal ≈ β1 × β2 प्राप्त होता है, जो बहुत उच्च amplification के लिए उपयोगी है।"
     },
     {
-      "id": "transistors_pnp_q68",
-      "question": "Transistors - PNP & NPN के लिए सूत्र क्या है?",
+      "id": "phy_transistors_pnp_npn_q68",
+      "question": "एक NPN transistor amplifier circuit में यदि base current अचानक बढ़ जाए, तो collector current पर क्या प्रभाव पड़ेगा (active region में)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "घटेगा",
+        "शून्य हो जाएगा",
+        "अपरिवर्तित रहेगा",
+        "बढ़ेगा (β गुना)"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Active region में IC = β × IB होता है, इसलिए base current बढ़ने से collector current भी proportionally (β गुना) बढ़ेगा, जो transistor की amplification property है।"
     },
     {
-      "id": "transistors_pnp_q69",
-      "question": "वास्तविक जीवन में Transistors - PNP & NPN का उदाहरण क्या है?",
+      "id": "phy_transistors_pnp_npn_q69",
+      "question": "GATE स्तर: एक transistor में saturation पर VCE(sat) = 0.2V और cut-off पर IC ≈ 0 है। यदि यह switch के रूप में काम कर रहा है और VCC = 5V, RC = 1kΩ है, तो saturation current लगभग कितना होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.2 mA",
+        "5 mA",
+        "4.8 mA",
+        "4 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "IC(sat) = (VCC - VCE(sat))/RC = (5 - 0.2)/1000 = 4.8/1000 = 4.8 mA। यह realistic saturation current है जो VCE(sat) को ध्यान में रखता है।"
     },
     {
-      "id": "transistors_pnp_q70",
-      "question": "यह किस प्रकार का Transistors - PNP & NPN है?",
+      "id": "phy_transistors_pnp_npn_q70",
+      "question": "Transistor की h-parameters में hfe क्या दर्शाता है (common emitter में)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Small-signal current gain (β)",
+        "Output admittance",
+        "Input resistance",
+        "Voltage feedback ratio"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "hfe (forward current transfer ratio) common emitter configuration का small-signal AC current gain है, जो β के बराबर होता है और transistor datasheets में महत्वपूर्ण parameter है।"
     },
     {
-      "id": "transistors_pnp_q71",
-      "question": "यह numerical problem Transistors - PNP & NPN पर आधारित है:",
+      "id": "phy_transistors_pnp_npn_q71",
+      "question": "Transistor में 'punch-through' या 'reach-through' effect कब होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Emitter current शून्य होने पर",
+        "Base current शून्य होने पर",
+        "अत्यधिक high collector voltage पर depletion region का base को पार करना",
+        "Normal operation में हमेशा"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Punch-through effect में उच्च reverse collector-base voltage पर depletion region इतना फैल जाता है कि यह emitter-base junction तक पहुँच जाता है, जिससे transistor की breakdown हो जाती है।"
     },
     {
-      "id": "transistors_pnp_q72",
-      "question": "Transistors - PNP & NPN का औद्योगिक महत्व क्या है?",
+      "id": "phy_transistors_pnp_npn_q72",
+      "question": "Transistor characteristics में 'knee voltage' किस region में महत्वपूर्ण है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cut-off region",
+        "सभी regions में समान महत्व",
+        "Breakdown region",
+        "Saturation region (active से saturation में transition)"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Knee voltage वह VCE value है जिसके नीचे transistor saturation region में प्रवेश करता है; इसके ऊपर IC लगभग constant (active region) रहता है।"
     },
     {
-      "id": "transistors_pnp_q73",
-      "question": "'Transistors - PNP & NPN' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_transistors_pnp_npn_q73",
+      "question": "JEE स्तर: एक CE amplifier में IC = 4mA, β = 100 है। इनपुट AC signal के लिए यदि transconductance gm = IC/VT (VT = 25mV) है, तो gm का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.16 A/V",
+        "0.16 mA/V",
+        "1.6 A/V",
+        "160 mA/V"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "gm = IC/VT = 4×10⁻³/25×10⁻³ = 0.16 A/V = 160 mA/V। यह transconductance small-signal model में voltage-to-current gain दर्शाता है।"
     },
     {
-      "id": "transistors_pnp_q74",
-      "question": "Transistors - PNP & NPN की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_transistors_pnp_npn_q74",
+      "question": "Transistor amplifier के frequency response में 'mid-frequency region' में gain कैसा रहता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Rapidly बदलता है",
+        "शून्य हो जाता है",
+        "लगभग constant (maximum) रहता है",
+        "केवल उच्च होता है फिर गिरता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Mid-frequency region में coupling/bypass capacitors का प्रभाव negligible होता है और parasitic capacitances भी प्रभावी नहीं होतीं, इसलिए gain लगभग constant और maximum रहता है।"
     },
     {
-      "id": "transistors_pnp_q75",
-      "question": "Transistors - PNP & NPN को कैसे लागू किया जाता है?",
+      "id": "phy_transistors_pnp_npn_q75",
+      "question": "एक transistor का उपयोग oscillator circuit में किस प्रकार होता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल rectification के लिए",
+        "Voltage regulation के लिए",
+        "केवल filtering के लिए",
+        "Positive feedback के साथ sustained oscillations उत्पन्न करने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Oscillator circuits में transistor amplifier के साथ positive feedback network (जैसे LC या RC) जोड़कर sustained periodic oscillations उत्पन्न की जाती हैं (जैसे Colpitts, Hartley oscillators)।"
     },
     {
-      "id": "transistors_pnp_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Transistors - PNP & NPN' के संदर्भ में:",
+      "id": "phy_transistors_pnp_npn_q76",
+      "question": "GATE स्तर: एक transistor circuit में base resistor RB = 100kΩ, VCC = 10V, VBE = 0.7V है। IB का मान क्या होगा (fixed bias circuit में)?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "93 µA",
+        "100 µA",
+        "70 µA",
+        "10.7 µA"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Fixed bias में IB = (VCC - VBE)/RB = (10 - 0.7)/100000 = 9.3/100000 = 93×10⁻⁶ A = 93 µA।"
     },
     {
-      "id": "transistors_pnp_q77",
-      "question": "यदि x = 5 है, तो Transistors - PNP & NPN का मान क्या होगा?",
+      "id": "phy_transistors_pnp_npn_q77",
+      "question": "पिछले प्रश्न में यदि β = 100 है, तो IC का मान क्या होगा?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "93 µA",
+        "93 mA",
+        "0.93 mA",
+        "9.3 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "IC = β × IB = 100 × 93 µA = 9300 µA = 9.3 mA। यह fixed bias circuit का collector current है।"
     },
     {
-      "id": "transistors_pnp_q78",
-      "question": "Transistors - PNP & NPN का practical application कहां होता है?",
+      "id": "phy_transistors_pnp_npn_q78",
+      "question": "Transistor amplifiers में 'stability factor' S किसे मापता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Voltage gain में परिवर्तन",
+        "IC में परिवर्तन का ICO (leakage current) में परिवर्तन के सापेक्ष माप (S = dIC/dICO)",
+        "Frequency response",
+        "Input impedance"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Stability factor S = dIC/dICO दर्शाता है कि leakage current में परिवर्तन के कारण collector current कितना बदलता है; कम S value बेहतर thermal stability दर्शाती है, voltage divider bias में S सबसे कम होता है।"
     },
     {
-      "id": "transistors_pnp_q79",
-      "question": "'Transistors - PNP & NPN' की परिभाषा क्या है?",
+      "id": "phy_transistors_pnp_npn_q79",
+      "question": "Transistor को integrated circuits (IC) में किस तकनीक से बनाया जाता है?",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Planar technology / photolithography द्वारा silicon wafer पर",
+        "केवल manual assembly से",
+        "लकड़ी से",
+        "केवल hand soldering से"
       ],
       "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Modern transistors planar technology का उपयोग करके photolithography, diffusion और doping प्रक्रियाओं द्वारा silicon wafer पर बनाए जाते हैं, जो lakhs की संख्या में एक chip पर fit होते हैं।"
     },
     {
-      "id": "transistors_pnp_q80",
-      "question": "Transistors - PNP & NPN की गणना करें:",
+      "id": "phy_transistors_pnp_npn_q80",
+      "question": "JEE Mains स्तर: एक transistor amplifier में β = 60, IE = 6.1 mA है। IC और IB दोनों ज्ञात करें।",
       "options": [
-        "विकल्प A: Transistors - PNP & NPN से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "IC = 6.1 mA, IB = 0 mA",
+        "IC = 5.9 mA, IB = 0.2 mA",
+        "IC = 6 mA, IB = 0.1 mA",
+        "IC = 5 mA, IB = 1.1 mA"
       ],
-      "correctIndex": 0,
-      "explanation": "Transistors - PNP & NPN के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "α = β/(1+β) = 60/61 ≈ 0.9836। IC = α×IE = 0.9836×6.1 ≈ 6 mA। IB = IE - IC = 6.1 - 6 = 0.1 mA। सत्यापन: β = IC/IB = 6/0.1 = 60, जो दिए गए β से मेल खाता है।"
     }
   ]
 }

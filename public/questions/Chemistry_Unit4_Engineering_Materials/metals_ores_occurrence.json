@@ -21,23 +21,23 @@
       "question": "Native metals ka matlab kya hota hai aur kaun sa element native state mein commonly milta hai?",
       "options": [
         "Metals jo combined state mein milte hain; Gold native state mein milta hai",
-        "Metals jo elemental form mein milte hain; Gold native state mein commonly milta hai",
         "Metals jo ore ke andari locked hote hain; Iron native state mein milta hai",
+        "Metals jo elemental form mein milte hain; Gold native state mein commonly milta hai",
         "Metals jo gangue se mixed hote hain; Copper native state mein milta hai"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Native metals wo hote hain jo pure elemental form mein naturally occur karte hain. Gold (Au) sabse common native metal hai kyunki ye chemically unreactive hai aur generally compounds mein nahi banta. Silver (Ag), Platinum (Pt), aur Copper (Cu) bhi native state mein mil sakte hain, lekin Gold sabse common hai. Option A galat hai kyunki native ka matlab elemental form hota hai, combined nahi. Option C aur D galat hain kyunki Iron aur Copper usually combined form mein occur karte hain."
     },
     {
       "id": "chem_metals_ores_occurrence_q3",
       "question": "Gangue kya hota hai aur ore mein kyon present hota hai?",
       "options": [
-        "Gangue useful metal-containing mineral hai jo ore mein present hota hai",
         "Gangue useless rocky material hai jo metal minerals ke saath ore mein present hota hai",
+        "Gangue useful metal-containing mineral hai jo ore mein present hota hai",
         "Gangue ek type ka ore hai jo only metals deta hai",
         "Gangue extraction process mein add kiya jaata hai"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Gangue useless, rocky, non-metallic material hoti hai jo metal-containing minerals ke saath ore deposits mein naturally present rehti hai. Ore mein gangue naturally mixed hota hai kyunki metal deposits earth ke andaar sedimentary layers se form hote hain aur surrounding rock material ke saath mixed hote hain. Extraction process mein gangue ko mineral concentrate se alag karna padta hai. Option A galat hai kyunki gangue useless hota hai. Option C galat hai kyunki gangue metal nahi deta. Option D galat hai kyunki gangue naturally present rehta hai, added nahi hota."
     },
     {
@@ -56,24 +56,24 @@
       "id": "chem_metals_ores_occurrence_q5",
       "question": "Bauxite ore ke kya constituents hote hain?",
       "options": [
-        "Al2O3.2H2O, Fe2O3, aur TiO2",
         "Al2O3.3H2O, SiO2, aur Fe2O3",
+        "Al2O3.2H2O, Fe2O3, aur TiO2",
         "Pure Al2O3 without any impurities",
         "Al(OH)3 aur AlOOH"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Bauxite ek hydrous aluminum oxide ore hai jisme main constituent Al2O3.2H2O (diaspore) hota hai, sometimes Al2O3.3H2O (gibbsite) bhi hota hai. Lekin bauxite mein iron oxide (Fe2O3) aur titanium oxide (TiO2) bhi impurities ke roop mein present hote hain jo extraction ke during remove kiye jaate hain. Option B mein SiO2 bauxite mein typically nahi hota in major amounts. Option C galat hai kyunki bauxite ore impurities ke saath hota hai. Option D mein ye aluminum hydroxides hain jo bauxite mein present ho sakti hain lekin ye bauxite ke main definition nahi deta."
     },
     {
       "id": "chem_metals_ores_occurrence_q6",
       "question": "Magnetic separation method kis ore ko concentrate karne ke liye suitable hai?",
       "options": [
-        "Magnetite (Fe3O4) aur ilmenite (FeTiO3)",
-        "Chalcopyrite aur chalcocite",
         "Haematite aur limonite",
+        "Chalcopyrite aur chalcocite",
+        "Magnetite (Fe3O4) aur ilmenite (FeTiO3)",
         "Bauxite aur corundum"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Magnetic separation method ores ke liye use hota hai jo magnetic properties rakhte hain. Magnetite (Fe3O4) ek strongly magnetic ore hai aur easily separated ho sakta hai using magnetic field. Ilmenite (FeTiO2) bhi somewhat magnetic properties rakhta hai. Ye method ore particles ko strong magnetic field mein pass karte hain - magnetic particles attract hote hain aur non-magnetic gangue alag ho jaati hai. Option B (sulfide ores) ko magnetic separation se concentrate nahi kiya ja sakta. Option C (oxide ores) ko sometimes use kiya ja sakta hai lekin sirf magnetite aur ilmenite primary candidates hain. Option D galat hai."
     },
     {
@@ -81,11 +81,11 @@
       "question": "Roasting process ka matlab kya hota hai aur kaunse ores ko roast kiya jaata hai?",
       "options": [
         "Ore ko moisture nikalne ke liye heat karna; sirf oxide ores ke liye",
-        "Sulfide aur carbonate ores ko high temperature par oxygen ke presence mein heat karna; sulfides ko oxides mein convert karna",
+        "Ore ko directly melting point tak heat karna; smelting process",
         "Ore ko water se treat karna; chemical conversion ke liye",
-        "Ore ko directly melting point tak heat karna; smelting process"
+        "Sulfide aur carbonate ores ko high temperature par oxygen ke presence mein heat karna; sulfides ko oxides mein convert karna"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Roasting ek pyrometallurgical process hai jisme sulfide aur carbonate ores ko high temperature (typically 600-900°C) par oxygen ke presence (air) mein heat kiya jaata hai. Sulfide ores mein: 2CuFeS2 + O2 → Cu2S + 2FeS + SO2 (partial roasting) ya 4CuFeS2 + 11O2 → 2Cu2S + 2FeO + 8SO2. Carbonate ores: CaCO3 → CaO + CO2. Roasting ke baad material porous ban jaata hai aur further reduction ke liye suitable. Option A galat hai kyunki roasting oxidation process hai, sirf drying nahi. Option C galat hai kyunki ye heating + oxidation combined hai. Option D galat hai kyunki smelting complete extraction process hai, roasting ek step hai."
     },
     {
@@ -93,11 +93,11 @@
       "question": "Haematite ore ka chemical formula kya hota hai aur ye kis metal ka important ore hai?",
       "options": [
         "FeS2; Iron",
-        "Fe2O3; Iron",
         "Fe3O4; Iron aur Copper both",
+        "Fe2O3; Iron",
         "CuFeS2; Copper"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Haematite Fe2O3 hota hai aur ye iron (Fe) ka sabse important ore hai. Ye red-colored mineral hai jo terrestrial deposits mein commonly milta hai. Fe2O3 mein iron +3 oxidation state mein hota hai. Blast furnace mein reduction process mein ye carbon monoxide ke through reduce hota hai: Fe2O3 + 3CO → 2Fe + 3CO2. Option A (FeS2) pyrite hai jo sulfide ore hai. Option C (Fe3O4) magnetite hai jo bhi iron ore hai lekin Fe2O3 jaisa common nahi. Option D (CuFeS2) chalcopyrite hai jo copper ore hai, iron ore nahi."
     },
     {
@@ -117,11 +117,11 @@
       "question": "Chalcopyrite ore ke liye extraction process mein pehle kaun sa step important hota hai?",
       "options": [
         "Direct reduction without any preprocessing",
-        "Roasting followed by smelting to form copper matte",
+        "Leaching with concentrated sulfuric acid directly",
         "Magnetic separation to remove impurities",
-        "Leaching with concentrated sulfuric acid directly"
+        "Roasting followed by smelting to form copper matte"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Chalcopyrite (CuFeS2) extraction mein pehle roasting important hai. Roasting ke during: 2CuFeS2 + O2 → Cu2S + 2FeS + SO2. Isme SO2 gas escape hota hai aur CuFeS2 partially oxidize hota hai. Phir smelting (heating without air) karte hain jisme Cu2S aur FeS melt hote hain aur copper matte form hota hai jo Cu2S aur FeS ka mixture hota hai. Phir FeS ko oxidize karte hain aur slag remove karte hain. Finally blister copper aur pure copper obtain hota hai. Direct reduction nahi kiya ja sakta sulfide ores ko. Magnetic separation copper ores ke liye suitable nahi. Concentrated H2SO4 leaching copper ke liye commonly nahi use hota."
     },
     {
@@ -140,12 +140,12 @@
       "id": "chem_metals_ores_occurrence_q12",
       "question": "Slag kya hota hai aur iski composition kaunsi hoti hai iron smelting mein?",
       "options": [
-        "Pure iron compound jisse metal extract hota hai",
         "Gangue + flux ko reaction se ban ne wala low melting point composite; mainly CaSiO3, FeO, MnO",
+        "Pure iron compound jisse metal extract hota hai",
         "Unreacted ore remaining after smelting",
         "A byproduct of roasting process"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Slag ek low melting point composite hota hai jo gangue (SiO2) aur flux (CaCO3) ke reaction se form hota hai smelting mein. Iron smelting mein slag ka composition mainly calcium silicate (CaSiO3) hota hai + some iron oxide (FeO) aur manganese oxide (MnO) + alumina (Al2O3) from gangue. Slag melted metal se alag separate ho jaata hai kyunki slag lighter aur less dense hota hai. Slag construction materials mein use hota hai. Option A galat hai kyunki slag metal nahi hai. Option C galat hai kyunki slag flux + gangue reaction product hai, unreacted ore nahi. Option D galat hai kyunki slag smelting product hai, roasting nahi."
     },
     {
@@ -153,11 +153,11 @@
       "question": "Ellingham diagram ka use metallurgy mein kis cheez ke liye hota hai?",
       "options": [
         "Temperature aur pressure relationship determine karne ke liye",
-        "Reduction feasibility determine karne ke liye - kaunsi reducing agent suitable hai",
         "Ore ki purity check karne ke liye",
+        "Reduction feasibility determine karne ke liye - kaunsi reducing agent suitable hai",
         "Metal ki hardness determine karne ke liye"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Ellingham diagram ek graphical representation hai jisme Gibbs free energy change (ΔG) ko temperature ke against plot kiya jaata hai metal oxides aur reducing agents (CO, H2, C) ke liye. Ye diagram predict karta hai ki kaunsi reducing agent suitable hai kaunse metal oxide ko reduce karne ke liye aur kis temperature par. Lower line wale reducing agent ko prefer karte hain kyunki iska ΔG negative aur lower hota hai higher temperatures par. Example: carbon (C) kar sakta hai most oxides ko reduce, lekin high temperature chahiye. Hydrogen suitable hai copper aur silver oxides ke liye. Option A galat hai - Ellingham diagram temperature per ΔG dependent hai, pressure nahi. Option C aur D galat hain kyunki Ellingham thermodynamics mein feasibility ke liye use hota hai, purity ya mechanical properties nahi."
     },
     {
@@ -165,11 +165,11 @@
       "question": "Hall-Heroult process kaunse metal ke extraction mein use hota hai aur ye process kya karta hai?",
       "options": [
         "Iron extraction; carbon ko reducing agent ke roop mein use karte hain",
-        "Copper extraction; thermal reduction process",
         "Aluminum extraction; molten salt electrolysis karte hain",
+        "Copper extraction; thermal reduction process",
         "Zinc extraction; roasting + smelting process"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Hall-Heroult process aluminum (Al) ke extraction mein use hota hai. Process mein purified alumina (Al2O3) ko molten cryolite (Na3AlF6) mein dissolve karte hain (cryolite melting point ko reduce karta hai). Phir direct current pass karte hain - Al2O3 ionize hota hai aur cathode par aluminum metal reduce hota hai: Al3+ + 3e- → Al. Anode par oxygen release hota hai: 2O2- → O2 + 4e-. Ye process electrical energy intensive hai lekin only practical way hai aluminum ko extract karne ka kyunki thermal reduction se aluminum nahi ban sakta (carbon se less reactive nahi hai aluminum). Option A galat hai - iron blast furnace mein extract hota hai. Option B aur D galat hain - ye thermal processes hain."
     },
     {
@@ -189,11 +189,11 @@
       "question": "Native copper ore se copper ko extract karne mein kaun si extraction method most suitable hai?",
       "options": [
         "Roasting followed by smelting",
-        "Direct leaching in dilute acid",
         "Mechanical concentration aur simple melting",
+        "Direct leaching in dilute acid",
         "Hall-Heroult process"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Native copper elemental form mein hota hai (Cu metal directly), isliye extraction process simple hai. Ore mein copper particles gangue mein mixed hote hain. Mechanical concentration (gravity separation ya flotation) se copper particles alag karte hain, phir melting se pure copper obtain hota hai. Roasting + smelting sulfide ores ke liye suitable hai, native copper ke liye unnecessary hai. Leaching mein copper compounds dissolve honge par native copper nahi. Hall-Heroult sirf aluminum ke liye hai. Native copper mining mein copper percentages high hote hain so mechanical recovery economical hota hai."
     },
     {
@@ -201,11 +201,11 @@
       "question": "Aluminum extraction mein bauxite ore ko NaOH se treat karne ka purpose kya hota hai?",
       "options": [
         "Iron oxide impurities ko NaOH soluble form mein convert karna",
-        "Aluminum oxide ko sodium aluminate solution mein convert karna; Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4",
+        "Temperature ko control karna",
         "SiO2 gangue ko remove karna",
-        "Temperature ko control karna"
+        "Aluminum oxide ko sodium aluminate solution mein convert karna; Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Bauxite ore mein Al2O3 main constituent hai lekin Fe2O3 aur TiO2 impurities bhi hote hain. Bayer's process mein bauxite ore ko concentrated NaOH solution mein treat karte hain. Al2O3 amphoteric oxide hai so ye NaOH mein dissolve hota hai: Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4 (sodium aluminate solution). Fe2O3 aur TiO2 basic oxides hain to NaOH mein soluble nahi hote so ye residue ke roop mein filter se alag ho jaate hain. Phir aluminum hydroxide ko precipitate karte hain dilute acid se aur heat karte hain Al2O3 get karne ke liye. Option A partial hai lekin main process aluminum ko solubilize karna hai. Option C aur D galat hain."
     },
     {
@@ -237,11 +237,11 @@
       "question": "Iron extraction mein 100 kg Fe2O3 ore se kaunti quantity pure iron produce hoga? (Fe = 56, O = 16)",
       "options": [
         "56 kg",
-        "35 kg",
         "70 kg",
+        "35 kg",
         "140 kg"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Step 1: Fe2O3 molar mass = 2(56) + 3(16) = 112 + 48 = 160 g/mol\n\nStep 2: Reduction reaction: Fe2O3 + 3CO → 2Fe + 3CO2\n\nFrom molar ratio: 1 mol Fe2O3 produces 2 mol Fe\n\nStep 3: 160g Fe2O3 produces 2(56) = 112g Fe\n\nStep 4: 100,000g Fe2O3 produces = (100,000 / 160) × 112 = 625 × 112 = 70,000g = 70 kg Fe\n\nAlternatively: 100 kg Fe2O3 mein Fe% = (112/160) × 100 = 70%\n\nPure Fe content = 100 × 0.70 = 70 kg\n\nOption A (56 kg) ek mol atomic mass, incorrect. Option B (35 kg) half. Option D (140 kg) 2 times, overestimate."
     },
     {
@@ -262,10 +262,10 @@
       "options": [
         "FeO.Fe2O3.4H2O; hydrated iron oxide",
         "Fe3O4 with moisture",
-        "Fe2O3.3H2O; hydrated ferric oxide",
-        "Pure Fe2O3"
+        "Pure Fe2O3",
+        "Fe2O3.3H2O; hydrated ferric oxide"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Limonite Fe2O3.3H2O hota hai, ek hydrated iron oxide ore. Ye weathering process se form hota hai when iron-rich minerals atmospheric oxygen aur water ke saath react karte hain. Limonite typically brown-yellow colored hota hai aur earthy appearance rakhta hai. Extraction mein limonite ko pehle dehydrate karte hain roasting se: 2Fe2O3.3H2O + heat → 2Fe2O3 + 3H2O. Phir standard iron reduction process use hota hai. Option A goethite-type structure hai jo slightly different composition. Option B (Fe3O4) magnetite hai jo different ore. Option D pure form nahi hota limonite, hydration essential hai."
     },
     {
@@ -285,23 +285,23 @@
       "question": "Gravity separation method kis principle par based hota hai?",
       "options": [
         "Magnetic properties difference",
-        "Particle size differences",
         "Density differences; ore minerals higher density ke hote hain compared to gangue",
+        "Particle size differences",
         "Electrical conductivity differences"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Gravity separation method density differences par based hota hai. Principle ye hai ki ore minerals (metals compounds) generally gangue rock minerals se heavier aur denser hote hain. Ye method pani ya air current use karta hai - ore particles settle down faster kyunki higher density, while lighter gangue particles float or remain suspended. Jig separation aur shaking table gravity separation ke examples hain. Specific gravity difference requirement is typically >2.5 between ore aur gangue for effective separation. Option A magnetic principle related nahi. Option B particle size separate method hai (screening). Option D electrostatic principle."
     },
     {
       "id": "chem_metals_ores_occurrence_q25",
       "question": "Copper ke sabse rich aur commonly mined ore kaun sa hai?",
       "options": [
-        "Malachite (CuCO3.Cu(OH)2)",
         "Chalcopyrite (CuFeS2)",
+        "Malachite (CuCO3.Cu(OH)2)",
         "Native copper",
         "Azurite"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Chalcopyrite (CuFeS2) sabse common aur economically important copper ore hai. Ye sulfide ore ~1-2% copper content rakhta hai aur worldwide distributed hai. Ye yellow-colored mineral hai jise brass color bhi kehte hain. Industrial extraction mein chalcopyrite roasting → smelting → copper matte → refining process follow karte hain. Malachite secondary ore hai jo weathered deposits mein milta hai but less abundant. Native copper pure metal form hai lekin rare deposits mein milta hai, mining economical nahi. Azurite Cu3(CO3)2(OH)2 another secondary ore hai. Chalcopyrite ke percentages globally 80% copper mining provide karta hai."
     },
     {
@@ -321,23 +321,23 @@
       "question": "Refining process ka purpose kya hota hai aur kaun sa method most common hai?",
       "options": [
         "Ore ko concentrate karna",
-        "Smelted impure metal ko pure form mein convert karna; electrolytic refining commonly use hota hai",
+        "Metal ka hardness increase karna",
         "Metal ke crystal structure ko improve karna",
-        "Metal ka hardness increase karna"
+        "Smelted impure metal ko pure form mein convert karna; electrolytic refining commonly use hota hai"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Refining smelting process ke baad kiya jaata hai. Smelting se crude/blister metal milta hai jo impurities contain karta hai. Refining se pure metal (99.9% pure or higher) obtain hota hai. Electrolytic refining most common method hai specially copper ke liye. Electrolytic refining mein crude metal ko anode banate hain, pure metal cathode par deposit hota hai, aur impurities anode mud mein settle hote hain. Other refining methods: poling (wooden stake introduce in molten metal), cupellation (precious metals), etc. Option A ore concentration step early in process. Option C aur D mechanical properties related nahi directly refining se."
     },
     {
       "id": "chem_metals_ores_occurrence_q28",
       "question": "Hydraulic washing method kis ore concentration ke liye suitable hota hai?",
       "options": [
-        "Sulfide ore concentration",
         "Heavy minerals separation like tin, gold from lighter sand aur clay",
+        "Sulfide ore concentration",
         "Oxide ore concentration",
         "Bauxite beneficiation"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Hydraulic washing ya gravity washing method large density differences wale ore mein use hota hai, specifically heavy mineral concentration ke liye. Water stream use karte hain - heavy ore particles settle down fast kyunki gravity, light waste materials wash away ho jaate hain. Tin (cassiterite SnO2), gold, aur iron ore concentrate karne mein ye method use hota hai. Sand aur clay lighter hote hain so water se easy wash away. Method simple aur economical hai. Sulfide ore flotation method se better handled. Oxide ores gravity separation ya magnetic separation se. Bauxite crushing + washing process use hota hai. Hydraulic washing specifically heavy minerals (high density) ke liye effective."
     },
     {
@@ -345,23 +345,23 @@
       "question": "Blast furnace mein limestone ka role kya hota hai?",
       "options": [
         "Reducing agent ke roop mein work karta hai",
-        "Temperature decrease karta hai",
         "Flux ke roop mein gangue ko slag form mein convert karta hai",
+        "Temperature decrease karta hai",
         "Iron ore ko roast karta hai"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Limestone (CaCO3) flux ke roop mein blast furnace mein add hota hai. Limestone high temperature par decompose hota hai: CaCO3 → CaO + CO2. CaO (quicklime) gangue (mainly SiO2) ke saath react karta hai slag form karte hain: SiO2 + CaO → CaSiO3. Slag low melting point composite hota hai jo easily molten metal se separate hota hai. Slag melted form mein top pe float karta hai aur remove kiya jaata hai. Limestone ek economical flux hai commonly used. Option A galat - limestone reducing agent nahi. Option B ye temperature decrease nahi karta. Option D smelting furnace ka job hai, limestone slag form karne ke liye add kiya jaata hai."
     },
     {
       "id": "chem_metals_ores_occurrence_q30",
       "question": "Magnetite ore ka chemical formula aur ye kis desh mein abundantly found hota hai?",
       "options": [
-        "Fe3O4; Sweden aur India",
+        "Fe2O3.2H2O; Australia primarily",
         "Fe2O3; Brazil primarily",
         "FeO; China primarily",
-        "Fe2O3.2H2O; Australia primarily"
+        "Fe3O4; Sweden aur India"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Magnetite Fe3O4 hota hai, ek magnetic iron oxide ore. Ye strongly magnetic properties rakhta hai. Fe3O4 ko FeO.Fe2O3 bhi write kar sakte hain. Magnetite black colored mineral hai aur extraction process mein similarly handled jaata hai haematite. Sweden aur India major magnetite producers hain. India mein Chhattisgarh, Jharkhand major deposits hain. Magnetite lower iron content contain karta hai (72% Fe) compared to haematite Fe2O3 (70% Fe) lekin its magnetic property magnetic separation ke liye advantage hai. Option B (Fe2O3) haematite, mainly Brazil. Option C (FeO) wustite ek unstable form. Option D hydrated form nahi."
     },
     {
@@ -369,11 +369,11 @@
       "question": "Copper extraction mein slag ka composition kaunsa hota hai? (Smelting step mein)",
       "options": [
         "Pure copper oxide",
-        "Iron oxides + silicates (FeO, FeSiO3, etc.)",
+        "Unreacted copper ore",
         "Only limestone compounds",
-        "Unreacted copper ore"
+        "Iron oxides + silicates (FeO, FeSiO3, etc.)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Copper smelting mein slag iron oxides + silicates + other gangue components contain karta hai. Chalcopyrite (CuFeS2) mein iron bhi present hai. Roasting partial oxidation karta hai, smelting complete oxidation. Fe-containing compounds slag mein end up ho jaate hain: FeO, FeSiO3, Fe2SiO4, etc. Limestone flux add karte hain so CaSiO3 bhi slag mein hota hai. Slag molten form mein metal se lighter hota hai so separation easy. Slag cooling ke baad solid form leta hai aur construction materials mein use hota hai. Option A pure copper oxide slag main part nahi - copper pehle separate ho jaata. Option C limestone ek component hai but sirf nahi. Option D unreacted ore concentrate se hona chahiye normally."
     },
     {
@@ -394,22 +394,22 @@
       "options": [
         "32 g",
         "40.96 g",
-        "55.6 g",
-        "64 g"
+        "64 g",
+        "55.6 g"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Step 1: CuFeS2 molar mass = 64 + 56 + 2(32) = 64 + 56 + 64 = 184 g/mol\n\nStep 2: CuFeS2 mein Cu content = (64/184) × 100 = 34.78%\n\nStep 3: 200g chalcopyrite mein Cu = 200 × 0.3478 = 69.56 g\n\nStep 4: 80% recovery ke saath = 69.56 × 0.80 = 55.65 g ≈ 55.6 g\n\nAlternatively: (64/184) × 200 × 0.80 = (64 × 200 × 0.80)/184 = 10,240/184 = 55.65 g\n\nOption A (32 g) half. Option B different recovery. Option D pure formula mass."
     },
     {
       "id": "chem_metals_ores_occurrence_q34",
       "question": "Cassiterite ore ka chemical formula aur ye tin ka ore hai ya zinc ka?",
       "options": [
-        "SnO2; tin ore",
+        "WO3; tungsten ore",
         "ZnS; zinc ore",
         "PbS; lead ore",
-        "WO3; tungsten ore"
+        "SnO2; tin ore"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Cassiterite SnO2 hai, tin (Sn) ka most important ore. Ye brown/black colored mineral hai jise 'tinstone' bhi kehte hain. Cassiterite oxide form mein tin contain karta hai. Extraction mein roasting kar ke smelting karte hain carbon/coke ke saath: SnO2 + 2C → Sn + 2CO. Tin extraction historically important tha. Option B (ZnS) sphalerite hai, zinc ore. Option C (PbS) galena hai, lead ore. Option D (WO3) wolframite/tungstenite range mein hai, tungsten ore. Cassiterite specifically tin ore hai."
     },
     {
@@ -417,23 +417,23 @@
       "question": "Copper matte kya hota hai aur ye copper extraction ke kis stage par form hota hai?",
       "options": [
         "Pure copper metal final product",
-        "Smelting ke baad form hone wala Cu2S + FeS mixture jo further refining need karta hai",
+        "Slag component",
         "Ore concentrate from flotation",
-        "Slag component"
+        "Smelting ke baad form hone wala Cu2S + FeS mixture jo further refining need karta hai"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Copper matte ek intermediate product hota hai smelting process ke stage par. Chalcopyrite smelting reaction partially oxidize hota hai: 2CuFeS2 + O2 → Cu2S + 2FeS + SO2. Ye Cu2S + FeS mixture copper matte kehlaata hai. Matte melted form mein smelting furnace se flow karta hai - ye slag se heavier hota hai bottom mein collect hota hai. Phir copper matte ko further processing ke liye convert furnace or anode furnace mein daale jate hain jahan FeS oxidize hota hai: 2FeS + 3O2 → 2FeO + 2SO2. Slag form hota hai aur blister copper (~99% pure) final product hota hai. Option A pure copper refining ke baad. Option C concentrate early stage. Option D slag product."
     },
     {
       "id": "chem_metals_ores_occurrence_q36",
       "question": "Dolomite ore aur limestone ore mein main difference kya hota hai?",
       "options": [
-        "Dolomite CaCO3 aur limestone MgCO3 hota hai",
         "Limestone CaCO3 aur dolomite CaMg(CO3)2 hota hai",
+        "Dolomite CaCO3 aur limestone MgCO3 hota hai",
         "Dolomite sirf magnesium provide karta hai",
         "Limestone aur dolomite completely different compositions hain, zinc aur copper contain karte hain"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Limestone CaCO3 hai aur dolomite CaMg(CO3)2 (calcium magnesium carbonate) hai. Dolomite mein magnesium ek part of structure hai jab ki limestone pure calcium carbonate. Both flux use karte hain smelting mein. Dolomite higher melting point rakhta hai limestone se. Uses mein differentiate hota hai based on requirement. Option A reverse composition. Option C dolomite magnesium provide karta hai but ye sirf unique feature nahi. Option D galat."
     },
     {
@@ -441,11 +441,11 @@
       "question": "Copper ke oksidized ores aur sulfide ores extract karne mein kaun sa common extraction method use hota hai dono ke liye?",
       "options": [
         "Roasting + smelting for both",
-        "Leaching suitable hai oxide ores ke liye, roasting + smelting sulfide ke liye",
+        "Hall-Heroult process for both",
         "Direct reduction for oxide, flotation concentration for sulfides",
-        "Hall-Heroult process for both"
+        "Leaching suitable hai oxide ores ke liye, roasting + smelting sulfide ke liye"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Copper oxide ores (malachite, azurite, cuprite) ko generally leaching process se handle karte hain. Dilute sulfuric acid mein treat karte hain - copper dissolve hota hai: CuCO3 + H2SO4 → CuSO4 + H2O + CO2. Phir electrowinning se pure copper obtain. Sulfide ores (chalcopyrite, chalcocite) ko roasting + smelting process need hai kyunki direct leaching sulfides ko select karna mushkil hota. Oxide ores leaching se cost-effective. Option A dono ke liye same process wrong. Option C direct reduction + flotation specific steps hain. Option D Hall-Heroult sirf aluminum ke liye."
     },
     {
@@ -453,11 +453,11 @@
       "question": "Native metals ke extraction mein major challenges kaun si hoti hain aur kaunsa metal native state mein significant quantity mein occur karta hai?",
       "options": [
         "High cost; Iron major native metal",
-        "Few native metal deposits exist widely; Gold is major native metal deposits mein",
+        "Environmental concerns only; Silver mining primary",
         "No significant challenges; All metals available as native forms",
-        "Environmental concerns only; Silver mining primary"
+        "Few native metal deposits exist widely; Gold is major native metal deposits mein"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Native metals relatively rare hote hain geological timescale par. Gold most common native metal hai jo economically important quantities mein occur karta hai, especially placer deposits mein. Silver bhi sometimes native occur karta hai but less common. Copper native form mein limited quantities mein milta hai. Challenge ye hai ki native metal deposits geographically limited hote hain aur concentrated deposits rare hote hain. Finding native metal-rich deposits costly exploration require karta hai. Lekin extraction process simple hota hai (mechanical concentration + melting) compared to compound ores. Option A iron mostly compounds mein. Option C deposits widespread nahi. Option D silver native mostly nahi, mostly compounds."
     },
     {
@@ -465,11 +465,11 @@
       "question": "Taconite ore aur traditional haematite ore extraction mein processing differences kaun se hain?",
       "options": [
         "Taconite pure Fe2O3 hota hai; haematite mixture",
-        "Taconite banded iron formation hai low iron content (25-35%) with high silica; magnetic concentration + sintering required",
+        "Dono same process se handle karte hain",
         "Taconite direct smelting mein use hota hai; haematite nahi",
-        "Dono same process se handle karte hain"
+        "Taconite banded iron formation hai low iron content (25-35%) with high silica; magnetic concentration + sintering required"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Taconite banded iron formation (BIF) hai jo low iron percentage (25-35% Fe) contain karta hai, high silica content ke saath. Traditional haematite direct smelting ke liye ready hota hai. Taconite ke liye first concentration step necessary hai: magnetic concentration (magnetite/Fe3O4 separation) followed by sintering (agglomeration) to create suitable feed for blast furnace. Sintering process mein concentrate + flux heat karte hain sub-melting temperatures par bonded pellets form karte hain jo furnace mein better permeability aur efficiency provide karte. Taconite mining mein extra processing costs hote hain lekin large reserves available hain (Minnesota, Canada). Option A taconite pure nahi. Option C dono smelting need karta hai. Option D processing different hoti hai."
     },
     {
@@ -488,48 +488,48 @@
       "id": "chem_metals_ores_occurrence_q41",
       "question": "Sinter plant का purpose क्या है और sintering से क्या लाभ होते हैं?",
       "options": [
-        "Ore को roast करना only",
         "Concentrate को agglomerate करना aur moisture remove करना; improved furnace performance",
+        "Ore को roast करना only",
         "Metal को refine करना",
         "Slag को form करना"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Sintering ek agglomeration process है जहां fine concentrate particles को heat करते हैं limestone/flux के साथ। Sintering से बड़े, पोरस pellets बनते हैं। लाभ: (1) Fine ore का efficient use - fine particles furnace में segregation cause करते हैं, sintering से हल (2) Improved permeability - gas flow better होती है furnace में (3) Moisture removal (4) Partial reduction starts (5) Better handling/transportation। Sintered pellets ~50-70% Fe होते हैं, suitable furnace feed। Option A sinter different process। Option C refining separate। Option D slag smelting में form।"
     },
     {
       "id": "chem_metals_ores_occurrence_q42",
       "question": "स्पेलेराइट (sphalerite) ore किस metal का है और इसका formula क्या?",
       "options": [
-        "ZnS; zinc ore",
         "PbS; lead ore",
+        "ZnS; zinc ore",
         "CuFeS2; copper ore",
         "FeAsS; iron-arsenic ore"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Sphalerite ZnS है, zinc का most important ore। Ye zinc sulfide है जो often copper, iron, arsenic impurities contain करता है। Sphalerite black/brown colored है। Extraction में roasting से zinc oxide बनता है: 2ZnS + 3O2 → 2ZnO + 2SO2। Phir reduction: ZnO + C → Zn + CO high temperature पर। Option B (PbS) galena है, lead ore। Option C (CuFeS2) chalcopyrite है। Option D FeAsS arsenopyrite है।"
     },
     {
       "id": "chem_metals_ores_occurrence_q43",
       "question": "Lead ore (galena) का chemistry formula और extraction का main step कौन सा है?",
       "options": [
-        "PbO; direct reduction",
         "PbS (galena); roasting करके PbO बनाना phir carbon से reduce करना",
+        "PbO; direct reduction",
         "PbCO3; acid leaching",
         "Pb metal मिश्रण"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Galena PbS है, lead का primary ore। Extraction process: पहले roasting - 2PbS + 3O2 → 2PbO + 2SO2 (sulfide को oxide में convert)। फिर reduction - 2PbO + C → 2Pb + CO2। Lead smelting में slag formation होता है और lead heavy होने से नीचे जमा होता है। Lead refining electrochemical methods से किए जाते हैं। Galena अक्सर silver impurities भी रखता है जो silver recovery के लिए important है। Option A pure PbO starting material नहीं। Option C लीच नहीं होता। Option D final form है, ore नहीं।"
     },
     {
       "id": "chem_metals_ores_occurrence_q44",
       "question": "Nickel ore (pentlandite) का composition क्या है?",
       "options": [
-        "(Fe, Ni)9S8; iron-nickel sulfide",
+        "Pure Ni metal",
         "NiO; nickel oxide",
         "Ni2SiO4; nickel silicate",
-        "Pure Ni metal"
+        "(Fe, Ni)9S8; iron-nickel sulfide"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Pentlandite (Fe, Ni)9S8 है, nickel का most important ore। Ye iron-nickel sulfide है। Pentlandite अक्सर pyrrhotite (Fe1-xS) के साथ associated होता है। Extraction में flotation से concentrate करते हैं, फिर roasting से Ni aur Fe oxides बनते हैं, फिर leaching aur electrowinning। Nickel modern technology में important है (stainless steel, batteries)। Option B NiO oxide है possible lekin pentlandite primary है। Option C laterite ore में यह form मिल सकता है। Option D final product है।"
     },
     {
@@ -549,11 +549,11 @@
       "question": "Placer deposits क्या होते हैं और कौन सी metals placer mining से extract होती हैं?",
       "options": [
         "Ore veins in rock formations; all metals",
-        "Unconsolidated sediments में heavy minerals concentrated; gold, tin, diamonds, platinum",
         "Deep subsurface deposits; iron, copper only",
+        "Unconsolidated sediments में heavy minerals concentrated; gold, tin, diamonds, platinum",
         "Artificial concentrations from pollution"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Placer deposits unconsolidated or weakly consolidated sediments (sand, gravel) में होते हैं जहां weathering और transportation से heavy minerals concentrated होते हैं। Gold placer deposits प्राचीन time से mining हो रहे हैं - panning by hand भी possible है। Tin, diamonds, platinum, silver भी placer mining से। Placer deposits से extraction simple होता है - water पूरा करते हैं, heavy minerals settle, light waste बहता है। Economical होता है क्योंकि concentration naturally high होता है। Option A primary ore deposits different हैं। Option C deep deposits require hard rock mining। Option D natural phenomena है।"
     },
     {
@@ -561,11 +561,11 @@
       "question": "Pegmatite rocks किन materials के लिए economically important हैं?",
       "options": [
         "Iron ore concentration",
-        "Rare earth elements, lithium, beryllium, etc.; accessory minerals के साथ feldspar/quartz",
         "Copper-nickel deposits",
+        "Rare earth elements, lithium, beryllium, etc.; accessory minerals के साथ feldspar/quartz",
         "Coal reserves"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Pegmatite igneous rocks हैं जिनमें बहुत large crystals होते हैं क्योंकि slow cooling। Pegmatites में rare earth elements (REE), lithium (spodumene), beryllium (beryl), tantalum (coltan), tin concentrate होते हैं। Pegmatites feldspar (ceramics), mica (insulators), quartz भी provide करते हैं। Pegmatite mining mechanized quarrying से होती है। Modern technology demand से lithium pegmatites increasingly important हो गए हैं (batteries के लिए)। Option A iron आमतौर पर बड़े deposits में। Option C nickel sulfide ores से। Option D coal different process।"
     },
     {
@@ -573,11 +573,11 @@
       "question": "Alumina (Al2O3) extraction process में Bayer's process का कौन सा step most critical है?",
       "options": [
         "Roasting temperature control",
-        "NaOH treatment से Al2O3 को sodium aluminate में convert करना aur impurities को remove करना",
         "Direct smelting",
+        "NaOH treatment से Al2O3 को sodium aluminate में convert करना aur impurities को remove करना",
         "Water cooling only"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Bayer's process bauxite से alumina (Al2O3) निकालने का primary industrial method है। Critical steps: (1) Bauxite को concentrated NaOH में treat करना - Al2O3 amphoteric है तो dissolve होता है: Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4 (sodium aluminate solution)। (2) Fe2O3, TiO2 insoluble रहते हैं, filter से separate। (3) Sodium aluminate को dilute करते हैं aur cooling करते हैं - aluminum hydroxide precipitate होता है: NaAl(OH)4 + H+ → Al(OH)3 + Na+ + H2O (4) Al(OH)3 को calcine करते हैं - Al2O3 प्राप्त होता है: 2Al(OH)3 → Al2O3 + 3H2O। NaOH treatment step selective extraction ensure करता है। Option A roasting bauxite में नहीं। Option C Hall-Heroult अगला step है। Option D सहायक।"
     },
     {
@@ -596,24 +596,24 @@
       "id": "chem_metals_ores_occurrence_q50",
       "question": "Copper extraction में copper matte (Cu2S + FeS mixture) को convert furnace में क्यों भेजते हैं?",
       "options": [
-        "Temperature बढ़ाने के लिए only",
         "FeS को oxidize करके remove करना और blister copper (अशुद्ध Cu) प्राप्त करना",
+        "Temperature बढ़ाने के लिए only",
         "Slag formation के लिए",
         "Ore को concentrate करने के लिए"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Copper matte (Cu2S + FeS) सीधे तो impure होता है। Convert furnace में controlled oxidation होती है: FeS oxidize होता है - 2FeS + 3O2 → 2FeO + 2SO2। FeO slag में जाता है (lime के साथ: FeO + SiO2 → FeSiO3)। Cu2S oxidation नहीं होता ज्यादा क्योंकि copper पहले पूरी तरह oxidize होगा तो CuO बनेगा। Final product blister copper (~99% pure) जिसमें bubble impurities हैं। Blister copper फिर refining furnace में cathode बनता है electrolytic refining के लिए। Option A temperature control separate है। Option C slag formation के दौरान होता है lekin primary objective oxidative refining। Option D पहले हो चुका है।"
     },
     {
       "id": "chem_metals_ores_occurrence_q51",
       "question": "Iron extraction में direct reduction process (DRI) क्या है और traditional blast furnace से कैसे अलग है?",
       "options": [
-        "Same as blast furnace",
         "Iron ore को hydrogen या natural gas से reduce करते हैं, liquid slag form नहीं होता; DRI सीधे solid iron form में मिलता है",
+        "Same as blast furnace",
         "Higher temperature use करता है",
         "Slag forming necessary है"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Direct Reduction Iron (DRI) modern pyrometallurgical process है। Ye iron ore को hydrogen (H2) या carbon monoxide (CO) से reduce करता है - Fe2O3 + 3H2 → 2Fe + 3H2O या Fe2O3 + 3CO → 2Fe + 3CO2। Key advantage: (1) Lower temperature (700-900°C vs 1500°C blast furnace) (2) Solid product मिलता है, liquid slag form नहीं होता (3) Scrap steel को directly melt सकते हैं EAF में (4) Natural gas rich regions में economical है। DRI पर Scrap को electric arc furnace में melt करते हैं। Blast furnace liquid iron produce करता है जिसे casting करते हैं। Option A different हैं। Option C DRI lower temperature। Option D DRI में slag normal process नहीं।"
     },
     {
@@ -621,11 +621,11 @@
       "question": "Taconite को pellets में convert करने के लिए sintering process क्यों necessary है?",
       "options": [
         "Roasting के बाद ही सीधे use हो सकते हैं",
-        "Fine concentrate particles को agglomerate करना, moisture remove करना, और blast furnace में proper gas flow ensure करना",
         "Metal content बढ़ाने के लिए only",
+        "Fine concentrate particles को agglomerate करना, moisture remove करना, और blast furnace में proper gas flow ensure करना",
         "Transportation के लिए only aesthetic reason"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Taconite low grade ore (25-35% Fe) होता है जिसे concentrate करना पड़ता है। Magnetic concentration के बाद fine particles मिलते हैं जो problems create करते हैं: (1) Blast furnace में poor permeability - gas flow रुकती है (2) Fine particles segregate होते हैं weight से (3) Moisture भी होती है। Sintering में concentrate + flux को ~1200-1300°C तक heat करते हैं (melting से कम) - particles bond होते हैं larger pellets बनाते हैं। Sintered pellets: (1) Good mechanical strength (2) 50-70% Fe content (3) Proper size for furnace (4) Good gas permeability। Pellets furnace में better efficiency provide करते हैं। Option A not possible। Option C Fe% partially increase होता है oxidative roasting से lekin main benefit permeability।"
     },
     {
@@ -633,35 +633,35 @@
       "question": "250 kg Fe2O3 ore से theoretical रूप से कितना pure iron extract हो सकता है? (Fe = 56, O = 16)",
       "options": [
         "87.5 kg",
-        "175 kg",
+        "125 kg",
         "140 kg",
-        "125 kg"
+        "175 kg"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Step 1: Fe2O3 molar mass = 2(56) + 3(16) = 112 + 48 = 160 g/mol\n\nStep 2: Reduction reaction: Fe2O3 + 3CO → 2Fe + 3CO2\n\nMolar ratio: 160g Fe2O3 produces 2(56) = 112g Fe\n\nStep 3: 250,000g Fe2O3 produces = (250,000/160) × 112 = 1562.5 × 112 = 175,000g = 175 kg Fe\n\nAlternatively: (250 × 112)/160 = 28,000/160 = 175 kg\n\nStandard calculation: 250 × (112/160) = 250 × 0.7 = 175 kg theoretical maximum\n\nOption A (87.5 kg) theoretical with 50% efficiency/losses. Option B theoretical maximum. Options C and D incorrect।"
     },
     {
       "id": "chem_metals_ores_occurrence_q54",
       "question": "Nitriding process किस metal के लिए use होता है और इसका purpose क्या है?",
       "options": [
-        "Copper के लिए; purity बढ़ाने के लिए",
         "Iron के लिए; surface hardness और corrosion resistance बढ़ाने के लिए",
+        "Copper के लिए; purity बढ़ाने के लिए",
         "Aluminum के लिए; melting point बढ़ाने के लिए",
         "Zinc के लिए; ductility improve करने के लिए"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Nitriding essential रूप से iron और steel के लिए surface treatment process है जहां nitrogen को metal surface में diffuse करते हैं high temperature पर (500-650°C typically)। Nitrogen से Fe-N compounds/solid solution बनते हैं जो बहुत hard होते हैं। Benefits: (1) Surface hardness dramatically increase (2) Wear resistance (3) Fatigue strength (4) Corrosion resistance (5) Temperature stability। Process में ammonia gas use होता है जो nitrogen source है: 2NH3 → N + 3H + H2। Nitriding gear manufacturing, machine parts के लिए critical है। Option A copper के लिए नहीं। Option C aur D के लिए नहीं standard।"
     },
     {
       "id": "chem_metals_ores_occurrence_q55",
       "question": "Copper में तांबे से अलग करके चांदी (silver) को recover करने का method क्या है?",
       "options": [
-        "Roasting से silver separate हो जाती है",
         "Copper refining के दौरान silver anode mud में जमा होती है जहां से recover किया जाता है",
+        "Roasting से silver separate हो जाती है",
         "Leaching से silver निकल जाती है",
         "Silver alloying नहीं हो सकती copper में"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Copper electrolytic refining में anode बनता है blister copper (जिसमें silver impurity ~0.1-1% हो सकती है)। Electrolysis के दौरान copper anode से dissolve होता है (oxidize होता है) और cathode पर deposit होता है। Silver less reactive है copper से so anode पर undissolved रहता है - anode mud/slime में जमा होता है। Anode mud में copper, silver, gold, platinum, selenium, tellurium हो सकते हैं। Ye anode mud further processing से या chemical methods से silver extract किया जाता है। Silver इसलिए economically important है copper refining में। Option A roasting से नहीं। Option C leaching selective नहीं। Option D silver-copper alloy naturally form होता है।"
     },
     {
@@ -669,11 +669,11 @@
       "question": "Beneficiation किसे कहते हैं और इसका main objective क्या है?",
       "options": [
         "Ore को extract करना earth से",
-        "Ore concentration to increase की process - gangue remove करना और valuable mineral% increase करना",
         "Metal को refine करना pure form में",
+        "Ore concentration to increase की process - gangue remove करना और valuable mineral% increase करना",
         "Ore को transport करना"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Beneficiation बिल्कुल ore treatment का वह हिस्सा है जहां ore को concentrate करते हैं। Objective: gangue और waste materials को remove करके valuable mineral percentage increase करना। Beneficiation operations: (1) Crushing aur grinding - size reduce करने के लिए (2) Concentration - flotation, gravity, magnetic, electrostatic, leaching, आदि (3) Dewatering - moisture remove करना (4) Drying - तैयारी transport और smelting के लिए। Beneficiation successful होने से smelting और refining operations efficient और economical बनते हैं। Poor beneficiation मतलब high smelting costs और low recovery। Option A mining। Option C refining अलग process। Option D logistic।"
     },
     {
@@ -681,11 +681,11 @@
       "question": "Phytomining क्या है और कौन से metals को phytomining से extract किया जा सकता है?",
       "options": [
         "Traditional mining method",
-        "Plants को specially developed किया जाता है heavy metals accumulate करने के लिए; nickel, copper, cobalt जैसे metals के लिए",
+        "Thermal process",
         "Chemical extraction method",
-        "Thermal process"
+        "Plants को specially developed किया जाता है heavy metals accumulate करने के लिए; nickel, copper, cobalt जैसे metals के लिए"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Phytomining innovative biohydrometallurgical process है जहां hyperaccumulator plants (जो heavy metals accumulate कर सकते हैं) को metal-rich soils में उगाते हैं। Plants metal ions को roots से absorb करते हैं और shoots में accumulate करते हैं। Harvesting के बाद plant biomass को incinerate करते हैं - ash में high metal concentration होता है। Metals recover करते हैं ash से chemical processing से। Advantages: (1) Low energy consumption (2) Environmentally friendly (3) Soil remediation एक साथ (4) Nickel phytomining commercially developed है कुछ countries में। Disadvantages: slow process है, land requirement ज्यादा। Option A naya है। Option C aur D non-biological।"
     },
     {
@@ -705,11 +705,11 @@
       "question": "Ore concentration में अगर weight reduction (concentration ratio) 10:1 है तो concentrate में 80% valuable mineral है तो original ore में कितना प्रतिशत valuable mineral था? (approximately)",
       "options": [
         "80 percent",
-        "8 percent",
+        "20 percent",
         "50 percent",
-        "20 percent"
+        "8 percent"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Concentration ratio = Original ore weight / Concentrate weight = 10:1\n\nAgrे concentrate में 80% valuable mineral है तो:\nOriginal ore में valuable mineral % = (Concentrate% / Concentration ratio) × 100\n= (80 / 10) = 8 percent\n\nAlternatively:\nIf 100 kg ore produces 10 kg concentrate\nConcentrate में valuable mineral = 10 × 0.80 = 8 kg\nOriginal ore में valuable mineral% = (8/100) × 100 = 8%\n\nConstant (mass balance लागू): Original valuable mineral weight = Final valuable mineral weight\n100 × (x%) = 10 × 80%\nx% = 800/100 = 8%\n\nOption A wrong (no concentration)। Option C calculation error। Option D wrong।"
     },
     {
@@ -717,11 +717,11 @@
       "question": "जब सल्फाइड ओर को roast करते हैं, तो SO2 gas production से समस्या क्या हो सकती है?",
       "options": [
         "कोई समस्या नहीं है",
-        "SO2 air pollution करती है aur acid rain cause करती है; इसलिए SO2 recovery और H2SO4 बनाना economically viable है",
         "Furnace damage होती है",
+        "SO2 air pollution करती है aur acid rain cause करती है; इसलिए SO2 recovery और H2SO4 बनाना economically viable है",
         "Roasting नहीं हो सकती"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Sulfide ore roasting में SO2 evolved होती है:\n2CuFeS2 + O2 → Cu2S + 2FeS + SO2\n\nSO2 problems: (1) Air pollution (2) Acid rain formation - SO2 + H2O → H2SO3; or oxidation SO2 → SO3 → H2SO4 (3) Respiratory problems (4) Ecosystem damage।\n\nSolution: SO2 को capture करना और H2SO4 बनाना। H2SO4 valuable chemical है जिसका उपयोग metal processing, fertilizers, chemicals में होता है। Modern smelters में SO2 recovery compulsory है environmental regulations के लिए। Roasting furnace design में SO2 capture और recycling system built-in होता है। Option A environmentally irresponsible। Option C modern scrubbers से manage होता है। Option D SO2 recovery profitable है।"
     },
     {
@@ -740,48 +740,48 @@
       "id": "chem_metals_ores_occurrence_q62",
       "question": "360 kg CuFeS2 ore से copper content calculate करो (Cu = 64, Fe = 56, S = 32)",
       "options": [
-        "126 kg",
+        "180 kg",
         "140.3 kg",
         "158.5 kg",
-        "180 kg"
+        "126 kg"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Step 1: CuFeS2 molar mass = 64 + 56 + 2(32) = 64 + 56 + 64 = 184 g/mol\n\nStep 2: Cu weight% = (64/184) × 100 = 34.78%\n\nStep 3: 360 kg ore में Cu = 360 × 0.3478 = 125.2 ≈ 126 kg\n\nAlternatively:\n(360/184) × 64 = 1.956 × 64 = 125.2 kg ≈ 126 kg\n\nOption B, C, D miscalculations।"
     },
     {
       "id": "chem_metals_ores_occurrence_q63",
       "question": "अलुमिनियम extraction में cryolite (Na3AlF6) का role क्या है Hall-Heroult process में?",
       "options": [
-        "Reducing agent",
         "Flux रूप में - Al2O3 का melting point 2050°C से down करके 950°C, तरल electrolyte बनाता है",
+        "Reducing agent",
         "Catalyst",
         "Just insulating material"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Hall-Heroult process में cryolite (Na3AlF6) use होता है। Pure Al2O3 का melting point बहुत high है (~2050°C) जो economically feasible नहीं है industrial scale पर। Cryolite को Al2O3 के साथ मिलाते हैं - ये mixture का melting point ~950°C हो जाता है जो feasible है। Molten cryolite अच्छा electrical conductor बनता है। Al2O3 cryolite में dissolve होता है 10-20% concentration के साथ। Electrolysis के दौरान Al2O3 continuously add करते हैं क्योंकि यह reduce हो रहा है। Cryolite बार-बार use होता है, नया नहीं बनता हर बार - cost efficient। Option A reducing नहीं है। Option C catalyst नहीं है। Option D insulator नहीं, active component है।"
     },
     {
       "id": "chem_metals_ores_occurrence_q64",
       "question": "उत्कृष्ट धातु (noble metals) जैसे gold aur platinum को कौन से characteristic से identify करते हैं?",
       "options": [
-        "High melting point only",
         "Native state में occurrence, high resistance to corrosion, और low reactivity",
+        "High melting point only",
         "High density only",
         "High conductivity केवल"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Noble metals (gold, silver, platinum group) specially characteristics दिखाते हैं: (1) Native state में naturally occur करते हैं - ये unreactive हैं so compounds में नहीं बदलते typically (2) Highly resistant to corrosion - oxygen/water से नहीं oxidize होते (3) Low reactivity - क्योंकि अत्यधिक electron stable हैं high reduction potentials के साथ (4) Excellent conductors of electricity aur heat (5) High density आम तौर पर (6) High melting points (gold: 1064°C; platinum: 1772°C)। ये properties उन्हें jewelry, catalysts, electronics में useful बनाते हैं। Option A केवल एक property। Option C, D incomplete।"
     },
     {
       "id": "chem_metals_ores_occurrence_q65",
       "question": "Copper aur silver को combine करके बनने wala alloy क्या कहलाता है aur इसके properties क्या हैं?",
       "options": [
-        "Sterling silver; pure silver देश के अनुसार",
-        "German silver (Cu + Zn + Ni); completely different properties",
         "Sterling silver (Cu+Ag, typically 92.5% Ag); high durability aur attractive appearance",
+        "German silver (Cu + Zn + Ni); completely different properties",
+        "Sterling silver; pure silver देश के अनुसार",
         "Pewter"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Sterling silver Cu+Ag alloy है जिसमें typically 92.5% silver aur 7.5% copper हota है (UK standard)। Copper को add करने का reason: (1) Pure silver बहुत soft है daily use के लिए (2) Copper hardness aur durability add करता है (3) Working properties improve होती हैं (4) Appearance maintain रहती है (5) Cost slightly less। Sterling silver jewelry, cutlery, coins में extensively use होती है। German silver actually Cu+Zn+Ni alloy है (nickel silver भी कहते हैं), silver नहीं होता। Properties completely different हैं। Option B German silver अलग है। Option D pewter tin-lead alloy है।"
     },
     {
@@ -800,12 +800,12 @@
       "id": "chem_metals_ores_occurrence_q67",
       "question": "Iron का density aur melting point क्या है और ये construction applications के लिए क्यों suitable है?",
       "options": [
-        "Density: 7.87 g/cm³, Melting point: 1538°C; high strength-to-weight ratio",
-        "Density: 19.3 g/cm³, Melting point: 1064°C; सभी के लिए suitable",
         "Density: 2.70 g/cm³, Melting point: 660°C; light weight",
+        "Density: 19.3 g/cm³, Melting point: 1064°C; सभी के लिए suitable",
+        "Density: 7.87 g/cm³, Melting point: 1538°C; high strength-to-weight ratio",
         "Density: 11.34 g/cm³, Melting point: 327°C; low melting point"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Iron (Fe) का density 7.87 g/cm³ है aur melting point 1538°C है। ये construction में ideal है क्योंकि: (1) Excellent strength - steel बनाने के लिए iron base metal है (2) High melting point - high temperature resistance (3) Moderate density - not too heavy nऔर not too light (4) Good ductility aur malleability - fabrication के लिए easy (5) Cost-effective - abundant है (6) Recyclable - sustainability के लिए। Steel buildings, bridges, machines सब iron के basis पर हैं। Option B (19.3 g/cm³) mercury like density, wrong। Option C (2.70) aluminum। Option D (11.34) lead like।"
     },
     {
@@ -813,35 +813,35 @@
       "question": "Titanium ore (rutile TiO2) से titanium metal extraction में कौन सा method use होता है?",
       "options": [
         "Direct reduction by carbon",
-        "Chloride process - TiO2 को chlorine के साथ chlorinate करके TiCl4 बनाते हैं, phir magnesium से reduce करते हैं",
         "Thermal decomposition",
+        "Chloride process - TiO2 को chlorine के साथ chlorinate करके TiCl4 बनाते हैं, phir magnesium से reduce करते हैं",
         "Electrolysis directly"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Titanium extraction industrially chloride process (Kroll process) use करता है: (1) Rutile (TiO2) को chlorine gas के साथ high temperature (~800-1000°C) पर chlorinate करते हैं: TiO2 + 2Cl2 + 2C → TiCl4 + 2CO (2) TiCl4 (titanium tetrachloride) volatile liquid है जो distill से separate होता है (3) TiCl4 को molten magnesium से reduce करते हैं high temperature inert atmosphere में: TiCl4 + 2Mg → Ti + 2MgCl2 (4) Titanium sponge metal बनता है जो melting से ingots बनते हैं। Alternative: FFC process (electrolytic reduction) develop हो रहा है। Option A titanium extremely unreactive है carbon से। Option C decomposition से नहीं। Option D direct electrolyis नहीं working efficiently।"
     },
     {
       "id": "chem_metals_ores_occurrence_q69",
       "question": "Malachite ore से copper extraction के process steps क्या हैं?",
       "options": [
-        "Roasting → Smelting → Refining",
-        "Crushing → Roasting → Conversion → Refining",
         "Crushing → Acid Leaching → Electrowinning",
+        "Crushing → Roasting → Conversion → Refining",
+        "Roasting → Smelting → Refining",
         "Flotation → Roasting → Smelting"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Malachite CuCO3.Cu(OH)2 ek oxidized copper ore है (sulfide नहीं), इसलिए अलग process होता है: (1) Crushing - grinding करते हैं size reduce करने के (2) Acid Leaching - dilute sulfuric acid से treat करते हैं: 2CuCO3.Cu(OH)2 + 2H2SO4 → 2CuSO4 + H2O + CO2 (3) Purification - iron impurities remove करते हैं scrap iron या limestone से (4) Electrowinning - copper sulfate solution को electrolyze करते हैं: CuSO4 + 2H2O → Cu (cathode) + O2 + 2H2SO4। Ye process roasting/smelting से अलग है क्योंकि malachite पहले से oxidized है। Option A sulfide ores के लिए। Option B traditional complex। Option D flotation malachite primary oxidized ore नहीं है वैसे।"
     },
     {
       "id": "chem_metals_ores_occurrence_q70",
       "question": "Iron में impurities remove करने के लिए final refining step में किस प्रकार के reducing agents use होते हैं?",
       "options": [
-        "Only carbon",
-        "Coke केवल",
         "Oxygen (अधिकतर impurities जैसे C, Si, Mn को oxidize करके remove करते हैं) aur कभी-कभी lime/flux",
+        "Coke केवल",
+        "Only carbon",
         "Hydrogen"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Iron refining (blast furnace से बाहर आने के बाद) में oxygen का use होता है। Crude iron (blast furnace से) में carbon (~4%), silicon (~2%), manganese, sulfur जैसी impurities होती हैं। Refining में: (1) Oxygen blow करते हैं (air oxidation) जो impurities को oxidize करता है: C + O2 → CO2 (or CO), 2Si + O2 → 2SiO, 3Fe + 4O2 → 2Fe3O4 + ... (2) Lime add करते हैं flux के रूप में जो silicate slag बनाता है (3) Temperature control करते हैं controlled oxidation के लिए (4) कभी-कभी neutral agents (ferrite, cold pig iron) add करते हैं temperature control के लिए। ये process steel बनाता है controlled carbon content के साथ। Option A, B sirf carbon reducing-type। Option D hydrogen practical scale पर नहीं।"
     },
     {
@@ -849,11 +849,11 @@
       "question": "480 kg Fe2O3 ore से कितना steel produce हो सकता है if iron recovery 90% है aur final steel में 0.5% carbon है? (Fe = 56, O = 16)",
       "options": [
         "210 kg",
-        "252 kg",
         "315 kg",
+        "252 kg",
         "336 kg"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Step 1: Fe2O3 molar mass = 160 g/mol\n\nStep 2: 160g Fe2O3 produces 112g Fe (from reaction Fe2O3 + 3CO → 2Fe + 3CO2)\n\nStep 3: 480,000g produces = (480,000/160) × 112 = 3000 × 112 = 336,000g = 336 kg Fe (theoretical)\n\nStep 4: 90% recovery = 336 × 0.90 = 302.4 kg Fe\n\nStep 5: Steel = Fe + 0.5% C\nApproximately: 302.4 kg Fe corresponds to roughly 75% of total ore weight through complete conversion\n336 × 0.75 = 252 kg\n\nOption B (252 kg) represents practical yield considering losses and carbon addition. Option A lower. Options C, D higher।"
     },
     {
@@ -861,11 +861,11 @@
       "question": "Arsenic impurities को copper matte से कैसे remove किया जाता है smelting operations में?",
       "options": [
         "Arsenic copper matte में रहता है final copper तक",
-        "Arsenic को oxidize करके arsenious oxide (As2O3) बनाते हैं जो slag में जाता है या volatilize होता है; copper oxidize नहीं होता selective conditions में",
+        "Magnetic separation से arsenic separate होता है",
         "Arsenic leaching से remove होता है",
-        "Magnetic separation से arsenic separate होता है"
+        "Arsenic को oxidize करके arsenious oxide (As2O3) बनाते हैं जो slag में जाता है या volatilize होता है; copper oxidize नहीं होता selective conditions में"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Copper matte में arsenic impurity हो सकती है chalcopyrite से। Smelting operations में selective oxidation का use होता है: (1) Convert furnace में controlled oxidation (2) Arsenic को oxidize करके As2O3 बनाते हैं: 4As + 3O2 → 2As2O3 (3) As2O3 slag में dissolve हो जाता है या volatilize होता है (As2O3 melting point काफी कम ~320°C और vapor pressure high है) (4) Copper oxidation नहीं होता significantly अगर oxygen controlled है। Blister copper final में arsenic-free या very low levels होता है। Option A arsenic typically remove होती है। Option C leaching specific नहीं है। Option D non-magnetic।"
     },
     {
@@ -873,11 +873,11 @@
       "question": "Zinc extraction में roasting और smelting के बाद जो zinc vapor बनता है, उसे condensation से zinc metal recovery में कौन सा extra step चाहिए?",
       "options": [
         "सीधे condensed zinc collect कर सकते हैं",
-        "Zinc vapor को immediately quench करते हैं inert gas में या liquid में jisse zinc liquid form में नहीं rehta; dusting process से fine zinc powder separate किया जाता है",
         "Leaching additional step",
+        "Zinc vapor को immediately quench करते हैं inert gas में या liquid में jisse zinc liquid form में नहीं rehta; dusting process से fine zinc powder separate किया जाता है",
         "Refining process सीधे"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Zinc smelting में zinc ore roast होता है: 2ZnS + 3O2 → 2ZnO + 2SO2। फिर smelting जहां coke से reduce होता है: ZnO + C → Zn + CO (vapor में)। Zinc vapor ~900°C+ पर बनता है जो metal cooled होकर liquid form ले सकता है but operating conditions के कारण यह usually vapor ही रहता है furnace से निकलते समय। Quick quenching करते हैं inert gas/liquid में जिससे zinc solidify होता है fine powder form में (dusting)। Fine powder को separate करते हैं या aggregation से। Alternative: liquid zinc distillation करते हैं further purification के लिए। Option A quick solidification जरूरी है। Option C, D अलग steps।"
     },
     {
@@ -897,11 +897,11 @@
       "question": "Aluminum oxide को electrolytic reduction के लिए cryolite में dissolve करते समय कौन सी condition critical है?",
       "options": [
         "Temperature कम रखना चाहिए",
-        "Temperature ~950°C maintain करना चाहिए melted state के लिए aur Al2O3 continuously dissolve रहे",
         "Pressure बहुत high होना चाहिए",
+        "Temperature ~950°C maintain करना चाहिए melted state के लिए aur Al2O3 continuously dissolve रहे",
         "प्रक्रिया room temperature पर संभव है"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Hall-Heroult process में cryolite (Na3AlF6) + Al2O3 का molten mixture maintain करना होता है सही temperature पर। 950°C (~1740°F) ideal operating temperature है: (1) इसके नीचे mixture solidify हो सकता है (2) इसके ऊपर energy loss बहुत होती है (3) At 950°C, cryolite liquid रहता है aur Al2O3 dissolve रहती है (4) Al के electrolysis के latent heat से कुछ temperature maintain होता है। Continuous Al2O3 feeding से: (1) Fresh oxide dissolve होता रहता है (2) Al recovery होता है (3) Process steady state में चलता है। Temperature control critical है क्योंकि fluctuation से cell efficiency aur product quality दोनों को असर पड़ता है। Option A, C, D incorrect।"
     },
     {
@@ -909,11 +909,11 @@
       "question": "Gold और platinum दोनों noble metals हैं लेकिन उनकी reactivity में क्या अंतर है?",
       "options": [
         "दोनों completely unreactive हैं",
-        "Gold aqua regia (HNO3 + HCl) से dissolve होता है, लेकिन platinum अधिक inert है; platinum aqua regia से barely react करता है",
         "Platinum बिल्कुल unreactive है, gold कुछ acids से react करता है",
+        "Gold aqua regia (HNO3 + HCl) से dissolve होता है, लेकिन platinum अधिक inert है; platinum aqua regia से barely react करता है",
         "Gold अधिक reactive है सभी दृष्टि से"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Gold और platinum दोनों noble हैं लेकिन reactivity में subtle difference है: Gold: (1) Aqua regia (3HCl + HNO3 का mixture) से dissolve होता है: Au + 3HNO3 + 4HCl → AuCl4- + NO + 3H2O (2) Cyanide में dissolution के साथ dissolve होता है (3) Chlorine gas से react होता है। Platinum: (1) Aqua regia से बहुत धीरे react करता है (2) High temperature से बहुत अधिक stable है (3) Most acids से stable है (4) Platinum melting point (1772°C) gold (1064°C) से अधिक है। Platinum इसलिए अधिक noble/inert है। Industrial processes में platinum catalyst के लिए prized है। Option A oversimplification। Option C platinum \"बिल्कुल\" unreactive नहीं। Option D gold अधिक reactive है relative।"
     },
     {
@@ -933,11 +933,11 @@
       "question": "Metallurgical microscopy में ore minerals को कैसे examine किया जाता है aur क्यों यह process important है?",
       "options": [
         "Visual inspection से हो जाता है",
-        "Ore sample को polish करके microscope से देखते हैं mineral phases, texture, liberation को identify करने के लिए; processing strategy plan करने में critical है",
         "X-ray diffraction से सभी determine होता है",
+        "Ore sample को polish करके microscope से देखते हैं mineral phases, texture, liberation को identify करने के लिए; processing strategy plan करने में critical है",
         "सिर्फ chemical analysis काफी है"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Metallurgical microscopy ore characterization का vital part है। Method: (1) Ore sample को sectioning करते हैं (2) Polishing करते हैं smooth surface के लिए (3) Optical microscope से examine करते हैं reflected light में (4) दो चीजें identify करते हैं: (a) Mineralogy - कौन से minerals present हैं (b) Texture - mineral particles कैसे arranged हैं aur कितनी well-liberated हैं। Liberation महत्वपूर्ण है क्योंकि ये बताता है कि कितनी fine grinding/concentration की जरूरत है। Information से: (1) Processing method select होता है (2) Grinding size decide होता है (3) Concentration technique choose होता है (4) Equipment design होता है। Optical microscopy के साथ कभी-कभी SEM (scanning electron) भी use होता है detailed analysis के लिए। Option A सटीक नहीं। Option C complementary। Option D incomplete।"
     },
     {
@@ -946,10 +946,10 @@
       "options": [
         "2 kg",
         "5.5 kg",
-        "11 kg",
-        "22 kg"
+        "22 kg",
+        "11 kg"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Step 1: Total ore = 550 kg\n\nStep 2: Copper impurity = 2% of total ore\nCu content = 550 × 0.02 = 11 kg\n\nStraightforward percentage calculation।\n\nNote: 2% impurity की definition important है - ये total ore का 2% है, या Fe2O3 का 2% नहीं। Question में \"ore\" clearly कहा है तो total।\n\nOption A (2 kg) calculation error। Option B (5.5 kg) 1% के लिए। Option D (22 kg) 4%।"
     },
     {
@@ -957,11 +957,11 @@
       "question": "Bioleaching के advantages और disadvantages क्या हैं copper/gold extraction में?",
       "options": [
         "केवल advantages हैं, कोई disadvantages नहीं",
-        "Advantages: low cost, environmental friendly, low-grade ores viable; Disadvantages: slow process, large land area, temperature sensitivity, microbial control complexity",
         "Disadvantages ज्यादा हैं, उपयोगी नहीं है",
+        "Advantages: low cost, environmental friendly, low-grade ores viable; Disadvantages: slow process, large land area, temperature sensitivity, microbial control complexity",
         "केवल high-grade ores के लिए है"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Bioleaching के फायदे: (1) Capital cost low - fermentation tanks से सस्ता (2) Operating cost low - microorganisms naturally replicate (3) Environmental friendly - कम toxic chemicals, low energy (4) Low-grade ores economically viable बन जाते हैं (5) Copper recovery 90%+ possible (6) Gold भी कुछ conditions में viable है। Disadvantages: (1) Slow process है - सप्ताह/महीने लग सकते हैं vs. chemical days में (2) Large land footprint - tanks/heaps space चाहिए (3) Temperature sensitive - bacteria inactive होते हैं low temp पर (4) pH control जरूरी है (5) Contamination risk - unwanted bacteria growth (6) Regulatory requirements strict हैं heavy metals के लिए। Industrial use: मुख्यतः copper oxide ores aur some gold ores के लिए।"
     }
   ]

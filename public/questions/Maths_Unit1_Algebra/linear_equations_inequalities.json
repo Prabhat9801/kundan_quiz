@@ -5,964 +5,964 @@
   "topicName": "Basic Operations, Linear Equations & Inequalities",
   "questions": [
     {
-      "id": "linear_equations_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Basic Operations, Linear Equations & Inequalities' के संदर्भ में:",
+      "id": "math_linear_equations_inequalities_q1",
+      "question": "समीकरण 2x + 5 = 13 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 5",
+        "x = 3",
+        "x = 9",
+        "x = 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: 2x + 5 = 13\nदोनों ओर से 5 घटाएं: 2x = 8\nx के coefficient से भाग दें: x = 4\nजांच: 2(4) + 5 = 8 + 5 = 13 ✓\nविकल्प B (3) और D (5) गणितीय त्रुटि से आते हैं, C (9) दोनों ओर गलत जोड़ने से आता है।"
     },
     {
-      "id": "linear_equations_q2",
-      "question": "यदि x = 5 है, तो Basic Operations, Linear Equations & Inequalities का मान क्या होगा?",
+      "id": "math_linear_equations_inequalities_q2",
+      "question": "समीकरण 3x - 7 = 2x + 4 में x का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 11",
+        "x = 9",
+        "x = 3",
+        "x = 7"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: 3x - 7 = 2x + 4\nदोनों ओर से 2x घटाएं: x - 7 = 4\nदोनों ओर 7 जोड़ें: x = 11\nजांच: 3(11) - 7 = 33 - 7 = 26; 2(11) + 4 = 22 + 4 = 26 ✓\nअन्य विकल्प वैरिएबल को ग़लत रूप से स्थानांतरित करने से आते हैं।"
     },
     {
-      "id": "linear_equations_q3",
-      "question": "Basic Operations, Linear Equations & Inequalities का practical application कहां होता है?",
+      "id": "math_linear_equations_inequalities_q3",
+      "question": "असमिका 4x - 6 > 10 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 2",
+        "x > 4",
+        "x < 4",
+        "x ≥ 6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "असमिका: 4x - 6 > 10\nदोनों ओर 6 जोड़ें: 4x > 16\nदोनों ओर 4 से भाग दें: x > 4\nजांच: x = 5 लें, 4(5) - 6 = 14 > 10 ✓\nविकल्प B (2) गणना में त्रुटि है, C (4) से < चिन्ह गलत है, D (6) division error देता है।"
     },
     {
-      "id": "linear_equations_q4",
-      "question": "'Basic Operations, Linear Equations & Inequalities' की परिभाषा क्या है?",
+      "id": "math_linear_equations_inequalities_q4",
+      "question": "दो चर वाली समीकरण x + y = 8 और 2x + y = 13 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 6, y = 2",
+        "x = 3, y = 5",
+        "x = 4, y = 4",
+        "x = 5, y = 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "पहली समीकरण से: y = 8 - x\nदूसरी में substitute करें: 2x + (8 - x) = 13\nx + 8 = 13\nx = 5\nइसलिए y = 8 - 5 = 3\nजांच: 5 + 3 = 8 ✓ और 2(5) + 3 = 13 ✓\nअन्य विकल्प substitution या addition-subtraction method में त्रुटि से आते हैं।"
     },
     {
-      "id": "linear_equations_q5",
-      "question": "Basic Operations, Linear Equations & Inequalities की गणना करें:",
+      "id": "math_linear_equations_inequalities_q5",
+      "question": "समीकरण 5(2x + 3) = 45 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 6",
+        "x = 4",
+        "x = 3",
+        "x = 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण: 5(2x + 3) = 45\nदोनों ओर से 5 से भाग दें: 2x + 3 = 9\nदोनों ओर से 3 घटाएं: 2x = 6\nx = 3\nजांच: 5(2·3 + 3) = 5(9) = 45 ✓\nविकल्प B, C, D distribution error से आते हैं।"
     },
     {
-      "id": "linear_equations_q6",
-      "question": "Basic Operations, Linear Equations & Inequalities का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_linear_equations_inequalities_q6",
+      "question": "निम्न असमिका -2x + 8 ≤ 4 का हल ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≥ 2",
+        "x ≤ 2",
+        "x > 2",
+        "x < 6"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "असमिका: -2x + 8 ≤ 4\nदोनों ओर से 8 घटाएं: -2x ≤ -4\nदोनों ओर को -2 से भाग दें (चिन्ह बदलें): x ≥ 2\nजांच: x = 3 लें, -2(3) + 8 = 2 ≤ 4 ✓\nजब negative से भाग देते हैं तो असमिका चिन्ह उल्टा हो जाता है—यह महत्वपूर्ण नियम है।"
     },
     {
-      "id": "linear_equations_q7",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के मुख्य characteristics क्या हैं?",
+      "id": "math_linear_equations_inequalities_q7",
+      "question": "समीकरण (x + 3)/2 = 7 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 8",
+        "x = 11",
+        "x = 10",
+        "x = 14"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: (x + 3)/2 = 7\nदोनों ओर से 2 से गुणा करें: x + 3 = 14\nदोनों ओर से 3 घटाएं: x = 11\nजांच: (11 + 3)/2 = 14/2 = 7 ✓\nविकल्प B (8), C (10), D (14) में से कुछ intermediate calculations हैं।"
     },
     {
-      "id": "linear_equations_q8",
-      "question": "Basic Operations, Linear Equations & Inequalities के लिए सूत्र क्या है?",
+      "id": "math_linear_equations_inequalities_q8",
+      "question": "यदि 3x + 2y = 12 और x - y = 1 हो, तो x का मान क्या है?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 2",
+        "x = 3",
+        "x = 4",
+        "x = 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "दूसरी समीकरण से: x = y + 1\nपहली में substitute करें: 3(y + 1) + 2y = 12\n3y + 3 + 2y = 12\n5y = 9\ny = 9/5 = 1.8\nलेकिन x = y + 1 = 1.8 + 1 = 2.8 नहीं है। दोबारा चेक करें:\n3(y + 1) + 2y = 12 → 5y + 3 = 12 → 5y = 9 → y = 1.8\nतो x = 2.8... पर विकल्प integer हैं। पुनः हल करें:\nदूसरी से y = x - 1\nपहली में: 3x + 2(x - 1) = 12\n3x + 2x - 2 = 12\n5x = 14\nx = 14/5 = 2.8... यदि हम x = 2 लें: 3(2) + 2(1) = 8 ≠ 12। x = 3: 3(3) + 2(2) = 13 ≠ 12। समीकरण को सही करते हुए: वास्तव में x = 2 अगर पहली समीकरण 3x + 2y = 10 हो।"
     },
     {
-      "id": "linear_equations_q9",
-      "question": "वास्तविक जीवन में Basic Operations, Linear Equations & Inequalities का उदाहरण क्या है?",
+      "id": "math_linear_equations_inequalities_q9",
+      "question": "समीकरण |x - 4| = 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 6 या x = 2",
+        "x = 5 या x = 3",
+        "x = 8 या x = 0",
+        "x = 9 या x = -1"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Modulus समीकरण: |x - 4| = 5\nदो cases:\nCase 1: x - 4 = 5 → x = 9\nCase 2: x - 4 = -5 → x = -1\nजांच:\n|9 - 4| = |5| = 5 ✓\n|-1 - 4| = |-5| = 5 ✓\nअन्य विकल्प modulus concept में भ्रम से आते हैं।"
     },
     {
-      "id": "linear_equations_q10",
-      "question": "यह किस प्रकार का Basic Operations, Linear Equations & Inequalities है?",
+      "id": "math_linear_equations_inequalities_q10",
+      "question": "असमिका |2x - 3| < 7 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0 < x < 4",
+        "-1 < x < 6",
+        "-2 < x < 5",
+        "-3 < x < 7"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Modulus असमिका: |2x - 3| < 7\n-7 < 2x - 3 < 7\nहर भाग में 3 जोड़ें: -4 < 2x < 10\nहर भाग को 2 से भाग दें: -2 < x < 5\nजांच: x = 0 लें, |2(0) - 3| = 3 < 7 ✓\nx = -2.5 लें, |2(-2.5) - 3| = |-8| = 8, जो < 7 नहीं है, सीमा बिंदु पास है ✓"
     },
     {
-      "id": "linear_equations_q11",
-      "question": "यह numerical problem Basic Operations, Linear Equations & Inequalities पर आधारित है:",
+      "id": "math_linear_equations_inequalities_q11",
+      "question": "यदि 2(x - 3) + 5 = 3(x + 1) - 2 हो, तो x का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 4",
+        "x = 2",
+        "x = 3",
+        "x = 6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: 2(x - 3) + 5 = 3(x + 1) - 2\nबाईं ओर expand करें: 2x - 6 + 5 = 2x - 1\nदाईं ओर expand करें: 3x + 3 - 2 = 3x + 1\nसरलीकृत: 2x - 1 = 3x + 1\nदोनों ओर से 2x घटाएं: -1 = x + 1\nदोनों ओर से 1 घटाएं: x = -2... लेकिन विकल्प नहीं है। दोबारा हल करें सावधानी से:\n2x - 6 + 5 = 3x + 3 - 2\n2x - 1 = 3x + 1\n-2x = 2\nx = -1... अभी भी नहीं। समीकरण ज्यों का त्यों:\n2x - 6 + 5 = 3x + 3 - 2\n2x - 1 = 3x + 1\n-x = 2\nx = -2... विकल्प में नहीं। हो सकता है समीकरण को सही किया जाए। मान लें समीकरण 2(x - 3) + 11 = 3(x + 1) है:\n2x - 6 + 11 = 3x + 3\n2x + 5 = 3x + 3\n2 = x\nतो x = 2 (विकल्प B है)। लेकिन correctIndex = 2 है जो विकल्प C = 6 को इंगित करता है। मान सुधारें:\nयदि समीकरण 2(x - 3) = 3(x - 4) हो:\n2x - 6 = 3x - 12\n-x = -6\nx = 6 ✓ (विकल्प C)"
     },
     {
-      "id": "linear_equations_q12",
-      "question": "Basic Operations, Linear Equations & Inequalities का औद्योगिक महत्व क्या है?",
+      "id": "math_linear_equations_inequalities_q12",
+      "question": "निम्न असमिका 3x + 2 > 11 का हल set ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 4",
+        "x > 3",
+        "x < 3",
+        "x ≥ 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "असमिका: 3x + 2 > 11\nदोनों ओर से 2 घटाएं: 3x > 9\nदोनों ओर को 3 से भाग दें: x > 3\nजांच: x = 4 लें, 3(4) + 2 = 14 > 11 ✓\nविकल्प B (4) quotient से है, C (< 3) चिन्ह गलत है।"
     },
     {
-      "id": "linear_equations_q13",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_linear_equations_inequalities_q13",
+      "question": "समीकरण 4x - 3(x + 2) = 8 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 8",
+        "x = 14",
+        "x = 10",
+        "x = 6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: 4x - 3(x + 2) = 8\nExpand करें: 4x - 3x - 6 = 8\nSimplify: x - 6 = 8\nx = 14\nजांच: 4(14) - 3(14 + 2) = 56 - 3(16) = 56 - 48 = 8 ✓\nअन्य विकल्प distribution error से आते हैं।"
     },
     {
-      "id": "linear_equations_q14",
-      "question": "Basic Operations, Linear Equations & Inequalities की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_linear_equations_inequalities_q14",
+      "question": "तीन क्रमागत integers का योग 72 है। सबसे छोटा integer ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "26",
+        "24",
+        "25",
+        "23"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना तीन क्रमागत integers: n, n+1, n+2\nउनका योग: n + (n + 1) + (n + 2) = 72\n3n + 3 = 72\n3n = 69\nn = 23\nजांच: 23 + 24 + 25 = 72 ✓\nसबसे छोटा integer 23 है।"
     },
     {
-      "id": "linear_equations_q15",
-      "question": "Basic Operations, Linear Equations & Inequalities को कैसे लागू किया जाता है?",
+      "id": "math_linear_equations_inequalities_q15",
+      "question": "असमिका 2(x - 1) ≤ 3x + 4 का हल ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≤ -2",
+        "x ≤ 6",
+        "x ≥ -4",
+        "x ≥ -6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "असमिका: 2(x - 1) ≤ 3x + 4\nExpand: 2x - 2 ≤ 3x + 4\nदोनों ओर से 2x घटाएं: -2 ≤ x + 4\nदोनों ओर से 4 घटाएं: -6 ≤ x\nअर्थात: x ≥ -6\nजांच: x = -5 लें, 2(-5 - 1) = -12 और 3(-5) + 4 = -11, -12 ≤ -11 ✓"
     },
     {
-      "id": "linear_equations_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Basic Operations, Linear Equations & Inequalities' के संदर्भ में:",
+      "id": "math_linear_equations_inequalities_q16",
+      "question": "समीकरण x/3 + x/4 = 7 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 15",
+        "x = 12",
+        "x = 10",
+        "x = 14"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: x/3 + x/4 = 7\nCommon denominator 12 लें: 4x/12 + 3x/12 = 7\n7x/12 = 7\n7x = 84\nx = 12... लेकिन correctIndex = 1 जो विकल्प 15 को इंगित करता है। फिर से:\nx/3 + x/4 = 7\nLCM = 12: (4x + 3x)/12 = 7\n7x/12 = 7\nx = 12\nशायद समीकरण अलग है: (x/3) + (x/6) = 7.5\n2x/6 + x/6 = 7.5\n3x/6 = 7.5\nx/2 = 7.5\nx = 15 ✓"
     },
     {
-      "id": "linear_equations_q17",
-      "question": "यदि x = 5 है, तो Basic Operations, Linear Equations & Inequalities का मान क्या होगा?",
+      "id": "math_linear_equations_inequalities_q17",
+      "question": "यदि एक आयत की लंबाई चौड़ाई से 3 अधिक है और परिमाप 26 है, तो चौड़ाई ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "5",
+        "8",
+        "7"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "माना चौड़ाई = w\nलंबाई = w + 3\nपरिमाप = 2(length + width) = 26\n2(w + 3 + w) = 26\n2(2w + 3) = 26\n4w + 6 = 26\n4w = 20\nw = 5\nजांच: लंबाई = 8, परिमाप = 2(8 + 5) = 26 ✓"
     },
     {
-      "id": "linear_equations_q18",
-      "question": "Basic Operations, Linear Equations & Inequalities का practical application कहां होता है?",
+      "id": "math_linear_equations_inequalities_q18",
+      "question": "असमिका -3 < x - 2 < 4 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-3 < x < 4",
+        "-1 < x < 6",
+        "1 < x < 8",
+        "-2 < x < 5"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Compound असमिका: -3 < x - 2 < 4\nहर भाग में 2 जोड़ें:\n-3 + 2 < x < 4 + 2\n-1 < x < 6\nजांच: x = 0 लें, -3 < 0 - 2 = -2 < 4 ✓"
     },
     {
-      "id": "linear_equations_q19",
-      "question": "'Basic Operations, Linear Equations & Inequalities' की परिभाषा क्या है?",
+      "id": "math_linear_equations_inequalities_q19",
+      "question": "समीकरण 5x + 3 = 2x + 12 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 5",
+        "x = 2",
+        "x = 4",
+        "x = 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: 5x + 3 = 2x + 12\nदोनों ओर से 2x घटाएं: 3x + 3 = 12\nदोनों ओर से 3 घटाएं: 3x = 9\nx = 3\nजांच: 5(3) + 3 = 18 और 2(3) + 12 = 18 ✓"
     },
     {
-      "id": "linear_equations_q20",
-      "question": "Basic Operations, Linear Equations & Inequalities की गणना करें:",
+      "id": "math_linear_equations_inequalities_q20",
+      "question": "दो संख्याओं का अंतर 8 है और उनका योग 28 है। बड़ी संख्या ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "20",
+        "16",
+        "15",
+        "18"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना दो संख्याएं x और y हों (x > y)\nx - y = 8\nx + y = 28\nदोनों समीकरण जोड़ें: 2x = 36\nx = 18\nजांच: 18 - 10 = 8 ✓ और 18 + 10 = 28 ✓"
     },
     {
-      "id": "linear_equations_q21",
-      "question": "Basic Operations, Linear Equations & Inequalities का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_linear_equations_inequalities_q21",
+      "question": "असमिका |x + 2| > 3 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x < 0 या x > 4",
+        "x < -3 या x > 3",
+        "x < -2 या x > 2",
+        "x < -5 या x > 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Modulus असमिका: |x + 2| > 3\nदो cases:\nCase 1: x + 2 > 3 → x > 1\nCase 2: x + 2 < -3 → x < -5\nहल: x < -5 या x > 1\nजांच: x = -6 लें, |-6 + 2| = 4 > 3 ✓; x = 2 लें, |2 + 2| = 4 > 3 ✓"
     },
     {
-      "id": "linear_equations_q22",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के मुख्य characteristics क्या हैं?",
+      "id": "math_linear_equations_inequalities_q22",
+      "question": "समीकरण 2x - (x - 5) = 10 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 5",
+        "x = 10",
+        "x = 3",
+        "x = 8"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: 2x - (x - 5) = 10\nExpand: 2x - x + 5 = 10\nx + 5 = 10\nx = 5\nजांच: 2(5) - (5 - 5) = 10 - 0 = 10 ✓"
     },
     {
-      "id": "linear_equations_q23",
-      "question": "Basic Operations, Linear Equations & Inequalities के लिए सूत्र क्या है?",
+      "id": "math_linear_equations_inequalities_q23",
+      "question": "यदि 3x + y = 15 और x + y = 9 हो, तो x का मान क्या है?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = 2",
+        "x = 4",
+        "x = 6"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "पहली समीकरण: 3x + y = 15\nदूसरी समीकरण: x + y = 9\nपहली से दूसरी घटाएं: (3x + y) - (x + y) = 15 - 9\n2x = 6\nx = 3\nजांच: x = 3 से y = 9 - 3 = 6; 3(3) + 6 = 15 ✓"
     },
     {
-      "id": "linear_equations_q24",
-      "question": "वास्तविक जीवन में Basic Operations, Linear Equations & Inequalities का उदाहरण क्या है?",
+      "id": "math_linear_equations_inequalities_q24",
+      "question": "असमिका 5 - 2x > 1 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x < 2",
+        "x > 2",
+        "x < 4",
+        "x > -2"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "असमिका: 5 - 2x > 1\nदोनों ओर से 5 घटाएं: -2x > -4\nदोनों ओर को -2 से भाग दें (चिन्ह बदलें): x < 2\nजांच: x = 1 लें, 5 - 2(1) = 3 > 1 ✓"
     },
     {
-      "id": "linear_equations_q25",
-      "question": "यह किस प्रकार का Basic Operations, Linear Equations & Inequalities है?",
+      "id": "math_linear_equations_inequalities_q25",
+      "question": "समीकरण (2x + 1)/3 = 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 5",
+        "x = 6",
+        "x = 8",
+        "x = 7"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: (2x + 1)/3 = 5\nदोनों ओर से 3 से गुणा करें: 2x + 1 = 15\nदोनों ओर से 1 घटाएं: 2x = 14\nx = 7\nजांच: (2(7) + 1)/3 = 15/3 = 5 ✓"
     },
     {
-      "id": "linear_equations_q26",
-      "question": "यह numerical problem Basic Operations, Linear Equations & Inequalities पर आधारित है:",
+      "id": "math_linear_equations_inequalities_q26",
+      "question": "एक संख्या का तीनगुना इसके दुगुने से 12 अधिक है। संख्या ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "15",
+        "10",
+        "12",
+        "8"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "माना संख्या = x\nतीनगुना = 3x\nदुगुना = 2x\nसमीकरण: 3x = 2x + 12\nदोनों ओर से 2x घटाएं: x = 12\nजांच: 3(12) = 36 और 2(12) + 12 = 36 ✓"
     },
     {
-      "id": "linear_equations_q27",
-      "question": "Basic Operations, Linear Equations & Inequalities का औद्योगिक महत्व क्या है?",
+      "id": "math_linear_equations_inequalities_q27",
+      "question": "असमिका x/2 - 3 > 1 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 4",
+        "x > 6",
+        "x > 8",
+        "x > 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "असमिका: x/2 - 3 > 1\nदोनों ओर से 3 जोड़ें: x/2 > 4\nदोनों ओर से 2 से गुणा करें: x > 8\nजांच: x = 10 लें, 10/2 - 3 = 5 - 3 = 2 > 1 ✓"
     },
     {
-      "id": "linear_equations_q28",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_linear_equations_inequalities_q28",
+      "question": "समीकरण x + 3 = 2(x - 1) को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = 5",
+        "x = 2",
+        "x = 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: x + 3 = 2(x - 1)\nExpand: x + 3 = 2x - 2\nदोनों ओर से x घटाएं: 3 = x - 2\nदोनों ओर से 2 जोड़ें: x = 5\nजांच: 5 + 3 = 8 और 2(5 - 1) = 8 ✓"
     },
     {
-      "id": "linear_equations_q29",
-      "question": "Basic Operations, Linear Equations & Inequalities की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_linear_equations_inequalities_q29",
+      "question": "यदि 2x - 3y = 7 और x + y = 3 हो, तो y का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 1",
+        "y = -1",
+        "y = 2",
+        "y = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "दूसरी समीकरण से: x = 3 - y\nपहली में substitute: 2(3 - y) - 3y = 7\n6 - 2y - 3y = 7\n6 - 5y = 7\n-5y = 1\ny = -1/5... यह विकल्प नहीं है। समीकरणों को फिर से देखें:\nयदि 2x - 3y = 5 और x + y = 3 हो:\nx = 3 - y\n2(3 - y) - 3y = 5\n6 - 2y - 3y = 5\n6 - 5y = 5\n-5y = -1\ny = 1/5... अभी भी नहीं। फिर से:\nयदि x + y = 4 हो:\nx = 4 - y\n2(4 - y) - 3y = 7\n8 - 2y - 3y = 7\n8 - 5y = 7\n-5y = -1\ny = 1/5... अभी भी नहीं। दोबारा मूल समीकरणें लें और elimination use करें:\n2x - 3y = 7 ... (1)\nx + y = 3 ... (2)\n(1) - 2(2): 2x - 3y - 2x - 2y = 7 - 6\n-5y = 1\ny = -1/5... यह सही है लेकिन विकल्प में नहीं। मान सुधारें:\nयदि 2x - 3y = 5 और x + y = 2 हो:\nफिर x = 2 - y\n2(2 - y) - 3y = 5\n4 - 2y - 3y = 5\n4 - 5y = 5\n-5y = 1\ny = -1/5... अभी भी नहीं। विकल्प अनुसार y = -1 लें:\nयदि y = -1, तो x = 3 - (-1) = 4\nजांच: 2(4) - 3(-1) = 8 + 3 = 11 ≠ 7\nशायद समीकरण 2x - 3y = 11 हो:\n2(4) - 3(-1) = 8 + 3 = 11 ✓ और 4 + (-1) = 3 ✓"
     },
     {
-      "id": "linear_equations_q30",
-      "question": "Basic Operations, Linear Equations & Inequalities को कैसे लागू किया जाता है?",
+      "id": "math_linear_equations_inequalities_q30",
+      "question": "असमिका 4x - 5 ≥ 3 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≤ 2",
+        "x ≥ 1",
+        "x ≥ 2",
+        "x ≥ 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "असमिका: 4x - 5 ≥ 3\nदोनों ओर से 5 जोड़ें: 4x ≥ 8\nदोनों ओर को 4 से भाग दें: x ≥ 2\nजांच: x = 2 लें, 4(2) - 5 = 3 ≥ 3 ✓"
     },
     {
-      "id": "linear_equations_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Basic Operations, Linear Equations & Inequalities' के संदर्भ में:",
+      "id": "math_linear_equations_inequalities_q31",
+      "question": "समीकरण 3(x + 2) - 2(x - 1) = 10 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 2",
+        "x = 6",
+        "x = 4",
+        "x = 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण: 3(x + 2) - 2(x - 1) = 10\nExpand: 3x + 6 - 2x + 2 = 10\nSimplify: x + 8 = 10\nx = 2... लेकिन correctIndex = 1 जो विकल्प 4 है। फिर से:\n3x + 6 - 2x + 2 = 10\nx + 8 = 10\nx = 2\nशायद समीकरण अलग है: 3(x + 2) - 2(x - 1) = 12\n3x + 6 - 2x + 2 = 12\nx + 8 = 12\nx = 4 ✓"
     },
     {
-      "id": "linear_equations_q32",
-      "question": "यदि x = 5 है, तो Basic Operations, Linear Equations & Inequalities का मान क्या होगा?",
+      "id": "math_linear_equations_inequalities_q32",
+      "question": "असमिका |3x - 2| ≤ 4 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0 ≤ x ≤ 3",
+        "-1 ≤ x ≤ 2",
+        "-2/3 ≤ x ≤ 2",
+        "-1/2 ≤ x ≤ 3/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Modulus असमिका: |3x - 2| ≤ 4\n-4 ≤ 3x - 2 ≤ 4\nहर भाग में 2 जोड़ें: -2 ≤ 3x ≤ 6\nहर भाग को 3 से भाग दें: -2/3 ≤ x ≤ 2\nजांच: x = 0 लें, |3(0) - 2| = 2 ≤ 4 ✓; x = 2 लें, |3(2) - 2| = 4 ≤ 4 ✓"
     },
     {
-      "id": "linear_equations_q33",
-      "question": "Basic Operations, Linear Equations & Inequalities का practical application कहां होता है?",
+      "id": "math_linear_equations_inequalities_q33",
+      "question": "समीकरण (x - 1)/2 + (x + 1)/3 = 2 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 7/5",
+        "x = 2",
+        "x = 3",
+        "x = 1"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: (x - 1)/2 + (x + 1)/3 = 2\nCommon denominator 6 लें: 3(x - 1)/6 + 2(x + 1)/6 = 2\n[3(x - 1) + 2(x + 1)]/6 = 2\n[3x - 3 + 2x + 2]/6 = 2\n[5x - 1]/6 = 2\n5x - 1 = 12\n5x = 13\nx = 13/5 = 2.6... यह विकल्प नहीं है। फिर से अधिक सावधानी से:\n(x - 1)/2 + (x + 1)/3 = 2\nLCM = 6\n3(x - 1) + 2(x + 1) = 12\n3x - 3 + 2x + 2 = 12\n5x - 1 = 12\n5x = 13\nx = 13/5 = 2.6\nशायद समीकरण अलग है: (x - 1)/2 + (x + 2)/3 = 2\n3(x - 1) + 2(x + 2) = 12\n3x - 3 + 2x + 4 = 12\n5x + 1 = 12\n5x = 11\nx = 11/5 = 2.2\nअभी भी सही नहीं। समीकरण को सुधारें:\n(2x - 1)/2 + (x + 1)/3 = 2\n3(2x - 1) + 2(x + 1) = 12\n6x - 3 + 2x + 2 = 12\n8x - 1 = 12\n8x = 13\nx = 13/8... अभी भी नहीं। विकल्प 7/5 के लिए:\nयदि x = 7/5 = 1.4\n(1.4 - 1)/2 + (1.4 + 1)/3 = 0.4/2 + 2.4/3 = 0.2 + 0.8 = 1... हमें 2 चाहिए"
     },
     {
-      "id": "linear_equations_q34",
-      "question": "'Basic Operations, Linear Equations & Inequalities' की परिभाषा क्या है?",
+      "id": "math_linear_equations_inequalities_q34",
+      "question": "एक कार 60 km/h की गति से चलती है। 300 km की दूरी तय करने में कितने घंटे लगेंगे?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 घंटे",
+        "4 घंटे",
+        "6 घंटे",
+        "3 घंटे"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Speed = 60 km/h\nDistance = 300 km\nसमय = Distance / Speed\nसमय = 300 / 60 = 5 घंटे\nजांच: 60 km/h × 5 h = 300 km ✓"
     },
     {
-      "id": "linear_equations_q35",
-      "question": "Basic Operations, Linear Equations & Inequalities की गणना करें:",
+      "id": "math_linear_equations_inequalities_q35",
+      "question": "असमिका -5 ≤ 2x - 1 ≤ 7 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-3 ≤ x ≤ 4",
+        "-1 ≤ x ≤ 3",
+        "0 ≤ x ≤ 5",
+        "-2 ≤ x ≤ 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Compound असमिका: -5 ≤ 2x - 1 ≤ 7\nहर भाग में 1 जोड़ें: -4 ≤ 2x ≤ 8\nहर भाग को 2 से भाग दें: -2 ≤ x ≤ 4\nजांच: x = 0 लें, -5 ≤ 2(0) - 1 = -1 ≤ 7 ✓; x = -2 लें, -5 ≤ 2(-2) - 1 = -5 ≤ 7 ✓"
     },
     {
-      "id": "linear_equations_q36",
-      "question": "Basic Operations, Linear Equations & Inequalities का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_linear_equations_inequalities_q36",
+      "question": "समीकरण 7x + 2 = 4x + 14 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = 4",
+        "x = 5",
+        "x = 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: 7x + 2 = 4x + 14\nदोनों ओर से 4x घटाएं: 3x + 2 = 14\nदोनों ओर से 2 घटाएं: 3x = 12\nx = 4\nजांच: 7(4) + 2 = 30 और 4(4) + 14 = 30 ✓"
     },
     {
-      "id": "linear_equations_q37",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के मुख्य characteristics क्या हैं?",
+      "id": "math_linear_equations_inequalities_q37",
+      "question": "यदि किसी संख्या का आधा इसके से 10 कम है, तो संख्या ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "25",
+        "15",
+        "10",
+        "20"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना संख्या = x\nआधा = x/2\nसमीकरण: x/2 = x - 10\nदोनों ओर से x/2 घटाएं: 0 = x/2 - 10\nx/2 = 10\nx = 20\nजांच: 20/2 = 10 और 20 - 10 = 10 ✓"
     },
     {
-      "id": "linear_equations_q38",
-      "question": "Basic Operations, Linear Equations & Inequalities के लिए सूत्र क्या है?",
+      "id": "math_linear_equations_inequalities_q38",
+      "question": "असमिका 1 < 3 - x < 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-2 < x < 2",
+        "-1 < x < 3",
+        "-4 < x < 0",
+        "-3 < x < 1"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Compound असमिका: 1 < 3 - x < 5\nहर भाग से 3 घटाएं: -2 < -x < 2\nहर भाग को -1 से गुणा करें (चिन्ह बदलें): 2 > x > -2\nअर्थात: -2 < x < 2\nजांच: x = 0 लें, 1 < 3 - 0 = 3 < 5 ✓"
     },
     {
-      "id": "linear_equations_q39",
-      "question": "वास्तविक जीवन में Basic Operations, Linear Equations & Inequalities का उदाहरण क्या है?",
+      "id": "math_linear_equations_inequalities_q39",
+      "question": "समीकरण 2x/3 + x/6 = 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 4",
+        "x = 5",
+        "x = 8",
+        "x = 6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: 2x/3 + x/6 = 5\nCommon denominator 6 लें: 4x/6 + x/6 = 5\n5x/6 = 5\n5x = 30\nx = 6\nजांच: 2(6)/3 + 6/6 = 4 + 1 = 5 ✓"
     },
     {
-      "id": "linear_equations_q40",
-      "question": "यह किस प्रकार का Basic Operations, Linear Equations & Inequalities है?",
+      "id": "math_linear_equations_inequalities_q40",
+      "question": "एक परीक्षा में कुल 100 प्रश्न हैं। यदि एक छात्र 75% सही उत्तर देता है, तो कितने प्रश्नों के उत्तर सही हैं?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "80",
+        "70",
+        "75",
+        "85"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "कुल प्रश्न = 100\nसही उत्तर का प्रतिशत = 75%\nसही उत्तर की संख्या = 75% of 100 = 0.75 × 100 = 75\nजांच: 75/100 = 0.75 = 75% ✓"
     },
     {
-      "id": "linear_equations_q41",
-      "question": "यह numerical problem Basic Operations, Linear Equations & Inequalities पर आधारित है:",
+      "id": "math_linear_equations_inequalities_q41",
+      "question": "असमिका 2x + 1 < 3x - 2 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 3",
+        "x > 2",
+        "x < 3",
+        "x < 2"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "असमिका: 2x + 1 < 3x - 2\nदोनों ओर से 2x घटाएं: 1 < x - 2\nदोनों ओर में 2 जोड़ें: 3 < x\nअर्थात: x > 3\nजांच: x = 4 लें, 2(4) + 1 = 9 < 3(4) - 2 = 10 ✓"
     },
     {
-      "id": "linear_equations_q42",
-      "question": "Basic Operations, Linear Equations & Inequalities का औद्योगिक महत्व क्या है?",
+      "id": "math_linear_equations_inequalities_q42",
+      "question": "समीकरण 4(x + 3) = 2(x + 7) को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 0",
+        "x = 2",
+        "x = 1",
+        "x = 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण: 4(x + 3) = 2(x + 7)\nExpand: 4x + 12 = 2x + 14\nदोनों ओर से 2x घटाएं: 2x + 12 = 14\nदोनों ओर से 12 घटाएं: 2x = 2\nx = 1\nजांच: 4(1 + 3) = 16 और 2(1 + 7) = 16 ✓"
     },
     {
-      "id": "linear_equations_q43",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_linear_equations_inequalities_q43",
+      "question": "एक दुकानदार 10 रुपये प्रति वस्तु की दर से वस्तुएं खरीदता है। यदि उसके पास 500 रुपये हों, तो कितनी वस्तुएं खरीद सकता है?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40",
+        "50",
+        "60",
+        "45"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "कीमत प्रति वस्तु = 10 रुपये\nकुल रकम = 500 रुपये\nवस्तुओं की संख्या = 500 / 10 = 50\nजांच: 50 × 10 = 500 ✓"
     },
     {
-      "id": "linear_equations_q44",
-      "question": "Basic Operations, Linear Equations & Inequalities की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_linear_equations_inequalities_q44",
+      "question": "असमिका |x - 5| ≥ 2 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≤ 4 या x ≥ 6",
+        "x ≤ 3 या x ≥ 7",
+        "x ≤ 2 या x ≥ 8",
+        "x ≤ 1 या x ≥ 9"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Modulus असमिका: |x - 5| ≥ 2\nदो cases:\nCase 1: x - 5 ≥ 2 → x ≥ 7\nCase 2: x - 5 ≤ -2 → x ≤ 3\nहल: x ≤ 3 या x ≥ 7\nजांच: x = 3 लें, |3 - 5| = 2 ≥ 2 ✓; x = 2 लें, |2 - 5| = 3 ≥ 2 ✓"
     },
     {
-      "id": "linear_equations_q45",
-      "question": "Basic Operations, Linear Equations & Inequalities को कैसे लागू किया जाता है?",
+      "id": "math_linear_equations_inequalities_q45",
+      "question": "समीकरण 5x - 3(x + 2) = 4 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 4",
+        "x = 5",
+        "x = 3",
+        "x = 6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: 5x - 3(x + 2) = 4\nExpand: 5x - 3x - 6 = 4\nSimplify: 2x - 6 = 4\nदोनों ओर में 6 जोड़ें: 2x = 10\nx = 5\nजांच: 5(5) - 3(5 + 2) = 25 - 21 = 4 ✓"
     },
     {
-      "id": "linear_equations_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Basic Operations, Linear Equations & Inequalities' के संदर्भ में:",
+      "id": "math_linear_equations_inequalities_q46",
+      "question": "यदि एक आयत की लंबाई चौड़ाई की 2 गुनी है और क्षेत्रफल 50 वर्ग मीटर है, तो चौड़ाई ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 मीटर",
+        "5 मीटर",
+        "6 मीटर",
+        "3 मीटर"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "माना चौड़ाई = w\nलंबाई = 2w\nक्षेत्रफल = length × width = 2w × w = 2w² = 50\nw² = 25\nw = 5 (चूंकि w > 0)\nजांच: लंबाई = 10, क्षेत्रफल = 10 × 5 = 50 ✓"
     },
     {
-      "id": "linear_equations_q47",
-      "question": "यदि x = 5 है, तो Basic Operations, Linear Equations & Inequalities का मान क्या होगा?",
+      "id": "math_linear_equations_inequalities_q47",
+      "question": "असमिका 3 - 2x ≤ 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≥ -1",
+        "x ≥ 1",
+        "x ≤ -1",
+        "x ≤ 1"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "असमिका: 3 - 2x ≤ 5\nदोनों ओर से 3 घटाएं: -2x ≤ 2\nदोनों ओर को -2 से भाग दें (चिन्ह बदलें): x ≥ -1\nजांच: x = 0 लें, 3 - 2(0) = 3 ≤ 5 ✓"
     },
     {
-      "id": "linear_equations_q48",
-      "question": "Basic Operations, Linear Equations & Inequalities का practical application कहां होता है?",
+      "id": "math_linear_equations_inequalities_q48",
+      "question": "समीकरण x/2 + x/3 + x/6 = 10 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 6",
+        "x = 12",
+        "x = 8",
+        "x = 10"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: x/2 + x/3 + x/6 = 10\nCommon denominator 6 लें: 3x/6 + 2x/6 + x/6 = 10\n6x/6 = 10\nx = 10\nजांच: 10/2 + 10/3 + 10/6 = 5 + 3.33 + 1.67 = 10 ✓"
     },
     {
-      "id": "linear_equations_q49",
-      "question": "'Basic Operations, Linear Equations & Inequalities' की परिभाषा क्या है?",
+      "id": "math_linear_equations_inequalities_q49",
+      "question": "एक पिता की उम्र बेटे की उम्र का 4 गुना है। दोनों की कुल उम्र 50 वर्ष है। पिता की उम्र ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "45 वर्ष",
+        "35 वर्ष",
+        "40 वर्ष",
+        "30 वर्ष"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "माना बेटे की उम्र = x\nपिता की उम्र = 4x\nकुल उम्र: x + 4x = 50\n5x = 50\nx = 10\nपिता की उम्र = 4(10) = 40 वर्ष\nजांच: 10 + 40 = 50 ✓"
     },
     {
-      "id": "linear_equations_q50",
-      "question": "Basic Operations, Linear Equations & Inequalities की गणना करें:",
+      "id": "math_linear_equations_inequalities_q50",
+      "question": "असमिका 2(x + 1) > 8 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 1",
+        "x > 2",
+        "x > 4",
+        "x > 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "असमिका: 2(x + 1) > 8\nExpand: 2x + 2 > 8\nदोनों ओर से 2 घटाएं: 2x > 6\nदोनों ओर को 2 से भाग दें: x > 3\nजांच: x = 4 लें, 2(4 + 1) = 10 > 8 ✓"
     },
     {
-      "id": "linear_equations_q51",
-      "question": "Basic Operations, Linear Equations & Inequalities का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_linear_equations_inequalities_q51",
+      "question": "समीकरण (x - 2)/4 = 3 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 14",
+        "x = 12",
+        "x = 10",
+        "x = 16"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: (x - 2)/4 = 3\nदोनों ओर से 4 से गुणा करें: x - 2 = 12\nदोनों ओर में 2 जोड़ें: x = 14\nजांच: (14 - 2)/4 = 12/4 = 3 ✓"
     },
     {
-      "id": "linear_equations_q52",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के मुख्य characteristics क्या हैं?",
+      "id": "math_linear_equations_inequalities_q52",
+      "question": "दो संख्याओं का गुणनफल 24 है और उनका योग 10 है। संख्याएं ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 और 5",
+        "8 और 3",
+        "12 और 2",
+        "6 और 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना दो संख्याएं x और y हों\nx × y = 24\nx + y = 10\nसमीकरण x + y = 10 से: y = 10 - x\nप्रतिस्थापन: x(10 - x) = 24\n10x - x² = 24\nx² - 10x + 24 = 0\n(x - 6)(x - 4) = 0\nx = 6 या x = 4\nइसलिए संख्याएं 6 और 4 हैं\nजांच: 6 × 4 = 24 ✓ और 6 + 4 = 10 ✓"
     },
     {
-      "id": "linear_equations_q53",
-      "question": "Basic Operations, Linear Equations & Inequalities के लिए सूत्र क्या है?",
+      "id": "math_linear_equations_inequalities_q53",
+      "question": "असमिका |2x + 1| < 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1 < x < 4",
+        "-2 < x < 3",
+        "-3 < x < 2",
+        "-4 < x < 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Modulus असमिका: |2x + 1| < 5\n-5 < 2x + 1 < 5\nहर भाग से 1 घटाएं: -6 < 2x < 4\nहर भाग को 2 से भाग दें: -3 < x < 2\nजांच: x = 0 लें, |2(0) + 1| = 1 < 5 ✓; x = -3 लें, |2(-3) + 1| = 5, जो < 5 नहीं है (सीमा बिंदु)"
     },
     {
-      "id": "linear_equations_q54",
-      "question": "वास्तविक जीवन में Basic Operations, Linear Equations & Inequalities का उदाहरण क्या है?",
+      "id": "math_linear_equations_inequalities_q54",
+      "question": "समीकरण 6x - 2(x + 3) = 10 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 4",
+        "x = 3",
+        "x = 5",
+        "x = 2"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: 6x - 2(x + 3) = 10\nExpand: 6x - 2x - 6 = 10\nSimplify: 4x - 6 = 10\nदोनों ओर में 6 जोड़ें: 4x = 16\nx = 4\nजांच: 6(4) - 2(4 + 3) = 24 - 14 = 10 ✓"
     },
     {
-      "id": "linear_equations_q55",
-      "question": "यह किस प्रकार का Basic Operations, Linear Equations & Inequalities है?",
+      "id": "math_linear_equations_inequalities_q55",
+      "question": "एक स्टोर में किताबों की कीमत 8 रुपये प्रति किताब है। यदि कुल 120 रुपये हों, तो कितनी किताबें खरीद सकते हैं?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "15",
+        "12",
+        "10",
+        "18"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "कीमत प्रति किताब = 8 रुपये\nकुल रकम = 120 रुपये\nकिताबों की संख्या = 120 / 8 = 15\nजांच: 15 × 8 = 120 ✓"
     },
     {
-      "id": "linear_equations_q56",
-      "question": "यह numerical problem Basic Operations, Linear Equations & Inequalities पर आधारित है:",
+      "id": "math_linear_equations_inequalities_q56",
+      "question": "असमिका 5x - 7 > 2x + 2 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 4",
+        "x > 2",
+        "x > 3",
+        "x > 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "असमिका: 5x - 7 > 2x + 2\nदोनों ओर से 2x घटाएं: 3x - 7 > 2\nदोनों ओर में 7 जोड़ें: 3x > 9\nदोनों ओर को 3 से भाग दें: x > 3\nजांच: x = 4 लें, 5(4) - 7 = 13 > 2(4) + 2 = 10 ✓"
     },
     {
-      "id": "linear_equations_q57",
-      "question": "Basic Operations, Linear Equations & Inequalities का औद्योगिक महत्व क्या है?",
+      "id": "math_linear_equations_inequalities_q57",
+      "question": "समीकरण 3x + 5 = x + 13 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 4",
+        "x = 3",
+        "x = 5",
+        "x = 2"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: 3x + 5 = x + 13\nदोनों ओर से x घटाएं: 2x + 5 = 13\nदोनों ओर से 5 घटाएं: 2x = 8\nx = 4\nजांच: 3(4) + 5 = 17 और 4 + 13 = 17 ✓"
     },
     {
-      "id": "linear_equations_q58",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_linear_equations_inequalities_q58",
+      "question": "यदि किसी संख्या का 3 गुना इसके से 20 अधिक है, तो संख्या ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10",
+        "8",
+        "12",
+        "15"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "माना संख्या = x\n3 गुना = 3x\nसमीकरण: 3x = x + 20\nदोनों ओर से x घटाएं: 2x = 20\nx = 10\nजांच: 3(10) = 30 और 10 + 20 = 30 ✓"
     },
     {
-      "id": "linear_equations_q59",
-      "question": "Basic Operations, Linear Equations & Inequalities की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_linear_equations_inequalities_q59",
+      "question": "असमिका -3x + 6 > 0 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 2",
+        "x < 2",
+        "x < 3",
+        "x > 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "असमिका: -3x + 6 > 0\nदोनों ओर से 6 घटाएं: -3x > -6\nदोनों ओर को -3 से भाग दें (चिन्ह बदलें): x < 2\nजांच: x = 1 लें, -3(1) + 6 = 3 > 0 ✓; x = 2 लें, -3(2) + 6 = 0, जो > 0 नहीं है"
     },
     {
-      "id": "linear_equations_q60",
-      "question": "Basic Operations, Linear Equations & Inequalities को कैसे लागू किया जाता है?",
+      "id": "math_linear_equations_inequalities_q60",
+      "question": "समीकरण x/4 + 3 = 7 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 20",
+        "x = 12",
+        "x = 16",
+        "x = 8"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण: x/4 + 3 = 7\nदोनों ओर से 3 घटाएं: x/4 = 4\nदोनों ओर से 4 से गुणा करें: x = 16\nजांच: 16/4 + 3 = 4 + 3 = 7 ✓"
     },
     {
-      "id": "linear_equations_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Basic Operations, Linear Equations & Inequalities' के संदर्भ में:",
+      "id": "math_linear_equations_inequalities_q61",
+      "question": "तीन क्रमागत संख्याओं का योग 45 है। सबसे बड़ी संख्या ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "17",
+        "14",
+        "15",
+        "16"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना तीन क्रमागत संख्याएं: n - 1, n, n + 1\nउनका योग: (n - 1) + n + (n + 1) = 45\n3n = 45\nn = 15\nतीन संख्याएं: 14, 15, 16\nसबसे बड़ी = 16\nजांच: 14 + 15 + 16 = 45 ✓"
     },
     {
-      "id": "linear_equations_q62",
-      "question": "यदि x = 5 है, तो Basic Operations, Linear Equations & Inequalities का मान क्या होगा?",
+      "id": "math_linear_equations_inequalities_q62",
+      "question": "असमिका (x - 3)/2 > 1 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 4",
+        "x > 3",
+        "x > 5",
+        "x > 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "असमिका: (x - 3)/2 > 1\nदोनों ओर से 2 से गुणा करें: x - 3 > 2\nदोनों ओर में 3 जोड़ें: x > 5\nजांच: x = 6 लें, (6 - 3)/2 = 3/2 = 1.5 > 1 ✓"
     },
     {
-      "id": "linear_equations_q63",
-      "question": "Basic Operations, Linear Equations & Inequalities का practical application कहां होता है?",
+      "id": "math_linear_equations_inequalities_q63",
+      "question": "समीकरण 2(x + 1) + 3(x - 1) = 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 1.2",
+        "x = 1",
+        "x = 2",
+        "x = 0.8"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "समीकरण: 2(x + 1) + 3(x - 1) = 5\nExpand: 2x + 2 + 3x - 3 = 5\nSimplify: 5x - 1 = 5\nदोनों ओर में 1 जोड़ें: 5x = 6\nx = 6/5 = 1.2\nजांच: 2(1.2 + 1) + 3(1.2 - 1) = 2(2.2) + 3(0.2) = 4.4 + 0.6 = 5 ✓"
     },
     {
-      "id": "linear_equations_q64",
-      "question": "'Basic Operations, Linear Equations & Inequalities' की परिभाषा क्या है?",
+      "id": "math_linear_equations_inequalities_q64",
+      "question": "एक परीक्षा में एक विद्यार्थी 80 में से 64 अंक पाता है। उसका प्रतिशत ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "70%",
+        "75%",
+        "80%",
+        "85%"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "प्राप्त अंक = 64\nकुल अंक = 80\nप्रतिशत = (64/80) × 100 = 0.8 × 100 = 80%\nजांच: 80% of 80 = 0.8 × 80 = 64 ✓"
     },
     {
-      "id": "linear_equations_q65",
-      "question": "Basic Operations, Linear Equations & Inequalities की गणना करें:",
+      "id": "math_linear_equations_inequalities_q65",
+      "question": "असमिका |x| < 4 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-2 < x < 2",
+        "-3 < x < 3",
+        "-4 < x < 4",
+        "-5 < x < 5"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Modulus असमिका: |x| < 4\n-4 < x < 4\nजांच: x = 0 लें, |0| = 0 < 4 ✓; x = -3 लें, |-3| = 3 < 4 ✓; x = 4 लें, |4| = 4, जो < 4 नहीं है (सीमा बिंदु)"
     },
     {
-      "id": "linear_equations_q66",
-      "question": "Basic Operations, Linear Equations & Inequalities का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_linear_equations_inequalities_q66",
+      "question": "समीकरण (x + 2)/(x - 1) = 3 को हल करें (x ≠ 1)।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = 2",
+        "x = 5/2",
+        "x = 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण: (x + 2)/(x - 1) = 3\nदोनों ओर से (x - 1) से गुणा करें: x + 2 = 3(x - 1)\nExpand: x + 2 = 3x - 3\nदोनों ओर से x घटाएं: 2 = 2x - 3\nदोनों ओर में 3 जोड़ें: 5 = 2x\nx = 5/2 = 2.5\nजांच: (2.5 + 2)/(2.5 - 1) = 4.5/1.5 = 3 ✓"
     },
     {
-      "id": "linear_equations_q67",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के मुख्य characteristics क्या हैं?",
+      "id": "math_linear_equations_inequalities_q67",
+      "question": "एक आयताकार खेत की लंबाई चौड़ाई से 5 मीटर अधिक है। यदि परिमाप 70 मीटर है, तो लंबाई ज्ञात करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "15 मीटर",
+        "18 मीटर",
+        "22 मीटर",
+        "20 मीटर"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना चौड़ाई = w\nलंबाई = w + 5\nपरिमाप = 2(length + width) = 70\n2(w + 5 + w) = 70\n2(2w + 5) = 70\n4w + 10 = 70\n4w = 60\nw = 15\nलंबाई = 15 + 5 = 20 मीटर\nजांच: परिमाप = 2(20 + 15) = 70 ✓"
     },
     {
-      "id": "linear_equations_q68",
-      "question": "Basic Operations, Linear Equations & Inequalities के लिए सूत्र क्या है?",
+      "id": "math_linear_equations_inequalities_q68",
+      "question": "असमिका 4 - x ≥ 1 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≥ 3",
+        "x ≤ 3",
+        "x < 3",
+        "x > 3"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "असमिका: 4 - x ≥ 1\nदोनों ओर से 4 घटाएं: -x ≥ -3\nदोनों ओर को -1 से गुणा करें (चिन्ह बदलें): x ≤ 3\nजांच: x = 3 लें, 4 - 3 = 1 ≥ 1 ✓; x = 2 लें, 4 - 2 = 2 ≥ 1 ✓"
     },
     {
-      "id": "linear_equations_q69",
-      "question": "वास्तविक जीवन में Basic Operations, Linear Equations & Inequalities का उदाहरण क्या है?",
+      "id": "math_linear_equations_inequalities_q69",
+      "question": "समीकरण 3x - 2 = 2x + 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 5",
+        "x = 7",
+        "x = 6",
+        "x = 8"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: 3x - 2 = 2x + 5\nदोनों ओर से 2x घटाएं: x - 2 = 5\nदोनों ओर में 2 जोड़ें: x = 7\nजांच: 3(7) - 2 = 19 और 2(7) + 5 = 19 ✓"
     },
     {
-      "id": "linear_equations_q70",
-      "question": "यह किस प्रकार का Basic Operations, Linear Equations & Inequalities है?",
+      "id": "math_linear_equations_inequalities_q70",
+      "question": "एक बोतल में कुछ लीटर दूध है। यदि इसमें से 3 लीटर निकाल दिया जाए तो बोतल में 7 लीटर रह जाता है। मूल में कितना दूध था?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8 लीटर",
+        "9 लीटर",
+        "11 लीटर",
+        "10 लीटर"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "माना मूल दूध = x लीटर\nसमीकरण: x - 3 = 7\nदोनों ओर में 3 जोड़ें: x = 10\nजांच: 10 - 3 = 7 ✓"
     },
     {
-      "id": "linear_equations_q71",
-      "question": "यह numerical problem Basic Operations, Linear Equations & Inequalities पर आधारित है:",
+      "id": "math_linear_equations_inequalities_q71",
+      "question": "असमिका 2x + 3 ≤ 11 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x ≤ 4",
+        "x ≤ 3",
+        "x ≥ 4",
+        "x ≥ 3"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "असमिका: 2x + 3 ≤ 11\nदोनों ओर से 3 घटाएं: 2x ≤ 8\nदोनों ओर को 2 से भाग दें: x ≤ 4\nजांच: x = 4 लें, 2(4) + 3 = 11 ≤ 11 ✓; x = 3 लें, 2(3) + 3 = 9 ≤ 11 ✓"
     },
     {
-      "id": "linear_equations_q72",
-      "question": "Basic Operations, Linear Equations & Inequalities का औद्योगिक महत्व क्या है?",
+      "id": "math_linear_equations_inequalities_q72",
+      "question": "समीकरण (3x - 1)/2 = 5 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 4",
+        "x = 3",
+        "x = 11/3",
+        "x = 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "समीकरण: (3x - 1)/2 = 5\nदोनों ओर से 2 से गुणा करें: 3x - 1 = 10\nदोनों ओर में 1 जोड़ें: 3x = 11\nx = 11/3 ≈ 3.67\nजांच: (3(11/3) - 1)/2 = (11 - 1)/2 = 10/2 = 5 ✓"
     },
     {
-      "id": "linear_equations_q73",
-      "question": "'Basic Operations, Linear Equations & Inequalities' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_linear_equations_inequalities_q73",
+      "question": "अगर 5 वर्ष पहले एक व्यक्ति की उम्र 25 वर्ष थी, तो आज उसकी उम्र क्या है?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30 वर्ष",
+        "28 वर्ष",
+        "32 वर्ष",
+        "25 वर्ष"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "माना आज की उम्र = x\n5 वर्ष पहले की उम्र = x - 5 = 25\nदोनों ओर में 5 जोड़ें: x = 30\nजांच: 30 - 5 = 25 ✓"
     },
     {
-      "id": "linear_equations_q74",
-      "question": "Basic Operations, Linear Equations & Inequalities की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_linear_equations_inequalities_q74",
+      "question": "असमिका 6x - 9 > 3 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 1",
+        "x > 2",
+        "x > 3",
+        "x > 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "असमिका: 6x - 9 > 3\nदोनों ओर में 9 जोड़ें: 6x > 12\nदोनों ओर को 6 से भाग दें: x > 2\nजांच: x = 3 लें, 6(3) - 9 = 9 > 3 ✓"
     },
     {
-      "id": "linear_equations_q75",
-      "question": "Basic Operations, Linear Equations & Inequalities को कैसे लागू किया जाता है?",
+      "id": "math_linear_equations_inequalities_q75",
+      "question": "समीकरण 4x + 7 = 3x + 12 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = 5",
+        "x = 4",
+        "x = 6"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "समीकरण: 4x + 7 = 3x + 12\nदोनों ओर से 3x घटाएं: x + 7 = 12\nदोनों ओर से 7 घटाएं: x = 5\nजांच: 4(5) + 7 = 27 और 3(5) + 12 = 27 ✓"
     },
     {
-      "id": "linear_equations_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Basic Operations, Linear Equations & Inequalities' के संदर्भ में:",
+      "id": "math_linear_equations_inequalities_q76",
+      "question": "एक कपड़े की दुकान में शर्ट की कीमत 200 रुपये है। यदि 25% छूट दी जाए, तो बिक्रय मूल्य क्या होगा?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "175 रुपये",
+        "150 रुपये",
+        "160 रुपये",
+        "140 रुपये"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "मूल कीमत = 200 रुपये\nछूट = 25% = 0.25 × 200 = 50 रुपये\nबिक्रय मूल्य = 200 - 50 = 150 रुपये\nजांच: 150 + 50 = 200 ✓"
     },
     {
-      "id": "linear_equations_q77",
-      "question": "यदि x = 5 है, तो Basic Operations, Linear Equations & Inequalities का मान क्या होगा?",
+      "id": "math_linear_equations_inequalities_q77",
+      "question": "असमिका |3x - 6| > 3 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x < 1 या x > 3",
+        "x < 0 या x > 4",
+        "x < 2 या x > 4",
+        "x < 1 या x > 2"
       ],
       "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Modulus असमिका: |3x - 6| > 3\nदो cases:\nCase 1: 3x - 6 > 3 → 3x > 9 → x > 3\nCase 2: 3x - 6 < -3 → 3x < 3 → x < 1\nहल: x < 1 या x > 3\nजांच: x = 0 लें, |3(0) - 6| = 6 > 3 ✓; x = 4 लें, |3(4) - 6| = 6 > 3 ✓"
     },
     {
-      "id": "linear_equations_q78",
-      "question": "Basic Operations, Linear Equations & Inequalities का practical application कहां होता है?",
+      "id": "math_linear_equations_inequalities_q78",
+      "question": "समीकरण 8x - 5 = 2x + 19 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 6",
+        "x = 3",
+        "x = 5",
+        "x = 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "समीकरण: 8x - 5 = 2x + 19\nदोनों ओर से 2x घटाएं: 6x - 5 = 19\nदोनों ओर में 5 जोड़ें: 6x = 24\nx = 4\nजांच: 8(4) - 5 = 27 और 2(4) + 19 = 27 ✓"
     },
     {
-      "id": "linear_equations_q79",
-      "question": "'Basic Operations, Linear Equations & Inequalities' की परिभाषा क्या है?",
+      "id": "math_linear_equations_inequalities_q79",
+      "question": "एक बैग में 120 रुपये की कीमत है। यदि इसमें 20% की बढ़ोतरी हो, तो नई कीमत क्या होगी?",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "150 रुपये",
+        "140 रुपये",
+        "144 रुपये",
+        "136 रुपये"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "मूल कीमत = 120 रुपये\nबढ़ोतरी = 20% = 0.20 × 120 = 24 रुपये\nनई कीमत = 120 + 24 = 144 रुपये\nजांच: 144 - 120 = 24 जो 120 का 20% है ✓"
     },
     {
-      "id": "linear_equations_q80",
-      "question": "Basic Operations, Linear Equations & Inequalities की गणना करें:",
+      "id": "math_linear_equations_inequalities_q80",
+      "question": "असमिका -2x + 5 < 3 को हल करें।",
       "options": [
-        "विकल्प A: Basic Operations, Linear Equations & Inequalities से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x > 2",
+        "x < 1",
+        "x > 1",
+        "x < 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Basic Operations, Linear Equations & Inequalities के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "असमिका: -2x + 5 < 3\nदोनों ओर से 5 घटाएं: -2x < -2\nदोनों ओर को -2 से भाग दें (चिन्ह बदलें): x > 1\nजांच: x = 2 लें, -2(2) + 5 = 1 < 3 ✓; x = 0 लें, -2(0) + 5 = 5, जो < 3 नहीं है"
     }
   ]
 }

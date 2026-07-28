@@ -5,964 +5,964 @@
   "topicName": "Friedel-Crafts Alkylation",
   "questions": [
     {
-      "id": "friedel_crafts_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Friedel-Crafts Alkylation' के संदर्भ में:",
+      "id": "chem_friedel_crafts_alkylation_q1",
+      "question": "Friedel-Crafts Alkylation अभिक्रिया में उपयोग होने वाला विशिष्ट catalyst कौन सा है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AlCl3 (anhydrous)",
+        "NaOH",
+        "H2O",
+        "KMnO4"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Friedel-Crafts Alkylation में benzene ring पर alkyl group को introduce करने के लिए anhydrous AlCl3 (Lewis acid catalyst) का उपयोग होता है। यह alkyl halide से halide ion को हटाकर carbocation (electrophile) बनाने में सहायता करता है। NaOH, H2O और KMnO4 इस अभिक्रिया के catalyst नहीं हैं।"
     },
     {
-      "id": "friedel_crafts_q2",
-      "question": "यदि x = 5 है, तो Friedel-Crafts Alkylation का मान क्या होगा?",
+      "id": "chem_friedel_crafts_alkylation_q2",
+      "question": "Friedel-Crafts Alkylation अभिक्रिया में benzene, alkyl halide (R-X) के साथ किस catalyst की उपस्थिति में क्रिया करता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Anhydrous Lewis acid जैसे AlCl3 या FeCl3",
+        "Bronsted acid जैसे HCl",
+        "Nucleophilic catalyst जैसे pyridine",
+        "Reducing agent जैसे H2/Pd"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Friedel-Crafts Alkylation electrophilic aromatic substitution (EAS) अभिक्रिया है जिसमें anhydrous Lewis acid catalyst (AlCl3, FeCl3, BF3 आदि) alkyl halide को activate करके electrophile (carbocation या polarized complex) उत्पन्न करता है, जो फिर benzene ring पर आक्रमण करता है।"
     },
     {
-      "id": "friedel_crafts_q3",
-      "question": "Friedel-Crafts Alkylation का practical application कहां होता है?",
+      "id": "chem_friedel_crafts_alkylation_q3",
+      "question": "Friedel-Crafts Alkylation में AlCl3, alkyl halide (R-Cl) के साथ क्रिया करके क्या बनाता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "R+ carbocation (या R-Cl···AlCl3 polarized complex) और [AlCl4]-",
+        "R-OH और AlCl2",
+        "R-R dimer",
+        "केवल Cl2 gas"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "AlCl3, R-Cl के Cl परमाणु के lone pair को accept करके एक polarized complex R···Cl···AlCl3 बनाता है, जो carbocation R+ और complex anion [AlCl4]- में विघटित हो जाता है। यह R+ carbocation ही benzene ring पर आक्रमण करने वाला electrophile है।"
     },
     {
-      "id": "friedel_crafts_q4",
-      "question": "'Friedel-Crafts Alkylation' की परिभाषा क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q4",
+      "question": "Friedel-Crafts Alkylation में उत्पन्न electrophile (R+) benzene ring के π-electron cloud पर आक्रमण करके सबसे पहले कौन सा intermediate बनाता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Arenium ion (sigma complex / benzenonium ion)",
+        "Benzyne intermediate",
+        "Free radical intermediate",
+        "Carbene intermediate"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब carbocation R+, benzene के π-electrons पर आक्रमण करता है, तो resonance-stabilized arenium ion (sigma complex, जिसे benzenonium ion भी कहते हैं) बनता है जिसमें एक carbon sp3-hybridized हो जाता है और aromaticity अस्थायी रूप से टूट जाती है।"
     },
     {
-      "id": "friedel_crafts_q5",
-      "question": "Friedel-Crafts Alkylation की गणना करें:",
+      "id": "chem_friedel_crafts_alkylation_q5",
+      "question": "Friedel-Crafts Alkylation के mechanism के अंतिम चरण में arenium ion (sigma complex) से एक proton निकलने पर क्या होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Aromaticity पुनःस्थापित होती है और substituted benzene बनता है",
+        "Ring खुल जाता है",
+        "एक और alkylation होता है",
+        "Benzene, cyclohexane में बदल जाता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Arenium ion से β-hydrogen (जो sp3 carbon पर जुड़ा है) proton के रूप में निकलता है (deprotonation), जिससे delocalized π-system फिर से पूर्ण हो जाता है और aromatic sextet पुनःस्थापित होकर alkylbenzene उत्पाद बनता है। यह proton [AlCl4]- से मिलकर HCl और AlCl3 पुनः बनाता है।"
     },
     {
-      "id": "friedel_crafts_q6",
-      "question": "Friedel-Crafts Alkylation का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_friedel_crafts_alkylation_q6",
+      "question": "Friedel-Crafts Alkylation अभिक्रिया में catalyst AlCl3 अभिक्रिया के अंत में किस रूप में प्राप्त होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पुनः मुक्त (regenerated) रूप में — यह वास्तविक catalyst है",
+        "पूरी तरह उपभोग (consumed) हो जाता है",
+        "AlCl3, Al2O3 में बदल जाता है",
+        "AlCl3, Al metal में अपचयित हो जाता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Mechanism के अंतिम चरण में [AlCl4]- और H+ मिलकर HCl तथा AlCl3 पुनः बनाते हैं। इसलिए AlCl3 सही अर्थों में catalyst है — यह अभिक्रिया में भाग लेता है परन्तु अंत में पुनः मुक्त हो जाता है, उपभोग नहीं होता।"
     },
     {
-      "id": "friedel_crafts_q7",
-      "question": "'Friedel-Crafts Alkylation' के मुख्य characteristics क्या हैं?",
+      "id": "chem_friedel_crafts_alkylation_q7",
+      "question": "निम्नलिखित में से कौन सा Friedel-Crafts Alkylation अभिक्रिया के लिए उपयुक्त Lewis acid catalyst नहीं है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NaCl",
+        "AlCl3",
+        "FeCl3",
+        "BF3"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "NaCl एक ionic salt है, जो Lewis acid catalyst की तरह कार्य नहीं कर सकता क्योंकि इसमें electron-deficient center नहीं है जो halide ion को accept कर सके। AlCl3, FeCl3 और BF3 सभी अच्छे Lewis acid catalyst हैं जो halogen के lone pair को accept कर सकते हैं।"
     },
     {
-      "id": "friedel_crafts_q8",
-      "question": "Friedel-Crafts Alkylation के लिए सूत्र क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q8",
+      "question": "Friedel-Crafts Alkylation में benzene और CH3Cl की अभिक्रिया anhydrous AlCl3 की उपस्थिति में करने पर मुख्य उत्पाद क्या होगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Toluene (C6H5-CH3)",
+        "Benzyl chloride",
+        "Chlorobenzene",
+        "Benzoic acid"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Benzene, CH3Cl के साथ AlCl3 की उपस्थिति में electrophilic substitution करके मुख्य रूप से toluene (methylbenzene, C6H5-CH3) बनाता है; इस अभिक्रिया में एक H परमाणु benzene ring से निकलकर HCl के रूप में मुक्त होता है।"
     },
     {
-      "id": "friedel_crafts_q9",
-      "question": "वास्तविक जीवन में Friedel-Crafts Alkylation का उदाहरण क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q9",
+      "question": "Friedel-Crafts Alkylation में उत्पन्न होने वाला alkyl carbocation, ring पर electrophile के रूप में कार्य क्यों कर सकता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "क्योंकि carbocation पर धनात्मक आवेश होता है जो electron-rich benzene ring को आकर्षित करता है",
+        "क्योंकि carbocation में लोन पेयर electrons होते हैं",
+        "क्योंकि carbocation ऋणायन है",
+        "क्योंकि carbocation में unpaired electron होता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Carbocation (R+) पर धनात्मक आवेश तथा एक रिक्त (vacant) p-orbital होता है, जिसके कारण यह electron-rich benzene ring (जिसमें delocalized π-electrons हैं) की ओर आकर्षित होता है और electrophile की तरह कार्य करता है — इसीलिए यह अभिक्रिया electrophilic aromatic substitution की श्रेणी में आती है।"
     },
     {
-      "id": "friedel_crafts_q10",
-      "question": "यह किस प्रकार का Friedel-Crafts Alkylation है?",
+      "id": "chem_friedel_crafts_alkylation_q10",
+      "question": "Toluene में methyl group की उपस्थिति benzene ring को Friedel-Crafts Alkylation के लिए कैसे प्रभावित करती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Methyl group +I तथा hyperconjugation प्रभाव से ring को activate करता है, जिससे आगे alkylation आसान हो जाता है",
+        "Methyl group ring को deactivate करता है",
+        "Methyl group का कोई प्रभाव नहीं होता",
+        "Methyl group ring की aromaticity समाप्त कर देता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Methyl group electron-donating group (EDG) है (+I effect और hyperconjugation द्वारा), जो benzene ring के π-electron density को बढ़ाता है। इससे toluene, benzene से अधिक reactive होता है और polyalkylation की समस्या और बढ़ जाती है।"
     },
     {
-      "id": "friedel_crafts_q11",
-      "question": "यह numerical problem Friedel-Crafts Alkylation पर आधारित है:",
+      "id": "chem_friedel_crafts_alkylation_q11",
+      "question": "Friedel-Crafts Alkylation में nitrobenzene (C6H5NO2) की अभिक्रिया alkyl halide और AlCl3 के साथ क्यों नहीं होती?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NO2 group एक strong electron-withdrawing group है जो ring को अत्यधिक deactivate कर देता है",
+        "NO2 group AlCl3 को नष्ट कर देता है",
+        "Nitrobenzene में benzene ring नहीं होता",
+        "NO2 group carbocation से क्रिया करता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "NO2 (nitro) group एक strong electron-withdrawing group (-M तथा -I प्रभाव) है जो benzene ring के π-electron density को बहुत कम कर देता है। इससे ring nucleophilic character खो देता है और electrophilic carbocation पर आक्रमण करने में असमर्थ हो जाता है — इसलिए strongly deactivated rings पर Friedel-Crafts Alkylation नहीं होती।"
     },
     {
-      "id": "friedel_crafts_q12",
-      "question": "Friedel-Crafts Alkylation का औद्योगिक महत्व क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q12",
+      "question": "निम्नलिखित में से किस substrate पर Friedel-Crafts Alkylation अभिक्रिया सफलतापूर्वक नहीं होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Aniline (C6H5NH2), क्योंकि NH2, AlCl3 के साथ complex बनाकर deactivate हो जाता है",
+        "Toluene",
+        "Anisole",
+        "Xylene"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Aniline में NH2 group स्वयं electron-donating है, परन्तु यह Lewis acid catalyst AlCl3 के साथ acid-base complex (C6H5-NH2···AlCl3) बना लेता है, जिससे N पर धनात्मक आवेश आ जाता है और यह ring को strongly deactivate कर देता है (जैसे -NR3+ समूह)। इसलिए aniline पर सीधे Friedel-Crafts अभिक्रिया सफल नहीं होती।"
     },
     {
-      "id": "friedel_crafts_q13",
-      "question": "'Friedel-Crafts Alkylation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_friedel_crafts_alkylation_q13",
+      "question": "Friedel-Crafts Alkylation किस प्रकार की अभिक्रिया के अंतर्गत वर्गीकृत की जाती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Electrophilic Aromatic Substitution (EAS)",
+        "Nucleophilic Substitution (SN2)",
+        "Elimination Reaction",
+        "Free Radical Substitution"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Friedel-Crafts Alkylation में benzene ring पर एक electrophile (carbocation) आक्रमण करता है और एक hydrogen को प्रतिस्थापित करता है — यह electrophilic aromatic substitution (EAS) की classic उदाहरण है।"
     },
     {
-      "id": "friedel_crafts_q14",
-      "question": "Friedel-Crafts Alkylation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_friedel_crafts_alkylation_q14",
+      "question": "Friedel-Crafts Alkylation में यदि primary alkyl halide (जैसे n-propyl chloride) का उपयोग किया जाए, तो carbocation rearrangement के कारण मुख्य उत्पाद में कौन सा group अधिक बनता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Isopropyl (secondary carbocation से व्युत्पन्न) substituted benzene",
+        "n-propyl substituted benzene ही मुख्य उत्पाद रहता है",
+        "Methyl substituted benzene",
+        "कोई उत्पाद नहीं बनता"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "n-Propyl chloride से प्रारंभ में बना primary carbocation (CH3-CH2-CH2+) अस्थिर होता है और hydride shift द्वारा अधिक स्थिर secondary carbocation (CH3-CH+-CH3, isopropyl cation) में rearrange हो जाता है। इसलिए मुख्य उत्पाद isopropylbenzene (cumene) बनता है, न कि n-propylbenzene।"
     },
     {
-      "id": "friedel_crafts_q15",
-      "question": "Friedel-Crafts Alkylation को कैसे लागू किया जाता है?",
+      "id": "chem_friedel_crafts_alkylation_q15",
+      "question": "Friedel-Crafts Alkylation की एक प्रमुख सीमा (limitation) क्या है जिसके कारण एक ही उत्पाद पर अभिक्रिया रोकना कठिन होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Polyalkylation — एक बार alkyl group जुड़ने पर ring और अधिक reactive हो जाता है जिससे बार-बार alkylation होती है",
+        "अभिक्रिया बहुत धीमी होती है और रुक जाती है",
+        "उत्पाद हमेशा एक ही अणु होता है",
+        "AlCl3 केवल एक बार क्रिया करता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Alkyl group एक electron-donating substituent है, इसलिए एक बार benzene ring पर alkyl group जुड़ जाने के बाद ring मूल benzene से अधिक electron-rich और reactive हो जाता है। परिणामस्वरूप दूसरा तथा तीसरा alkylation भी हो जाता है (polyalkylation), जिससे mono-alkylated उत्पाद को नियंत्रित मात्रा में प्राप्त करना कठिन हो जाता है।"
     },
     {
-      "id": "friedel_crafts_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Friedel-Crafts Alkylation' के संदर्भ में:",
+      "id": "chem_friedel_crafts_alkylation_q16",
+      "question": "Friedel-Crafts Alkylation में polyalkylation की समस्या को कम करने के लिए सामान्यतः क्या किया जाता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Alkyl halide की तुलना में benzene को बड़ी अधिकता (excess) में उपयोग किया जाता है",
+        "AlCl3 की मात्रा बढ़ाई जाती है",
+        "अभिक्रिया का तापमान बहुत अधिक बढ़ाया जाता है",
+        "Benzene की मात्रा कम की जाती है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Polyalkylation को कम करने के लिए benzene को alkyl halide की तुलना में large excess में लिया जाता है, जिससे प्रत्येक alkyl halide अणु के आसपास mono-alkylated उत्पाद की तुलना में अधिक unreacted benzene उपलब्ध रहे और dialkylation की संभावना घट जाए।"
     },
     {
-      "id": "friedel_crafts_q17",
-      "question": "यदि x = 5 है, तो Friedel-Crafts Alkylation का मान क्या होगा?",
+      "id": "chem_friedel_crafts_alkylation_q17",
+      "question": "Friedel-Crafts Alkylation और Friedel-Crafts Acylation में मुख्य अंतर क्या है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Alkylation में R-X (alkyl halide) जबकि Acylation में RCOCl (acyl halide) का उपयोग होता है",
+        "Alkylation में AlCl3 का उपयोग नहीं होता",
+        "Acylation में benzene ring की आवश्यकता नहीं होती",
+        "Alkylation में केवल गैसीय अभिकारक उपयोग होते हैं"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Friedel-Crafts Alkylation में alkyl halide (R-X) benzene ring पर R group जोड़ता है, जबकि Friedel-Crafts Acylation में acyl halide (RCOCl) या acid anhydride benzene ring पर acyl group (RCO-) जोड़ता है, जिससे aryl ketone बनता है। दोनों में AlCl3 (Lewis acid) catalyst आवश्यक है।"
     },
     {
-      "id": "friedel_crafts_q18",
-      "question": "Friedel-Crafts Alkylation का practical application कहां होता है?",
+      "id": "chem_friedel_crafts_alkylation_q18",
+      "question": "Friedel-Crafts Acylation, Alkylation की तुलना में अधिक नियंत्रणीय (controllable) क्यों मानी जाती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "क्योंकि acyl group (-COR), -M प्रभाव के कारण ring को deactivate कर देता है जिससे polyacylation नहीं होता",
+        "क्योंकि acylation में कोई catalyst नहीं लगता",
+        "क्योंकि acylation बहुत तेज़ अभिक्रिया है",
+        "क्योंकि acyl halide, benzene से क्रिया नहीं करता"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Acylation के उत्पाद में acyl group (-COR) एक electron-withdrawing group (-M effect, carbonyl के कारण) है, जो ring को deactivate कर देता है। इससे दूसरी acylation होना कठिन हो जाता है, अर्थात Friedel-Crafts Acylation स्वतः-सीमित (self-limiting) होकर mono-substituted उत्पाद देती है — यह Alkylation की polyalkylation समस्या से बचाता है।"
     },
     {
-      "id": "friedel_crafts_q19",
-      "question": "'Friedel-Crafts Alkylation' की परिभाषा क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q19",
+      "question": "Friedel-Crafts Acylation में carbocation rearrangement की समस्या Alkylation की तुलना में क्यों नहीं होती?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Acylium ion (RCO+) resonance द्वारा अत्यधिक स्थिर होता है, इसलिए rearrangement की आवश्यकता नहीं होती",
+        "Acylium ion में कोई धनात्मक आवेश नहीं होता",
+        "Acylation में carbocation बनता ही नहीं है",
+        "Acylium ion, hydride shift से गुजरता है"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Acylation में बना acylium ion (R-C≡O+ ↔ R-C+=O) resonance के कारण अत्यधिक स्थिर होता है (धनात्मक आवेश ऑक्सीजन तथा कार्बन पर delocalized रहता है), इसलिए इसे hydride या alkyl shift द्वारा rearrange होने की आवश्यकता नहीं पड़ती — यही कारण है कि Acylation में rearranged उत्पाद नहीं बनते, जबकि Alkylation में यह एक सामान्य समस्या है।"
     },
     {
-      "id": "friedel_crafts_q20",
-      "question": "Friedel-Crafts Alkylation की गणना करें:",
+      "id": "chem_friedel_crafts_alkylation_q20",
+      "question": "Friedel-Crafts Alkylation में यदि tertiary alkyl halide (जैसे tert-butyl chloride) का उपयोग किया जाए, तो carbocation rearrangement की समस्या क्यों नहीं होती?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "क्योंकि tertiary carbocation स्वयं सबसे स्थिर होता है और इसे rearrange होने की आवश्यकता नहीं पड़ती",
+        "क्योंकि tertiary halide से carbocation बनता ही नहीं",
+        "क्योंकि tertiary carbocation primary में बदल जाता है",
+        "क्योंकि AlCl3, tertiary halide से क्रिया नहीं करता"
       ],
       "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Tertiary carbocation (जैसे (CH3)3C+) hyperconjugation तथा +I प्रभाव के कारण सबसे अधिक स्थिर carbocation है। यह पहले से ही सबसे स्थिर स्थिति में होता है, इसलिए इसे किसी और अधिक स्थिर रूप में rearrange होने की आवश्यकता नहीं होती — इसलिए tert-butylbenzene शुद्ध रूप में मुख्य उत्पाद के रूप में प्राप्त होता है।"
     },
     {
-      "id": "friedel_crafts_q21",
-      "question": "Friedel-Crafts Alkylation का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_friedel_crafts_alkylation_q21",
+      "question": "Friedel-Crafts Alkylation अभिक्रिया व्यावहारिक रूप से किस औद्योगिक उत्पाद के निर्माण में उपयोगी है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ethanol का निर्माण",
+        "Cumene (isopropylbenzene) का निर्माण, जो phenol तथा acetone बनाने में उपयोगी है",
+        "Ammonia का निर्माण",
+        "Sulphuric acid का निर्माण"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Benzene और propene (या propyl chloride) की Friedel-Crafts Alkylation द्वारा cumene (isopropylbenzene) बनाया जाता है, जो cumene process द्वारा phenol और acetone के औद्योगिक निर्माण में एक महत्वपूर्ण मध्यवर्ती (intermediate) है।"
     },
     {
-      "id": "friedel_crafts_q22",
-      "question": "'Friedel-Crafts Alkylation' के मुख्य characteristics क्या हैं?",
+      "id": "chem_friedel_crafts_alkylation_q22",
+      "question": "Friedel-Crafts अभिक्रिया में AlCl3 के अतिरिक्त निम्न में से कौन सा भी Lewis acid catalyst के रूप में उपयोग हो सकता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NaHCO3",
+        "FeCl3",
+        "CH3COOH",
+        "NH4Cl"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "FeCl3 भी AlCl3 की तरह एक प्रभावी Lewis acid catalyst है जो halide ion को accept करके carbocation बनाने में सहायता कर सकता है। NaHCO3, CH3COOH और NH4Cl Lewis acid catalyst के रूप में कार्य नहीं करते।"
     },
     {
-      "id": "friedel_crafts_q23",
-      "question": "Friedel-Crafts Alkylation के लिए सूत्र क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q23",
+      "question": "Friedel-Crafts Alkylation में alkene (जैसे propene) का उपयोग करने पर catalyst की उपस्थिति में क्या होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Alkene सीधे benzene से बिना किसी परिवर्तन के जुड़ जाता है",
+        "Alkene, protonated होकर carbocation बनाता है जो फिर benzene पर आक्रमण करता है",
+        "Alkene, benzene को reduce कर देता है",
+        "कोई अभिक्रिया नहीं होती"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Alkene, HF या H+ (Lewis acid catalyst द्वारा उत्पन्न proton source) से protonated होकर carbocation बनाता है (Markovnikov नियम अनुसार अधिक स्थिर carbocation)। यह carbocation फिर benzene ring पर electrophile की तरह आक्रमण करता है, जैसे alkyl halide से बना carbocation करता है।"
     },
     {
-      "id": "friedel_crafts_q24",
-      "question": "वास्तविक जीवन में Friedel-Crafts Alkylation का उदाहरण क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q24",
+      "question": "Friedel-Crafts Alkylation अभिक्रिया में anhydrous परिस्थितियाँ (water-free conditions) आवश्यक क्यों हैं?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "क्योंकि पानी benzene को घोल देता है",
+        "क्योंकि पानी AlCl3 को hydrolyse कर देता है जिससे catalyst निष्क्रिय हो जाता है",
+        "क्योंकि पानी की उपस्थिति में carbocation अधिक स्थिर हो जाता है",
+        "क्योंकि पानी alkylation की गति बढ़ा देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "AlCl3 जल के साथ तेजी से अभिक्रिया करके Al(OH)3 और HCl बनाता है (hydrolysis), जिससे Lewis acid catalyst निष्क्रिय (deactivated) हो जाता है और अभिक्रिया आगे नहीं बढ़ पाती। इसलिए Friedel-Crafts अभिक्रियाएँ पूर्णतः anhydrous परिस्थितियों में की जाती हैं।"
     },
     {
-      "id": "friedel_crafts_q25",
-      "question": "यह किस प्रकार का Friedel-Crafts Alkylation है?",
+      "id": "chem_friedel_crafts_alkylation_q25",
+      "question": "Friedel-Crafts Alkylation में halogenobenzene (जैसे chlorobenzene) पर अभिक्रिया अपेक्षाकृत धीमी क्यों होती है, फिर भी यह o,p-directing क्यों होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cl पूरी तरह से ring को activate करता है",
+        "Cl का -I प्रभाव ring को deactivate करता है परन्तु +M प्रभाव (lone pair delocalization) से o,p स्थान electron-rich रहते हैं",
+        "Cl, AlCl3 से क्रिया करता है इसलिए अभिक्रिया रुक जाती है",
+        "Cl केवल m-directing होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Halogen (Cl, Br) में -I (inductive) प्रभाव प्रबल होता है जो ring को समग्र रूप से deactivate करता है, परन्तु इसके lone pair electrons resonance (+M प्रभाव) द्वारा ring में delocalize होकर विशेष रूप से ortho और para स्थितियों को अपेक्षाकृत अधिक electron-rich बनाते हैं। इसलिए halogens deactivating होते हुए भी o,p-directing होते हैं।"
     },
     {
-      "id": "friedel_crafts_q26",
-      "question": "यह numerical problem Friedel-Crafts Alkylation पर आधारित है:",
+      "id": "chem_friedel_crafts_alkylation_q26",
+      "question": "Friedel-Crafts Alkylation में m-directing तथा deactivating group किस स्थिति को सबसे कम प्रभावित करता है (अर्थात ring में सबसे कम electron-poor रहती है)?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ortho स्थिति",
+        "Meta स्थिति",
+        "Para स्थिति",
+        "सभी स्थितियाँ समान रूप से प्रभावित होती हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "NO2, CN, COOH जैसे strong electron-withdrawing groups की उपस्थिति में resonance संरचनाओं का विश्लेषण करने पर ऑर्थो और पैरा स्थितियों पर अधिक धनात्मक आवेश (electron-poor) केंद्रित होता है, जबकि meta स्थिति अपेक्षाकृत कम प्रभावित रहती है — इसलिए इलेक्ट्रोफाइल मुख्यतः meta स्थिति पर आक्रमण करता है।"
     },
     {
-      "id": "friedel_crafts_q27",
-      "question": "Friedel-Crafts Alkylation का औद्योगिक महत्व क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q27",
+      "question": "Friedel-Crafts Alkylation में यदि benzene के स्थान पर nitrobenzene का उपयोग करने का प्रयास किया जाए, तो निम्न में से क्या परिणाम अपेक्षित है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अभिक्रिया सामान्य दर से होगी",
+        "अभिक्रिया लगभग नहीं होगी क्योंकि NO2 ring को अत्यधिक deactivate कर देता है",
+        "अभिक्रिया benzene से भी तेज़ होगी",
+        "केवल meta उत्पाद तेज़ी से बनेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "NO2 समूह strong electron-withdrawing होने के कारण ring के π-electron density को बहुत कम कर देता है, जिससे ring electrophile (carbocation) के प्रति nucleophilic attack करने में असमर्थ हो जाता है। इस कारण strongly deactivated arenes पर Friedel-Crafts Alkylation/Acylation व्यावहारिक रूप से नहीं होती।"
     },
     {
-      "id": "friedel_crafts_q28",
-      "question": "'Friedel-Crafts Alkylation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_friedel_crafts_alkylation_q28",
+      "question": "निम्नलिखित में से कौन सा समूह benzene ring को Friedel-Crafts Alkylation के लिए 'activate' करता है (अर्थात अभिक्रिया को तीव्र करता है)?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-NO2 (nitro group)",
+        "-OCH3 (methoxy group)",
+        "-CN (cyano group)",
+        "-SO3H (sulphonic acid group)"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "-OCH3 (methoxy) एक strong electron-donating group है (+M प्रभाव के कारण, lone pair का resonance donation), जो ring की electron density बढ़ाकर उसे electrophilic attack के लिए अधिक reactive बना देता है। -NO2, -CN, -SO3H सभी electron-withdrawing groups हैं जो ring को deactivate करते हैं।"
     },
     {
-      "id": "friedel_crafts_q29",
-      "question": "Friedel-Crafts Alkylation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_friedel_crafts_alkylation_q29",
+      "question": "Friedel-Crafts Alkylation किस वर्ग की अभिक्रिया मानी जाती है जब हम catalyst की भूमिका पर विचार करते हैं?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Enzyme catalysed अभिक्रिया",
+        "Lewis acid catalysed इलेक्ट्रोफिलिक अभिक्रिया",
+        "Base catalysed अभिक्रिया",
+        "Photochemical अभिक्रिया"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Friedel-Crafts Alkylation में AlCl3, FeCl3 जैसे Lewis acid catalyst की सहायता से alkyl halide में electrophile उत्पन्न होता है, जो फिर benzene ring पर आक्रमण करता है — इसलिए यह Lewis acid catalysed इलेक्ट्रोफिलिक अभिक्रिया की श्रेणी में आती है।"
     },
     {
-      "id": "friedel_crafts_q30",
-      "question": "Friedel-Crafts Alkylation को कैसे लागू किया जाता है?",
+      "id": "chem_friedel_crafts_alkylation_q30",
+      "question": "Friedel-Crafts Alkylation अभिक्रिया के लिए निम्न में से कौन सा substrate सर्वाधिक उपयुक्त है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Highly deactivated nitrobenzene",
+        "Benzene (unsubstituted, electron-rich aromatic ring)",
+        "Pyridine (जिसका nitrogen AlCl3 से complex बनाता है)",
+        "Trinitrobenzene"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Benzene एक सामान्य, बिना किसी deactivating substituent के electron-rich aromatic ring है, जो Friedel-Crafts Alkylation के लिए आदर्श substrate है। Nitrobenzene, trinitrobenzene strongly deactivated हैं तथा pyridine का nitrogen lone pair, AlCl3 से complex बनाकर catalyst को निष्क्रिय कर देता है।"
     },
     {
-      "id": "friedel_crafts_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Friedel-Crafts Alkylation' के संदर्भ में:",
+      "id": "chem_friedel_crafts_alkylation_q31",
+      "question": "Friedel-Crafts Alkylation में benzene ring पर आक्रमण करने वाला carbocation किस प्रकार का electrophile है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Nitrogen-centered nucleophile",
+        "Carbon-centered electrophile जिस पर धनात्मक आवेश होता है",
+        "Oxygen-centered nucleophile",
+        "Neutral free radical"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Alkyl halide से बना carbocation (R+) एक carbon-centered electrophile है, जिसमें कार्बन परमाणु पर धनात्मक आवेश और एक रिक्त p-orbital होता है, जो electron-rich benzene ring द्वारा आक्रमण किए जाने के लिए तैयार रहता है।"
     },
     {
-      "id": "friedel_crafts_q32",
-      "question": "यदि x = 5 है, तो Friedel-Crafts Alkylation का मान क्या होगा?",
+      "id": "chem_friedel_crafts_alkylation_q32",
+      "question": "GATE स्तर का प्रश्न: Benzene (0.5 mol) की tert-butyl chloride (0.5 mol) के साथ Friedel-Crafts Alkylation अभिक्रिया anhydrous AlCl3 catalyst की उपस्थिति में कराई जाती है। यदि अभिक्रिया की theoretical yield 90% मानी जाए, तो प्राप्त tert-butylbenzene की मात्रा (mol में) क्या होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.50 mol",
+        "0.45 mol",
+        "0.90 mol",
+        "0.05 mol"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "चरणबद्ध हल:\nStep 1: सीमान्त अभिकारक (limiting reagent) निर्धारण — benzene और tert-butyl chloride दोनों 1:1 mole ratio में क्रिया करते हैं और दोनों 0.5 mol बराबर मात्रा में हैं, इसलिए दोनों पूर्णतः सीमान्त हैं।\nStep 2: Theoretical (100%) yield = 0.5 mol tert-butylbenzene (1:1 stoichiometry से)।\nStep 3: दी गई yield 90% है, इसलिए वास्तविक उत्पाद = 0.5 × 0.90 = 0.45 mol।\nअतः प्राप्त tert-butylbenzene = 0.45 mol।"
     },
     {
-      "id": "friedel_crafts_q33",
-      "question": "Friedel-Crafts Alkylation का practical application कहां होता है?",
+      "id": "chem_friedel_crafts_alkylation_q33",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में benzene (78 g, 1 mol) की ethyl chloride (excess) से क्रिया करने पर, यदि प्रयोगात्मक रूप से 92 g ethylbenzene (mol. wt. = 106 g/mol) प्राप्त होता है, तो प्रतिशत yield की गणना करें।",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "92%",
+        "86.8%",
+        "78%",
+        "100%"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "चरणबद्ध हल:\nStep 1: Theoretical moles of ethylbenzene = benzene के moles = 1 mol (1:1 stoichiometry, ethyl chloride excess में है)।\nStep 2: Theoretical mass = 1 mol × 106 g/mol = 106 g।\nStep 3: Actual yield = 92 g (दिया गया)।\nStep 4: % yield = (Actual/Theoretical) × 100 = (92/106) × 100 = 86.79% ≈ 86.8%।\nअतः प्रतिशत yield लगभग 86.8% है।"
     },
     {
-      "id": "friedel_crafts_q34",
-      "question": "'Friedel-Crafts Alkylation' की परिभाषा क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q34",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में n-propyl chloride का उपयोग करने पर मुख्य उत्पाद isopropylbenzene (cumene) प्राप्त होता है, जबकि n-propylbenzene नगण्य मात्रा में बनता है। इसका सबसे उचित स्पष्टीकरण क्या है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AlCl3 सीधे n-propyl chloride को isopropyl chloride में बदल देता है",
+        "Primary carbocation, 1,2-hydride shift द्वारा अधिक स्थिर secondary carbocation में rearrange हो जाता है",
+        "Benzene ring केवल secondary carbocation से क्रिया करता है",
+        "n-Propylbenzene, isopropylbenzene में तापीय रूप से बदल जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "n-Propyl chloride से AlCl3 की सहायता से पहले primary carbocation (CH3CH2CH2+) बनता है, जो ऊष्मागतिकीय रूप से अस्थिर होता है। यह carbocation तुरंत 1,2-hydride shift द्वारा अधिक स्थिर secondary carbocation (CH3-CH+-CH3) में rearrange हो जाता है, क्योंकि secondary carbocation, primary की तुलना में अधिक hyperconjugation तथा +I प्रभाव से स्थिर रहता है। यही carbocation फिर benzene पर आक्रमण करके isopropylbenzene देता है — यह carbocation rearrangement, Friedel-Crafts Alkylation की एक प्रमुख सीमा है।"
     },
     {
-      "id": "friedel_crafts_q35",
-      "question": "Friedel-Crafts Alkylation की गणना करें:",
+      "id": "chem_friedel_crafts_alkylation_q35",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि benzene की जगह toluene का उपयोग किया जाए और अभिक्रिया पूर्ववत monoalkylation तक सीमित रखी जाए, तो प्रमुख उत्पाद (major products) किस स्थिति (position) में बनेंगे?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल meta",
+        "Ortho और para (मुख्यतः para, steric कारणों से)",
+        "केवल ortho",
+        "Ring के सभी स्थानों पर समान रूप से"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Toluene में -CH3 group एक ortho, para-directing तथा activating group है (hyperconjugation/+I प्रभाव से resonance structures में ऑर्थो व पैरा कार्बन पर अधिक electron density उत्पन्न होती है)। बड़े alkyl electrophile (जैसे tert-butyl cation) के साथ steric hindrance के कारण ortho की तुलना में para उत्पाद अपेक्षाकृत अधिक प्रधान (major) होता है, विशेषकर bulky electrophiles के साथ।"
     },
     {
-      "id": "friedel_crafts_q36",
-      "question": "Friedel-Crafts Alkylation का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_friedel_crafts_alkylation_q36",
+      "question": "GATE स्तर का प्रश्न: 39 g benzene (1 mol. wt. = 78 g/mol, अतः 0.5 mol) की Friedel-Crafts Alkylation, methyl chloride (excess) से कराई जाती है। यदि उत्पाद toluene का mol. wt. 92 g/mol है और अभिक्रिया की yield 80% है, तो प्राप्त toluene की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "46.0 g",
+        "36.8 g",
+        "92.0 g",
+        "18.4 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "चरणबद्ध हल:\nStep 1: Benzene का mole = 39/78 = 0.5 mol।\nStep 2: 1:1 stoichiometry से theoretical moles of toluene = 0.5 mol।\nStep 3: Theoretical mass = 0.5 × 92 = 46 g।\nStep 4: वास्तविक उत्पाद (80% yield पर) = 46 × 0.80 = 36.8 g।\nअतः प्राप्त toluene = 36.8 g।"
     },
     {
-      "id": "friedel_crafts_q37",
-      "question": "'Friedel-Crafts Alkylation' के मुख्य characteristics क्या हैं?",
+      "id": "chem_friedel_crafts_alkylation_q37",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में AlCl3 की catalytic activity, इसके molecular structure में उपस्थित किस विशेषता के कारण होती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Al परमाणु पर पूर्ण octet होने के कारण",
+        "Al परमाणु पर incomplete octet (केवल 6 valence electrons) होने से यह एक अच्छा Lewis acid है",
+        "AlCl3 में आयनिक बंध होने के कारण",
+        "AlCl3 का उच्च गलनांक होने के कारण"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "AlCl3 में Al परमाणु के चारों ओर केवल 6 valence electrons होते हैं (incomplete octet), जिससे यह एक रिक्त orbital रखता है और electron pair (जैसे halide का lone pair) को easily accept कर सकता है — यही इसके एक शक्तिशाली Lewis acid catalyst होने का कारण है, जो Friedel-Crafts अभिक्रियाओं के लिए आवश्यक carbocation बनाने में सहायक है।"
     },
     {
-      "id": "friedel_crafts_q38",
-      "question": "Friedel-Crafts Alkylation के लिए सूत्र क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q38",
+      "question": "GATE स्तर का प्रश्न: निम्न में से कौन सा कथन Friedel-Crafts Alkylation बनाम Acylation की तुलना में सही है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Alkylation में सदैव mono-substitution होता है जबकि acylation में सदैव poly-substitution होता है",
+        "Acylation में बना acyl cation resonance-स्थिर होने के कारण rearrangement नहीं दिखाता, जबकि alkylation में carbocation rearrangement सामान्य है",
+        "Acylation में catalyst की आवश्यकता नहीं होती जबकि alkylation में होती है",
+        "Alkylation से उत्पन्न उत्पाद ring को deactivate करता है जबकि acylation से उत्पन्न उत्पाद ring को activate करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यह कथन सही है: Acylium ion (RCO+) resonance द्वारा अत्यंत स्थिर होता है (धनावेश O और C में delocalized), इसलिए यह rearrange नहीं होता। इसके विपरीत, alkylation में बना साधारण carbocation (विशेषकर primary/secondary) कम स्थिर होता है और अधिकतर hydride/alkyl shift द्वारा अधिक स्थिर carbocation में rearrange हो जाता है। अन्य विकल्प तथ्यात्मक रूप से गलत हैं — acylation उत्पाद (aryl ketone में -COR group) वास्तव में ring को deactivate करता है, जबकि alkylation उत्पाद (alkyl group) ring को activate करता है।"
     },
     {
-      "id": "friedel_crafts_q39",
-      "question": "वास्तविक जीवन में Friedel-Crafts Alkylation का उदाहरण क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q39",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि 2 mol AlCl3, 1 mol tert-butyl chloride के साथ लिया जाए (catalyst अधिक मात्रा में), तो अभिक्रिया दर और selectivity पर क्या प्रभाव पड़ने की सबसे अधिक संभावना है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Excess catalyst अभिक्रिया को पूर्णतः रोक देगा",
+        "Excess catalyst polyalkylation तथा side reactions (जैसे isomerization) को बढ़ा सकता है",
+        "Excess catalyst से केवल acylation होगा",
+        "Excess catalyst का कोई प्रभाव नहीं पड़ेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "AlCl3 की अधिक मात्रा carbocation उत्पन्न होने की दर बढ़ा देती है, जिससे अभिक्रिया अधिक तीव्र हो जाती है, परन्तु इसके साथ ही ring की बढ़ी हुई reactivity के कारण polyalkylation तथा rearrangement/isomerization जैसी अवांछित side reactions की संभावना भी बढ़ जाती है। इसलिए catalyst की मात्रा नियंत्रित (catalytic, stoichiometric नहीं) रखी जाती है।"
     },
     {
-      "id": "friedel_crafts_q40",
-      "question": "यह किस प्रकार का Friedel-Crafts Alkylation है?",
+      "id": "chem_friedel_crafts_alkylation_q40",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि इलेक्ट्रोफाइल के रूप में allyl chloride (CH2=CH-CH2-Cl) का उपयोग किया जाए, तो बना allylic carbocation किस कारण से स्थिर रहता है और rearrangement से बचता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Allylic carbocation में कोई धनावेश नहीं होता",
+        "Allylic carbocation resonance द्वारा stabilized होता है (धनावेश दो कार्बन पर delocalized रहता है)",
+        "Allylic carbocation, tertiary carbocation से कम स्थिर होता है",
+        "Allylic carbocation, AlCl3 से बंध बना लेता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Allyl cation (CH2=CH-CH2+ ↔ +CH2-CH=CH2) में double bond के π-electrons धनावेश के साथ resonance करते हैं, जिससे धनात्मक आवेश दो terminal carbon परमाणुओं पर delocalized हो जाता है। यह resonance stabilization allylic carbocation को secondary carbocation के तुल्य या अधिक स्थिर बनाता है, जिससे इसे अन्य rearrangement की आवश्यकता नहीं पड़ती।"
     },
     {
-      "id": "friedel_crafts_q41",
-      "question": "यह numerical problem Friedel-Crafts Alkylation पर आधारित है:",
+      "id": "chem_friedel_crafts_alkylation_q41",
+      "question": "GATE स्तर का प्रश्न: एक mixture में benzene, toluene तथा nitrobenzene उपस्थित हैं। यदि इस मिश्रण में AlCl3 की उपस्थिति में सीमित मात्रा में methyl chloride डाला जाए, तो methylation की दर का सही घटता क्रम (fastest to slowest) क्या होगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Nitrobenzene > Benzene > Toluene",
+        "Benzene > Nitrobenzene > Toluene",
+        "Toluene > Benzene > Nitrobenzene",
+        "सभी की दर समान होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Toluene में -CH3 (electron-donating, activating) group होने से यह benzene की तुलना में अधिक reactive है। Benzene में कोई substituent प्रभाव नहीं है, इसलिए यह intermediate reactivity दर्शाता है। Nitrobenzene में -NO2 (strong electron-withdrawing, deactivating) group होने से यह सबसे कम reactive है — व्यावहारिक रूप से इस पर अभिक्रिया नहीं होती। इसलिए सही क्रम: Toluene > Benzene > Nitrobenzene।"
     },
     {
-      "id": "friedel_crafts_q42",
-      "question": "Friedel-Crafts Alkylation का औद्योगिक महत्व क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q42",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation अभिक्रिया की दर (rate) alkyl halide के प्रकार (primary, secondary, tertiary) के अनुसार किस क्रम में बढ़ती है, यह मानते हुए कि rate-determining step carbocation निर्माण है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Primary > Secondary > Tertiary",
+        "Secondary > Tertiary > Primary",
+        "Tertiary > Secondary > Primary",
+        "सभी की दर समान होती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यदि rate-determining step carbocation का निर्माण (SN1-प्रकार mechanism) है, तो अभिक्रिया दर carbocation की स्थिरता के अनुक्रमानुपाती होती है। Tertiary carbocation सबसे स्थिर (hyperconjugation व +I प्रभाव अधिक), उसके बाद secondary, तथा primary सबसे अस्थिर होता है। इसलिए अभिक्रिया दर का क्रम: Tertiary > Secondary > Primary halide होता है।"
     },
     {
-      "id": "friedel_crafts_q43",
-      "question": "'Friedel-Crafts Alkylation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_friedel_crafts_alkylation_q43",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि CH2Cl2 (dichloromethane) जैसे solvent का उपयोग किया जाए (जो स्वयं में एक coordinating/non-nucleophilic solvent है), तो इसका उपयोग करने का मुख्य कारण क्या है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह अभिक्रिया की दर को धीमा कर देता है",
+        "यह स्वयं benzene ring से क्रिया करके उत्पाद बनाता है",
+        "यह benzene तथा AlCl3 के साथ अभिक्रिया नहीं करता और carbocation की स्थिरता में हस्तक्षेप नहीं करता",
+        "यह AlCl3 को hydrolyse कर देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "CH2Cl2 जैसे non-nucleophilic, inert solvent अभिक्रिया के मीडियम के रूप में कार्य करते हैं परन्तु स्वयं benzene, AlCl3 अथवा carbocation के साथ क्रिया नहीं करते, जिससे carbocation intermediate की स्थिरता तथा catalyst की activity प्रभावित नहीं होती और अभिक्रिया स्वच्छ (clean) रूप से आगे बढ़ती है।"
     },
     {
-      "id": "friedel_crafts_q44",
-      "question": "Friedel-Crafts Alkylation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_friedel_crafts_alkylation_q44",
+      "question": "GATE स्तर का प्रश्न: एक प्रयोग में 1 mol benzene की 1 mol isobutylene (CH2=C(CH3)2) के साथ Friedel-Crafts Alkylation, HF catalyst की उपस्थिति में कराई जाती है। बना हुआ मुख्य carbocation Markovnikov नियम के अनुसार कौन सा होगा और मुख्य उत्पाद क्या होगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n-butyl carbocation बनेगा और मुख्य उत्पाद n-butylbenzene होगा",
+        "sec-butyl carbocation बनेगा और उत्पाद sec-butylbenzene होगा",
+        "tert-butyl carbocation बनेगा और मुख्य उत्पाद tert-butylbenzene होगा",
+        "कोई carbocation नहीं बनेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Isobutylene (CH2=C(CH3)2) का protonation Markovnikov नियम के अनुसार अधिक substituted (अधिक स्थिर) कार्बन पर धनावेश देता है — यहाँ प्रोटोन कम substituted terminal CH2 पर जुड़ता है जिससे tertiary carbocation (CH3)3C+ बनता है (यह सबसे स्थिर संभावित carbocation है)। यह tert-butyl cation फिर benzene पर आक्रमण करके tert-butylbenzene (main product) बनाता है।"
     },
     {
-      "id": "friedel_crafts_q45",
-      "question": "Friedel-Crafts Alkylation को कैसे लागू किया जाता है?",
+      "id": "chem_friedel_crafts_alkylation_q45",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में benzene, deuterated AlCl3 (या deuterium-labelled experiments) के प्रयोग से यह सिद्ध हुआ है कि arenium ion (sigma complex) से proton निकलने का चरण किस प्रकार का है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह सबसे धीमा (rate-determining) चरण है",
+        "यह उत्क्रमणीय (reversible) नहीं होता",
+        "यह अपेक्षाकृत तेज़ (fast) चरण है और सामान्यतः rate-determining step नहीं होता",
+        "यह चरण बिल्कुल नहीं होता"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Isotope-labelling प्रयोगों (जैसे deuterium kinetic isotope effect अध्ययन) से यह सिद्ध हुआ है कि electrophilic aromatic substitution में arenium ion से proton का निकलना (deprotonation) अपेक्षाकृत तीव्र चरण है, जबकि electrophile (carbocation) का benzene ring पर आक्रमण करके sigma complex बनाना rate-determining step होता है, क्योंकि इसमें aromaticity टूटती है (high energy transition state)।"
     },
     {
-      "id": "friedel_crafts_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Friedel-Crafts Alkylation' के संदर्भ में:",
+      "id": "chem_friedel_crafts_alkylation_q46",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि benzene ring पर पहले से एक -SO3H (strongly deactivating, m-directing) group उपस्थित हो, तो दूसरा alkyl electrophile मुख्यतः किस स्थिति पर आक्रमण करेगा और अभिक्रिया की दर benzene की तुलना में कैसी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ortho, para स्थिति पर आक्रमण होगा और दर तेज़ होगी",
+        "अभिक्रिया की दर बिल्कुल benzene जैसी रहेगी",
+        "Meta स्थिति पर आक्रमण होगा और अभिक्रिया की दर benzene से काफी धीमी होगी",
+        "Meta स्थिति पर आक्रमण होगा परन्तु दर तेज़ होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "-SO3H एक strong electron-withdrawing, deactivating तथा meta-directing group है। यह resonance तथा inductive प्रभाव द्वारा ऑर्थो व पैरा स्थितियों को अधिक electron-poor बनाता है, इसलिए इलेक्ट्रोफाइल meta स्थिति पर तुलनात्मक रूप से अधिक (कम अस्थिर intermediate) आक्रमण करता है। साथ ही, यह समूह संपूर्ण ring को deactivate करता है, इसलिए अभिक्रिया की दर benzene की तुलना में काफी धीमी होगी।"
     },
     {
-      "id": "friedel_crafts_q47",
-      "question": "यदि x = 5 है, तो Friedel-Crafts Alkylation का मान क्या होगा?",
+      "id": "chem_friedel_crafts_alkylation_q47",
+      "question": "GATE स्तर का प्रश्न: Cumene (isopropylbenzene) के औद्योगिक निर्माण में Friedel-Crafts Alkylation, benzene तथा propene के मध्य किस catalyst (औद्योगिक स्तर पर सामान्यतः उपयोग होने वाला) की उपस्थिति में की जाती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NaOH",
+        "Pd/C",
+        "Solid acid catalyst जैसे zeolite या H3PO4/SiO2 (या AlCl3/HF प्रयोगशाला स्तर पर)",
+        "KMnO4"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "औद्योगिक स्तर पर cumene process में benzene तथा propene की Friedel-Crafts Alkylation आमतौर पर solid acid catalyst (जैसे zeolite-based catalyst, या पारंपरिक रूप से H3PO4/SiO2, AlCl3, HF) की उपस्थिति में की जाती है। प्रयोगशाला स्तर पर सिद्धांत रूप में AlCl3 या HF का उपयोग समझाया जाता है, परन्तु औद्योगिक process अधिकतर पर्यावरण अनुकूल solid catalyst का उपयोग करता है।"
     },
     {
-      "id": "friedel_crafts_q48",
-      "question": "Friedel-Crafts Alkylation का practical application कहां होता है?",
+      "id": "chem_friedel_crafts_alkylation_q48",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि दो अलग-अलग alkyl halides (CH3Cl और (CH3)3CCl) को समान परिस्थितियों में benzene के साथ अलग-अलग क्रिया कराई जाए, तो किस halide से अभिक्रिया तेज़ होने की सबसे अधिक संभावना है और क्यों?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CH3Cl तेज़ अभिक्रिया करेगा क्योंकि यह छोटा अणु है",
+        "दोनों की दर समान होगी",
+        "(CH3)3CCl तेज़ अभिक्रिया करेगा क्योंकि यह अधिक स्थिर tertiary carbocation आसानी से बनाता है",
+        "CH3Cl अभिक्रिया ही नहीं करेगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "(CH3)3CCl (tert-butyl chloride) से tertiary carbocation आसानी से तथा तेज़ी से बनता है क्योंकि यह hyperconjugation एवं +I प्रभाव द्वारा अत्यधिक स्थिर होता है, जबकि CH3Cl से methyl cation (जो अत्यंत अस्थिर है) बनने के लिए अधिक ऊर्जा चाहिए। SN1-प्रकार rate-determining step (carbocation निर्माण) के अनुसार अधिक स्थिर carbocation बनाने वाला halide तेज़ अभिक्रिया देता है।"
     },
     {
-      "id": "friedel_crafts_q49",
-      "question": "'Friedel-Crafts Alkylation' की परिभाषा क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q49",
+      "question": "GATE स्तर का प्रश्न: यदि Friedel-Crafts Alkylation में benzene के दो अलग नमूनों पर क्रमशः CH3Cl (limiting) तथा excess CH3Cl का उपयोग किया जाए, तो excess CH3Cl के प्रयोग से मुख्य उत्पाद वितरण (product distribution) में क्या परिवर्तन अपेक्षित है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल monomethylated उत्पाद ही बनेगा",
+        "कोई अभिक्रिया नहीं होगी",
+        "Poly-methylated उत्पादों (जैसे di-, tri-methylbenzene) का अनुपात बढ़ जाएगा",
+        "Benzene, cyclohexane में बदल जाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Excess CH3Cl की उपस्थिति में, एक बार methyl group जुड़ने के बाद बना toluene (जो benzene से अधिक reactive होता है, activating -CH3 group के कारण) आगे भी उपलब्ध excess CH3Cl के साथ क्रिया करके di- तथा tri-methylbenzene (जैसे xylene, mesitylene) बनाता है। इस प्रकार excess alkylating agent, polyalkylation को बढ़ावा देता है।"
     },
     {
-      "id": "friedel_crafts_q50",
-      "question": "Friedel-Crafts Alkylation की गणना करें:",
+      "id": "chem_friedel_crafts_alkylation_q50",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation के मार्ग (pathway) में rate law की सामान्य अभिव्यक्ति (सरल SEAr mechanism मानते हुए) rate = k[ArH][E+] के रूप में क्यों लिखी जाती है, जबकि AlCl3 भी rate को प्रभावित करता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AlCl3, rate law में बिल्कुल शामिल नहीं होता",
+        "Rate केवल AlCl3 की सांद्रता पर निर्भर करती है, ArH पर नहीं",
+        "Rate-determining step में aromatic substrate (ArH) तथा electrophile (E+, जो AlCl3-alkyl halide complex से बनता है) दोनों शामिल होते हैं, इसलिए overall rate दोनों पर निर्भर करती है, यद्यपि AlCl3 इस E+ की सांद्रता निर्धारित करता है",
+        "Rate, ArH की सांद्रता के वर्ग (square) पर निर्भर करती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Rate-determining step में electrophile (E+, जो carbocation या R-X···AlCl3 polarized complex से उत्पन्न होता है) benzene ring (ArH) पर आक्रमण करता है, इसलिए rate expression में दोनों [ArH] तथा [E+] सम्मिलित होते हैं। AlCl3 की सांद्रता E+ की सांद्रता को नियंत्रित करती है (क्योंकि E+, AlCl3 और R-X की अभिक्रिया से बनता है), इस प्रकार AlCl3 अप्रत्यक्ष रूप से समग्र rate को प्रभावित करता है, भले ही यह प्रत्यक्ष rate expression में एक स्वतंत्र पद के रूप में सरल रूप में न दिखे।"
     },
     {
-      "id": "friedel_crafts_q51",
-      "question": "Friedel-Crafts Alkylation का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_friedel_crafts_alkylation_q51",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में एक अध्ययन के अनुसार, यदि benzene ring पर -OH (phenol में) समूह उपस्थित हो, तो AlCl3 की उपस्थिति में अभिक्रिया संभावित रूप से क्यों जटिल हो जाती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-OH समूह ring को deactivate कर देता है",
+        "Phenol में benzene ring उपस्थित नहीं होता",
+        "-OH समूह AlCl3 के साथ acid-base अभिक्रिया करके complex/salt बना सकता है, जिससे catalyst की प्रभावी सांद्रता कम हो जाती है",
+        "-OH समूह halide ion से क्रिया करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Phenol का -OH समूह अम्लीय प्रकृति का होने के कारण Lewis acid AlCl3 के साथ अभिक्रिया करके ArO-AlCl2 प्रकार का complex बना सकता है, जिससे कार्यशील (active) catalyst की मात्रा कम हो जाती है और अभिक्रिया अनियमित/अपेक्षा से कम प्रभावी हो जाती है। यद्यपि -OH स्वयं ring को activate करता है, catalyst-deactivation की यह समस्या Friedel-Crafts अभिक्रिया को व्यावहारिक रूप से जटिल बनाती है।"
     },
     {
-      "id": "friedel_crafts_q52",
-      "question": "'Friedel-Crafts Alkylation' के मुख्य characteristics क्या हैं?",
+      "id": "chem_friedel_crafts_alkylation_q52",
+      "question": "GATE स्तर का प्रश्न: यदि किसी Friedel-Crafts Alkylation प्रयोग में 100 g benzene (mol wt. 78) को 100 g methyl chloride (mol wt. 50.5) के साथ अभिक्रिया कराई जाए, तो सीमान्त अभिकारक (limiting reagent) कौन सा होगा (1:1 stoichiometry मानते हुए)?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Methyl chloride सीमान्त अभिकारक होगा",
+        "दोनों समान रूप से सीमान्त हैं",
+        "Benzene सीमान्त अभिकारक होगा",
+        "कोई भी सीमान्त नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "चरणबद्ध हल:\nStep 1: Benzene के moles = 100/78 = 1.282 mol।\nStep 2: Methyl chloride के moles = 100/50.5 = 1.980 mol।\nStep 3: 1:1 stoichiometry के अनुसार, कम moles वाला अभिकारक सीमान्त होता है।\nStep 4: 1.282 mol (benzene) < 1.980 mol (CH3Cl), इसलिए benzene सीमान्त अभिकारक (limiting reagent) है और अभिक्रिया की सीमा benzene की मात्रा से निर्धारित होगी।"
     },
     {
-      "id": "friedel_crafts_q53",
-      "question": "Friedel-Crafts Alkylation के लिए सूत्र क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q53",
+      "question": "GATE स्तर का प्रश्न: पूर्व प्रश्न (100 g benzene तथा 100 g CH3Cl) की स्थितियों में, यदि अभिक्रिया 100% yield पर पूर्ण हो जाए, तो बना हुआ toluene (mol wt. 92) कितने ग्राम होगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "100 g",
+        "92 g",
+        "117.9 g",
+        "182 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "चरणबद्ध हल:\nStep 1: सीमान्त अभिकारक benzene है, जिसके moles = 100/78 = 1.282 mol (पूर्व प्रश्न से)।\nStep 2: 1:1 stoichiometry से toluene के moles = 1.282 mol।\nStep 3: Toluene का द्रव्यमान = 1.282 × 92 = 117.9 g।\nअतः 100% yield पर प्राप्त toluene ≈ 117.9 g।"
     },
     {
-      "id": "friedel_crafts_q54",
-      "question": "वास्तविक जीवन में Friedel-Crafts Alkylation का उदाहरण क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q54",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation अभिक्रिया के transition state की ऊर्जा प्रोफाइल (energy profile) में rate-determining step के transition state की तुलना arenium ion (intermediate) से करने पर Hammond postulate के अनुसार क्या निष्कर्ष निकलता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Transition state, प्रारंभिक अभिकारकों के समान होता है",
+        "Hammond postulate इस अभिक्रिया पर लागू नहीं होता",
+        "चूंकि rate-determining step endothermic होता है, transition state की संरचना arenium ion intermediate के अधिक समान (product-like) होती है",
+        "Transition state की कोई निश्चित संरचना नहीं होती"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Hammond postulate के अनुसार, किसी endothermic चरण में transition state ऊर्जा तथा संरचना दोनों में उत्पाद (यहाँ arenium ion intermediate) के अधिक निकट होता है। चूंकि electrophile का ring पर आक्रमण करके sigma complex बनना (aromaticity टूटने के कारण) एक उच्च-ऊर्जा, endothermic-प्रकार का rate-determining step है, इसलिए इसका transition state संरचनात्मक रूप से arenium ion intermediate के समान (अधिक कार्बोकेटायनिक चरित्र वाला) माना जाता है।"
     },
     {
-      "id": "friedel_crafts_q55",
-      "question": "यह किस प्रकार का Friedel-Crafts Alkylation है?",
+      "id": "chem_friedel_crafts_alkylation_q55",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation द्वारा benzene से di-substituted उत्पाद (जैसे para-di-tert-butylbenzene) बनाने के लिए यदि 1 mol benzene को 2.2 mol tert-butyl chloride के साथ excess AlCl3 में क्रिया कराई जाए और yield 75% मानी जाए, तो प्राप्त di-tert-butylbenzene (mol wt. 190) की मात्रा (g में) क्या होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "190 g",
+        "100 g",
+        "142.5 g",
+        "75 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "चरणबद्ध हल:\nStep 1: यहाँ benzene सीमान्त अभिकारक है (1 mol), और di-alkylation के लिए 1:2 stoichiometry (1 mol benzene : 2 mol RCl) की आवश्यकता होती है; 2.2 mol RCl उपलब्ध है जो पर्याप्त (थोड़ा excess) है।\nStep 2: Theoretical moles of di-tert-butylbenzene = 1 mol (benzene द्वारा सीमित)।\nStep 3: Theoretical mass = 1 × 190 = 190 g।\nStep 4: 75% yield पर वास्तविक उत्पाद = 190 × 0.75 = 142.5 g।\nअतः प्राप्त di-tert-butylbenzene = 142.5 g।"
     },
     {
-      "id": "friedel_crafts_q56",
-      "question": "यह numerical problem Friedel-Crafts Alkylation पर आधारित है:",
+      "id": "chem_friedel_crafts_alkylation_q56",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation के दौरान बनने वाले carbocation की स्थिरता का सही घटता क्रम (सर्वाधिक स्थिर से न्यूनतम स्थिर) क्या है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Methyl > Primary > Secondary > Tertiary",
+        "Primary > Tertiary > Secondary > Methyl",
+        "Tertiary > Allylic/Benzylic ≈ Secondary > Primary > Methyl",
+        "सभी carbocation समान रूप से स्थिर होते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Carbocation की स्थिरता hyperconjugation तथा +I प्रभाव देने वाले alkyl groups की संख्या पर निर्भर करती है (तथा resonance stabilization, जैसे benzylic/allylic में)। सामान्य क्रम है: Tertiary carbocation सर्वाधिक स्थिर (benzylic/allylic विशेष resonance से तुलनीय या अधिक स्थिर हो सकते हैं), फिर secondary, फिर primary, तथा methyl cation सबसे कम स्थिर।"
     },
     {
-      "id": "friedel_crafts_q57",
-      "question": "Friedel-Crafts Alkylation का औद्योगिक महत्व क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q57",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation प्रयोग में यदि इलेक्ट्रोफाइल के रूप में benzyl chloride (C6H5-CH2-Cl) का उपयोग किया जाए, तो बना हुआ benzylic carbocation किस कारण से अत्यधिक स्थिर होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "इसमें कोई धनात्मक आवेश नहीं होता",
+        "यह एक free radical है, carbocation नहीं",
+        "धनात्मक आवेश, benzene ring के π-system के साथ resonance द्वारा delocalized हो जाता है",
+        "यह AlCl3 से स्थायी बंध बना लेता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Benzylic carbocation (C6H5-CH2+) में धनावेशित carbon, संलग्न benzene ring के π-electron system के साथ resonance करता है, जिससे धनावेश ring के ortho तथा para कार्बन परमाणुओं पर delocalize हो जाता है। यह विस्तृत resonance stabilization benzylic carbocation को tertiary carbocation के समान या उससे भी अधिक स्थिर बनाता है।"
     },
     {
-      "id": "friedel_crafts_q58",
-      "question": "'Friedel-Crafts Alkylation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_friedel_crafts_alkylation_q58",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में AlCl3 (Lewis acid) की तुलना में एक weaker Lewis acid (जैसे FeCl3 का कमजोर संस्करण या ZnCl2) का उपयोग करने पर अभिक्रिया की दर पर सामान्यतः क्या प्रभाव पड़ता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अभिक्रिया की दर तेज़ हो जाती है",
+        "अभिक्रिया की दर पर कोई प्रभाव नहीं पड़ता",
+        "अभिक्रिया की दर धीमी हो जाती है क्योंकि electrophile कम प्रभावी रूप से/धीमी गति से उत्पन्न होता है",
+        "अभिक्रिया रुक जाती है और उत्पाद विघटित हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "कमजोर Lewis acid (weaker halide-abstracting ability वाला) alkyl halide के C-X बंध को कम प्रभावी रूप से ध्रुवीकृत/विघटित करता है, जिससे electrophile (carbocation या polarized complex) धीमी गति से तथा कम सांद्रता में उत्पन्न होता है। इससे समग्र अभिक्रिया दर घट जाती है, क्योंकि rate-determining step (electrophile निर्माण/आक्रमण) की गति सीधे तौर पर catalyst की Lewis acidity पर निर्भर करती है।"
     },
     {
-      "id": "friedel_crafts_q59",
-      "question": "Friedel-Crafts Alkylation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_friedel_crafts_alkylation_q59",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि meta-xylene (1,3-dimethylbenzene) पर तीसरा alkyl group जोड़ना हो, तो इलेक्ट्रोफाइल की दिशा (directing effect) का विश्लेषण करते हुए बताएं कि तीसरा समूह किस स्थिति पर सर्वाधिक जाएगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "स्थिति 2 (दोनों methyl groups के बीच, अधिकतम steric hindrance वाली)",
+        "स्थिति 5 (दोनों methyl groups से meta)",
+        "स्थिति 4 (या समान रूप से 6), जो दोनों मौजूदा methyl groups के सापेक्ष ortho/para दोनों नियमों को संतुष्ट करती है",
+        "कोई निश्चित वरीयता नहीं होती"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "m-Xylene में दोनों -CH3 groups (स्थिति 1 व 3) ortho, para-directing हैं। स्थिति 4 (तथा सममित रूप से 6), दोनों methyl groups के सापेक्ष ortho/para निर्देशन को संतुष्ट करती है और इसमें दोनों groups के मध्य स्थिति (स्थिति 2) जैसा उच्च steric hindrance भी नहीं होता। इसलिए तीसरा alkyl group मुख्यतः स्थिति 4/6 पर जुड़ता है।"
     },
     {
-      "id": "friedel_crafts_q60",
-      "question": "Friedel-Crafts Alkylation को कैसे लागू किया जाता है?",
+      "id": "chem_friedel_crafts_alkylation_q60",
+      "question": "GATE स्तर का प्रश्न: यदि किसी प्रयोग में benzene की Friedel-Crafts Alkylation, CH3Cl के साथ, catalyst AlCl3 (0.1 mol%, अर्थात catalytic मात्रा) की उपस्थिति में की जाती है और अभिक्रिया 6 घंटे बाद पूर्ण होती है, जबकि 5 mol% AlCl3 के साथ यह 30 मिनट में पूर्ण होती है — इससे catalyst की भूमिका के विषय में क्या निष्कर्ष निकलता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AlCl3 एक अभिकारक है जो पूर्णतः उपभोग हो जाता है",
+        "AlCl3 का अभिक्रिया दर पर कोई प्रभाव नहीं है",
+        "AlCl3 केवल catalyst है (यह stoichiometric रूप से उपभोग नहीं होता, परन्तु इसकी सांद्रता rate को प्रभावित करती है)",
+        "अधिक AlCl3 अभिक्रिया को रोक देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह प्रयोग दर्शाता है कि AlCl3 catalyst के रूप में कार्य करता है — भले ही catalytic (उप-stoichiometric) मात्रा में हो, अभिक्रिया पूर्ण हो जाती है (क्योंकि AlCl3 mechanism के अंत में पुनः मुक्त होता है), परन्तु इसकी सांद्रता बढ़ाने से electrophile निर्माण की दर बढ़ती है और अभिक्रिया अधिक तेज़ी से पूर्ण होती है — यह catalytic behaviour (rate-affecting परन्तु stoichiometrically अनुपभोज्य) की पुष्टि करता है।"
     },
     {
-      "id": "friedel_crafts_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Friedel-Crafts Alkylation' के संदर्भ में:",
+      "id": "chem_friedel_crafts_alkylation_q61",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में एक बहु-चरणीय संश्लेषण में benzene से पहले Friedel-Crafts Acylation (CH3COCl/AlCl3) करके acetophenone बनाया जाता है, फिर Clemmensen reduction (Zn-Hg/HCl) से ethylbenzene प्राप्त किया जाता है — प्रत्यक्ष Friedel-Crafts Alkylation (ethyl chloride/AlCl3) की तुलना में यह दो-चरणीय मार्ग क्यों अपनाया जाता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह मार्ग सस्ता होता है",
+        "प्रत्यक्ष alkylation असंभव है",
+        "Acylation-reduction मार्ग में कोई catalyst नहीं चाहिए",
+        "प्रत्यक्ष alkylation में carbocation rearrangement तथा polyalkylation की समस्या होती है, जबकि acylation-reduction मार्ग शुद्ध, unrearranged, mono-substituted उत्पाद देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "प्रत्यक्ष Friedel-Crafts Alkylation में primary/secondary alkyl halide से carbocation rearrangement हो सकता है (जैसे ethyl से भी हल्का rearrangement संभावित) तथा उत्पाद polyalkylated हो सकता है (क्योंकि alkyl group ring को activate करता है)। Acylation में बना acyl cation resonance-स्थिर होकर rearrange नहीं होता और deactivating -COR group polyacylation रोकता है, जिससे शुद्ध mono-acyl उत्पाद (acetophenone) बनता है; इसके बाद Clemmensen reduction द्वारा C=O को CH2 में बदलकर शुद्ध ethylbenzene प्राप्त किया जाता है — यह एक विश्वसनीय, चयनात्मक (selective) संश्लेषण मार्ग है।"
     },
     {
-      "id": "friedel_crafts_q62",
-      "question": "यदि x = 5 है, तो Friedel-Crafts Alkylation का मान क्या होगा?",
+      "id": "chem_friedel_crafts_alkylation_q62",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि AlBr3 का उपयोग AlCl3 के स्थान पर किया जाए (एक भारी halide alkyl bromide के साथ), तो catalytic क्षमता की तुलना कैसी होगी, यह जानते हुए कि Al-Br बंध, Al-Cl बंध से कमज़ोर होता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "AlBr3 catalyst के रूप में कार्य ही नहीं करता",
+        "AlBr3, benzene को नष्ट कर देता है",
+        "AlBr3 का उपयोग केवल acylation में होता है",
+        "AlBr3 सामान्यतः तुलनीय या अधिक प्रभावी catalyst हो सकता है क्योंकि कमजोर Al-Br बंध halide abstraction को सुगम बनाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Al-Br बंध, Al-Cl बंध की तुलना में अपेक्षाकृत कमजोर होता है, जिसके कारण AlBr3, alkyl halide (विशेषकर alkyl bromide) से halide ion को अपेक्षाकृत आसानी से abstract कर सकता है और carbocation निर्माण को सुगम बना सकता है। इस प्रकार AlBr3 भी एक प्रभावी Friedel-Crafts catalyst है, तथा कुछ स्थितियों में यह AlCl3 से भी अधिक reactive सिद्ध हो सकता है।"
     },
     {
-      "id": "friedel_crafts_q63",
-      "question": "Friedel-Crafts Alkylation का practical application कहां होता है?",
+      "id": "chem_friedel_crafts_alkylation_q63",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation से di-substituted उत्पाद के तीन संभावित isomers (ortho, meta, para) में से किसी एक की चयनात्मकता (selectivity) निर्धारित करने में इलेक्ट्रॉनिक (electronic) तथा त्रिविम (steric) कारकों के मध्य प्रतिस्पर्धा का एक उदाहरण कौन सा है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Toluene में CH3Cl (small electrophile) से केवल meta उत्पाद बनता है",
+        "सभी electrophiles में ortho उत्पाद ही सदैव प्रधान होता है",
+        "Steric कारक इलेक्ट्रॉनिक कारकों से कभी प्रतिस्पर्धा नहीं करते",
+        "Toluene में bulky tert-butyl electrophile द्वारा अभिक्रिया कराने पर para उत्पाद, ortho से अधिक प्रधान बनता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Toluene में -CH3 group इलेक्ट्रॉनिक रूप से ortho तथा para दोनों स्थितियों को समान रूप से activate करता है, परन्तु जब इलेक्ट्रोफाइल बड़ा (bulky, जैसे tert-butyl cation) होता है, तो ortho स्थिति पर steric hindrance (मौजूदा -CH3 group के निकट) के कारण आक्रमण करना कठिन हो जाता है, जिससे para उत्पाद इलेक्ट्रॉनिक रूप से समान स्थिति होने पर भी सांख्यिकीय व त्रिविम रूप से अधिक प्रधान बनता है — यह इलेक्ट्रॉनिक बनाम steric कारकों की प्रतिस्पर्धा का उत्कृष्ट उदाहरण है।"
     },
     {
-      "id": "friedel_crafts_q64",
-      "question": "'Friedel-Crafts Alkylation' की परिभाषा क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q64",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation अभिक्रिया की गिब्स ऊर्जा प्रोफाइल में दो transition states (TS1: electrophile आक्रमण, TS2: proton निष्कासन) में से कौन सा उच्चतर ऊर्जा (rate-determining) पर स्थित होता है और क्यों?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "TS2, क्योंकि proton निष्कासन धीमा होता है",
+        "दोनों समान ऊर्जा पर होते हैं",
+        "कोई transition state उपस्थित नहीं होता",
+        "TS1, क्योंकि इसमें aromaticity टूटती है और उच्च-ऊर्जा arenium ion intermediate बनता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "TS1 (electrophile का ring पर आक्रमण करके arenium ion बनना) rate-determining step है क्योंकि इस चरण में aromatic sextet का व्यवधान होता है, जो ऊर्जा की दृष्टि से प्रतिकूल (unfavorable) है — इससे उच्च सक्रियण ऊर्जा (activation energy) चाहिए। इसके विपरीत TS2 (proton का निष्कासन, जिससे aromaticity पुनःस्थापित होती है) ऊर्जा की दृष्टि से अनुकूल तथा तेज़ चरण है, इसलिए इसकी सक्रियण ऊर्जा तुलनात्मक रूप से कम होती है।"
     },
     {
-      "id": "friedel_crafts_q65",
-      "question": "Friedel-Crafts Alkylation की गणना करें:",
+      "id": "chem_friedel_crafts_alkylation_q65",
+      "question": "GATE स्तर का प्रश्न: Friedel-Crafts Alkylation उत्पाद के separation/purification में उत्पन्न कठिनाई (ortho, meta, para isomers के मिश्रण के साथ-साथ poly-alkylated उत्पादों के कारण) औद्योगिक process design में किस रणनीति से कम की जाती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अभिक्रिया को बिना किसी catalyst के कराया जाता है",
+        "केवल meta उत्पाद बनने दिया जाता है",
+        "Alkyl halide को बहुत अधिक मात्रा में उपयोग किया जाता है",
+        "Excess benzene, नियंत्रित तापमान, तथा catalytic (उप-stoichiometric) AlCl3 का उपयोग करके mono-alkylation तथा para-selectivity बढ़ाई जाती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "औद्योगिक Friedel-Crafts Alkylation में, mono-alkylation तथा वांछित isomer (सामान्यतः para, जो कम steric hindrance के कारण अधिक बनता है तथा crystallize/separate करना आसान होता है) की प्रधानता सुनिश्चित करने के लिए benzene को बड़ी अधिकता में रखा जाता है, तापमान नियंत्रित रखा जाता है, तथा catalyst की मात्रा catalytic स्तर पर सीमित रखी जाती है — ये सभी कारक मिलकर polyalkylation तथा अवांछित isomers को न्यूनतम करते हैं।"
     },
     {
-      "id": "friedel_crafts_q66",
-      "question": "Friedel-Crafts Alkylation का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_friedel_crafts_alkylation_q66",
+      "question": "JEE Mains स्तर का प्रश्न: 156 g benzene (mol. wt. = 78 g/mol) की Friedel-Crafts Alkylation, आवश्यक मात्रा में methyl chloride के साथ AlCl3 उपस्थिति में कराई जाती है। यदि अभिक्रिया 100% yield के साथ पूर्ण होती है, तो बना toluene (mol. wt. = 92 g/mol) कितने ग्राम होगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "156 g",
+        "92 g",
+        "138 g",
+        "184 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: Benzene के moles = 156/78 = 2 mol।\nStep 2: 1:1 stoichiometry से toluene के moles = 2 mol (100% yield पर)।\nStep 3: Toluene का द्रव्यमान = 2 × 92 = 184 g।\nअतः प्राप्त toluene = 184 g।"
     },
     {
-      "id": "friedel_crafts_q67",
-      "question": "'Friedel-Crafts Alkylation' के मुख्य characteristics क्या हैं?",
+      "id": "chem_friedel_crafts_alkylation_q67",
+      "question": "JEE Mains स्तर का प्रश्न: यदि Friedel-Crafts Alkylation में 3 mol benzene, 1 mol AlCl3 catalyst की उपस्थिति में 1 mol tert-butyl chloride के साथ अभिक्रिया करता है, और अभिक्रिया 60% yield देती है, तो बने हुए tert-butylbenzene (mol. wt. 134) की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "134 g",
+        "60 g",
+        "40.2 g",
+        "80.4 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: यहाँ tert-butyl chloride (1 mol) सीमान्त अभिकारक है (benzene अधिकता में, 3 mol है)।\nStep 2: 1:1 stoichiometry से theoretical moles of tert-butylbenzene = 1 mol।\nStep 3: Theoretical mass = 1 × 134 = 134 g।\nStep 4: 60% yield पर वास्तविक मात्रा = 134 × 0.60 = 80.4 g।\nअतः प्राप्त tert-butylbenzene = 80.4 g।"
     },
     {
-      "id": "friedel_crafts_q68",
-      "question": "Friedel-Crafts Alkylation के लिए सूत्र क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q68",
+      "question": "JEE Mains स्तर का प्रश्न: यदि n-butyl chloride, benzene के साथ AlCl3 catalyst की उपस्थिति में Friedel-Crafts Alkylation से गुजरता है, तो carbocation rearrangement के कारण मुख्य उत्पाद कौन सा बनेगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n-butylbenzene",
+        "tert-butylbenzene",
+        "isobutylbenzene",
+        "sec-butylbenzene"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "n-Butyl chloride से बना primary carbocation (CH3CH2CH2CH2+) अस्थिर होता है, इसलिए यह 1,2-hydride shift द्वारा अधिक स्थिर secondary carbocation (CH3CH2CH+CH3, sec-butyl cation) में rearrange हो जाता है। यही carbocation benzene पर आक्रमण करके sec-butylbenzene (मुख्य उत्पाद) बनाता है, जबकि tert-butylbenzene बनने के लिए carbon skeleton में rearrangement अतिरिक्त alkyl shift की आवश्यकता होगी जो कम प्रभावी है।"
     },
     {
-      "id": "friedel_crafts_q69",
-      "question": "वास्तविक जीवन में Friedel-Crafts Alkylation का उदाहरण क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q69",
+      "question": "JEE Mains स्तर का प्रश्न: 1 mol benzene तथा 1 mol propene की Friedel-Crafts Alkylation, HF catalyst की उपस्थिति में कराई जाती है। यदि cumene (isopropylbenzene, mol. wt. 120) की yield 85% प्राप्त होती है, तो बने cumene की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "120 g",
+        "85 g",
+        "60 g",
+        "102 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: 1:1 stoichiometry से theoretical moles of cumene = 1 mol (दोनों अभिकारक 1 mol बराबर हैं)।\nStep 2: Theoretical mass = 1 × 120 = 120 g।\nStep 3: 85% yield पर वास्तविक मात्रा = 120 × 0.85 = 102 g।\nअतः प्राप्त cumene = 102 g।"
     },
     {
-      "id": "friedel_crafts_q70",
-      "question": "यह किस प्रकार का Friedel-Crafts Alkylation है?",
+      "id": "chem_friedel_crafts_alkylation_q70",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि AlCl3 की जगह गलती से जलयुक्त (hydrated) AlCl3·6H2O का उपयोग कर लिया जाए, तो अभिक्रिया पर क्या प्रभाव पड़ेगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अभिक्रिया सामान्य रूप से होगी, कोई अंतर नहीं पड़ेगा",
+        "अभिक्रिया तेज़ हो जाएगी",
+        "केवल acylation होगी, alkylation नहीं",
+        "अभिक्रिया नहीं होगी या अत्यंत धीमी होगी, क्योंकि जल AlCl3 को hydrolyse करके निष्क्रिय कर देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "AlCl3·6H2O में उपस्थित जल, AlCl3 के साथ तुरंत अभिक्रिया करके Al(OH)3 तथा HCl बना देता है, जिससे Lewis acid catalyst की सक्रियता समाप्त हो जाती है (hydrolysis)। इसलिए hydrated AlCl3 का उपयोग करने पर Friedel-Crafts Alkylation प्रभावी रूप से नहीं होगी या अत्यंत धीमी हो जाएगी — यही कारण है कि anhydrous परिस्थितियाँ अनिवार्य हैं।"
     },
     {
-      "id": "friedel_crafts_q71",
-      "question": "यह numerical problem Friedel-Crafts Alkylation पर आधारित है:",
+      "id": "chem_friedel_crafts_alkylation_q71",
+      "question": "JEE Mains स्तर का प्रश्न: यदि 2 mol toluene, 1 mol CH3Cl (सीमान्त) के साथ AlCl3 की उपस्थिति में क्रिया करके xylene (dimethylbenzene, mol. wt. 106) बनाता है और yield 70% है, तो प्राप्त xylene की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "106 g",
+        "70 g",
+        "53 g",
+        "74.2 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: CH3Cl (1 mol) सीमान्त अभिकारक है, toluene (2 mol) अधिकता में है।\nStep 2: 1:1 stoichiometry से theoretical moles of xylene = 1 mol।\nStep 3: Theoretical mass = 1 × 106 = 106 g।\nStep 4: 70% yield पर वास्तविक मात्रा = 106 × 0.70 = 74.2 g।\nअतः प्राप्त xylene = 74.2 g।"
     },
     {
-      "id": "friedel_crafts_q72",
-      "question": "Friedel-Crafts Alkylation का औद्योगिक महत्व क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q72",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation में इलेक्ट्रोफाइल के रूप में कार्य करने वाली प्रजाति (species) में कार्बन परमाणु की hybridization क्या होती है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "sp3",
+        "sp",
+        "dsp2",
+        "sp2 (carbocation में रिक्त p-orbital के साथ)"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Carbocation (R+) में धनावेशित कार्बन परमाणु sp2-hybridized होता है, जिसमें तीन sp2 orbitals sigma bonds बनाते हैं तथा एक रिक्त (vacant, unhybridized) p-orbital शेष रहता है जो धनात्मक आवेश धारण करता है — यही रिक्त p-orbital, benzene के π-electrons को स्वीकार करने में सक्षम होता है, जिससे यह electrophile की तरह कार्य करता है।"
     },
     {
-      "id": "friedel_crafts_q73",
-      "question": "'Friedel-Crafts Alkylation' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_friedel_crafts_alkylation_q73",
+      "question": "JEE Mains स्तर का प्रश्न: एक अभिक्रिया में 4.5 mol benzene तथा 1.5 mol ethyl chloride, AlCl3 उपस्थिति में क्रिया करते हैं। यदि सम्पूर्ण ethyl chloride उपभोग हो जाए और yield 100% मानी जाए, तो प्राप्त ethylbenzene (mol. wt. 106) की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "106 g",
+        "477 g",
+        "53 g",
+        "159 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: Ethyl chloride (1.5 mol) सीमान्त अभिकारक है (benzene 4.5 mol, अधिकता में है)।\nStep 2: 1:1 stoichiometry से theoretical moles of ethylbenzene = 1.5 mol।\nStep 3: Theoretical mass (100% yield) = 1.5 × 106 = 159 g।\nअतः प्राप्त ethylbenzene = 159 g।"
     },
     {
-      "id": "friedel_crafts_q74",
-      "question": "Friedel-Crafts Alkylation की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_friedel_crafts_alkylation_q74",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation की अभिक्रिया दर की तुलना निम्न तीन substrates — benzene, toluene, तथा chlorobenzene — के मध्य करने पर, सही घटता क्रम (सर्वाधिक तेज़ से न्यूनतम तेज़) क्या होगा?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Chlorobenzene > Benzene > Toluene",
+        "Benzene > Toluene > Chlorobenzene",
+        "Toluene > Chlorobenzene > Benzene",
+        "Toluene > Benzene > Chlorobenzene"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Toluene में -CH3 (electron-donating, activating) समूह है, जो ring को benzene से अधिक reactive बनाता है। Chlorobenzene में Cl का प्रबल -I प्रभाव (यद्यपि यह o,p-directing है) समग्र रूप से ring को deactivate करता है, जिससे यह benzene से कम reactive होता है। इसलिए सही क्रम: Toluene > Benzene > Chlorobenzene है।"
     },
     {
-      "id": "friedel_crafts_q75",
-      "question": "Friedel-Crafts Alkylation को कैसे लागू किया जाता है?",
+      "id": "chem_friedel_crafts_alkylation_q75",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation में यदि 78 g benzene (1 mol) की पूर्ण अभिक्रिया excess isopropyl chloride के साथ कराई जाए और 90.5% yield प्राप्त हो, तो बने cumene (mol. wt. 120) की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "120 g",
+        "90.5 g",
+        "78 g",
+        "108.6 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: Benzene (1 mol) सीमान्त अभिकारक है (isopropyl chloride excess में है)।\nStep 2: 1:1 stoichiometry से theoretical moles of cumene = 1 mol।\nStep 3: Theoretical mass = 1 × 120 = 120 g।\nStep 4: 90.5% yield पर वास्तविक मात्रा = 120 × 0.905 = 108.6 g।\nअतः प्राप्त cumene = 108.6 g।"
     },
     {
-      "id": "friedel_crafts_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Friedel-Crafts Alkylation' के संदर्भ में:",
+      "id": "chem_friedel_crafts_alkylation_q76",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation में benzene की सीधी अभिक्रिया methanol (CH3OH) के साथ (बिना AlCl3, केवल acid catalyst जैसे H2SO4/H3PO4 के साथ) करने पर भी carbocation मार्ग से toluene बन सकता है — इसमें प्रारंभिक चरण क्या है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Methanol सीधे benzene से क्रिया करता है बिना किसी activation के",
+        "Methanol, AlCl3 के बिना कभी अभिक्रिया नहीं करता",
+        "Methanol, benzene को reduce कर देता है",
+        "Methanol का protonation होकर CH3-OH2+ बनना, फिर जल के निष्कासन से CH3+ (या समान इलेक्ट्रोफिलिक प्रजाति) बनना"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Acid-catalyzed मार्ग में, methanol का -OH समूह प्रोटोनेटेड होकर CH3-OH2+ बनता है, जिससे जल एक अच्छे leaving group के रूप में निष्कासित होकर electrophilic methyl cation (या इसके समतुल्य ध्रुवीकृत प्रजाति) उत्पन्न कर सकता है। यह इलेक्ट्रोफाइल फिर benzene ring पर आक्रमण करके Friedel-Crafts-प्रकार alkylation द्वारा toluene बनाता है — सिद्धांत रूप में यह AlCl3-catalyzed मार्ग के समान है, परन्तु यहाँ Bronsted acid catalyst की भूमिका है।"
     },
     {
-      "id": "friedel_crafts_q77",
-      "question": "यदि x = 5 है, तो Friedel-Crafts Alkylation का मान क्या होगा?",
+      "id": "chem_friedel_crafts_alkylation_q77",
+      "question": "JEE Mains स्तर का प्रश्न: यदि 250 mL benzene (घनत्व = 0.876 g/mL) की पूर्ण Friedel-Crafts Alkylation excess methyl chloride से कराई जाए (100% yield मानते हुए), तो बने toluene (mol. wt. 92, benzene mol. wt. 78) की मात्रा (g में) लगभग कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "219 g",
+        "92 g",
+        "150 g",
+        "258.2 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: Benzene का द्रव्यमान = आयतन × घनत्व = 250 mL × 0.876 g/mL = 219 g।\nStep 2: Benzene के moles = 219/78 = 2.808 mol।\nStep 3: 1:1 stoichiometry से theoretical moles of toluene = 2.808 mol।\nStep 4: Toluene का द्रव्यमान (100% yield) = 2.808 × 92 = 258.3 g ≈ 258.2 g।\nअतः प्राप्त toluene ≈ 258.2 g।"
     },
     {
-      "id": "friedel_crafts_q78",
-      "question": "Friedel-Crafts Alkylation का practical application कहां होता है?",
+      "id": "chem_friedel_crafts_alkylation_q78",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation में AlCl3 catalyst, alkyl halide R-Cl के साथ मिलकर जो complex [R···Cl···AlCl3] बनाता है, उसमें Al परमाणु की coordination number क्या हो जाती है (मूल AlCl3 में coordination number 3 से)?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3 (कोई परिवर्तन नहीं)",
+        "6",
+        "2",
+        "4 (चौथा coordinate बंध Cl परमाणु के माध्यम से बनता है)"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "मूल AlCl3 में Al, तीन Cl परमाणुओं से बंधित होकर coordination number 3 रखता है (त्रिकोणीय समतलीय संरचना, incomplete octet)। जब यह alkyl halide (R-Cl) के Cl परमाणु के lone pair के साथ coordinate बंध बनाता है, तो Al की coordination number बढ़कर 4 हो जाती है ([AlCl4]- जैसी tetrahedral संरचना में), जो इसके इलेक्ट्रॉन-न्यून (electron-deficient) स्वभाव के कारण संभव होता है।"
     },
     {
-      "id": "friedel_crafts_q79",
-      "question": "'Friedel-Crafts Alkylation' की परिभाषा क्या है?",
+      "id": "chem_friedel_crafts_alkylation_q79",
+      "question": "JEE Mains स्तर का प्रश्न: यदि 1 mol benzene, 2 mol methyl chloride के साथ (excess catalyst) पूर्णतः क्रिया करके केवल di-methylated उत्पाद (xylene, mol. wt. 106) बनाता है (कोई mono या tri-substituted उत्पाद नहीं), तो 100% yield पर बने xylene की मात्रा (g में) कितनी होगी?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "212 g",
+        "92 g",
+        "53 g",
+        "106 g"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "चरणबद्ध हल:\nStep 1: Di-alkylation के लिए stoichiometry 1 mol benzene : 2 mol CH3Cl होती है (2 H परमाणु प्रतिस्थापित होते हैं)।\nStep 2: दिए गए 1 mol benzene तथा 2 mol CH3Cl ठीक इस अनुपात में हैं, इसलिए दोनों पूर्णतः सीमान्त हैं और सम्पूर्ण अभिकारक di-methylbenzene में परिवर्तित होते हैं।\nStep 3: Theoretical moles of xylene = 1 mol (benzene द्वारा निर्धारित)।\nStep 4: Theoretical/actual mass (100% yield) = 1 × 106 = 106 g।\nअतः प्राप्त xylene = 106 g।"
     },
     {
-      "id": "friedel_crafts_q80",
-      "question": "Friedel-Crafts Alkylation की गणना करें:",
+      "id": "chem_friedel_crafts_alkylation_q80",
+      "question": "JEE Mains स्तर का प्रश्न: Friedel-Crafts Alkylation में Wheland intermediate (arenium ion) की resonance संरचनाओं की कुल संख्या कितनी होती है, जब इलेक्ट्रोफाइल ring के एक कार्बन पर आक्रमण करता है?",
       "options": [
-        "विकल्प A: Friedel-Crafts Alkylation से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 (कोई resonance नहीं)",
+        "6",
+        "2",
+        "3 (धनावेश ortho तथा para स्थितियों पर delocalized, कुल 3 प्रमुख resonance structures)"
       ],
-      "correctIndex": 0,
-      "explanation": "Friedel-Crafts Alkylation के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब इलेक्ट्रोफाइल benzene ring के एक कार्बन पर आक्रमण करता है और वह कार्बन sp3-hybridized हो जाता है, तो शेष पाँच कार्बन पर 4 π-electrons रह जाते हैं जो delocalized होकर धनावेश को तीन प्रमुख स्थितियों (आक्रमण बिंदु के सापेक्ष ortho, ortho', तथा para कार्बन) पर वितरित करते हैं। इस प्रकार arenium ion (Wheland intermediate) की कुल 3 प्रमुख resonance संरचनाएँ खींची जाती हैं, जो cyclohexadienyl cation के रूप में इस intermediate को resonance-स्थिर बनाती हैं।"
     }
   ]
 }

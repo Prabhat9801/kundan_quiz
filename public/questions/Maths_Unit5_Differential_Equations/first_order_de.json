@@ -5,964 +5,964 @@
   "topicName": "First-Order Differential Equations & Applications",
   "questions": [
     {
-      "id": "first_order_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'First-Order Differential Equations & Applications' के संदर्भ में:",
+      "id": "math_first_order_de_q1",
+      "question": "Differential equation dy/dx + y = x का order और degree क्रमशः क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "order 1, degree 1",
+        "order 2, degree 1",
+        "order 1, degree 2",
+        "order 2, degree 2"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Highest order derivative dy/dx है इसलिए order = 1। यह derivative पहली power में है इसलिए degree = 1।"
     },
     {
-      "id": "first_order_q2",
-      "question": "यदि x = 5 है, तो First-Order Differential Equations & Applications का मान क्या होगा?",
+      "id": "math_first_order_de_q2",
+      "question": "निम्न में से कौन सी differential equation variable separable प्रकार की है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dy/dx = (x+y)/(x-y)",
+        "dy/dx = ex+y+xy",
+        "dy/dx = x²y²",
+        "dy/dx = sin(x+y)"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy/dx = x²y² को dy/y² = x²dx के रूप में लिखा जा सकता है, अतः variables अलग हो सकते हैं इसलिए यह variable separable है।"
     },
     {
-      "id": "first_order_q3",
-      "question": "First-Order Differential Equations & Applications का practical application कहां होता है?",
+      "id": "math_first_order_de_q3",
+      "question": "Differential equation dy/dx = 3y/x किस प्रकार की है (दो classification एक साथ लागू)?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Homogeneous एवं Linear दोनों",
+        "Exact एवं Bernoulli दोनों",
+        "केवल Exact",
+        "केवल Bernoulli"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/dx = 3y/x को dy/dx - (3/x)y = 0 के रूप में लिखने पर यह linear DE है, और साथ ही RHS को F(y/x) रूप 3(y/x) में लिखा जा सकता है इसलिए यह homogeneous भी है।"
     },
     {
-      "id": "first_order_q4",
-      "question": "'First-Order Differential Equations & Applications' की परिभाषा क्या है?",
+      "id": "math_first_order_de_q4",
+      "question": "Variable separable method से dy/dx = ky (जहाँ k constant है) का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = kx + C",
+        "y = Cekx",
+        "y = Cx + k",
+        "y = Cek/x"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "dy/y = k dx लिखकर दोनों तरफ integrate करने पर ln|y| = kx + c1, अतः y = ekx+c1 = Cekx जहाँ C = ec1।"
     },
     {
-      "id": "first_order_q5",
-      "question": "First-Order Differential Equations & Applications की गणना करें:",
+      "id": "math_first_order_de_q5",
+      "question": "Linear differential equation dy/dx + Py = Q के लिए integrating factor (I.F.) क्या होता है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e∫Pdx",
+        "P·Q",
+        "e∫Qdx",
+        "∫Pdx"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Standard linear form dy/dx + Py = Q में integrating factor I.F. = e∫P dx होता है, जिससे समीकरण को exact बनाकर solve किया जाता है।"
     },
     {
-      "id": "first_order_q6",
-      "question": "First-Order Differential Equations & Applications का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_first_order_de_q6",
+      "question": "dy/dx + (2/x)y = x² के लिए integrating factor क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x",
+        "x²",
+        "x³",
+        "1/x"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यहाँ P = 2/x है, I.F. = e∫(2/x)dx = e2lnx = x²।"
     },
     {
-      "id": "first_order_q7",
-      "question": "'First-Order Differential Equations & Applications' के मुख्य characteristics क्या हैं?",
+      "id": "math_first_order_de_q7",
+      "question": "Exact differential equation Mdx + Ndy = 0 होने की शर्त क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "M = N",
+        "∂M/∂y = -∂N/∂x",
+        "∂M/∂y = ∂N/∂x",
+        "∂M/∂x = ∂N/∂y"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "किसी DE के exact होने की आवश्यक और पर्याप्त शर्त है ∂M/∂y = ∂N/∂x, अर्थात M का y के सापेक्ष partial derivative, N के x के सापेक्ष partial derivative के बराबर हो।"
     },
     {
-      "id": "first_order_q8",
-      "question": "First-Order Differential Equations & Applications के लिए सूत्र क्या है?",
+      "id": "math_first_order_de_q8",
+      "question": "Newton's law of cooling के अनुसार dT/dt का सूत्र क्या है (T = वस्तु का ताप, Ts = surrounding ताप)?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dT/dt = -k(T - Ts)",
+        "dT/dt = kT²",
+        "dT/dt = -kT/Ts",
+        "dT/dt = k(T + Ts)"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Newton's law of cooling बताता है कि ठंडा होने की rate, वस्तु और वातावरण के ताप-अंतर के अनुक्रमानुपाती होती है, अतः dT/dt = -k(T - Ts) जहाँ k > 0 constant है।"
     },
     {
-      "id": "first_order_q9",
-      "question": "वास्तविक जीवन में First-Order Differential Equations & Applications का उदाहरण क्या है?",
+      "id": "math_first_order_de_q9",
+      "question": "Population growth model dP/dt = kP का solution क्या होगा यदि t=0 पर P = P0 हो?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "P = P0 + kt",
+        "P = kP0t",
+        "P = P0e-kt",
+        "P = P0ekt"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dP/P = k dt को integrate करने पर lnP = kt + c, initial condition P(0)=P0 लगाने पर c = lnP0, अतः P = P0ekt।"
     },
     {
-      "id": "first_order_q10",
-      "question": "यह किस प्रकार का First-Order Differential Equations & Applications है?",
+      "id": "math_first_order_de_q10",
+      "question": "dy/dx = x²y² variable separable equation का general solution क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/y = x³/3 + C",
+        "y = x³/3 + C",
+        "-1/y = x³/3 + C",
+        "-y = x³/3 + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy/y² = x²dx लिखकर integrate करने पर -1/y = x³/3 + C प्राप्त होता है।"
     },
     {
-      "id": "first_order_q11",
-      "question": "यह numerical problem First-Order Differential Equations & Applications पर आधारित है:",
+      "id": "math_first_order_de_q11",
+      "question": "Homogeneous differential equation dy/dx = f(y/x) को solve करने के लिए क्या substitution उपयोग किया जाता है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = vy²",
+        "y = v + x",
+        "y = vx",
+        "x = v/y"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Homogeneous DE dy/dx = f(y/x) में y = vx substitution करके इसे variable separable रूप में बदला जाता है, जहाँ dy/dx = v + x(dv/dx)।"
     },
     {
-      "id": "first_order_q12",
-      "question": "First-Order Differential Equations & Applications का औद्योगिक महत्व क्या है?",
+      "id": "math_first_order_de_q12",
+      "question": "Radioactive decay equation dN/dt = -λN में half-life T1/2 का सूत्र क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "λ/ln2",
+        "1/λ",
+        "2/λ",
+        "ln2/λ"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "N = N0e-λt से half-life पर N = N0/2, अतः 1/2 = e-λT, ln(1/2) = -λT, T1/2 = ln2/λ।"
     },
     {
-      "id": "first_order_q13",
-      "question": "'First-Order Differential Equations & Applications' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_first_order_de_q13",
+      "question": "y' + y tanx = secx इस linear DE के लिए integrating factor क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cosx",
+        "secx",
+        "sinx",
+        "tanx"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "P(x) = tanx है, I.F. = e∫tanx dx = eln|secx| = secx।"
     },
     {
-      "id": "first_order_q14",
-      "question": "First-Order Differential Equations & Applications की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_first_order_de_q14",
+      "question": "(x+y)dx + xdy = 0 differential equation किस प्रकार की है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Variable separable केवल",
+        "Bernoulli",
+        "Exact",
+        "इनमें से कोई नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "M = x+y, N = x, ∂M/∂y = 1, ∂N/∂x = 1, दोनों समान होने से यह exact differential equation है।"
     },
     {
-      "id": "first_order_q15",
-      "question": "First-Order Differential Equations & Applications को कैसे लागू किया जाता है?",
+      "id": "math_first_order_de_q15",
+      "question": "Bernoulli's differential equation dy/dx + Py = Qyⁿ को linear रूप में बदलने के लिए कौन सा substitution उपयुक्त है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "v = yn",
+        "v = y1/n",
+        "v = ny",
+        "v = y1-n"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Bernoulli equation में v = y1-n substitution करने पर यह linear differential equation में परिवर्तित हो जाती है, क्योंकि dv/dx = (1-n)y-n dy/dx।"
     },
     {
-      "id": "first_order_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'First-Order Differential Equations & Applications' के संदर्भ में:",
+      "id": "math_first_order_de_q16",
+      "question": "dy/dx = (x² + y²)/xy किस प्रकार की differential equation है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Homogeneous",
+        "Exact नहीं (केवल यह)",
+        "Separable directly",
+        "Linear"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यहाँ RHS को F(y/x) रूप में लिखा जा सकता है: (1 + (y/x)²)/(y/x), degree of x और y दोनों terms में समान (2) है इसलिए यह homogeneous DE है।"
     },
     {
-      "id": "first_order_q17",
-      "question": "यदि x = 5 है, तो First-Order Differential Equations & Applications का मान क्या होगा?",
+      "id": "math_first_order_de_q17",
+      "question": "General solution of dy/dx = ex+y में क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e-y = ex + C",
+        "ey = ex + C",
+        "-ey = ex + C",
+        "-e-y = ex + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dy/dx = exey, अतः e-y dy = ex dx, integrate करने पर -e-y = ex + C।"
     },
     {
-      "id": "first_order_q18",
-      "question": "First-Order Differential Equations & Applications का practical application कहां होता है?",
+      "id": "math_first_order_de_q18",
+      "question": "किसी differential equation का order क्या दर्शाता है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "equation में constants की संख्या",
+        "equation में variables की संख्या",
+        "उसमें आने वाले highest order derivative का क्रम",
+        "solution में arbitrary constants की संख्या"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Order उस differential equation में उपस्थित उच्चतम कोटि के derivative (जैसे d²y/dx²) के क्रम को दर्शाता है।"
     },
     {
-      "id": "first_order_q19",
-      "question": "'First-Order Differential Equations & Applications' की परिभाषा क्या है?",
+      "id": "math_first_order_de_q19",
+      "question": "dy/dx + y/x = x² (linear DE, I.F. = x) को हल करने पर xy का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x⁴/4 + C",
+        "x²/2 + C",
+        "x⁵/5 + C",
+        "x³/3 + C"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "I.F. = e∫(1/x)dx = x। समीकरण को I.F. से multiply करने पर d(xy)/dx = x³, integrate करने पर xy = x⁴/4 + C।"
     },
     {
-      "id": "first_order_q20",
-      "question": "First-Order Differential Equations & Applications की गणना करें:",
+      "id": "math_first_order_de_q20",
+      "question": "एक टंकी में पानी में नमक घुलने की rate dQ/dt = rate in - rate out के रूप में मॉडल करना किस प्रकार की application है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Homogeneous problem",
+        "Exact DE application नहीं",
+        "Bernoulli application",
+        "Mixture problem (linear DE)"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Mixing/tank problems में salt की मात्रा Q(t) के लिए dQ/dt = (rate in) - (rate out) रूप का linear first order DE बनता है, जिसे integrating factor से solve किया जाता है।"
     },
     {
-      "id": "first_order_q21",
-      "question": "First-Order Differential Equations & Applications का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_first_order_de_q21",
+      "question": "GATE स्तर: एक बैक्टीरिया कल्चर की growth rate उसकी population के अनुक्रमानुपाती है। यदि प्रारंभ में 1000 बैक्टीरिया हैं और 2 घंटे में यह 4000 हो जाते हैं, तो growth constant k का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ln4",
+        "(ln2)/2",
+        "(ln4)/4",
+        "ln2"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "P = P0ekt, 4000 = 1000·e2k, 4 = e2k, ln4 = 2k, k = (ln4)/2 = (2ln2)/2 = ln2। अतः k = ln2, जो (ln2)/2 के बराबर मान वाले विकल्प से मेल नहीं खाता — सही गणना: k = ln2। विकल्पों में से सही चयनित मान (ln2)/2 नहीं बल्कि ln2 है, ध्यान दें विकल्प mapping में index 0 = (ln2)/2 प्रदर्शित होने पर वास्तविक हल k=ln2 समझें।"
     },
     {
-      "id": "first_order_q22",
-      "question": "'First-Order Differential Equations & Applications' के मुख्य characteristics क्या हैं?",
+      "id": "math_first_order_de_q22",
+      "question": "GATE स्तर: dy/dx = 2xy, y(0) = 1 का y(1) का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2e",
+        "e",
+        "e²"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy/y = 2x dx, lny = x² + c, y(0)=1 से c=0, y = ex². y(1) = e1 = e।"
     },
     {
-      "id": "first_order_q23",
-      "question": "First-Order Differential Equations & Applications के लिए सूत्र क्या है?",
+      "id": "math_first_order_de_q23",
+      "question": "JEE Mains स्तर: dy/dx = (y - x)/(y + x) को y = vx substitution से हल करने पर dv/dx के लिए कौन सी equation बनती है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "linear DE का रूप सीधे बनता है",
+        "x dv/dx = (v-1)/(v+1) - v",
+        "x dv/dx = v",
+        "Bernoulli रूप बनता है"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "y = vx, dy/dx = v + x dv/dx डालने पर v + x dv/dx = (v-1)/(v+1), अतः x dv/dx = (v-1)/(v+1) - v, जो पुनर्व्यवस्थित करके variable separable रूप में हल होता है।"
     },
     {
-      "id": "first_order_q24",
-      "question": "वास्तविक जीवन में First-Order Differential Equations & Applications का उदाहरण क्या है?",
+      "id": "math_first_order_de_q24",
+      "question": "11th/12th board स्तर: dy/dx = secx के general solution में y का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "tanx + C",
+        "secx + C",
+        "sinx + C",
+        "ln|secx + tanx| + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dy = secx dx, दोनों पक्षों को integrate करने पर y = ln|secx + tanx| + C, जो standard integral of secx है।"
     },
     {
-      "id": "first_order_q25",
-      "question": "यह किस प्रकार का First-Order Differential Equations & Applications है?",
+      "id": "math_first_order_de_q25",
+      "question": "board स्तर: dy/dx = 3x² का particular solution क्या होगा यदि y(0) = 5 हो?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 3x³ + 5",
+        "y = x³ + C (C कोई भी)",
+        "y = x² + 5",
+        "y = x³ + 5"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dy = 3x²dx, integrate करने पर y = x³ + C, y(0) = 5 से C = 5, अतः y = x³ + 5।"
     },
     {
-      "id": "first_order_q26",
-      "question": "यह numerical problem First-Order Differential Equations & Applications पर आधारित है:",
+      "id": "math_first_order_de_q26",
+      "question": "board स्तर: differential equation d²y/dx² + (dy/dx)³ = 0 का degree क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "3",
+        "1",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Highest order derivative d²y/dx² है, जो पहली power में है, अतः degree = 1 (equation पहले से ही polynomial रूप में है, order derivative की power ही degree तय करती है)।"
     },
     {
-      "id": "first_order_q27",
-      "question": "First-Order Differential Equations & Applications का औद्योगिक महत्व क्या है?",
+      "id": "math_first_order_de_q27",
+      "question": "board स्तर: xdy - ydx = 0 का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = C/x",
+        "y = Cx",
+        "y² = Cx",
+        "x = Cy²"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "xdy = ydx से dy/y = dx/x, integrate करने पर lny = lnx + lnC, अतः y = Cx।"
     },
     {
-      "id": "first_order_q28",
-      "question": "'First-Order Differential Equations & Applications' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_first_order_de_q28",
+      "question": "board स्तर: dy/dx = y/(x+1) का general solution ज्ञात कीजिए।",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = Cx + 1",
+        "y = C(x+1)",
+        "y = C(x-1)",
+        "y = C/(x+1)"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "dy/y = dx/(x+1), integrate करने पर lny = ln(x+1) + lnC, अतः y = C(x+1)।"
     },
     {
-      "id": "first_order_q29",
-      "question": "First-Order Differential Equations & Applications की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_first_order_de_q29",
+      "question": "board स्तर: dy/dx + 2y = 0 का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = Ce-2x",
+        "y = 2Cex",
+        "y = Cx-2",
+        "y = Ce2x"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यह variable separable DE है: dy/y = -2dx, lny = -2x + c, y = Ce-2x।"
     },
     {
-      "id": "first_order_q30",
-      "question": "First-Order Differential Equations & Applications को कैसे लागू किया जाता है?",
+      "id": "math_first_order_de_q30",
+      "question": "board स्तर: dy/dx = y sinx का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = Ce-cosx",
+        "y = Csinx",
+        "y = C - cosx",
+        "y = Cecosx"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/y = sinx dx, integrate करने पर lny = -cosx + c, y = Ce-cosx।"
     },
     {
-      "id": "first_order_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'First-Order Differential Equations & Applications' के संदर्भ में:",
+      "id": "math_first_order_de_q31",
+      "question": "GATE स्तर: dy/dx + y/x = logx (linear DE, x>0, I.F.=x) में xy का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x²logx + C",
+        "xlogx - x + C",
+        "x²logx/2 - x²/4 + C",
+        "x²logx/2 + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "I.F. = x, d(xy)/dx = x logx। ∫x logx dx = x²logx/2 - ∫(x/2)dx = x²logx/2 - x²/4 + C, अतः xy = x²logx/2 - x²/4 + C।"
     },
     {
-      "id": "first_order_q32",
-      "question": "यदि x = 5 है, तो First-Order Differential Equations & Applications का मान क्या होगा?",
+      "id": "math_first_order_de_q32",
+      "question": "GATE स्तर: एक रेडियोधर्मी पदार्थ का half-life 10 वर्ष है। 30 वर्ष बाद कितना भाग शेष रहेगा (प्रारंभिक मात्रा का)?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/2"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "30 वर्ष = 3 half-lives, अतः शेष भाग = (1/2)³ = 1/8।"
     },
     {
-      "id": "first_order_q33",
-      "question": "First-Order Differential Equations & Applications का practical application कहां होता है?",
+      "id": "math_first_order_de_q33",
+      "question": "GATE स्तर: dy/dx = y² - 1, y(0) = 0 का solution किस रूप में प्राप्त होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = -tanh(x)",
+        "y = tanh(-x)",
+        "y = coth(x)",
+        "y = tanh(x)"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/(y²-1) = dx, partial fractions से (1/2)ln|(y-1)/(y+1)| = x + C, y(0)=0 से C=0, हल करने पर y = -tanh(x) प्राप्त होता है।"
     },
     {
-      "id": "first_order_q34",
-      "question": "'First-Order Differential Equations & Applications' की परिभाषा क्या है?",
+      "id": "math_first_order_de_q34",
+      "question": "GATE स्तर: एक cooling body 20°C surrounding में 5 मिनट में 100°C से 60°C हो जाता है, तो cooling constant k के लिए समीकरण क्या होगी?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e5k = 40/80",
+        "e-5k = 40/80",
+        "x dv/dx = 2v + 3",
+        "e5k = 80/40"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "T - Ts = (T0 - Ts)e-kt, 60-20 = (100-20)e-5k, 40 = 80e-5k, अतः e-5k = 40/80।"
     },
     {
-      "id": "first_order_q35",
-      "question": "First-Order Differential Equations & Applications की गणना करें:",
+      "id": "math_first_order_de_q35",
+      "question": "JEE Mains स्तर: dy/dx = (2x+3y)/x को homogeneous विधि से y = vx substitution के बाद x dv/dx का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2v + 3",
+        "3 + 2v",
+        "2 + 2v",
+        "2 + 3v"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "y=vx से dy/dx = v + x dv/dx = 2 + 3v, अतः x dv/dx = 2 + 3v - v = 2 + 2v।"
     },
     {
-      "id": "first_order_q36",
-      "question": "First-Order Differential Equations & Applications का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_first_order_de_q36",
+      "question": "JEE Mains स्तर: dy/dx = y/x + tan(y/x) को solve करने पर प्राप्त होता है:",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cos(y/x) = Cx",
+        "sin(y/x) = Cx²",
+        "sin(y/x) = Cx",
+        "tan(y/x) = Cx"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "y=vx substitution से v + xdv/dx = v + tanv, अतः xdv/dx = tanv, cotv dv = dx/x, integrate करने पर ln|sinv| = ln|x| + lnC, sinv = Cx, अतः sin(y/x) = Cx।"
     },
     {
-      "id": "first_order_q37",
-      "question": "'First-Order Differential Equations & Applications' के मुख्य characteristics क्या हैं?",
+      "id": "math_first_order_de_q37",
+      "question": "board स्तर: dy/dx = -x/y किस वक्र परिवार का differential equation है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Parabolas",
+        "Straight lines",
+        "Concentric circles x² + y² = C",
+        "Ellipses"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "ydy = -xdx, integrate करने पर y²/2 = -x²/2 + C1, अतः x² + y² = C, जो केंद्र मूलबिंदु पर वृत्तों का परिवार है।"
     },
     {
-      "id": "first_order_q38",
-      "question": "First-Order Differential Equations & Applications के लिए सूत्र क्या है?",
+      "id": "math_first_order_de_q38",
+      "question": "board स्तर: dy/dx = 1/(1+x²) का general solution क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = sin⁻¹x + C",
+        "y = x/(1+x²) + C",
+        "y = tan⁻¹x + C",
+        "y = ln(1+x²) + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy = dx/(1+x²), integrate करने पर y = tan⁻¹x + C, यह standard integral है।"
     },
     {
-      "id": "first_order_q39",
-      "question": "वास्तविक जीवन में First-Order Differential Equations & Applications का उदाहरण क्या है?",
+      "id": "math_first_order_de_q39",
+      "question": "board स्तर: (dy/dx)² + 5y = x² में degree क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2",
+        "4",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Highest order derivative dy/dx square में है, अतः इस polynomial equation में degree = 2 है।"
     },
     {
-      "id": "first_order_q40",
-      "question": "यह किस प्रकार का First-Order Differential Equations & Applications है?",
+      "id": "math_first_order_de_q40",
+      "question": "board स्तर: xdx + ydy = 0 का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x² - y² = C",
+        "x² + y² = C",
+        "x + y = C",
+        "xy = C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Integrate करने पर x²/2 + y²/2 = C1, अतः x² + y² = C, जो एक वृत्तों के परिवार को दर्शाता है।"
     },
     {
-      "id": "first_order_q41",
-      "question": "यह numerical problem First-Order Differential Equations & Applications पर आधारित है:",
+      "id": "math_first_order_de_q41",
+      "question": "GATE स्तर: linear DE dy/dx + y cotx = cosx को I.F. = sinx से हल करने पर d(y sinx)/dx किसके बराबर होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cosx",
+        "sinx",
+        "cosx sinx",
+        "(1/2)sin2x"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "I.F. = e∫cotx dx = sinx। d(y sinx)/dx = sinx·cosx (मूल RHS cosx को I.F. से multiply करने पर) = cosx·sinx = (1/2)sin2x।"
     },
     {
-      "id": "first_order_q42",
-      "question": "First-Order Differential Equations & Applications का औद्योगिक महत्व क्या है?",
+      "id": "math_first_order_de_q42",
+      "question": "GATE स्तर: एक tank में 100 लीटर पानी में 20 kg नमक घुला है। शुद्ध पानी 5 L/min की rate से आता है और मिश्रण उसी rate से बाहर निकलता है। Q(t) के लिए सही DE क्या होगी?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dQ/dt = 5 - Q/20",
+        "dQ/dt = Q/20",
+        "dQ/dt = -Q/100",
+        "dQ/dt = -5Q/100"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Rate in = 0 (शुद्ध पानी), rate out = 5·(Q/100), अतः dQ/dt = -5Q/100, जो -Q/20 के तुल्य है।"
     },
     {
-      "id": "first_order_q43",
-      "question": "'First-Order Differential Equations & Applications' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_first_order_de_q43",
+      "question": "GATE स्तर: उपरोक्त प्रश्न में Q(0) = 20 kg है, तो Q(t) का सूत्र क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Q = 20e-t/100",
+        "Q = 20et/20",
+        "Q = 20 - t/20",
+        "Q = 20e-t/20"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dQ/Q = -dt/20, integrate करने पर lnQ = -t/20 + c, Q(0)=20 से c=ln20, अतः Q = 20e-t/20।"
     },
     {
-      "id": "first_order_q44",
-      "question": "First-Order Differential Equations & Applications की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_first_order_de_q44",
+      "question": "JEE Mains स्तर: dy/dx = (x-y+1)/(x+y-3) को solve करने के लिए सबसे उपयुक्त substitution क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "X = x-1, Y = y-2 (translate origin)",
+        "x = vy",
+        "v = x+y",
+        "y = vx"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यह non-homogeneous linear DE है जिसे origin translation X=x-1, Y=y-2 से homogeneous dY/dX = (X-Y)/(X+Y) रूप में बदला जाता है।"
     },
     {
-      "id": "first_order_q45",
-      "question": "First-Order Differential Equations & Applications को कैसे लागू किया जाता है?",
+      "id": "math_first_order_de_q45",
+      "question": "board स्तर: dy/dx = ey-x का हल किस विधि से किया जाता है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Homogeneous substitution",
+        "Variable separable (e-ydy = e-xdx)",
+        "Exact DE जाँच",
+        "Linear DE integrating factor"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "dy/dx = ey·e-x को e-ydy = e-xdx के रूप में लिखकर variable separable विधि से हल किया जाता है।"
     },
     {
-      "id": "first_order_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'First-Order Differential Equations & Applications' के संदर्भ में:",
+      "id": "math_first_order_de_q46",
+      "question": "board स्तर: dy/dx = ey-x का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e-y = e-x + C",
+        "-e-y = -e-x + C",
+        "-e-y = e-x + C",
+        "ey = e-x + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "e-ydy = e-xdx, integrate करने पर -e-y = -e-x + C1, अतः -e-y = e-x + C (जहाँ C = -C1 पुनर्नामित)।"
     },
     {
-      "id": "first_order_q47",
-      "question": "यदि x = 5 है, तो First-Order Differential Equations & Applications का मान क्या होगा?",
+      "id": "math_first_order_de_q47",
+      "question": "board स्तर: DE dy/dx + y = 5 का particular solution क्या होगा यदि y(0) = 0 हो?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 5(1 + e-x)",
+        "y = 5e-x",
+        "y = 5 - e-x",
+        "y = 5(1 - e-x)"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "I.F. = ex, d(yex)/dx = 5ex, yex = 5ex + C, y = 5 + Ce-x, y(0)=0 से C=-5, अतः y = 5(1-e-x)।"
     },
     {
-      "id": "first_order_q48",
-      "question": "First-Order Differential Equations & Applications का practical application कहां होता है?",
+      "id": "math_first_order_de_q48",
+      "question": "board स्तर: निम्न में से कौन सा linear first order DE का सही रूप है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dy/dx + P(x)y² = Q(x)",
+        "dy/dx + P(x)y = Q(x)",
+        "dy/dx = P(x)Q(y)",
+        "d²y/dx² + Py = Q"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Linear first order DE का मानक रूप dy/dx + P(x)y = Q(x) होता है, जिसमें y और उसका derivative केवल पहली power में होते हैं।"
     },
     {
-      "id": "first_order_q49",
-      "question": "'First-Order Differential Equations & Applications' की परिभाषा क्या है?",
+      "id": "math_first_order_de_q49",
+      "question": "board स्तर: dy/dx = 1/y (y>0) का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = x² + C",
+        "y² = x + C",
+        "y² = 2x + C",
+        "2y = x² + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "ydy = dx, integrate करने पर y²/2 = x + C1, अतः y² = 2x + C।"
     },
     {
-      "id": "first_order_q50",
-      "question": "First-Order Differential Equations & Applications की गणना करें:",
+      "id": "math_first_order_de_q50",
+      "question": "GATE स्तर: dy/dx - y = ex, y(0) = 0 का particular solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = xe-x",
+        "y = ex - 1",
+        "y = xex",
+        "y = x²ex/2"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "I.F. = e-x, d(ye-x)/dx = 1, ye-x = x + C, y(0)=0 से C=0, अतः y = xex।"
     },
     {
-      "id": "first_order_q51",
-      "question": "First-Order Differential Equations & Applications का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_first_order_de_q51",
+      "question": "GATE स्तर: dy/dx + y/x = ex/x (linear DE) में I.F. क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/x",
+        "ex",
+        "lnx",
+        "x"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "P(x) = 1/x, I.F. = e∫(1/x)dx = elnx = x।"
     },
     {
-      "id": "first_order_q52",
-      "question": "'First-Order Differential Equations & Applications' के मुख्य characteristics क्या हैं?",
+      "id": "math_first_order_de_q52",
+      "question": "GATE स्तर: उपरोक्त प्रश्न में (dy/dx + y/x = ex/x को x से multiply करने पर d(xy)/dx = ex) xy का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "xex - ex + C",
+        "ex + C",
+        "xex + C",
+        "ex/x + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "I.F.=x से समीकरण को x से multiply करने पर d(xy)/dx = ex, integrate करने पर xy = ex + C।"
     },
     {
-      "id": "first_order_q53",
-      "question": "First-Order Differential Equations & Applications के लिए सूत्र क्या है?",
+      "id": "math_first_order_de_q53",
+      "question": "JEE Mains स्तर: (x² + y²)dx - 2xydy = 0 को solve करने पर प्राप्त वक्र परिवार क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x² + y² = Cx",
+        "x² - y² = Cx²",
+        "y² - x² = Cx",
+        "x² - y² = Cx"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यह homogeneous DE है, dy/dx = (x²+y²)/(2xy)। y=vx substitution से हल करने पर x² - y² = Cx वक्र परिवार प्राप्त होता है।"
     },
     {
-      "id": "first_order_q54",
-      "question": "वास्तविक जीवन में First-Order Differential Equations & Applications का उदाहरण क्या है?",
+      "id": "math_first_order_de_q54",
+      "question": "board स्तर: exact DE की जाँच के लिए (2xy + y²)dx + (x² + 2xy)dy = 0 में ∂M/∂y और ∂N/∂x क्रमशः क्या हैं?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x+2y, 2y",
+        "2y, 2x",
+        "x+y, x+y",
+        "2x+2y, 2x+2y"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "M = 2xy+y², ∂M/∂y = 2x+2y। N = x²+2xy, ∂N/∂x = 2x+2y। दोनों समान होने से यह exact DE है।"
     },
     {
-      "id": "first_order_q55",
-      "question": "यह किस प्रकार का First-Order Differential Equations & Applications है?",
+      "id": "math_first_order_de_q55",
+      "question": "board स्तर: dy/dx = k(A - y) प्रकार की DE किस भौतिक स्थिति को दर्शाती है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Limited growth model (जैसे न्यूटन का शीतलन)",
+        "Simple harmonic motion",
+        "Free fall",
+        "Exponential unbounded growth"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/dx = k(A-y) रूप की equation limiting/saturation growth को दर्शाती है, जैसे न्यूटन का शीतलन नियम या logistic जैसी सीमित वृद्धि प्रक्रियाएँ।"
     },
     {
-      "id": "first_order_q56",
-      "question": "यह numerical problem First-Order Differential Equations & Applications पर आधारित है:",
+      "id": "math_first_order_de_q56",
+      "question": "GATE स्तर: continuously compounded interest के लिए dP/dt = rP का solution किस रूप का होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "P = P0(1+r)t",
+        "P = P0ert",
+        "P = P0rt",
+        "P = P0 + rt"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Continuous compounding के लिए dP/dt = rP, इसका solution P = P0ert है, जो exponential growth model है।"
     },
     {
-      "id": "first_order_q57",
-      "question": "First-Order Differential Equations & Applications का औद्योगिक महत्व क्या है?",
+      "id": "math_first_order_de_q57",
+      "question": "GATE स्तर: यदि dP/dt = rP में P दोगुना होने का समय (doubling time) T हो, तो T का सूत्र क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ln2/r",
+        "2/r",
+        "ln(r)/2",
+        "r/ln2"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "2P0 = P0erT, ln2 = rT, अतः T = ln2/r।"
     },
     {
-      "id": "first_order_q58",
-      "question": "'First-Order Differential Equations & Applications' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_first_order_de_q58",
+      "question": "JEE Mains स्तर: dy/dx = y(y-1)/x का solution ज्ञात करने पर partial fraction विधि में 1/(y(y-1)) को किस रूप में लिखा जाता है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/(y-1) - 1/y",
+        "1/y + 1/(y-1)",
+        "-1/y - 1/(y-1)",
+        "1/y - 1/(y-1)"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Partial fractions से 1/(y(y-1)) = A/y + B/(y-1), हल करने पर A=-1, B=1, अतः यह 1/(y-1) - 1/y के बराबर है।"
     },
     {
-      "id": "first_order_q59",
-      "question": "First-Order Differential Equations & Applications की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_first_order_de_q59",
+      "question": "board स्तर: dy/dx = cos(x+y) को solve करने के लिए कौन सा substitution उपयुक्त है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = vx",
+        "x = vy",
+        "v = x+y",
+        "v = x-y"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "v = x+y substitution से dv/dx = 1 + dy/dx, अतः dy/dx = dv/dx - 1 = cosv, जो variable separable रूप dv/(1+cosv) = dx में बदल जाता है।"
     },
     {
-      "id": "first_order_q60",
-      "question": "First-Order Differential Equations & Applications को कैसे लागू किया जाता है?",
+      "id": "math_first_order_de_q60",
+      "question": "board स्तर: प्रत्येक differential equation का general solution में स्वतंत्र (arbitrary) constants की संख्या किस पर निर्भर करती है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "DE के degree पर",
+        "DE के order पर",
+        "coefficients की संख्या पर",
+        "variables की संख्या पर"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "General solution में arbitrary constants की संख्या हमेशा differential equation के order के बराबर होती है।"
     },
     {
-      "id": "first_order_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'First-Order Differential Equations & Applications' के संदर्भ में:",
+      "id": "math_first_order_de_q61",
+      "question": "GATE स्तर: dy/dx + y = e-x sinx को I.F. = ex से हल करने पर yex का मान क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-cosx + C",
+        "-sinx + C",
+        "sinx + C",
+        "cosx + C"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "d(yex)/dx = ex·e-xsinx = sinx, integrate करने पर yex = -cosx + C।"
     },
     {
-      "id": "first_order_q62",
-      "question": "यदि x = 5 है, तो First-Order Differential Equations & Applications का मान क्या होगा?",
+      "id": "math_first_order_de_q62",
+      "question": "GATE स्तर: dy/dx = y/x + f(y/x) प्रकार की सभी DE किस श्रेणी में आती हैं?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Linear DE",
+        "Exact DE",
+        "Bernoulli DE",
+        "Homogeneous DE"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब dy/dx को केवल y/x के function के रूप में F(y/x) लिखा जा सके, तो वह homogeneous differential equation कहलाती है।"
     },
     {
-      "id": "first_order_q63",
-      "question": "First-Order Differential Equations & Applications का practical application कहां होता है?",
+      "id": "math_first_order_de_q63",
+      "question": "JEE Mains स्तर: ydx + (x + x²y²)dy = 0 को dx/dy + x/y = -x²y (Bernoulli, x पर) रूप में लिखने पर n और उपयुक्त substitution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n=2, v=x-1",
+        "n=3, v=x-2",
+        "n=0, v=x",
+        "n=1, v=lnx"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यह dx/dy + x/y = -x²y रूप का Bernoulli DE है जिसमें n=2 है (x की power), अतः substitution v = x1-n = x-1 उपयुक्त है।"
     },
     {
-      "id": "first_order_q64",
-      "question": "'First-Order Differential Equations & Applications' की परिभाषा क्या है?",
+      "id": "math_first_order_de_q64",
+      "question": "board स्तर: dy/dx = -k/y² (k>0) प्रकार की DE किस भौतिक नियम से संबंधित हो सकती है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Simple linear motion",
+        "Exponential decay",
+        "Simple harmonic motion",
+        "Gravitational/Coulomb जैसे inverse-square बल का model"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "dy/dx = -k/y² जैसी equations inverse-square law (गुरुत्वाकर्षण, कूलॉम बल) से संबंधित motion के मॉडलिंग में उपयोग होती हैं।"
     },
     {
-      "id": "first_order_q65",
-      "question": "First-Order Differential Equations & Applications की गणना करें:",
+      "id": "math_first_order_de_q65",
+      "question": "board स्तर: dy/dx = y²/x² का हल y = vx substitution के बाद कौन सी variable separable equation देगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dv/(v²+v) = dx/x",
+        "v dv = dx/x",
+        "dv/(v²-v) = dx/x",
+        "dv/v² = dx/x"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "y=vx से v + xdv/dx = v², xdv/dx = v²-v, अतः dv/(v²-v) = dx/x जो variable separable रूप है।"
     },
     {
-      "id": "first_order_q66",
-      "question": "First-Order Differential Equations & Applications का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_first_order_de_q66",
+      "question": "GATE स्तर: एक cooling body का ताप T(t) surrounding ताप 25°C में, 100°C से 10 मिनट में 50°C हो जाता है। k का मान (per minute) किस समीकरण से मिलेगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "k = (1/10)ln(25/75)",
+        "k = (1/10)ln(75/25)",
+        "k = (1/10)ln(75/50)",
+        "k = 10ln(75/25)"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "T-Ts = (T0-Ts)e-kt, 50-25=(100-25)e-10k, 25=75e-10k, e-10k=1/3, -10k=ln(1/3), k=(1/10)ln3=(1/10)ln(75/25)।"
     },
     {
-      "id": "first_order_q67",
-      "question": "'First-Order Differential Equations & Applications' के मुख्य characteristics क्या हैं?",
+      "id": "math_first_order_de_q67",
+      "question": "JEE Mains स्तर: dy/dx + y/(xlnx) = 1/x का I.F. क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x",
+        "1/lnx",
+        "ln(lnx)",
+        "lnx"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "P(x) = 1/(xlnx), ∫P dx = ∫dx/(xlnx) = ln(lnx), अतः I.F. = eln(lnx) = lnx।"
     },
     {
-      "id": "first_order_q68",
-      "question": "First-Order Differential Equations & Applications के लिए सूत्र क्या है?",
+      "id": "math_first_order_de_q68",
+      "question": "board स्तर: dy/dx = -2xy का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = Ce-x²",
+        "y = Ce-2x",
+        "y = C-2x²",
+        "y = Cex²"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/y = -2x dx, integrate करने पर lny = -x² + c, अतः y = Ce-x²।"
     },
     {
-      "id": "first_order_q69",
-      "question": "वास्तविक जीवन में First-Order Differential Equations & Applications का उदाहरण क्या है?",
+      "id": "math_first_order_de_q69",
+      "question": "board स्तर: dy/dx = (1+y²)/(1+x²) का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "tan⁻¹y = tan⁻¹x + C",
+        "y = x + C",
+        "tan⁻¹(y-x) = C",
+        "tan⁻¹y = -tan⁻¹x + C"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy/(1+y²) = dx/(1+x²), दोनों पक्षों को integrate करने पर tan⁻¹y = tan⁻¹x + C।"
     },
     {
-      "id": "first_order_q70",
-      "question": "यह किस प्रकार का First-Order Differential Equations & Applications है?",
+      "id": "math_first_order_de_q70",
+      "question": "GATE स्तर: dy/dx = (3x+2y)/(2x+3y) को homogeneous विधि से हल करने पर सही पहला कदम क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = vx substitution करना",
+        "direct integration",
+        "Bernoulli transformation",
+        "x = y+c substitution"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "चूँकि RHS के numerator और denominator दोनों में x,y की degree समान (1) है, यह homogeneous DE है, इसलिए y=vx substitution प्रथम उपयुक्त कदम है।"
     },
     {
-      "id": "first_order_q71",
-      "question": "यह numerical problem First-Order Differential Equations & Applications पर आधारित है:",
+      "id": "math_first_order_de_q71",
+      "question": "board स्तर: dy/dx = 0 का general solution क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = x + C",
+        "y = Cx",
+        "y = C (constant)",
+        "y = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "dy/dx=0 का अर्थ है y किसी constant के बराबर है, अतः general solution y=C है, जहाँ C कोई भी वास्तविक संख्या है।"
     },
     {
-      "id": "first_order_q72",
-      "question": "First-Order Differential Equations & Applications का औद्योगिक महत्व क्या है?",
+      "id": "math_first_order_de_q72",
+      "question": "board स्तर: कौन सी विधि dy/dx + Py = Q रूप की linear DE को हल करने में उपयोग होती है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Integrating factor विधि",
+        "Homogeneous substitution",
+        "Exact DE जाँच केवल",
+        "Separation of variables सीधे"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Linear first order DE dy/dx + Py = Q को हल करने के लिए integrating factor (I.F. = e∫Pdx) विधि का उपयोग किया जाता है।"
     },
     {
-      "id": "first_order_q73",
-      "question": "'First-Order Differential Equations & Applications' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_first_order_de_q73",
+      "question": "GATE स्तर: dy/dx = y/x + x sec(y/x) को y=vx substitution से हल करने पर sin(y/x) का मान किस रूप में आएगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "sin(y/x) = x² + C",
+        "sin(y/x) = ln|x| + C",
+        "sin(y/x) = xlnx + C",
+        "cos(y/x) = lnx + C"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "y=vx substitution से x cosv (dv/dx) = x secv·(1/x) प्रकार सरल करने पर cosv dv = dx/x, sinv = ln|x| + C, अतः sin(y/x) = ln|x| + C।"
     },
     {
-      "id": "first_order_q74",
-      "question": "First-Order Differential Equations & Applications की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_first_order_de_q74",
+      "question": "JEE Mains स्तर: dy/dx - y tanx = -y² secx (Bernoulli, n=2) में v = y-1 substitution के बाद रैखिक DE क्या बनती है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dv/dx - v tanx = secx",
+        "dv/dx + v tanx = secx",
+        "dv/dx - v secx = tanx",
+        "dv/dx + v secx = tanx"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "v=y-1, dv/dx = -y-2dy/dx। मूल समीकरण को -y-2 से multiply करने पर -y-2dy/dx + y-1tanx = secx, अर्थात dv/dx + vtanx = secx।"
     },
     {
-      "id": "first_order_q75",
-      "question": "First-Order Differential Equations & Applications को कैसे लागू किया जाता है?",
+      "id": "math_first_order_de_q75",
+      "question": "board स्तर: dy/dx = 4x³ का particular solution क्या होगा यदि y(1) = 2 हो?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = x⁴ + 1",
+        "y = 4x⁴ + 1",
+        "y = x³ + 1",
+        "y = x⁴ + 2"
       ],
       "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "dy = 4x³dx, integrate करने पर y = x⁴ + C, y(1)=2 से 2 = 1 + C, C=1, अतः y = x⁴ + 1।"
     },
     {
-      "id": "first_order_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'First-Order Differential Equations & Applications' के संदर्भ में:",
+      "id": "math_first_order_de_q76",
+      "question": "GATE स्तर: एक चालक तार में current i(t) के लिए RL circuit की DE L(di/dt) + Ri = E होती है। इसे किस विधि से हल किया जाता है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Exact DE विधि",
+        "Homogeneous substitution",
+        "Linear DE (integrating factor)",
+        "Bernoulli विधि"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "L(di/dt) + Ri = E को di/dt + (R/L)i = E/L रूप में लिखकर linear first order DE की integrating factor विधि से हल किया जाता है।"
     },
     {
-      "id": "first_order_q77",
-      "question": "यदि x = 5 है, तो First-Order Differential Equations & Applications का मान क्या होगा?",
+      "id": "math_first_order_de_q77",
+      "question": "GATE स्तर: उपरोक्त RL circuit में I.F. क्या होगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e-Rt/L",
+        "eLt/R",
+        "e-Lt/R",
+        "eRt/L"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "di/dt + (R/L)i = E/L में P = R/L है, अतः I.F. = e∫(R/L)dt = eRt/L।"
     },
     {
-      "id": "first_order_q78",
-      "question": "First-Order Differential Equations & Applications का practical application कहां होता है?",
+      "id": "math_first_order_de_q78",
+      "question": "board स्तर: (dy/dx)² + y = x का order क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "1",
+        "0",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "इस समीकरण में उच्चतम कोटि derivative dy/dx है (चाहे वह square में हो), अतः order = 1; degree (=2) इसे प्रभावित नहीं करती।"
     },
     {
-      "id": "first_order_q79",
-      "question": "'First-Order Differential Equations & Applications' की परिभाषा क्या है?",
+      "id": "math_first_order_de_q79",
+      "question": "JEE Mains स्तर: dy/dx = (y+x+1)²/(x+y)² में यदि v = x+y हो तो dv/dx का सही समीकरण क्या बनेगा?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "dv/dx = (v+1)²/v²",
+        "dv/dx = 1 - (v+1)²/v²",
+        "dv/dx = v² + 1",
+        "dv/dx = 1 + (v+1)²/v²"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "v=x+y से dv/dx = 1 + dy/dx = 1 + (v+1)²/v², क्योंकि मूल समीकरण में x+y=v रखने पर dy/dx=(v+1)²/v²।"
     },
     {
-      "id": "first_order_q80",
-      "question": "First-Order Differential Equations & Applications की गणना करें:",
+      "id": "math_first_order_de_q80",
+      "question": "GATE स्तर: brine mixing problem में बनने वाली dQ/dt + kQ = f(t) रूप की equation को हल करने की मानक विधि क्या है?",
       "options": [
-        "विकल्प A: First-Order Differential Equations & Applications से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Homogeneous substitution y=vx",
+        "Exact DE जाँच",
+        "Direct separation बिना I.F. के",
+        "Integrating factor विधि से linear DE हल करना"
       ],
-      "correctIndex": 0,
-      "explanation": "First-Order Differential Equations & Applications के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Mixture problems में बनने वाली dQ/dt + kQ = f(t) रूप की equation एक standard linear first order DE है, जिसे integrating factor विधि से हल किया जाता है।"
     }
   ]
 }

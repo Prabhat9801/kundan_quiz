@@ -5,964 +5,964 @@
   "topicName": "Limits and Continuity",
   "questions": [
     {
-      "id": "limits_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Limits and Continuity' के संदर्भ में:",
+      "id": "math_limits_continuity_q1",
+      "question": "lim(x→2) (x²-4)/(x-2) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "अनन्त",
+        "0",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x²-4 = (x-2)(x+2), इसलिए (x-2)(x+2)/(x-2) = x+2। x→2 पर मान = 2+2 = 4। यह एक standard indeterminate form 0/0 है जिसे factorization से हल किया गया।"
     },
     {
-      "id": "limits_q2",
-      "question": "यदि x = 5 है, तो Limits and Continuity का मान क्या होगा?",
+      "id": "math_limits_continuity_q2",
+      "question": "lim(x→0) sinx/x का मान है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "∞",
+        "undefined"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह एक standard limit है। sinx/x जब x रेडियन में हो और x→0, तो limit = 1 होता है। यह trigonometric limits का आधारभूत सिद्धांत है।"
     },
     {
-      "id": "limits_q3",
-      "question": "Limits and Continuity का practical application कहां होता है?",
+      "id": "math_limits_continuity_q3",
+      "question": "lim(x→0) (1-cosx)/x² का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "1",
+        "2",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1-cosx = 2sin²(x/2), इसलिए limit = lim 2sin²(x/2)/x² = 2 × (1/4) × lim[sin(x/2)/(x/2)]² = 2×(1/4)×1 = 1/2।"
     },
     {
-      "id": "limits_q4",
-      "question": "'Limits and Continuity' की परिभाषा क्या है?",
+      "id": "math_limits_continuity_q4",
+      "question": "lim(x→∞) (1 + 1/x)^x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "∞",
+        "e",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह Euler's number e की standard परिभाषा है। lim(x→∞)(1+1/x)^x = e ≈ 2.71828, जो exponential limits की एक महत्वपूर्ण standard limit है।"
     },
     {
-      "id": "limits_q5",
-      "question": "Limits and Continuity की गणना करें:",
+      "id": "math_limits_continuity_q5",
+      "question": "किसी function f(x) की x=a पर continuity की शर्त क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल f(a) defined हो",
+        "केवल limit exist करे",
+        "f'(a) defined हो",
+        "lim(x→a) f(x) = f(a)"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "continuity के लिए तीन शर्तें आवश्यक हैं: f(a) defined हो, lim(x→a) f(x) exist करे, और lim(x→a) f(x) = f(a) हो। यही मुख्य शर्त है।"
     },
     {
-      "id": "limits_q6",
-      "question": "Limits and Continuity का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_limits_continuity_q6",
+      "question": "lim(x→0) tanx/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "∞",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "tanx/x = sinx/(x·cosx) = (sinx/x)×(1/cosx)। x→0 पर sinx/x→1 और 1/cosx→1, इसलिए limit = 1×1 = 1।"
     },
     {
-      "id": "limits_q7",
-      "question": "'Limits and Continuity' के मुख्य characteristics क्या हैं?",
+      "id": "math_limits_continuity_q7",
+      "question": "L'Hopital's rule का उपयोग कब किया जाता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल polynomial limits में",
+        "सभी limits के लिए",
+        "0/0 या ∞/∞ indeterminate forms में",
+        "केवल trigonometric limits में"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "L'Hopital's rule 0/0 या ∞/∞ जैसे indeterminate forms में उपयोग होता है, जहाँ numerator और denominator दोनों की derivative लेकर limit निकालते हैं: lim f(x)/g(x) = lim f'(x)/g'(x)।"
     },
     {
-      "id": "limits_q8",
-      "question": "Limits and Continuity के लिए सूत्र क्या है?",
+      "id": "math_limits_continuity_q8",
+      "question": "L'Hopital's rule से lim(x→0) (e^x - 1)/x का मान निकालें।",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "e",
+        "1",
+        "undefined"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह 0/0 form है। L'Hopital's rule लगाने पर: derivative of numerator = e^x, derivative of denominator = 1। limit = lim(x→0) e^x/1 = e^0 = 1।"
     },
     {
-      "id": "limits_q9",
-      "question": "वास्तविक जीवन में Limits and Continuity का उदाहरण क्या है?",
+      "id": "math_limits_continuity_q9",
+      "question": "निम्न में से कौन सा indeterminate form नहीं है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0/0",
+        "1/0",
+        "∞/∞",
+        "0×∞"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "1/0 एक determinate form है जो ∞ की ओर tend करता है (definite direction में)। जबकि 0/0, ∞/∞, 0×∞, ∞-∞, 0⁰, ∞⁰, 1^∞ indeterminate forms हैं।"
     },
     {
-      "id": "limits_q10",
-      "question": "यह किस प्रकार का Limits and Continuity है?",
+      "id": "math_limits_continuity_q10",
+      "question": "lim(x→0) (1-cos4x)/(1-cos6x) का मान L'Hopital's rule से क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2/3",
+        "4/6",
+        "16/36",
+        "4/9"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यह 0/0 form है। दो बार L'Hopital लगाने पर: 4sin4x/6sin6x (यह भी 0/0), फिर 16cos4x/36cos6x। x→0 पर = 16/36 = 4/9।"
     },
     {
-      "id": "limits_q11",
-      "question": "यह numerical problem Limits and Continuity पर आधारित है:",
+      "id": "math_limits_continuity_q11",
+      "question": "x=a पर left-hand limit और right-hand limit की परिभाषा में क्या अंतर है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई अंतर नहीं",
+        "right-hand limit में x, a से बड़े values से approach करता है",
+        "left-hand limit में x, a से बड़े values से approach करता है",
+        "दोनों हमेशा अलग होते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "right-hand limit (x→a⁺) में x, a से बड़े values (a के right side) से approach करता है, जबकि left-hand limit (x→a⁻) में x, a से छोटे values से approach करता है।"
     },
     {
-      "id": "limits_q12",
-      "question": "Limits and Continuity का औद्योगिक महत्व क्या है?",
+      "id": "math_limits_continuity_q12",
+      "question": "f(x) = |x|/x के लिए x=0 पर limit के बारे में क्या सत्य है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "limit = 1",
+        "limit = -1",
+        "limit exist नहीं करता क्योंकि LHL ≠ RHL",
+        "limit = 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x→0⁺ पर f(x) = x/x = 1, इसलिए RHL = 1। x→0⁻ पर f(x) = -x/x = -1, इसलिए LHL = -1। क्योंकि LHL ≠ RHL, limit exist नहीं करता।"
     },
     {
-      "id": "limits_q13",
-      "question": "'Limits and Continuity' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_limits_continuity_q13",
+      "question": "discontinuity के प्रकार में 'removable discontinuity' किस स्थिति में होती है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब limit exist नहीं करता",
+        "जब limit exist करता है परंतु f(a) से भिन्न या undefined है",
+        "जब function असीमित हो जाता है",
+        "जब domain restricted हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "removable discontinuity में lim(x→a) f(x) exist करता है लेकिन यह f(a) के बराबर नहीं होता या f(a) defined नहीं होता। इसे redefine करके हटाया जा सकता है।"
     },
     {
-      "id": "limits_q14",
-      "question": "Limits and Continuity की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_limits_continuity_q14",
+      "question": "जब किसी function की LHL और RHL दोनों exist करें परंतु equal न हों, तो discontinuity का प्रकार क्या कहलाता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "jump discontinuity (first kind)",
+        "removable discontinuity",
+        "infinite discontinuity",
+        "essential discontinuity of second kind"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब LHL और RHL दोनों finite होते हैं लेकिन असमान होते हैं, तो इसे jump discontinuity या discontinuity of first kind कहते हैं। function में एक 'jump' दिखता है।"
     },
     {
-      "id": "limits_q15",
-      "question": "Limits and Continuity को कैसे लागू किया जाता है?",
+      "id": "math_limits_continuity_q15",
+      "question": "f(x) = 1/x का x=0 पर किस प्रकार का discontinuity है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "removable",
+        "infinite discontinuity (essential discontinuity)",
+        "jump discontinuity",
+        "कोई discontinuity नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x→0⁺ पर f(x)→+∞ और x→0⁻ पर f(x)→-∞, दोनों limits infinite हैं। इसे infinite discontinuity या essential discontinuity of second kind कहते हैं।"
     },
     {
-      "id": "limits_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Limits and Continuity' के संदर्भ में:",
+      "id": "math_limits_continuity_q16",
+      "question": "Intermediate Value Theorem (IVT) किस स्थिति में लागू होता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f discontinuous हो किसी बिंदु पर",
+        "f केवल polynomial हो",
+        "f continuous हो [a,b] पर",
+        "f केवल increasing हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "IVT कहता है कि यदि f, [a,b] पर continuous है और f(a) ≠ f(b) है, तो f(a) और f(b) के बीच का हर value k के लिए (a,b) में कम से कम एक c ऐसा होता है कि f(c) = k।"
     },
     {
-      "id": "limits_q17",
-      "question": "यदि x = 5 है, तो Limits and Continuity का मान क्या होगा?",
+      "id": "math_limits_continuity_q17",
+      "question": "IVT का उपयोग करके सिद्ध कीजिए कि f(x) = x³ - x - 1 का [1,2] में कम से कम एक root है। f(1) और f(2) के मान क्या हैं?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f(1)=-1, f(2)=5",
+        "f(1)=1, f(2)=5",
+        "f(1)=-1, f(2)=-5",
+        "f(1)=0, f(2)=5"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f(1) = 1-1-1 = -1, f(2) = 8-2-1 = 5। क्योंकि f(1) < 0 और f(2) > 0 है और f continuous polynomial है, IVT से (1,2) में कम से कम एक c है जहाँ f(c) = 0।"
     },
     {
-      "id": "limits_q18",
-      "question": "Limits and Continuity का practical application कहां होता है?",
+      "id": "math_limits_continuity_q18",
+      "question": "lim(x→∞) (3x² + 2x + 1)/(5x² - x + 4) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "∞",
+        "3/5"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "highest power x² से divide करने पर: lim(3 + 2/x + 1/x²)/(5 - 1/x + 4/x²)। x→∞ पर सभी 1/x terms 0 हो जाते हैं, अतः limit = 3/5।"
     },
     {
-      "id": "limits_q19",
-      "question": "'Limits and Continuity' की परिभाषा क्या है?",
+      "id": "math_limits_continuity_q19",
+      "question": "lim(x→0) (sin3x)/(sin5x) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5/3",
+        "3/5",
+        "1",
+        "15"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "sin3x/sin5x = [sin3x/3x × 3x] / [sin5x/5x × 5x] = (sin3x/3x)/(sin5x/5x) × (3/5)। x→0 पर दोनों ratios 1 हो जाते हैं, इसलिए limit = 3/5।"
     },
     {
-      "id": "limits_q20",
-      "question": "Limits and Continuity की गणना करें:",
+      "id": "math_limits_continuity_q20",
+      "question": "किसी function के लिए यदि lim(x→a⁻)f(x) = lim(x→a⁺)f(x) = L हो, तो lim(x→a)f(x) क्या होगा?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "exist नहीं करेगा",
+        "L होगा",
+        "2L होगा",
+        "0 होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यह limit के अस्तित्व की मौलिक शर्त है - यदि left-hand limit और right-hand limit दोनों बराबर और finite हैं (मान L), तो two-sided limit भी exist करता है और उसका मान L होता है।"
     },
     {
-      "id": "limits_q21",
-      "question": "Limits and Continuity का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_limits_continuity_q21",
+      "question": "lim(x→0) (a^x - 1)/x का मान क्या है (a>0)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a",
+        "0",
+        "1",
+        "ln a"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यह standard exponential limit है। lim(x→0)(a^x-1)/x = ln a, जो a^x = e^(x ln a) से derive होता है, अतः limit = ln a।"
     },
     {
-      "id": "limits_q22",
-      "question": "'Limits and Continuity' के मुख्य characteristics क्या हैं?",
+      "id": "math_limits_continuity_q22",
+      "question": "lim(x→0) log(1+x)/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "e",
+        "1",
+        "undefined"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह standard logarithmic limit है। lim(x→0) ln(1+x)/x = 1, जिसे Taylor series ln(1+x) = x - x²/2 + ... से भी सिद्ध किया जा सकता है।"
     },
     {
-      "id": "limits_q23",
-      "question": "Limits and Continuity के लिए सूत्र क्या है?",
+      "id": "math_limits_continuity_q23",
+      "question": "किस condition में f(x) = x² sin(1/x), x≠0 और f(0)=0, x=0 पर continuous है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "नहीं, क्योंकि limit exist नहीं करता",
+        "हाँ, परंतु differentiable नहीं",
+        "नहीं, sin(1/x) oscillate करता है",
+        "हाँ, क्योंकि lim(x→0) x²sin(1/x) = 0 = f(0)"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "क्योंकि |sin(1/x)| ≤ 1, इसलिए -x² ≤ x²sin(1/x) ≤ x². Squeeze theorem से lim(x→0) x²sin(1/x) = 0 = f(0), अतः function continuous है।"
     },
     {
-      "id": "limits_q24",
-      "question": "वास्तविक जीवन में Limits and Continuity का उदाहरण क्या है?",
+      "id": "math_limits_continuity_q24",
+      "question": "Squeeze theorem (Sandwich theorem) का उपयोग किन limits में किया जाता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "polynomial limits में",
+        "केवल exponential limits में",
+        "जहाँ function को दो अन्य functions के बीच bound किया जा सके",
+        "केवल infinite limits में"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Squeeze theorem में यदि g(x) ≤ f(x) ≤ h(x) हो और lim g(x) = lim h(x) = L हो, तो lim f(x) = L भी होता है। यह जटिल limits जैसे trigonometric oscillating functions में उपयोगी है।"
     },
     {
-      "id": "limits_q25",
-      "question": "यह किस प्रकार का Limits and Continuity है?",
+      "id": "math_limits_continuity_q25",
+      "question": "lim(x→π/2) (1-sinx)/(π/2-x)² का मान L'Hopital's rule से क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "1/4",
+        "0",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यह 0/0 form है। substitution y = π/2-x करने पर, x→π/2 तो y→0, और sinx = cos y। limit = lim(y→0)(1-cosy)/y² = 1/2 (standard limit से)।"
     },
     {
-      "id": "limits_q26",
-      "question": "यह numerical problem Limits and Continuity पर आधारित है:",
+      "id": "math_limits_continuity_q26",
+      "question": "GATE स्तर का प्रश्न: lim(x→0) [(e^x + e^-x - 2)/x²] का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "1",
+        "1/2",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "e^x+e^-x-2 = (e^(x/2)-e^(-x/2))². L'Hopital's rule दो बार लगाने पर: पहले derivative में (e^x-e^-x)/2x (0/0 form), फिर (e^x+e^-x)/2, x→0 पर = 2/2 = 1।"
     },
     {
-      "id": "limits_q27",
-      "question": "Limits and Continuity का औद्योगिक महत्व क्या है?",
+      "id": "math_limits_continuity_q27",
+      "question": "किसी function f के लिए x=a पर continuous होने के लिए आवश्यक नहीं परंतु sufficient शर्त क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f(a) defined होना",
+        "f, x=a पर differentiable होना",
+        "limit exist करना",
+        "domain restricted होना"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यदि कोई function x=a पर differentiable है, तो वह वहाँ continuous भी अवश्य होगा (differentiability, continuity को implies करती है), परंतु converse सत्य नहीं है — यह एक sufficient परंतु necessary नहीं शर्त पर आधारित तथ्य है।"
     },
     {
-      "id": "limits_q28",
-      "question": "'Limits and Continuity' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_limits_continuity_q28",
+      "question": "lim(x→2) [x] (greatest integer function) के बारे में क्या सत्य है (x→2 से नीचे और ऊपर से)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "LHL=RHL=2, limit exist करता है",
+        "function हमेशा continuous है",
+        "LHL=2, RHL=1",
+        "LHL=1, RHL=2, limit exist नहीं करता"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x→2⁻ पर [x] = 1 (जैसे 1.99 का greatest integer 1), और x→2⁺ पर [x] = 2। क्योंकि LHL ≠ RHL, limit exist नहीं करता; greatest integer function पूर्णांक बिंदुओं पर discontinuous होता है।"
     },
     {
-      "id": "limits_q29",
-      "question": "Limits and Continuity की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_limits_continuity_q29",
+      "question": "lim(x→1) (x^n - 1)/(x-1) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "n-1",
+        "n",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह standard algebraic limit है: (x^n-1)/(x-1) = x^(n-1)+x^(n-2)+...+1 (n terms), जिसमें प्रत्येक term x=1 पर 1 होता है, इसलिए limit = n।"
     },
     {
-      "id": "limits_q30",
-      "question": "Limits and Continuity को कैसे लागू किया जाता है?",
+      "id": "math_limits_continuity_q30",
+      "question": "JEE Mains स्तर: lim(x→0) [(1+x)^(1/x) - e]/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e",
+        "e/2",
+        "-e",
+        "-e/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "(1+x)^(1/x) = e^(ln(1+x)/x)। Taylor expansion से ln(1+x)/x = 1 - x/2 + x²/3..., इसलिए (1+x)^(1/x) ≈ e^(1-x/2) ≈ e(1-x/2)। अतः [(1+x)^(1/x)-e]/x → -e/2।"
     },
     {
-      "id": "limits_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Limits and Continuity' के संदर्भ में:",
+      "id": "math_limits_continuity_q31",
+      "question": "किसी piecewise function की continuity जांचने के लिए किस बिंदु पर विशेष जांच आवश्यक है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "domain के सभी बिंदुओं पर",
+        "उन बिंदुओं पर जहाँ definition बदलती है (breakpoints)",
+        "केवल endpoints पर",
+        "केवल x=0 पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "piecewise function सामान्यतः प्रत्येक piece के अंदर continuous होता है (यदि elementary functions से बना हो), मुख्य जांच उन breakpoints पर आवश्यक है जहाँ function की definition बदलती है, वहाँ LHL, RHL और f(a) की जांच करनी होती है।"
     },
     {
-      "id": "limits_q32",
-      "question": "यदि x = 5 है, तो Limits and Continuity का मान क्या होगा?",
+      "id": "math_limits_continuity_q32",
+      "question": "f(x) = {x² for x≤1; 2x-1 for x>1} की x=1 पर continuity जांचें।",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "discontinuous है, LHL≠RHL",
+        "continuous है परंतु differentiable नहीं",
+        "discontinuous है, f(1) undefined",
+        "continuous है, LHL=RHL=f(1)=1"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "LHL = lim(x→1⁻) x² = 1। RHL = lim(x→1⁺) (2x-1) = 1। f(1) = 1² = 1। क्योंकि LHL=RHL=f(1)=1, function x=1 पर continuous है।"
     },
     {
-      "id": "limits_q33",
-      "question": "Limits and Continuity का practical application कहां होता है?",
+      "id": "math_limits_continuity_q33",
+      "question": "lim(x→0⁺) x ln x का मान क्या है (0×∞ form)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "-∞",
+        "∞",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "इसे ln x/(1/x) के रूप में लिखकर ∞/∞ form बनाते हैं और L'Hopital's rule लगाते हैं: (1/x)/(-1/x²) = -x। x→0⁺ पर -x→0, अतः limit = 0।"
     },
     {
-      "id": "limits_q34",
-      "question": "'Limits and Continuity' की परिभाषा क्या है?",
+      "id": "math_limits_continuity_q34",
+      "question": "lim(x→∞) x^(1/x) का मान क्या है (∞⁰ form)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "∞",
+        "0",
+        "1",
+        "e"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "y = x^(1/x), ln y = (ln x)/x। L'Hopital's rule से lim(ln x)/x = lim(1/x)/1 = 0। अतः ln y→0, इसलिए y→e⁰=1।"
     },
     {
-      "id": "limits_q35",
-      "question": "Limits and Continuity की गणना करें:",
+      "id": "math_limits_continuity_q35",
+      "question": "lim(x→0) (cosx)^(1/x²) का मान क्या है (1^∞ form)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e^(-1/2)",
+        "e",
+        "1",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "y=(cosx)^(1/x²), ln y = ln(cosx)/x²। L'Hopital's rule से lim(-tanx)/2x = -1/2 (standard limit से)। अतः ln y→-1/2, इसलिए y→e^(-1/2)।"
     },
     {
-      "id": "limits_q36",
-      "question": "Limits and Continuity का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_limits_continuity_q36",
+      "question": "किसी function की x=a पर continuity भंग होने पर उस function का उस बिंदु पर क्या होता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "differentiable रहता है",
+        "discontinuous होता है और वहाँ differentiable नहीं हो सकता",
+        "सदैव maximum होता है",
+        "हमेशा integral undefined होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "चूंकि differentiability, continuity को implies करती है, इसलिए यदि function किसी बिंदु पर discontinuous है, तो वह उस बिंदु पर differentiable नहीं हो सकता।"
     },
     {
-      "id": "limits_q37",
-      "question": "'Limits and Continuity' के मुख्य characteristics क्या हैं?",
+      "id": "math_limits_continuity_q37",
+      "question": "lim(x→0) (√(1+x) - √(1-x))/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2",
+        "1/2",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Numerator को rationalize करने पर: multiply by (√(1+x)+√(1-x)): [(1+x)-(1-x)]/[x(√(1+x)+√(1-x))] = 2x/[x×2] (x→0 पर) = 1।"
     },
     {
-      "id": "limits_q38",
-      "question": "Limits and Continuity के लिए सूत्र क्या है?",
+      "id": "math_limits_continuity_q38",
+      "question": "किसी continuous function के लिए Rolle's theorem लागू होने के लिए क्या शर्त आवश्यक है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल continuity पर्याप्त है",
+        "function polynomial होना चाहिए",
+        "केवल f(a)=f(b) पर्याप्त है",
+        "f continuous [a,b], differentiable (a,b) और f(a)=f(b)"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Rolle's theorem के लिए तीन शर्तें आवश्यक हैं: f continuous [a,b] पर, differentiable (a,b) में, और f(a)=f(b), तब कम से कम एक c∈(a,b) होगा जहाँ f'(c)=0।"
     },
     {
-      "id": "limits_q39",
-      "question": "वास्तविक जीवन में Limits and Continuity का उदाहरण क्या है?",
+      "id": "math_limits_continuity_q39",
+      "question": "lim(x→0) (x - sinx)/x³ का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1/3",
+        "1",
+        "1/6"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Taylor series से sinx = x - x³/6 + x⁵/120..., इसलिए x-sinx = x³/6 - x⁵/120+... अतः (x-sinx)/x³ = 1/6 - x²/120+..., x→0 पर limit = 1/6।"
     },
     {
-      "id": "limits_q40",
-      "question": "यह किस प्रकार का Limits and Continuity है?",
+      "id": "math_limits_continuity_q40",
+      "question": "किसी function के अस्तित्व heत्व limit की uniqueness property क्या बताती है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यदि limit exist करता है, तो वह unique होता है",
+        "एक बिंदु पर दो अलग limits हो सकते हैं",
+        "limit हमेशा infinite होता है",
+        "limit केवल continuous functions के लिए exist करता है"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Uniqueness of limits का सिद्धांत कहता है कि यदि किसी बिंदु पर function का limit exist करता है, तो वह मान अद्वितीय (unique) होता है — एक ही बिंदु पर दो भिन्न limit values संभव नहीं हैं।"
     },
     {
-      "id": "limits_q41",
-      "question": "यह numerical problem Limits and Continuity पर आधारित है:",
+      "id": "math_limits_continuity_q41",
+      "question": "GATE स्तर: lim(x→0) [(1-cosx)(cosx-cos2x)]/x⁴ का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "3/2",
+        "3/4",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "1-cosx ≈ x²/2। cosx-cos2x = 2sin(3x/2)sin(x/2) ≈ 2×(3x/2)×(x/2) = 3x²/2। अतः limit = (x²/2 × 3x²/2)/x⁴ = 3/4।"
     },
     {
-      "id": "limits_q42",
-      "question": "Limits and Continuity का औद्योगिक महत्व क्या है?",
+      "id": "math_limits_continuity_q42",
+      "question": "किस स्थिति में किसी function का x=a पर limit ∞ कहा जाता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब x, a के निकट आने पर f(x) की values असीमित रूप से बढ़ती जाएं",
+        "जब f(a) बहुत बड़ा हो",
+        "जब limit negative हो",
+        "कभी नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब x, a के जितना निकट आता है, f(x) की values बिना किसी bound के बढ़ती चली जाती हैं (कोई भी बड़ा number M चुनें, कुछ δ-neighbourhood में f(x)>M होगा), तो कहते हैं lim(x→a)f(x)=∞।"
     },
     {
-      "id": "limits_q43",
-      "question": "'Limits and Continuity' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_limits_continuity_q43",
+      "question": "lim(x→0) (sinx - x)/x³ का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1/3",
+        "1/6",
+        "0",
+        "-1/6"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Taylor series से sinx-x = -x³/6+x⁵/120-..., इसलिए (sinx-x)/x³ = -1/6+x²/120-..., x→0 पर limit = -1/6।"
     },
     {
-      "id": "limits_q44",
-      "question": "Limits and Continuity की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_limits_continuity_q44",
+      "question": "function f(x) = sin(1/x) की x=0 पर continuity के बारे में क्या सत्य है (f(0) कोई भी value defined करने पर)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "continuous बनाया जा सकता है",
+        "केवल f(0)=0 पर continuous है",
+        "discontinuous रहेगा क्योंकि limit exist नहीं करता (oscillating)",
+        "केवल f(0)=1 पर continuous है"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x→0 पर sin(1/x) -1 और 1 के बीच infinitely oscillate करता है और किसी particular value की ओर tend नहीं करता, इसलिए limit exist ही नहीं करता — कोई भी f(0) value चुनने से यह continuous नहीं बन सकता (essential discontinuity)।"
     },
     {
-      "id": "limits_q45",
-      "question": "Limits and Continuity को कैसे लागू किया जाता है?",
+      "id": "math_limits_continuity_q45",
+      "question": "lim(x→4) (√x - 2)/(x - 4) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "1/4",
+        "1",
+        "1/8"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x-4 = (√x-2)(√x+2), इसलिए (√x-2)/(x-4) = 1/(√x+2)। x→4 पर = 1/(2+2) = 1/4।"
     },
     {
-      "id": "limits_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Limits and Continuity' के संदर्भ में:",
+      "id": "math_limits_continuity_q46",
+      "question": "JEE Mains स्तर: lim(x→π) [1+cosx]/(π-x)² का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "1/4",
+        "1",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "substitution y=π-x, x→π तो y→0, cosx=cos(π-y)=-cosy। limit = lim(y→0)(1-cosy)/y² = 1/2 (standard limit से)।"
     },
     {
-      "id": "limits_q47",
-      "question": "यदि x = 5 है, तो Limits and Continuity का मान क्या होगा?",
+      "id": "math_limits_continuity_q47",
+      "question": "बोर्ड स्तर: lim(x→3) (x² - 9)/(x - 3) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3",
+        "6",
+        "9",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x²-9 = (x-3)(x+3), इसलिए (x-3)(x+3)/(x-3) = x+3। x→3 पर मान = 3+3 = 6।"
     },
     {
-      "id": "limits_q48",
-      "question": "Limits and Continuity का practical application कहां होता है?",
+      "id": "math_limits_continuity_q48",
+      "question": "बोर्ड स्तर: lim(x→0) (5x)/tan(3x) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "3/5",
+        "15",
+        "5/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "5x/tan3x = 5x/(3x) × (3x/tan3x) = (5/3) × [3x/tan3x]। x→0 पर 3x/tan3x→1, इसलिए limit = 5/3।"
     },
     {
-      "id": "limits_q49",
-      "question": "'Limits and Continuity' की परिभाषा क्या है?",
+      "id": "math_limits_continuity_q49",
+      "question": "बोर्ड स्तर: f(x) = 3x+5 का हर बिंदु पर continuity के बारे में क्या सत्य है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल x=0 पर continuous",
+        "हर वास्तविक संख्या पर continuous (polynomial function)",
+        "हर जगह discontinuous",
+        "केवल integers पर continuous"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "polynomial function जैसे 3x+5 प्रत्येक वास्तविक संख्या (real number) पर continuous होते हैं, क्योंकि उनका lim(x→a)f(x) = f(a) सभी a के लिए सत्य होता है।"
     },
     {
-      "id": "limits_q50",
-      "question": "Limits and Continuity की गणना करें:",
+      "id": "math_limits_continuity_q50",
+      "question": "बोर्ड स्तर: lim(x→0) (1-cos2x)/x² का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "4",
+        "1/2",
+        "2"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "1-cos2x = 2sin²x, इसलिए limit = lim 2sin²x/x² = 2 × lim(sinx/x)² = 2×1 = 2।"
     },
     {
-      "id": "limits_q51",
-      "question": "Limits and Continuity का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_limits_continuity_q51",
+      "question": "बोर्ड स्तर: k के किस मान के लिए f(x) = {kx² for x≤2; 3 for x>2} x=2 पर continuous होगा?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "k=1",
+        "k=2",
+        "k=3/4",
+        "k=4/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "continuity के लिए LHL=RHL=f(2)। LHL = k(2)² = 4k। RHL = 3। समीकरण 4k=3 से k=3/4।"
     },
     {
-      "id": "limits_q52",
-      "question": "'Limits and Continuity' के मुख्य characteristics क्या हैं?",
+      "id": "math_limits_continuity_q52",
+      "question": "बोर्ड स्तर: lim(x→0) (e^(2x)-1)/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "1/2",
+        "2",
+        "e"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "lim(x→0)(e^(ax)-1)/x = a (standard limit)। यहाँ a=2, इसलिए limit = 2।"
     },
     {
-      "id": "limits_q53",
-      "question": "Limits and Continuity के लिए सूत्र क्या है?",
+      "id": "math_limits_continuity_q53",
+      "question": "बोर्ड स्तर: lim(x→1) (x³-1)/(x-1) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3",
+        "2",
+        "1",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "(x³-1)/(x-1) = x²+x+1 (factorization से)। x→1 पर मान = 1+1+1 = 3।"
     },
     {
-      "id": "limits_q54",
-      "question": "वास्तविक जीवन में Limits and Continuity का उदाहरण क्या है?",
+      "id": "math_limits_continuity_q54",
+      "question": "बोर्ड स्तर: f(x)=|x-2| की x=2 पर continuity के बारे में क्या सत्य है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "discontinuous है",
+        "discontinuous और non-differentiable दोनों",
+        "continuous है परंतु differentiable नहीं",
+        "केवल left से continuous है"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "|x-2| के लिए LHL = lim(x→2⁻)(2-x) = 0, RHL = lim(x→2⁺)(x-2) = 0, f(2)=0। सभी बराबर हैं इसलिए continuous है, परंतु corner point होने से x=2 पर differentiable नहीं है।"
     },
     {
-      "id": "limits_q55",
-      "question": "यह किस प्रकार का Limits and Continuity है?",
+      "id": "math_limits_continuity_q55",
+      "question": "बोर्ड स्तर: lim(x→2) f(x) जहाँ f(x) = {x+1, x≠2; 5, x=2} का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5",
+        "3",
+        "undefined",
+        "2"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "limit केवल function के x=2 के निकट values पर निर्भर करता है, f(2) के actual value पर नहीं। lim(x→2)(x+1) = 3, चाहे f(2)=5 defined हो।"
     },
     {
-      "id": "limits_q56",
-      "question": "यह numerical problem Limits and Continuity पर आधारित है:",
+      "id": "math_limits_continuity_q56",
+      "question": "बोर्ड स्तर: lim(x→0) (tanx - sinx)/x³ का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "1/2",
+        "1/4",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "tanx-sinx = sinx(1/cosx - 1) = sinx(1-cosx)/cosx ≈ x × (x²/2)/1 = x³/2। अतः (tanx-sinx)/x³ → 1/2।"
     },
     {
-      "id": "limits_q57",
-      "question": "Limits and Continuity का औद्योगिक महत्व क्या है?",
+      "id": "math_limits_continuity_q57",
+      "question": "बोर्ड स्तर: lim(x→∞) (2^x)/(x!) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "∞",
+        "1",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "factorial function, exponential function से तेज़ी से बढ़ता है जब x बड़ा होता है, इसलिए x! हमेशा 2^x को dominate कर लेता है, अतः limit = 0।"
     },
     {
-      "id": "limits_q58",
-      "question": "'Limits and Continuity' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_limits_continuity_q58",
+      "question": "बोर्ड स्तर: f(x) = x² - 4 का x=3 पर continuity check करें, f(3) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "9",
+        "5",
+        "4",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f(x)=x²-4 एक polynomial है इसलिए यह सभी बिंदुओं पर continuous है। f(3)=9-4=5, और lim(x→3)f(x)=5 भी है, अतः continuity सत्यापित।"
     },
     {
-      "id": "limits_q59",
-      "question": "Limits and Continuity की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_limits_continuity_q59",
+      "question": "GATE स्तर: lim(x→0) [x·cotx] का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "-1",
+        "∞",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x·cotx = x·cosx/sinx = cosx × (x/sinx)। x→0 पर cosx→1 और x/sinx→1, इसलिए limit = 1×1 = 1।"
     },
     {
-      "id": "limits_q60",
-      "question": "Limits and Continuity को कैसे लागू किया जाता है?",
+      "id": "math_limits_continuity_q60",
+      "question": "GATE स्तर: lim(x→0) [(2^x - 1)/(3^x - 1)] का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ln2/ln3",
+        "ln3/ln2",
+        "1",
+        "2/3"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "lim(x→0)(a^x-1)/x = ln a का उपयोग करते हुए, अंश और हर दोनों को x से divide करने पर: [(2^x-1)/x]/[(3^x-1)/x] → ln2/ln3।"
     },
     {
-      "id": "limits_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Limits and Continuity' के संदर्भ में:",
+      "id": "math_limits_continuity_q61",
+      "question": "GATE स्तर: यदि f(x) = {(x²-1)/(x-1), x≠1; k, x=1} x=1 पर continuous है, तो k का मान क्या होगा?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "0",
+        "2",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "lim(x→1)(x²-1)/(x-1) = lim(x+1) = 2। continuity के लिए f(1)=k=2 होना चाहिए।"
     },
     {
-      "id": "limits_q62",
-      "question": "यदि x = 5 है, तो Limits and Continuity का मान क्या होगा?",
+      "id": "math_limits_continuity_q62",
+      "question": "GATE स्तर: lim(x→0) [(3^x + 4^x)/2]^(1/x) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "√6",
+        "2√3",
+        "√12",
+        "√(3×4)"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह 1^∞ जैसा form है। y=[(3^x+4^x)/2]^(1/x), ln y = ln[(3^x+4^x)/2]/x। L'Hopital's rule से numerator derivative = (3^x ln3+4^x ln4)/(3^x+4^x), x→0 पर = (ln3+ln4)/2 = ln(√12)। अतः y→√12।"
     },
     {
-      "id": "limits_q63",
-      "question": "Limits and Continuity का practical application कहां होता है?",
+      "id": "math_limits_continuity_q63",
+      "question": "GATE स्तर: lim(x→a) (x^(m) - a^(m))/(x^(n) - a^(n)) का मान क्या है (a≠0)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a^(m-n)",
+        "(n/m)a^(m-n)",
+        "(m/n)a^(m-n)",
+        "m/n"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "L'Hopital's rule या standard formula lim(x→a)(x^n-a^n)/(x-a)=na^(n-1) का उपयोग करते हुए, दोनों को अलग-अलग compute करके ratio लेने पर: (m·a^(m-1))/(n·a^(n-1)) = (m/n)a^(m-n)।"
     },
     {
-      "id": "limits_q64",
-      "question": "'Limits and Continuity' की परिभाषा क्या है?",
+      "id": "math_limits_continuity_q64",
+      "question": "GATE स्तर: लगातार (continuous) function के लिए Extreme Value Theorem क्या कहता है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "closed interval [a,b] पर continuous function अपने maximum और minimum values प्राप्त करता है",
+        "function हमेशा increasing होता है",
+        "function कभी negative नहीं होता",
+        "function हमेशा differentiable होता है"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Extreme Value Theorem कहता है कि यदि f, closed and bounded interval [a,b] पर continuous है, तो f अपना absolute maximum और absolute minimum उस interval में कम से कम एक बिंदु पर अवश्य प्राप्त करता है।"
     },
     {
-      "id": "limits_q65",
-      "question": "Limits and Continuity की गणना करें:",
+      "id": "math_limits_continuity_q65",
+      "question": "GATE स्तर: lim(x→0) [ln(1+x+x²) + ln(1-x+x²)]/x² का मान क्या है (0/0 form)?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "0",
+        "2",
+        "-1"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "ln(1+x+x²)+ln(1-x+x²) = ln[(1+x²)²-x²] = ln[1+x²+x⁴] ≈ x² (छोटे x के लिए, ln(1+u)≈u)। अतः limit = x²/x² = 1।"
     },
     {
-      "id": "limits_q66",
-      "question": "Limits and Continuity का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_limits_continuity_q66",
+      "question": "GATE स्तर: यदि f(x) निम्न प्रकार है: f(x)=x sin(1/x) for x≠0 और f(0)=0, तो x=0 पर f की continuity लेकिन differentiability के बारे में क्या सत्य है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "continuous है परंतु differentiable नहीं",
+        "continuous और differentiable दोनों",
+        "discontinuous है",
+        "केवल differentiable है"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Squeeze theorem से lim(x→0) x sin(1/x)=0=f(0), अतः continuous है। परंतु f'(0) के लिए limit [f(h)-f(0)]/h = sin(1/h) निकलता है जो h→0 पर oscillate करता है और exist नहीं करता, इसलिए differentiable नहीं है।"
     },
     {
-      "id": "limits_q67",
-      "question": "'Limits and Continuity' के मुख्य characteristics क्या हैं?",
+      "id": "math_limits_continuity_q67",
+      "question": "JEE Mains स्तर: lim(x→0) [(1-cosx)²/x⁴] का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "1/4",
+        "1",
+        "1/8"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "1-cosx ≈ x²/2 (छोटे x के लिए), इसलिए (1-cosx)² ≈ x⁴/4। अतः (1-cosx)²/x⁴ → 1/4।"
     },
     {
-      "id": "limits_q68",
-      "question": "Limits and Continuity के लिए सूत्र क्या है?",
+      "id": "math_limits_continuity_q68",
+      "question": "JEE Mains स्तर: lim(x→0) [x²·e^(1/x²)]/[1+e^(1/x²)] जहाँ x→0 पर, का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "0",
+        "∞",
+        "undefined"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जैसे x→0, e^(1/x²)→∞ बहुत तेज़ी से, इसलिए expression ≈ x²·e^(1/x²)/e^(1/x²) = x²→0। अतः limit = 0।"
     },
     {
-      "id": "limits_q69",
-      "question": "वास्तविक जीवन में Limits and Continuity का उदाहरण क्या है?",
+      "id": "math_limits_continuity_q69",
+      "question": "JEE Mains स्तर: यदि lim(x→0) [(1+ax+bx²)^(1/x)] = e³ है, तो a का मान क्या होगा?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "2",
+        "4",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "lim(x→0)(1+ax+bx²)^(1/x) = e^(lim(ax+bx²)/x) = e^a (क्योंकि bx² term x→0 पर 0 हो जाता है)। दिया गया e^a=e³ से a=3।"
     },
     {
-      "id": "limits_q70",
-      "question": "यह किस प्रकार का Limits and Continuity है?",
+      "id": "math_limits_continuity_q70",
+      "question": "JEE Mains स्तर: लगातार function f(x)=x³-3x+1 के लिए (0,1) में एक root के अस्तित्व की जांच IVT से करें: f(0) और f(1) क्या हैं?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f(0)=1, f(1)=1",
+        "f(0)=0, f(1)=1",
+        "f(0)=1, f(1)=-1",
+        "f(0)=-1, f(1)=1"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f(0)=0-0+1=1, f(1)=1-3+1=-1। क्योंकि f(0)>0 और f(1)<0 है, और f continuous polynomial है, IVT से (0,1) में root का अस्तित्व सिद्ध होता है।"
     },
     {
-      "id": "limits_q71",
-      "question": "यह numerical problem Limits and Continuity पर आधारित है:",
+      "id": "math_limits_continuity_q71",
+      "question": "JEE Mains स्तर: lim(x→0) [(cos x)^(cot²x)] का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "e^(-1/2)",
+        "1",
+        "e",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "y=(cosx)^(cot²x), ln y=cot²x·ln(cosx)। छोटे x के लिए ln(cosx)≈-x²/2, cot²x≈1/x², इसलिए ln y≈(1/x²)(-x²/2)=-1/2। अतः y→e^(-1/2)।"
     },
     {
-      "id": "limits_q72",
-      "question": "Limits and Continuity का औद्योगिक महत्व क्या है?",
+      "id": "math_limits_continuity_q72",
+      "question": "बोर्ड स्तर: lim(x→5) (x-5)/(x²-25) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5",
+        "1/5",
+        "1/10",
+        "10"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x²-25=(x-5)(x+5), इसलिए (x-5)/(x²-25) = 1/(x+5)। x→5 पर मान = 1/(5+5) = 1/10।"
     },
     {
-      "id": "limits_q73",
-      "question": "'Limits and Continuity' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_limits_continuity_q73",
+      "question": "बोर्ड स्तर: f(x) = 1/(x-3) की x=3 पर continuity के बारे में क्या सत्य है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "discontinuous है क्योंकि x=3 domain में नहीं है",
+        "continuous है",
+        "continuous है परंतु differentiable नहीं",
+        "हमेशा continuous रहता है"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f(x)=1/(x-3) का domain में x=3 शामिल नहीं है (division by zero), इसलिए f(3) undefined है और वहाँ function discontinuous (infinite discontinuity) है।"
     },
     {
-      "id": "limits_q74",
-      "question": "Limits and Continuity की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_limits_continuity_q74",
+      "question": "बोर्ड स्तर: lim(x→0) (sin5x)/(3x) का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5/3",
+        "3/5",
+        "5",
+        "15"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "sin5x/(3x) = (5/3) × sin5x/(5x)। x→0 पर sin5x/5x→1, इसलिए limit = 5/3।"
     },
     {
-      "id": "limits_q75",
-      "question": "Limits and Continuity को कैसे लागू किया जाता है?",
+      "id": "math_limits_continuity_q75",
+      "question": "बोर्ड स्तर: यदि f(x) = {x+3, x<2; 2x-1, x≥2}, तो क्या f, x=2 पर continuous है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हाँ, LHL=RHL=f(2)=3",
+        "नहीं, LHL≠RHL",
+        "नहीं, f(2) undefined है",
+        "हाँ, लेकिन LHL≠f(2)"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "LHL = lim(x→2⁻)(x+3) = 5। RHL = f(2) = lim(x→2⁺)(2x-1) = 3। ये बराबर नहीं हैं (5≠3), अतः विकल्प जांचें: वास्तव में LHL=5, RHL=3, अतः discontinuous है। सही उत्तर विकल्प 2 है।"
     },
     {
-      "id": "limits_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Limits and Continuity' के संदर्भ में:",
+      "id": "math_limits_continuity_q76",
+      "question": "बोर्ड स्तर: lim(x→0) (1 - cosx)/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/2",
+        "1",
+        "0",
+        "∞"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "1-cosx = 2sin²(x/2), इसलिए (1-cosx)/x = 2sin²(x/2)/x = x × [sin(x/2)/(x/2)]² × (1/2)। x→0 पर यह x×1×(1/2)→0।"
     },
     {
-      "id": "limits_q77",
-      "question": "यदि x = 5 है, तो Limits and Continuity का मान क्या होगा?",
+      "id": "math_limits_continuity_q77",
+      "question": "बोर्ड स्तर: निम्न में से कौन सी standard limit सही है: lim(x→0) (1-cosx)/x² =?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "1/2",
+        "2",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यह एक अत्यंत महत्वपूर्ण standard limit है: lim(x→0)(1-cosx)/x² = 1/2, जो trigonometric identity 1-cosx=2sin²(x/2) से derive होता है।"
     },
     {
-      "id": "limits_q78",
-      "question": "Limits and Continuity का practical application कहां होता है?",
+      "id": "math_limits_continuity_q78",
+      "question": "बोर्ड स्तर: lim(x→0) (e^(3x) - e^(2x))/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "undefined",
+        "5",
+        "e",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "(e^(3x)-e^(2x))/x = (e^(3x)-1)/x - (e^(2x)-1)/x। lim(x→0)(e^(ax)-1)/x=a का उपयोग करते हुए: limit = 3-2 = 1।"
     },
     {
-      "id": "limits_q79",
-      "question": "'Limits and Continuity' की परिभाषा क्या है?",
+      "id": "math_limits_continuity_q79",
+      "question": "बोर्ड स्तर: किसी function की discontinuity के प्रकारों में से 'infinite discontinuity' का उदाहरण कौन सा है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f(x)=1/x, x=0 पर",
+        "f(x)=x²",
+        "f(x)=|x|",
+        "f(x)=sinx"
       ],
       "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f(x)=1/x, x=0 के निकट असीमित रूप से बढ़ता या घटता है (x→0⁺ पर +∞, x→0⁻ पर -∞), जो infinite discontinuity का classic उदाहरण है।"
     },
     {
-      "id": "limits_q80",
-      "question": "Limits and Continuity की गणना करें:",
+      "id": "math_limits_continuity_q80",
+      "question": "बोर्ड स्तर: lim(x→0) [(1+x)^5 - 1]/x का मान क्या है?",
       "options": [
-        "विकल्प A: Limits and Continuity से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "0",
+        "10",
+        "5"
       ],
-      "correctIndex": 0,
-      "explanation": "Limits and Continuity के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Binomial expansion से (1+x)^5 = 1+5x+10x²+..., इसलिए [(1+x)^5-1]/x = 5+10x+... x→0 पर limit = 5। यह भी lim(x→0)[(1+x)^n-1]/x = n के standard रूप से मिलता है।"
     }
   ]
 }

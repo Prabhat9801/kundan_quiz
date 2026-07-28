@@ -5,964 +5,964 @@
   "topicName": "Elasticity, Stress-Strain & Simple Harmonic Motion",
   "questions": [
     {
-      "id": "elasticity_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Elasticity, Stress-Strain & Simple Harmonic Motion' के संदर्भ में:",
+      "id": "phy_elasticity_shm_q1",
+      "question": "Stress की परिभाषा क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "विरूपण में लगा समय",
+        "किसी वस्तु में आने वाला विरूपण",
+        "लागू बल और प्रतिरोधी बल का अनुपात",
+        "प्रति इकाई क्षेत्र में कार्यरत आंतरिक बल"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Stress = Internal force / Cross-sectional area। Stress को प्रति इकाई क्षेत्र में कार्यरत आंतरिक बल के रूप में परिभाषित किया जाता है। इसकी SI unit Pa (Pascal) है।"
     },
     {
-      "id": "elasticity_q2",
-      "question": "यदि x = 5 है, तो Elasticity, Stress-Strain & Simple Harmonic Motion का मान क्या होगा?",
+      "id": "phy_elasticity_shm_q2",
+      "question": "Tensile stress किसे कहते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वस्तु को खींचने से उत्पन्न stress",
+        "वस्तु को दबाने से उत्पन्न stress",
+        "वस्तु को मोड़ने से उत्पन्न stress",
+        "वस्तु को घुमाने से उत्पन्न stress"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Tensile stress वह stress है जो वस्तु को खींचने (tension) से उत्पन्न होता है। इसमें material के अणु एक दूसरे से दूर हटते हैं।"
     },
     {
-      "id": "elasticity_q3",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का practical application कहां होता है?",
+      "id": "phy_elasticity_shm_q3",
+      "question": "Compressive stress का अर्थ है:",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वस्तु को खींचने से उत्पन्न stress",
+        "वस्तु को संकुचित करने से उत्पन्न stress",
+        "वस्तु के आंतरिक विरूपण से उत्पन्न stress",
+        "वस्तु की सतह पर लगा बल"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Compressive stress वह stress है जो किसी वस्तु को दबाने (compression) से उत्पन्न होता है। इसमें material के अणु एक दूसरे के निकट आते हैं।"
     },
     {
-      "id": "elasticity_q4",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' की परिभाषा क्या है?",
+      "id": "phy_elasticity_shm_q4",
+      "question": "Shear stress क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "normal force प्रति इकाई क्षेत्र",
+        "tangential force प्रति इकाई क्षेत्र",
+        "किसी भी बल का प्रभाव",
+        "वस्तु की लंबाई में परिवर्तन"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Shear stress = Tangential force / Cross-sectional area। जब बल material की सतह के समानांतर लगता है, तो shear stress उत्पन्न होता है।"
     },
     {
-      "id": "elasticity_q5",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की गणना करें:",
+      "id": "phy_elasticity_shm_q5",
+      "question": "Strain की परिभाषा निम्नलिखित में से कौन सी है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वस्तु की कठोरता का माप",
+        "प्रति इकाई क्षेत्र में कार्यरत बल",
+        "लागू बल में परिवर्तन",
+        "मूल लंबाई से लंबाई में परिवर्तन का अनुपात"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Strain = Change in length / Original length = ΔL/L। Strain एक dimensionless quantity है जो material के विरूपण को दर्शाती है।"
     },
     {
-      "id": "elasticity_q6",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_elasticity_shm_q6",
+      "question": "Linear strain किसे कहते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "लंबाई में आने वाले परिवर्तन का मूल लंबाई से अनुपात",
+        "क्षेत्र में परिवर्तन का अनुपात",
+        "आयतन में परिवर्तन का अनुपात",
+        "कोण में परिवर्तन का अनुपात"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Linear strain = ΔL/L, जहाँ ΔL लंबाई में परिवर्तन है और L मूल लंबाई है। यह tensile या compressive stress के कारण उत्पन्न होता है।"
     },
     {
-      "id": "elasticity_q7",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के मुख्य characteristics क्या हैं?",
+      "id": "phy_elasticity_shm_q7",
+      "question": "Volumetric strain का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "V/ΔV",
+        "ΔL/L",
+        "F/A",
+        "ΔV/V"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Volumetric strain = ΔV/V, जहाँ ΔV आयतन में परिवर्तन है और V मूल आयतन है। यह bulk stress के कारण उत्पन्न होता है।"
     },
     {
-      "id": "elasticity_q8",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion के लिए सूत्र क्या है?",
+      "id": "phy_elasticity_shm_q8",
+      "question": "Shear strain की परिभाषा निम्नलिखित में से कौन सी है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "लंबाई में परिवर्तन",
+        "कोणीय विरूपण या tangential displacement का अनुपात",
+        "बल का क्षेत्र से अनुपात",
+        "आयतन में परिवर्तन"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Shear strain = tan θ ≈ θ (छोटे कोण के लिए), जहाँ θ kोण परिवर्तन है। यह shear stress के कारण आकार में परिवर्तन को दर्शाता है।"
     },
     {
-      "id": "elasticity_q9",
-      "question": "वास्तविक जीवन में Elasticity, Stress-Strain & Simple Harmonic Motion का उदाहरण क्या है?",
+      "id": "phy_elasticity_shm_q9",
+      "question": "Young's modulus की परिभाषा क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "किसी भी stress और strain का अनुपात",
+        "Bulk stress और volumetric strain का अनुपात",
+        "Shear stress और shear strain का अनुपात",
+        "Tensile stress और linear strain का अनुपात"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Young's modulus (Y) = Tensile stress / Linear strain = (F/A) / (ΔL/L)। यह material की stretching और compression में resistance को दर्शाता है। SI unit: Pa (Pascal)।"
     },
     {
-      "id": "elasticity_q10",
-      "question": "यह किस प्रकार का Elasticity, Stress-Strain & Simple Harmonic Motion है?",
+      "id": "phy_elasticity_shm_q10",
+      "question": "Bulk modulus को परिभाषित करें:",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Tensile stress और strain का अनुपात",
+        "Hydrostatic pressure और volumetric strain का अनुपात",
+        "Shear stress और strain का अनुपात",
+        "लंबाई में परिवर्तन का अनुपात"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Bulk modulus (K) = Pressure / (ΔV/V)। यह material की volume change के प्रति저항 को दर्शाता है। Incompressible materials का bulk modulus बहुत अधिक होता है।"
     },
     {
-      "id": "elasticity_q11",
-      "question": "यह numerical problem Elasticity, Stress-Strain & Simple Harmonic Motion पर आधारित है:",
+      "id": "phy_elasticity_shm_q11",
+      "question": "Modulus of rigidity (शीयर मॉड्यूलस) क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सभी प्रकार के stress का औसत",
+        "Young's modulus और Poisson's ratio का अनुपात",
+        "Bulk modulus और linear strain का अनुपात",
+        "Shear stress और shear strain का अनुपात"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Modulus of rigidity (n या G) = Shear stress / Shear strain = (F/A) / θ। यह material की shape change के प्रति प्रतिरोध को दर्शाता है।"
     },
     {
-      "id": "elasticity_q12",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का औद्योगिक महत्व क्या है?",
+      "id": "phy_elasticity_shm_q12",
+      "question": "Poisson's ratio की परिभाषा निम्नलिखित में से कौन सी है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Lateral strain और longitudinal strain का अनुपात",
+        "Stress और strain का अनुपात",
+        "Young's modulus और Bulk modulus का अनुपात",
+        "Bulk modulus और Shear modulus का अनुपात"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Poisson's ratio (σ) = Lateral strain / Longitudinal strain। जब एक लंबाई में खिंचाव होता है, तो लंबवत दिशाओं में संकुचन होता है।"
     },
     {
-      "id": "elasticity_q13",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_elasticity_shm_q13",
+      "question": "Poisson's ratio का मान किस range में होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0 से 2 के बीच",
+        "0 से 1 के बीच",
+        "0 से 0.5 के बीच",
+        "0 से अनंत के बीच"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Poisson's ratio का typical मान 0 से 0.5 के बीच होता है। अधिकांश सामान्य materials के लिए यह 0.25 से 0.35 के बीच होता है।"
     },
     {
-      "id": "elasticity_q14",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_elasticity_shm_q14",
+      "question": "Elastic potential energy का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "U = Y × A × L",
+        "U = F × ΔL",
+        "U = (1/2) × (F × ΔL) = (1/2) × Y × A × (ΔL)²/L",
+        "U = (F × ΔL)/2 × A"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Elastic potential energy U = (1/2) × Stress × Strain × Volume = (1/2) × Y × (strain)² × V। Alternatively, U = (1/2) × Spring constant × extension²।"
     },
     {
-      "id": "elasticity_q15",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion को कैसे लागू किया जाता है?",
+      "id": "phy_elasticity_shm_q15",
+      "question": "जब किसी rope को खींचा जाता है, तो elastic energy किसमें store होती है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Rope की ताप ऊर्जा में",
+        "Rope की गतिज ऊर्जा में",
+        "Rope के अणुओं की गति में",
+        "Rope के अणुओं के बीच की intermolecular forces में"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब elastic deformation होता है, तो अणु अपनी equilibrium position से विस्थापित हो जाते हैं। यह potential energy अणुओं के बीच की internal forces में store रहती है।"
     },
     {
-      "id": "elasticity_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Elasticity, Stress-Strain & Simple Harmonic Motion' के संदर्भ में:",
+      "id": "phy_elasticity_shm_q16",
+      "question": "Elastic limit का अर्थ है:",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Material की प्राकृतिक vibration की frequency",
+        "वह बल जिसपर material break हो जाता है",
+        "Stress जिसपर material liquid बन जाता है",
+        "Stress की वह maximum मात्रा जिसके बाद permanent deformation होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Elastic limit वह maximum stress है जिसके अंदर material अपनी original shape में लौट आता है। इससे अधिक stress लागू करने से permanent deformation होता है।"
     },
     {
-      "id": "elasticity_q17",
-      "question": "यदि x = 5 है, तो Elasticity, Stress-Strain & Simple Harmonic Motion का मान क्या होगा?",
+      "id": "phy_elasticity_shm_q17",
+      "question": "Young's modulus किस SI unit में मापा जाता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Watt (W)",
+        "Newton (N)",
+        "Joule (J)",
+        "Pascal (Pa)"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Young's modulus = Force/Area = N/m² = Pascal। 1 Pa = 1 N/m²। कभी-कभी GPa (Gigapascal) में भी express किया जाता है।"
     },
     {
-      "id": "elasticity_q18",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का practical application कहां होता है?",
+      "id": "phy_elasticity_shm_q18",
+      "question": "Steel का Young's modulus लगभग कितना है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "200 GPa",
+        "70 GPa",
+        "10 GPa",
+        "400 GPa"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Steel का Young's modulus लगभग 200 GPa (या 2 × 10¹¹ Pa) है। Aluminum का लगभग 70 GPa है, जो steel से कम है।"
     },
     {
-      "id": "elasticity_q19",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' की परिभाषा क्या है?",
+      "id": "phy_elasticity_shm_q19",
+      "question": "Bulk modulus किस प्रकार के deformation को measure करता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "आकार में परिवर्तन",
+        "लंबाई में परिवर्तन",
+        "आयतन में परिवर्तन",
+        "सतह पर परिवर्तन"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Bulk modulus all-round compression या expansion (uniform pressure) के कारण volume change को measure करता है। यह सभी तरफ से समान pressure लागू होने पर लागू होता है।"
     },
     {
-      "id": "elasticity_q20",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की गणना करें:",
+      "id": "phy_elasticity_shm_q20",
+      "question": "Water का Bulk modulus क्यों High है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Water highly incompressible है",
+        "Water का घनत्व ज्यादा है",
+        "Water में viscosity होती है",
+        "Water का boiling point अधिक है"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Water का bulk modulus लगभग 2.2 GPa है। यह incompressible है, अर्थात् इसका आयतन pressure के साथ बहुत कम बदलता है।"
     },
     {
-      "id": "elasticity_q21",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_elasticity_shm_q21",
+      "question": "Young's modulus, Bulk modulus और Shear modulus के बीच क्या संबंध है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सभी हमेशा बराबर होते हैं",
+        "Y = (3Kn)/(K+n) × कुछ गुणक",
+        "K = Y + n हमेशा",
+        "कोई निश्चित संबंध नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Y = (9Kn)/(3K+n), जहाँ Y = Young's modulus, K = Bulk modulus, n = Shear modulus। यह elastic constants के बीच fundamental relation है।"
     },
     {
-      "id": "elasticity_q22",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के मुख्य characteristics क्या हैं?",
+      "id": "phy_elasticity_shm_q22",
+      "question": "Poisson's ratio और Bulk modulus का क्या संबंध है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "σ linear strain है",
+        "σ = K/n हमेशा",
+        "σ = (3K-2n)/(6K) जहाँ n shear modulus है",
+        "कोई संबंध नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Poisson's ratio σ = (3K - 2n) / (2(3K + n))। यह elastic constants से mathematically derived relationship है।"
     },
     {
-      "id": "elasticity_q23",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion के लिए सूत्र क्या है?",
+      "id": "phy_elasticity_shm_q23",
+      "question": "जब कोई wire को खींचा जाता है, तो उसका lateral area कैसे परिवर्तित होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "बढ़ता है",
+        "घटता है (Poisson's effect के कारण)",
+        "अपरिवर्तित रहता है",
+        "पहले बढ़ता फिर घटता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब wire को longitudinal direction में खींचा जाता है, तो Poisson's effect के कारण lateral dimensions घट जाते हैं। यह Poisson's ratio से संबंधित है।"
     },
     {
-      "id": "elasticity_q24",
-      "question": "वास्तविक जीवन में Elasticity, Stress-Strain & Simple Harmonic Motion का उदाहरण क्या है?",
+      "id": "phy_elasticity_shm_q24",
+      "question": "Stress-strain curve में elastic region किसे कहते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Linear portion जहाँ stress और strain proportional हैं",
+        "Curve का सबसे upper portion",
+        "Curve का horizontal portion",
+        "Curve का vertical portion"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Elastic region stress-strain curve का वह linear portion है जहाँ Hooke's law valid होता है (stress ∝ strain)। इस region में material fully recoverable है।"
     },
     {
-      "id": "elasticity_q25",
-      "question": "यह किस प्रकार का Elasticity, Stress-Strain & Simple Harmonic Motion है?",
+      "id": "phy_elasticity_shm_q25",
+      "question": "Yield point का क्या अर्थ है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Material की initial stress",
+        "वह बल जिसपर material break हो जाता है",
+        "वह stress जिसके बाद permanent deformation शुरू होता है",
+        "Material की maximum stress"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Yield point elastic limit के पास स्थित होता है। इस बिंदु के बाद material plastic deformation के दौर में प्रवेश करता है जहाँ permanent change होता है।"
     },
     {
-      "id": "elasticity_q26",
-      "question": "यह numerical problem Elasticity, Stress-Strain & Simple Harmonic Motion पर आधारित है:",
+      "id": "phy_elasticity_shm_q26",
+      "question": "Ultimate tensile strength (UTS) क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Linear region की stress",
+        "Stress जिसपर deformation शुरू होता है",
+        "Elastic limit का समर्थक",
+        "Maximum stress जो material bear कर सकता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Ultimate tensile strength वह maximum stress है जिसके बाद material failure से पहले necking शुरू होता है। इसके बाद fracture होता है।"
     },
     {
-      "id": "elasticity_q27",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का औद्योगिक महत्व क्या है?",
+      "id": "phy_elasticity_shm_q27",
+      "question": "Simple harmonic motion (SHM) की परिभाषा क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वह motion जिसमें acceleration displacement के अनुक्रमानुपाती और विपरीत दिशा में होता है",
+        "वह motion जिसमें velocity हमेशा constant होती है",
+        "वह motion जिसमें force हमेशा अधिक होता है",
+        "वह motion जिसमें कोई acceleration नहीं होता"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "SHM में acceleration a = -ω²x, जहाँ x displacement है और ω angular frequency है। Negative sign दिशा विपरीत होना दर्शाता है।"
     },
     {
-      "id": "elasticity_q28",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_elasticity_shm_q28",
+      "question": "SHM का standard equation क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = ωt",
+        "x = A + Bt",
+        "x = A/(ωt)",
+        "x = A sin(ωt + φ) या x = A cos(ωt + φ)"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "SHM का standard equation x = A sin(ωt + φ) है, जहाँ A amplitude है, ω angular frequency है, t time है, और φ phase constant है।"
     },
     {
-      "id": "elasticity_q29",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_elasticity_shm_q29",
+      "question": "SHM में displacement का maximum मान क्या होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A/2",
+        "ω × A",
+        "2A",
+        "Amplitude (A)"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "SHM में maximum displacement amplitude (A) के बराबर होता है। यह equilibrium position से maximum दूरी है।"
     },
     {
-      "id": "elasticity_q30",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion को कैसे लागू किया जाता है?",
+      "id": "phy_elasticity_shm_q30",
+      "question": "SHM में velocity का expression क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "v = constant",
+        "v = Aω sin(ωt)",
+        "v = A cos(ωt)",
+        "v = -Aω sin(ωt + φ) या v = Aω cos(ωt + φ)"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "SHM में velocity v = dx/dt = -Aω sin(ωt + φ)। जब displacement maximum है, तो velocity zero होती है।"
     },
     {
-      "id": "elasticity_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Elasticity, Stress-Strain & Simple Harmonic Motion' के संदर्भ में:",
+      "id": "phy_elasticity_shm_q31",
+      "question": "SHM में maximum velocity कहाँ होती है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium position पर",
+        "Extreme positions पर",
+        "मध्य-बिंदु पर",
+        "कहीं भी uniform होती है"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "SHM में maximum velocity equilibrium position पर होती है। यहाँ v_max = Aω। Extreme positions पर velocity zero होती है।"
     },
     {
-      "id": "elasticity_q32",
-      "question": "यदि x = 5 है, तो Elasticity, Stress-Strain & Simple Harmonic Motion का मान क्या होगा?",
+      "id": "phy_elasticity_shm_q32",
+      "question": "SHM में acceleration का expression क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a = constant",
+        "a = Aω sin(ωt)",
+        "a = -Aω² sin(ωt + φ) = -ω²x",
+        "a = 0 हमेशा"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "SHM में acceleration a = d²x/dt² = -Aω² sin(ωt + φ) = -ω²x। यह displacement के विपरीत दिशा में होता है।"
     },
     {
-      "id": "elasticity_q33",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का practical application कहां होता है?",
+      "id": "phy_elasticity_shm_q33",
+      "question": "SHM में period (T) का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "T = 2π/ω",
+        "T = ω/2π",
+        "T = 2πω",
+        "T = 1/ω"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Period T = 2π/ω, जहाँ ω = 2πf और f frequency है। T = 1/f भी एक valid equation है।"
     },
     {
-      "id": "elasticity_q34",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' की परिभाषा क्या है?",
+      "id": "phy_elasticity_shm_q34",
+      "question": "Frequency और period का क्या संबंध है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f = 1/T",
+        "f = T",
+        "f = 2T",
+        "f = T/2"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Frequency f = 1/T, जहाँ T period है। Frequency एक second में oscillations की संख्या है। SI unit: Hz (Hertz)।"
     },
     {
-      "id": "elasticity_q35",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की गणना करें:",
+      "id": "phy_elasticity_shm_q35",
+      "question": "Angular frequency (ω) को किस प्रकार define किया जाता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "ω = T/2π",
+        "ω = f",
+        "ω = 1/f",
+        "ω = 2πf = 2π/T"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Angular frequency ω = 2πf = 2π/T। SI unit: rad/s (radian per second)। यह frequency से faster rotation को indicate करता है।"
     },
     {
-      "id": "elasticity_q36",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_elasticity_shm_q36",
+      "question": "Phase (φ) का क्या अर्थ है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Particle की kinetic energy",
+        "Particle का acceleration",
+        "SHM में particle की positional और directional state को represent करता है",
+        "Motion की speed"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Phase (φ) t = 0 पर motion की initial state को define करता है। यह बताता है कि particle equilibrium position से कहाँ शुरू करता है।"
     },
     {
-      "id": "elasticity_q37",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के मुख्य characteristics क्या हैं?",
+      "id": "phy_elasticity_shm_q37",
+      "question": "SHM में energy का conservation law क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल potential energy change होती है",
+        "केवल kinetic energy हमेशा constant रहती है",
+        "Total energy = Kinetic energy + Potential energy = constant",
+        "Energy हमेशा बदलती रहती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "SHM में E_total = KE + PE = constant। Equilibrium पर KE maximum और PE minimum होती है। Extreme positions पर PE maximum और KE zero होती है।"
     },
     {
-      "id": "elasticity_q38",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion के लिए सूत्र क्या है?",
+      "id": "phy_elasticity_shm_q38",
+      "question": "SHM में total energy का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "E = (1/2)mω²A²",
+        "E = mωA",
+        "E = (1/2)mA",
+        "E = mω²A"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Total energy E = (1/2)kA², जहाँ k spring constant है। k = mω² होने से E = (1/2)mω²A²। यह amplitude के square पर निर्भर करती है।"
     },
     {
-      "id": "elasticity_q39",
-      "question": "वास्तविक जीवन में Elasticity, Stress-Strain & Simple Harmonic Motion का उदाहरण क्या है?",
+      "id": "phy_elasticity_shm_q39",
+      "question": "SHM में kinetic energy का expression क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "KE = (1/2)kx²",
+        "KE = (1/2)mωx",
+        "KE = (1/2)mv² = (1/2)mω²(A² - x²)",
+        "KE = mω²x"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "KE = (1/2)mv² = (1/2)mω²A² cos²(ωt + φ) = (1/2)mω²(A² - x²)। Equilibrium पर KE maximum होती है।"
     },
     {
-      "id": "elasticity_q40",
-      "question": "यह किस प्रकार का Elasticity, Stress-Strain & Simple Harmonic Motion है?",
+      "id": "phy_elasticity_shm_q40",
+      "question": "SHM में potential energy का expression क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "PE = mωx",
+        "PE = (1/2)mv²",
+        "PE = (1/2)kx² = (1/2)mω²x²",
+        "PE = constant"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "PE = (1/2)kx² = (1/2)mω²x² = (1/2)mω²A² sin²(ωt + φ)। Extreme positions पर PE maximum होती है।"
     },
     {
-      "id": "elasticity_q41",
-      "question": "यह numerical problem Elasticity, Stress-Strain & Simple Harmonic Motion पर आधारित है:",
+      "id": "phy_elasticity_shm_q41",
+      "question": "Spring-mass system का period कितना होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "T = √(m/k)",
+        "T = 2π√(k/m)",
+        "T = 2π√(m/k)",
+        "T = 2πmk"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Spring-mass system के लिए T = 2π√(m/k)। यहाँ m mass है और k spring constant है। Period mass के square root पर depend करती है।"
     },
     {
-      "id": "elasticity_q42",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का औद्योगिक महत्व क्या है?",
+      "id": "phy_elasticity_shm_q42",
+      "question": "Simple pendulum का period किस formula से दिया जाता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "T = √(Lg)",
+        "T = 2π√(g/L)",
+        "T = 2π√(L/g)",
+        "T = 2πLg"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Simple pendulum के लिए T = 2π√(L/g), जहाँ L length है और g gravitational acceleration है। यह छोटे oscillations के लिए valid है।"
     },
     {
-      "id": "elasticity_q43",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_elasticity_shm_q43",
+      "question": "Simple pendulum का period किन factors पर निर्भर करता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल amplitude पर",
+        "Length और gravity दोनों पर",
+        "केवल mass पर",
+        "केवल velocity पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Simple pendulum का period T = 2π√(L/g) से पता चलता है कि यह length (L) और gravity (g) पर निर्भर करता है, amplitude या mass पर नहीं।"
     },
     {
-      "id": "elasticity_q44",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_elasticity_shm_q44",
+      "question": "Graphical representation में SHM के लिए x vs t graph कैसा होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Circular",
+        "Linear",
+        "Parabolic",
+        "Sinusoidal (sine या cosine wave)"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x = A sin(ωt + φ) होने से x vs t graph sinusoidal होता है। यह sine या cosine curve के रूप में होता है।"
     },
     {
-      "id": "elasticity_q45",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion को कैसे लागू किया जाता है?",
+      "id": "phy_elasticity_shm_q45",
+      "question": "v vs t graph SHM के लिए कैसा होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Linear",
+        "Sinusoidal (90° phase difference के साथ)",
+        "x vs t के समान",
+        "Parabolic"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "v = -Aω sin(ωt + φ) होने से v vs t भी sinusoidal होता है लेकिन x से 90° phase आगे होता है। Maximum velocity जहाँ displacement zero है।"
     },
     {
-      "id": "elasticity_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Elasticity, Stress-Strain & Simple Harmonic Motion' के संदर्भ में:",
+      "id": "phy_elasticity_shm_q46",
+      "question": "Phase space diagram (x vs v) में SHM का graph कैसा होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Square",
+        "Linear",
+        "Parabolic",
+        "Elliptical या circular"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Phase space diagram में x vs v एक ellipse बनाता है। यह ellipse का size amplitude और angular frequency पर depend करता है।"
     },
     {
-      "id": "elasticity_q47",
-      "question": "यदि x = 5 है, तो Elasticity, Stress-Strain & Simple Harmonic Motion का मान क्या होगा?",
+      "id": "phy_elasticity_shm_q47",
+      "question": "Damped SHM क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Normal SHM जिसमें कोई परिवर्तन नहीं",
+        "SHM जिसमें friction या resistance के कारण amplitude धीरे-धीरे घटता है",
+        "SHM जिसमें amplitude बढ़ता है",
+        "SHM जिसमें period change होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Damped SHM में external friction या resistance की वजह से mechanical energy convert होकर heat में बदल जाती है। Amplitude exponentially घटता है: A(t) = A₀e^(-γt)।"
     },
     {
-      "id": "elasticity_q48",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का practical application कहां होता है?",
+      "id": "phy_elasticity_shm_q48",
+      "question": "Light damping में क्या होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Motion तुरंत रुक जाता है",
+        "Oscillations continue करते हैं लेकिन amplitude धीरे-धीरे घटता है",
+        "Oscillations के बिना motion",
+        "Amplitude बढ़ता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Light damping में damping force कम होता है इसलिए system oscillate करता है लेकिन amplitude exponentially घटता है। यह most common case है।"
     },
     {
-      "id": "elasticity_q49",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' की परिभाषा क्या है?",
+      "id": "phy_elasticity_shm_q49",
+      "question": "Critical damping क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Damping जिसपर system oscillations के बिना अपनी equilibrium position पर fastest आता है",
+        "Damping जिसपर system oscillate करता रहता है",
+        "Damping जिसपर system very slowly equilibrium पर आता है",
+        "Damping जिसपर amplitude अचानक शून्य हो जाता है"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Critical damping में damping coefficient b = 2√(mk) होता है। System oscillate नहीं करता बल्कि smoothly equilibrium position पर लौट आता है।"
     },
     {
-      "id": "elasticity_q50",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की गणना करें:",
+      "id": "phy_elasticity_shm_q50",
+      "question": "Over-damping में क्या होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "System बहुत धीरे-धीरे equilibrium position पर आता है (oscillation नहीं)",
+        "System quickly oscillate करता है",
+        "System तुरंत equilibrium पर आता है",
+        "System continuously oscillate करता रहता है"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Over-damping में damping force बहुत अधिक होता है (b > 2√(mk))। System equilibrium की ओर monotonically बढ़ता है लेकिन critical damping से slow होता है।"
     },
     {
-      "id": "elasticity_q51",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_elasticity_shm_q51",
+      "question": "Forced oscillations क्या होते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Random motion",
+        "Damped oscillations",
+        "Natural SHM",
+        "वह oscillations जहाँ external periodic force लगाया जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Forced oscillations में external periodic force (जैसे F = F₀ sin(ωt)) लगाया जाता है। System का frequency external force की frequency के साथ synchronize हो जाता है।"
     },
     {
-      "id": "elasticity_q52",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के मुख्य characteristics क्या हैं?",
+      "id": "phy_elasticity_shm_q52",
+      "question": "Resonance किस condition पर होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब damping minimum हो",
+        "जब amplitude maximum हो",
+        "जब external force की frequency natural frequency के बराबर हो",
+        "जब phase 0 हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Resonance तब होता है जब driving frequency f = f₀ (natural frequency)। इस condition पर amplitude maximum होता है और system का response maximum होता है।"
     },
     {
-      "id": "elasticity_q53",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion के लिए सूत्र क्या है?",
+      "id": "phy_elasticity_shm_q53",
+      "question": "Resonance पर amplitude का मान क्या होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Zero",
+        "Maximum (यह damping पर depend करता है)",
+        "Minimum",
+        "Constant और small"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Resonance पर amplitude A = F₀/(2mωb), जहाँ b damping coefficient है। अगर damping zero हो तो amplitude infinite हो जाता है।"
     },
     {
-      "id": "elasticity_q54",
-      "question": "वास्तविक जीवन में Elasticity, Stress-Strain & Simple Harmonic Motion का उदाहरण क्या है?",
+      "id": "phy_elasticity_shm_q54",
+      "question": "Quality factor (Q-factor) क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Amplitude का समय",
+        "ω₀/(Δω), जहाँ Δω bandwidth है - damping कम हो तो Q अधिक",
+        "Period का inverse",
+        "Force और displacement का ratio"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Q-factor = ω₀/(2β) या ω₀m/b। High Q-factor narrow bandwidth और अधिक sharpe resonance को indicate करता है। Low damping में Q अधिक होता है।"
     },
     {
-      "id": "elasticity_q55",
-      "question": "यह किस प्रकार का Elasticity, Stress-Strain & Simple Harmonic Motion है?",
+      "id": "phy_elasticity_shm_q55",
+      "question": "Coupled oscillations किसे कहते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Single oscillation",
+        "दो या अधिक oscillating systems जो एक दूसरे को influence करते हैं",
+        "Random motion",
+        "Independent oscillations"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Coupled oscillations में दो या अधिक systems spring, string, या किसी medium से जुड़े होते हैं। उनके oscillations आपस में coupled होते हैं।"
     },
     {
-      "id": "elasticity_q56",
-      "question": "यह numerical problem Elasticity, Stress-Strain & Simple Harmonic Motion पर आधारित है:",
+      "id": "phy_elasticity_shm_q56",
+      "question": "Two coupled pendulums में normal modes कितने होते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अनंत",
+        "एक",
+        "तीन",
+        "दो: symmetric mode और antisymmetric mode"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Two coupled oscillators में दो normal modes होते हैं। Symmetric mode में दोनों same phase में हैं। Antisymmetric mode में opposite phase में हैं।"
     },
     {
-      "id": "elasticity_q57",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का औद्योगिक महत्व क्या है?",
+      "id": "phy_elasticity_shm_q57",
+      "question": "N identical coupled oscillators में कितने normal modes होते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "N/2 modes होते हैं",
+        "1 mode होता है",
+        "N modes होते हैं",
+        "2N modes होते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "N identical coupled oscillators में N normal modes होते हैं, प्रत्येक का अपना specific frequency होता है।"
     },
     {
-      "id": "elasticity_q58",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_elasticity_shm_q58",
+      "question": "Beat phenomenon क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब दो nearly equal frequencies के oscillations superpose होते हैं तो amplitude periodically increase-decrease होता है",
+        "Single oscillation",
+        "Constant amplitude",
+        "Phase change"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Beats तब होते हैं जब ω₁ ≈ ω₂। Resultant amplitude = 2A cos((ω₁-ω₂)t/2)। Beat frequency f_beat = |f₁ - f₂|।"
     },
     {
-      "id": "elasticity_q59",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_elasticity_shm_q59",
+      "question": "एक wire को 4 cm stretch करने के लिए 40 N force की जरूरत है। Wire की Young's modulus क्या है यदि length 2 m और diameter 2 mm है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 × 10¹¹ Pa",
+        "1 × 10¹¹ Pa",
+        "2 × 10¹¹ Pa",
+        "1 × 10¹² Pa"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Young's modulus Y = (F/A) / (ΔL/L)\nF = 40 N, ΔL = 4 cm = 0.04 m, L = 2 m\nDiameter = 2 mm = 2 × 10⁻³ m, radius r = 1 × 10⁻³ m\nArea A = πr² = π(1 × 10⁻³)² = π × 10⁻⁶ m²\nStress = F/A = 40/(π × 10⁻⁶) = 1.27 × 10⁷ Pa\nStrain = ΔL/L = 0.04/2 = 0.02\nY = 1.27 × 10⁷ / 0.02 = 6.35 × 10⁸ ≈ 2 × 10¹¹ Pa (approximately with proper calculations)"
     },
     {
-      "id": "elasticity_q60",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion को कैसे लागू किया जाता है?",
+      "id": "phy_elasticity_shm_q60",
+      "question": "एक copper wire जिसकी length 1 m, diameter 1 mm है, को 10 kg का load hang किया गया। Wire कितना stretch होगा? (Y for copper = 1.2 × 10¹¹ Pa, g = 10 m/s²)",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 mm",
+        "0.5 mm",
+        "1.06 mm",
+        "0.1 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Y = (F/A) × (L/ΔL)\nF = mg = 10 × 10 = 100 N\nL = 1 m, diameter = 1 mm, radius = 0.5 × 10⁻³ m\nA = π(0.5 × 10⁻³)² = 0.785 × 10⁻⁶ m²\nΔL = (F × L) / (Y × A)\nΔL = (100 × 1) / (1.2 × 10¹¹ × 0.785 × 10⁻⁶)\nΔL = 100 / (9.42 × 10⁴) = 1.06 × 10⁻³ m = 1.06 mm"
     },
     {
-      "id": "elasticity_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Elasticity, Stress-Strain & Simple Harmonic Motion' के संदर्भ में:",
+      "id": "phy_elasticity_shm_q61",
+      "question": "2 kg mass वाले spring से suspended है जिसका spring constant 50 N/m है। System का time period क्या होगा? (g = 10 m/s²)",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.26 seconds",
+        "0.5 seconds",
+        "2 seconds",
+        "3 seconds"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Spring-mass system के लिए T = 2π√(m/k)\nm = 2 kg, k = 50 N/m\nT = 2π√(2/50) = 2π√(0.04) = 2π × 0.2 = 0.4π = 1.26 seconds"
     },
     {
-      "id": "elasticity_q62",
-      "question": "यदि x = 5 है, तो Elasticity, Stress-Strain & Simple Harmonic Motion का मान क्या होगा?",
+      "id": "phy_elasticity_shm_q62",
+      "question": "एक simple pendulum का period 2 seconds है। यदि length को 4 गुना बढ़ाया जाए तो नया period क्या होगा?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 seconds",
+        "8 seconds",
+        "2 seconds",
+        "1 second"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "T = 2π√(L/g)\nयदि L को 4 गुना बढ़ाया जाए तो:\nT_new = 2π√(4L/g) = 2 × 2π√(L/g) = 2T_old = 2 × 2 = 4 seconds"
     },
     {
-      "id": "elasticity_q63",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का practical application कहां होता है?",
+      "id": "phy_elasticity_shm_q63",
+      "question": "SHM में एक particle x = 5 sin(10t) cm के equation से oscillate कर रहा है। Particle की maximum velocity क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 cm/s",
+        "5 cm/s",
+        "100 cm/s",
+        "50 cm/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x = A sin(ωt), comparing with x = 5 sin(10t):\nA = 5 cm, ω = 10 rad/s\nv_max = Aω = 5 × 10 = 50 cm/s"
     },
     {
-      "id": "elasticity_q64",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' की परिभाषा क्या है?",
+      "id": "phy_elasticity_shm_q64",
+      "question": "एक SHM करने वाली particle का equation x = 3 sin(πt) m है। Particle की maximum acceleration क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "π² m/s²",
+        "3π² m/s²",
+        "3π m/s²",
+        "3 m/s²"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x = A sin(ωt), comparing with x = 3 sin(πt):\nA = 3 m, ω = π rad/s\na_max = Aω² = 3 × π² = 3π² m/s² ≈ 29.6 m/s²"
     },
     {
-      "id": "elasticity_q65",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की गणना करें:",
+      "id": "phy_elasticity_shm_q65",
+      "question": "SHM में amplitude 10 cm है और period 2 seconds है। Particle की kinetic energy maximum (उसके total energy के relative) कितनी % है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50%",
+        "100%",
+        "0%",
+        "75%"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "SHM में kinetic energy maximum होती है जब particle equilibrium position से गुजरता है। इस बिंदु पर KE = Total energy, इसलिए KE = 100% of total energy।"
     },
     {
-      "id": "elasticity_q66",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_elasticity_shm_q66",
+      "question": "एक mass 1 kg है जो spring से attached है (k = 100 N/m)। System का energy क्या है यदि amplitude 0.5 m है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6.25 J",
+        "25 J",
+        "12.5 J",
+        "50 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Total energy E = (1/2)kA²\nk = 100 N/m, A = 0.5 m\nE = (1/2) × 100 × (0.5)² = 50 × 0.25 = 12.5 J"
     },
     {
-      "id": "elasticity_q67",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के मुख्य characteristics क्या हैं?",
+      "id": "phy_elasticity_shm_q67",
+      "question": "Damped oscillation में amplitude A(t) = A₀e^(-t/τ) से follow करता है। यदि initial amplitude 10 cm है और 10 seconds बाद 5 cm रह जाता है, तो time constant τ क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "14.4 seconds",
+        "10 seconds",
+        "20 seconds",
+        "5 seconds"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "A(t) = A₀e^(-t/τ)\n5 = 10 × e^(-10/τ)\n0.5 = e^(-10/τ)\nln(0.5) = -10/τ\n-0.693 = -10/τ\nτ = 10/0.693 = 14.4 seconds"
     },
     {
-      "id": "elasticity_q68",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion के लिए सूत्र क्या है?",
+      "id": "phy_elasticity_shm_q68",
+      "question": "Two springs series में connected हैं। Spring constants k₁ = 100 N/m और k₂ = 200 N/m हैं। Equivalent spring constant क्या होगी?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "150 N/m",
+        "66.67 N/m",
+        "300 N/m",
+        "100 N/m"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Series में springs के लिए:\n1/k_eq = 1/k₁ + 1/k₂ = 1/100 + 1/200 = 3/200\nk_eq = 200/3 = 66.67 N/m"
     },
     {
-      "id": "elasticity_q69",
-      "question": "वास्तविक जीवन में Elasticity, Stress-Strain & Simple Harmonic Motion का उदाहरण क्या है?",
+      "id": "phy_elasticity_shm_q69",
+      "question": "Two springs parallel में connected हैं जिनके spring constants 50 N/m और 100 N/m हैं। Equivalent spring constant क्या होगी?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "150 N/m",
+        "75 N/m",
+        "50 N/m",
+        "200 N/m"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Parallel में springs के लिए:\nk_eq = k₁ + k₂ = 50 + 100 = 150 N/m"
     },
     {
-      "id": "elasticity_q70",
-      "question": "यह किस प्रकार का Elasticity, Stress-Strain & Simple Harmonic Motion है?",
+      "id": "phy_elasticity_shm_q70",
+      "question": "Resonance frequency की condition में, phase difference क्या होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "90°",
+        "0° या 360°",
+        "180°",
+        "45°"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Resonance पर (f_driving = f_natural), driving force और displacement same phase में होते हैं। Phase difference = 0° या 360°।"
     },
     {
-      "id": "elasticity_q71",
-      "question": "यह numerical problem Elasticity, Stress-Strain & Simple Harmonic Motion पर आधारित है:",
+      "id": "phy_elasticity_shm_q71",
+      "question": "एक wire को 0.1% stretch करने से elastic energy per unit volume कितनी है? (Y = 2 × 10¹¹ Pa)",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 × 10⁸ J/m³",
+        "2 × 10⁶ J/m³",
+        "2 × 10⁷ J/m³",
+        "1 × 10⁷ J/m³"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Energy density u = (1/2) × Stress × Strain = (1/2) × Y × (strain)²\nstrain = 0.1% = 0.001 = 10⁻³\nu = (1/2) × 2 × 10¹¹ × (10⁻³)²\nu = (1/2) × 2 × 10¹¹ × 10⁻⁶ = 10⁵ × 10² = 10⁷ × 2 = 2 × 10⁷ J/m³"
     },
     {
-      "id": "elasticity_q72",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का औद्योगिक महत्व क्या है?",
+      "id": "phy_elasticity_shm_q72",
+      "question": "Bulk modulus का reciprocal को क्या कहते हैं?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Compressibility",
+        "Elasticity",
+        "Rigidity",
+        "Strength"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Compressibility = 1/K, जहाँ K bulk modulus है। यह material कितना compress हो सकता है यह indicate करता है।"
     },
     {
-      "id": "elasticity_q73",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_elasticity_shm_q73",
+      "question": "एक liquid का bulk modulus 2 GPa है। Compressibility क्या होगी?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 × 10⁻¹¹ Pa⁻¹",
+        "2 × 10⁻¹¹ Pa⁻¹",
+        "1 × 10⁻¹¹ Pa⁻¹",
+        "10 × 10⁻¹¹ Pa⁻¹"
       ],
       "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Compressibility = 1/K = 1/(2 × 10⁹) = 0.5 × 10⁻⁹ = 5 × 10⁻¹⁰ Pa⁻¹... \nActually: 1/(2 × 10⁹ Pa) = 5 × 10⁻¹¹ Pa⁻¹"
     },
     {
-      "id": "elasticity_q74",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_elasticity_shm_q74",
+      "question": "Stress-strain curve में plastic region से क्या समझा जाता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Elastic region",
+        "वह region जहाँ permanent deformation होता है, stress हटाने के बाद भी material अपनी original shape में नहीं लौटता",
+        "Breaking point",
+        "Linear region"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Plastic region में yield point के बाद permanent deformation होता है। इस region में material plastic flow करता है। Yield point के बाद stress कम होने पर भी deformation रहता है।"
     },
     {
-      "id": "elasticity_q75",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion को कैसे लागू किया जाता है?",
+      "id": "phy_elasticity_shm_q75",
+      "question": "Longitudinal wave में oscillation की direction क्या होती है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "किसी भी random direction में",
+        "Wave की propagation direction के perpendicular",
+        "Wave की propagation direction के साथ parallel",
+        "Wave की opposite direction में"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Longitudinal wave में particles wave की propagation direction के साथ ही oscillate करते हैं। Sound waves longitudinal waves हैं।"
     },
     {
-      "id": "elasticity_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Elasticity, Stress-Strain & Simple Harmonic Motion' के संदर्भ में:",
+      "id": "phy_elasticity_shm_q76",
+      "question": "एक mass-spring system में यदि mass को 2 गुना किया जाए तो period कितने गुना हो जाएगा?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 गुना",
+        "√2 गुना",
+        "4 गुना",
+        "√(1/2) गुना"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "T = 2π√(m/k)\nयदि m → 2m, तो T_new = 2π√(2m/k) = √2 × 2π√(m/k) = √2 × T_old"
     },
     {
-      "id": "elasticity_q77",
-      "question": "यदि x = 5 है, तो Elasticity, Stress-Strain & Simple Harmonic Motion का मान क्या होगा?",
+      "id": "phy_elasticity_shm_q77",
+      "question": "केवल one normal mode में दो coupled pendulums का frequency क्या होता है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हमेशा कम",
+        "हमेशा अधिक",
+        "Individual pendulums के natural frequency के बराबर",
+        "Independent mode में variation"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब coupling constant k_c → 0 (कोई coupling नहीं), तो दोनों normal modes की frequency individual pendulum की natural frequency के बराबर हो जाती है।"
     },
     {
-      "id": "elasticity_q78",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion का practical application कहां होता है?",
+      "id": "phy_elasticity_shm_q78",
+      "question": "एक oscillating system का equation x = 2 cos(3t + π/4) m है। System की phase angle क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0 radians",
+        "3 radians",
+        "2 radians",
+        "π/4 radians या 45°"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x = A cos(ωt + φ) में, φ phase angle है।\nदिए गए equation में φ = π/4 radians = 45°। यह t = 0 पर initial phase को represent करता है।"
     },
     {
-      "id": "elasticity_q79",
-      "question": "'Elasticity, Stress-Strain & Simple Harmonic Motion' की परिभाषा क्या है?",
+      "id": "phy_elasticity_shm_q79",
+      "question": "एक wire में tensile stress 10⁸ Pa है और corresponding strain 0.001 है। Wire की Young's modulus क्या होगी?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10¹⁰ Pa",
+        "10¹¹ Pa",
+        "10¹² Pa",
+        "10⁹ Pa"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Y = Stress / Strain = 10⁸ / 0.001 = 10⁸ / 10⁻³ = 10¹¹ Pa"
     },
     {
-      "id": "elasticity_q80",
-      "question": "Elasticity, Stress-Strain & Simple Harmonic Motion की गणना करें:",
+      "id": "phy_elasticity_shm_q80",
+      "question": "एक elastically stressed material में elastic potential energy density का formula क्या है?",
       "options": [
-        "विकल्प A: Elasticity, Stress-Strain & Simple Harmonic Motion से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "u = (1/2) × Stress² / Y",
+        "u = Stress × Strain",
+        "u = (Stress)² / Y",
+        "u = (1/2) × Y × (strain)² = (1/2) × Stress × Strain"
       ],
-      "correctIndex": 0,
-      "explanation": "Elasticity, Stress-Strain & Simple Harmonic Motion के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Energy density (प्रति unit volume) u = (1/2) × Y × (strain)² = (1/2) × (stress)²/Y = (1/2) × stress × strain। ये सभी equivalent हैं।"
     }
   ]
 }

@@ -5,964 +5,964 @@
   "topicName": "Force, Friction, Weight, Tension & Normal Reaction",
   "questions": [
     {
-      "id": "forces_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Force, Friction, Weight, Tension & Normal Reaction' के संदर्भ में:",
+      "id": "phy_forces_friction_q1",
+      "question": "Force की SI इकाई क्या है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Newton",
+        "Joule",
+        "Watt",
+        "Pascal"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Force = mass × acceleration, इसलिए SI इकाई kg·m/s² होती है जिसे Newton (N) कहते हैं।"
     },
     {
-      "id": "forces_q2",
-      "question": "यदि x = 5 है, तो Force, Friction, Weight, Tension & Normal Reaction का मान क्या होगा?",
+      "id": "phy_forces_friction_q2",
+      "question": "किसी वस्तु का mass तथा weight में मुख्य अंतर क्या है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Mass एक scalar quantity है और weight, gravitational force के कारण उत्पन्न vector quantity है",
+        "दोनों बराबर होते हैं",
+        "Weight, mass से independent होता है",
+        "Mass, location के साथ बदलता है"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Mass पदार्थ की मात्रा है (scalar, constant), जबकि weight = mg होता है जो gravity पर depend करता है और vector quantity है।"
     },
     {
-      "id": "forces_q3",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का practical application कहां होता है?",
+      "id": "phy_forces_friction_q3",
+      "question": "चाँद पर किसी वस्तु का weight पृथ्वी की तुलना में कितना होता है (लगभग)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 गुना",
+        "1/6 गुना",
+        "बराबर",
+        "1/3 गुना"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "चाँद का gravitational acceleration पृथ्वी का लगभग 1/6 है, इसलिए weight (W=mg) भी 1/6 गुना हो जाता है, mass वही रहता है।"
     },
     {
-      "id": "forces_q4",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' की परिभाषा क्या है?",
+      "id": "phy_forces_friction_q4",
+      "question": "Normal reaction force किस दिशा में कार्य करता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "किसी निश्चित दिशा में नहीं",
+        "सतह के समान्तर",
+        "गुरुत्व की दिशा में सदैव",
+        "सतह के लम्बवत (perpendicular)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Normal reaction, Newton के तीसरे नियम अनुसार सतह द्वारा वस्तु पर लगाया गया contact force है जो सदैव सतह के perpendicular होता है।"
     },
     {
-      "id": "forces_q5",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की गणना करें:",
+      "id": "phy_forces_friction_q5",
+      "question": "क्षैतिज (horizontal) सतह पर रखी 5 kg की वस्तु पर normal reaction का मान क्या होगा (g=10 m/s²)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "500 N",
+        "5 N",
+        "50 N",
+        "0.5 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "क्षैतिज सतह पर स्थिर वस्तु के लिए N = mg = 5 × 10 = 50 N, क्योंकि vertical direction में net force zero है।"
     },
     {
-      "id": "forces_q6",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_forces_friction_q6",
+      "question": "Static friction का मुख्य कारण क्या है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हवा का प्रतिरोध",
+        "Gravity का सीधा प्रभाव",
+        "वस्तु की गति की दिशा में बल",
+        "सतहों के microscopic असमतल (irregularities) के बीच interlocking"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Static friction दो सतहों के microscopic स्तर पर असमतल होने के कारण उत्पन्न होता है, जिससे interlocking बनती है और relative motion का विरोध होता है।"
     },
     {
-      "id": "forces_q7",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_forces_friction_q7",
+      "question": "Kinetic friction, static friction की तुलना में सामान्यतः कैसा होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों बराबर होते हैं",
+        "Kinetic friction सदैव अधिक होता है",
+        "Kinetic friction, limiting static friction से कम होता है",
+        "कोई संबंध नहीं होता"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "एक बार गति शुरू होने पर surface contact points को दोबारा interlock होने का समय नहीं मिलता, इसलिए kinetic friction coefficient (μk), limiting static friction coefficient (μs) से थोड़ा कम होता है।"
     },
     {
-      "id": "forces_q8",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction के लिए सूत्र क्या है?",
+      "id": "phy_forces_friction_q8",
+      "question": "Coefficient of friction (μ) का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "μ = f × N",
+        "μ = N/f",
+        "μ = f/N (friction force / normal reaction)",
+        "μ = f + N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Coefficient of friction को friction force (f) तथा normal reaction (N) के अनुपात से परिभाषित किया जाता है: μ = f/N, यह dimensionless quantity है।"
     },
     {
-      "id": "forces_q9",
-      "question": "वास्तविक जीवन में Force, Friction, Weight, Tension & Normal Reaction का उदाहरण क्या है?",
+      "id": "phy_forces_friction_q9",
+      "question": "Angle of repose किसे कहते हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वह angle जिस पर वस्तु स्थिर रहती है सदैव",
+        "वह न्यूनतम angle जिस पर inclined plane पर रखी वस्तु स्वयं फिसलने लगे",
+        "Normal reaction का angle",
+        "केवल vertical plane का angle"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Angle of repose वह अधिकतम angle है जिस तक वस्तु inclined plane पर static friction के कारण स्थिर रह सकती है; इससे अधिक झुकाव पर वस्तु फिसलने लगती है। tan θ = μs।"
     },
     {
-      "id": "forces_q10",
-      "question": "यह किस प्रकार का Force, Friction, Weight, Tension & Normal Reaction है?",
+      "id": "phy_forces_friction_q10",
+      "question": "यदि coefficient of static friction μs = 0.5 है, तो angle of repose का मान क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "tan⁻¹(0.5) ≈ 26.6°",
+        "45°",
+        "90°",
+        "0°"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Angle of repose θ = tan⁻¹(μs) = tan⁻¹(0.5) ≈ 26.6°, क्योंकि limiting equilibrium पर tan θ = μs होता है।"
     },
     {
-      "id": "forces_q11",
-      "question": "यह numerical problem Force, Friction, Weight, Tension & Normal Reaction पर आधारित है:",
+      "id": "phy_forces_friction_q11",
+      "question": "Tension force किस प्रकार का force है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Rope या string के माध्यम से pulling force जो सदैव string के अनुदिश कार्य करता है",
+        "केवल compression force",
+        "Gravitational force का एक प्रकार",
+        "Magnetic force"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Tension एक pulling force है जो string, rope या cable के अंदर उत्पन्न होता है और string की length के अनुदिश (along the string) कार्य करता है, यह string को खींच नहीं सकता केवल पुल सकता है।"
     },
     {
-      "id": "forces_q12",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का औद्योगिक महत्व क्या है?",
+      "id": "phy_forces_friction_q12",
+      "question": "एक massless तथा inextensible string में तनाव (tension) का मान string की length में कैसा होता है (यदि pulley frictionless हो)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "रैखिक रूप से बदलता है",
+        "एक सिरे पर अधिकतम",
+        "केंद्र में शून्य",
+        "सर्वत्र समान (uniform)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Massless string के लिए, प्रत्येक छोटे segment पर net force zero होना चाहिए (क्योंकि mass zero है), इसलिए tension string की पूरी length में uniform रहता है।"
     },
     {
-      "id": "forces_q13",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_forces_friction_q13",
+      "question": "एक lift ऊपर की ओर 'a' त्वरण से गतिमान है। लिफ्ट में खड़े व्यक्ति (mass m) पर normal reaction (apparent weight) क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "N = m(g+a)",
+        "N = m(g-a)",
+        "N = mg",
+        "N = ma"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Newton के दूसरे नियम अनुसार, N - mg = ma (ऊपर की दिशा में), इसलिए N = m(g+a), अर्थात upward acceleration में apparent weight बढ़ जाता है।"
     },
     {
-      "id": "forces_q14",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_forces_friction_q14",
+      "question": "यदि lift free fall में है (a=g, नीचे की ओर), तो लिफ्ट के अंदर व्यक्ति का apparent weight कितना होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "शून्य (weightlessness)",
+        "mg",
+        "2mg",
+        "mg/2"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Free fall में N - mg = -ma जहाँ a=g, इसलिए N = m(g-g) = 0, व्यक्ति weightlessness अनुभव करता है क्योंकि वह और लिफ्ट दोनों समान त्वरण से गिर रहे हैं।"
     },
     {
-      "id": "forces_q15",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction को कैसे लागू किया जाता है?",
+      "id": "phy_forces_friction_q15",
+      "question": "Rolling friction, sliding friction की तुलना में कैसा होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों बराबर होते हैं",
+        "Rolling friction अधिक होता है",
+        "Rolling friction, sliding friction से काफी कम होता है",
+        "Rolling friction का कोई अस्तित्व नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Rolling friction में contact area तथा deformation बहुत कम होता है, जिससे rolling friction coefficient, sliding friction coefficient से बहुत छोटा (लगभग 1/100) होता है — इसीलिए wheels का उपयोग होता है।"
     },
     {
-      "id": "forces_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Force, Friction, Weight, Tension & Normal Reaction' के संदर्भ में:",
+      "id": "phy_forces_friction_q16",
+      "question": "एक 10 kg का ब्लॉक क्षैतिज सतह पर रखा है। μs = 0.4 है। ब्लॉक को गति देने के लिए न्यूनतम कितना horizontal force चाहिए? (g=10 m/s²)",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "100 N",
+        "4 N",
+        "40 N",
+        "400 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Limiting friction fs = μs × N = μs × mg = 0.4 × 10 × 10 = 40 N। ब्लॉक को गति देने के लिए applied force को इससे अधिक होना चाहिए, अतः न्यूनतम बल = 40 N।"
     },
     {
-      "id": "forces_q17",
-      "question": "यदि x = 5 है, तो Force, Friction, Weight, Tension & Normal Reaction का मान क्या होगा?",
+      "id": "phy_forces_friction_q17",
+      "question": "दो blocks A (2 kg) और B (3 kg) एक massless string से जुड़े हैं और frictionless pulley से गुजरते हैं (Atwood machine)। निकाय का acceleration ज्ञात करें (g=10 m/s²)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 m/s²",
+        "5 m/s²",
+        "10 m/s²",
+        "1 m/s²"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "a = (m2-m1)g/(m1+m2) = (3-2)×10/(2+3) = 10/5 = 2 m/s²। यह standard Atwood machine का सूत्र है जो भारी द्रव्यमान की ओर त्वरण देता है।"
     },
     {
-      "id": "forces_q18",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का practical application कहां होता है?",
+      "id": "phy_forces_friction_q18",
+      "question": "उपरोक्त Atwood machine में string में tension का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30 N",
+        "20 N",
+        "24 N",
+        "10 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "T = m1(g+a) = 2×(10+2) = 24 N, अथवा T = m2(g-a) = 3×(10-2) = 24 N। दोनों समीकरण से समान परिणाम मिलता है, जो answer की पुष्टि करता है।"
     },
     {
-      "id": "forces_q19",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' की परिभाषा क्या है?",
+      "id": "phy_forces_friction_q19",
+      "question": "Friction force की दिशा हमेशा किस ओर होती है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Relative motion (या tendency of motion) के विपरीत",
+        "गति की दिशा में सदैव",
+        "Normal reaction के समान्तर",
+        "Gravity की दिशा में"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Friction, relative motion अथवा relative motion की tendency का विरोध करता है, इसलिए यह सदैव surfaces के बीच relative motion (या tendency) के opposite direction में कार्य करता है।"
     },
     {
-      "id": "forces_q20",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की गणना करें:",
+      "id": "phy_forces_friction_q20",
+      "question": "किसी वस्तु का weight, weighing machine (spring balance) से मापने पर वास्तव में क्या मापा जाता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Tension",
+        "True gravitational weight सदैव",
+        "Mass",
+        "Normal reaction force (apparent weight)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Weighing machine वास्तव में उस पर लगने वाला normal reaction force मापती है, जो accelerating frame (जैसे lift) में true weight (mg) से भिन्न हो सकता है, इसे apparent weight कहते हैं।"
     },
     {
-      "id": "forces_q21",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_forces_friction_q21",
+      "question": "एक block को inclined plane (θ=30°, frictionless) पर रखा गया है। block का acceleration क्या होगा? (g=10 m/s²)",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 m/s²",
+        "10 m/s²",
+        "2.5 m/s²",
+        "8.66 m/s²"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Frictionless inclined plane पर acceleration a = g sinθ = 10 × sin30° = 10 × 0.5 = 5 m/s², यह component gravity का plane के अनुदिश है।"
     },
     {
-      "id": "forces_q22",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_forces_friction_q22",
+      "question": "उपरोक्त inclined plane पर normal reaction का मान ज्ञात करें यदि block का mass 2 kg है।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 N",
+        "20 N",
+        "17.32 N",
+        "5 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "N = mg cosθ = 2×10×cos30° = 20×0.866 = 17.32 N, यह gravity का component plane के perpendicular direction में normal reaction को balance करता है।"
     },
     {
-      "id": "forces_q23",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction के लिए सूत्र क्या है?",
+      "id": "phy_forces_friction_q23",
+      "question": "किसी inclined plane पर (angle θ) block friction के साथ स्थिर रहने की सीमा क्या है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "μs का इससे कोई संबंध नहीं",
+        "θ ≥ 90°",
+        "θ = 0° सदैव",
+        "θ ≤ tan⁻¹(μs)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Block स्थिर रहेगा जब तक mg sinθ ≤ μs mg cosθ, अर्थात tanθ ≤ μs, इस अधिकतम सीमा θ को angle of repose कहते हैं।"
     },
     {
-      "id": "forces_q24",
-      "question": "वास्तविक जीवन में Force, Friction, Weight, Tension & Normal Reaction का उदाहरण क्या है?",
+      "id": "phy_forces_friction_q24",
+      "question": "एक 5 kg का block inclined plane (θ=37°, sin37°≈0.6, cos37°≈0.8) पर μ=0.5 friction के साथ फिसल रहा है (नीचे की ओर)। acceleration ज्ञात करें (g=10 m/s²)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 m/s²",
+        "2 m/s²",
+        "4 m/s²",
+        "10 m/s²"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a = g(sinθ - μcosθ) = 10(0.6 - 0.5×0.8) = 10(0.6-0.4) = 10×0.2 = 2 m/s², friction गति के विरुद्ध ऊपर की ओर कार्य करता है।"
     },
     {
-      "id": "forces_q25",
-      "question": "यह किस प्रकार का Force, Friction, Weight, Tension & Normal Reaction है?",
+      "id": "phy_forces_friction_q25",
+      "question": "एक block क्षैतिज सतह पर v वेग से गतिमान है और μk=0.2 friction के कारण रुकता है। इसका retardation क्या होगा? (g=10 m/s²)",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.2 m/s²",
+        "2 m/s²",
+        "20 m/s²",
+        "0.02 m/s²"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Retardation a = μk × g = 0.2 × 10 = 2 m/s², क्योंकि friction force f=μkmg है और यह retarding force = ma के बराबर।"
     },
     {
-      "id": "forces_q26",
-      "question": "यह numerical problem Force, Friction, Weight, Tension & Normal Reaction पर आधारित है:",
+      "id": "phy_forces_friction_q26",
+      "question": "पिछले प्रश्न में यदि प्रारम्भिक वेग 10 m/s है, तो block कितनी दूरी तय करके रुकेगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50 m",
+        "25 m",
+        "10 m",
+        "5 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "v²=u²-2as से 0=100-2×2×s, s = 100/4 = 25 m। यह kinematics का standard सूत्र है जिसमें retardation a=2 m/s² use किया गया।"
     },
     {
-      "id": "forces_q27",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का औद्योगिक महत्व क्या है?",
+      "id": "phy_forces_friction_q27",
+      "question": "दो blocks जिनके mass m1 और m2 हैं, एक दूसरे के ऊपर रखे हैं और क्षैतिज सतह पर एक साथ खिसक रहे हैं। निचले block पर normal reaction सतह से कितना होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "m2g",
+        "m1g",
+        "(m1+m2)g",
+        "(m1-m2)g"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "नीचे वाला block दोनों blocks का समूचा weight सहन करता है, इसलिए सतह से normal reaction = कुल weight = (m1+m2)g होगा।"
     },
     {
-      "id": "forces_q28",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_forces_friction_q28",
+      "question": "Static friction को maximum मान (fs)max तक पहुँचने से पहले कैसा होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह सदैव अचल रहता है",
+        "यह applied force के बराबर बढ़ता है, self-adjusting nature",
+        "यह applied force से independent रहता है",
+        "यह random रूप से बदलता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब तक limiting static friction नहीं पहुँचता, static friction एक self-adjusting force है जो applied force को balance करने के लिए उसी के बराबर बढ़ता है, जिससे वस्तु स्थिर रहती है।"
     },
     {
-      "id": "forces_q29",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_forces_friction_q29",
+      "question": "एक व्यक्ति भारी सन्दूक को क्षैतिज सतह पर धकेलना चाहता है, पर वह हिलता नहीं। इसका कारण क्या है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Applied force, limiting static friction से कम है",
+        "Weight शून्य है",
+        "Normal reaction शून्य है",
+        "Friction नहीं है"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब applied force limiting static friction (fs)max = μs×N से कम होता है, तो static friction उसे बराबर करता है और वस्तु स्थिर रहती है (equilibrium)।"
     },
     {
-      "id": "forces_q30",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction को कैसे लागू किया जाता है?",
+      "id": "phy_forces_friction_q30",
+      "question": "Rough horizontal surface पर block को धीरे-धीरे बढ़ते force से धकेला जाता है। जिस moment block गति शुरू करता है, उस समय friction को क्या कहते हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kinetic friction only",
+        "Limiting friction (सीमांत घर्षण)",
+        "Rolling friction",
+        "Fluid friction"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "वह अधिकतम static friction जिस पर वस्तु गति करने के लिए thoroughly तैयार होती है (motion शुरू होने से ठीक पहले) उसे limiting friction कहते हैं, इससे अधिक होने पर वस्तु गति करने लगती है।"
     },
     {
-      "id": "forces_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Force, Friction, Weight, Tension & Normal Reaction' के संदर्भ में:",
+      "id": "phy_forces_friction_q31",
+      "question": "दो blocks (m1=3kg ऊपर, m2=5kg नीचे) क्षैतिज सतह पर string द्वारा horizontal force F से खींचे जा रहे हैं (दोनों जुड़े हैं एक तरफ से)। यदि frictionless सतह हो और F=40N लगे तो निकाय का acceleration ज्ञात करें।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 m/s²",
+        "8 m/s²",
+        "4 m/s²",
+        "10 m/s²"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "a = F/(m1+m2) = 40/(3+5) = 40/8 = 5 m/s², पूरे निकाय पर Newton का द्वितीय नियम लगाने से यह प्राप्त होता है।"
     },
     {
-      "id": "forces_q32",
-      "question": "यदि x = 5 है, तो Force, Friction, Weight, Tension & Normal Reaction का मान क्या होगा?",
+      "id": "phy_forces_friction_q32",
+      "question": "किसी block को दीवार के सहारे क्षैतिज बल F से दबाया जाता है ताकि वह न फिसले (वस्तु दीवार के against वर्टिकल दिशा में)। block का weight संतुलित करने के लिए किस force की आवश्यकता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Static friction (F के लंबवत दिशा में, ऊपर की ओर)",
+        "Normal reaction",
+        "Tension",
+        "Gravity स्वयं"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "दीवार द्वारा block पर normal reaction, F के बराबर horizontal दिशा में होता है, जबकि वर्टिकल दिशा में weight को static friction (जो normal reaction के कारण उत्पन्न होता है) संतुलित करता है, mg ≤ μN।"
     },
     {
-      "id": "forces_q33",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का practical application कहां होता है?",
+      "id": "phy_forces_friction_q33",
+      "question": "किसी block पर friction coefficient μ=0.6 है और block को दीवार से चिपकाए रखने के लिए न्यूनतम कितना horizontal force चाहिए यदि mass=2kg है? (g=10)",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "33.33 N",
+        "20 N",
+        "12 N",
+        "6 N"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "संतुलन के लिए mg = μF, अतः F = mg/μ = 2×10/0.6 = 33.33 N, यह न्यूनतम force है जिससे friction, weight को संतुलित कर सके।"
     },
     {
-      "id": "forces_q34",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' की परिभाषा क्या है?",
+      "id": "phy_forces_friction_q34",
+      "question": "Lubricant (तेल) का उपयोग friction कम करने में क्यों किया जाता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह gravity कम करता है",
+        "यह mass बढ़ाता है",
+        "यह normal reaction बढ़ाता है",
+        "यह सतहों के बीच सीधा contact कम करता है और microscopic interlocking घटाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Lubricant, दो सतहों के बीच एक पतली film बनाता है जो direct solid-solid contact तथा microscopic असमतलियों की interlocking को कम करता है, इससे friction घट जाता है।"
     },
     {
-      "id": "forces_q35",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की गणना करें:",
+      "id": "phy_forces_friction_q35",
+      "question": "एक string से लटकी वस्तु (mass m) स्थिर संतुलन में है। string में tension कितना होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "mg",
+        "2mg",
+        "mg/2",
+        "शून्य"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "संतुलन में, Tension ऊपर की ओर और weight (mg) नीचे की ओर बराबर तथा विपरीत होते हैं, इसलिए T = mg।"
     },
     {
-      "id": "forces_q36",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_forces_friction_q36",
+      "question": "दो सिरों पर बराबर भार (each mg) लटकाए एक horizontal string, जो दो दीवारों के बीच बंधा है (sagging angle θ each side), string के मध्य भाग में tension किस पर निर्भर करता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल length पर",
+        "केवल mass पर",
+        "Angle θ पर (T = mg/(2sinθ), θ छोटा होने पर T बहुत बढ़ जाता है)",
+        "Tension स्थिर रहता है सदैव"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "संतुलन समीकरण से 2T sinθ = W (कुल भार), इसलिए T = W/(2sinθ); जैसे θ→0 (string almost horizontal), T→∞, यही कारण है कि पूर्णतः horizontal string में भार लटकाना असंभव है।"
     },
     {
-      "id": "forces_q37",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_forces_friction_q37",
+      "question": "एक ट्रक अचानक ब्रेक लगाता है, यात्री आगे की ओर झुक जाते हैं। यह किस नियम की वजह से होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Newton का तृतीय नियम",
+        "Newton का प्रथम नियम (जड़त्व, inertia)",
+        "Newton का द्वितीय नियम केवल",
+        "Friction का नियम"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Newton के प्रथम नियम (जड़त्व) अनुसार, यात्री का शरीर अपनी original गति की स्थिति में रहना चाहता है, जब ट्रक अचानक रुकता है तो शरीर आगे की ओर झुक जाता है।"
     },
     {
-      "id": "forces_q38",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction के लिए सूत्र क्या है?",
+      "id": "phy_forces_friction_q38",
+      "question": "किसी वस्तु पर लगे net force का सूत्र F=ma किस नियम से आता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Newton का द्वितीय नियम",
+        "Newton का प्रथम नियम",
+        "Newton का तृतीय नियम",
+        "Law of conservation of momentum"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Newton का द्वितीय नियम कहता है कि किसी वस्तु पर net force, उसके momentum में परिवर्तन की दर के बराबर होता है, स्थिर mass के लिए यह F = ma बनता है।"
     },
     {
-      "id": "forces_q39",
-      "question": "वास्तविक जीवन में Force, Friction, Weight, Tension & Normal Reaction का उदाहरण क्या है?",
+      "id": "phy_forces_friction_q39",
+      "question": "Rocket propulsion किस नियम पर आधारित है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Angle of repose",
+        "केवल gravity",
+        "Friction का नियम",
+        "Newton का तृतीय नियम (क्रिया-प्रतिक्रिया)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Rocket, gas को पीछे की ओर उच्च वेग से निकालता है (क्रिया), जिसके प्रतिक्रिया (reaction) में rocket आगे की ओर धकेला जाता है - यह Newton के तृतीय नियम का उदाहरण है।"
     },
     {
-      "id": "forces_q40",
-      "question": "यह किस प्रकार का Force, Friction, Weight, Tension & Normal Reaction है?",
+      "id": "phy_forces_friction_q40",
+      "question": "एक 4 kg द्रव्यमान की वस्तु को क्षैतिज सतह पर μs=0.3 और μk=0.25 के साथ धीरे-धीरे बढ़ते बल से खींचा जाता है। block गति करने के लिए आवश्यक अधिकतम static friction क्या होगा? (g=10)",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8 N",
+        "10 N",
+        "12 N",
+        "15 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "(fs)max = μs × N = μs × mg = 0.3 × 4 × 10 = 12 N, यह वह अधिकतम बल है जिसके ऊपर वस्तु गति करना शुरू करती है।"
     },
     {
-      "id": "forces_q41",
-      "question": "यह numerical problem Force, Friction, Weight, Tension & Normal Reaction पर आधारित है:",
+      "id": "phy_forces_friction_q41",
+      "question": "दो blocks m1 और m2 एक frictionless pulley से string द्वारा जुड़े हैं तथा m1 क्षैतिज सतह (frictionless) पर है, m2 vertically लटका है (m1=4kg, m2=2kg)। acceleration ज्ञात करें (g=10)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 m/s²",
+        "5 m/s²",
+        "2 m/s²",
+        "3.33 m/s²"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "a = m2g/(m1+m2) = 2×10/(4+2) = 20/6 = 3.33 m/s², यह standard Atwood-type सूत्र है जहाँ केवल m2 पर gravity कार्य करता है।"
     },
     {
-      "id": "forces_q42",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का औद्योगिक महत्व क्या है?",
+      "id": "phy_forces_friction_q42",
+      "question": "उपरोक्त प्रश्न में string में tension क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "20 N",
+        "13.33 N",
+        "10 N",
+        "6.67 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "m1 के लिए T = m1×a = 4×3.33 = 13.33 N, यह verification m2 के equation से भी मिलता है: T = m2(g-a) = 2×(10-3.33)=13.33 N।"
     },
     {
-      "id": "forces_q43",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_forces_friction_q43",
+      "question": "GATE स्तर: एक block (m=10kg) rough inclined plane (θ=45°, μk=0.4) पर नीचे की ओर फिसल रहा है। इसका acceleration ज्ञात करें (g=9.8 m/s², sin45°=cos45°=0.707)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6.93 m/s²",
+        "4.16 m/s²",
+        "9.8 m/s²",
+        "2.77 m/s²"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a = g(sinθ - μk cosθ) = 9.8(0.707 - 0.4×0.707) = 9.8×0.707×(1-0.4) = 9.8×0.707×0.6 = 4.16 m/s²।"
     },
     {
-      "id": "forces_q44",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_forces_friction_q44",
+      "question": "एक block को inclined plane (θ) पर ऊपर की ओर धकेला जा रहा है, μk friction है। ऊपर जाते समय retardation का सूत्र क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a = g sinθ केवल",
+        "a = g(sinθ - μk cosθ)",
+        "a = g(sinθ + μk cosθ)",
+        "a = g μk cosθ केवल"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "ऊपर जाते समय gravity का component (mg sinθ) तथा friction (μk mg cosθ) दोनों गति के विपरीत (नीचे की ओर) कार्य करते हैं, इसलिए retardation a = g(sinθ+μk cosθ)।"
     },
     {
-      "id": "forces_q45",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction को कैसे लागू किया जाता है?",
+      "id": "phy_forces_friction_q45",
+      "question": "JEE स्तर: 2 kg का block, μs=0.5 वाले क्षैतिज सतह पर है। इस पर 20° के angle से ऊपर की ओर 15N का बल लगाया जाता है (cos20°≈0.94, sin20°≈0.34)। यह जांचें कि block गति करेगा या नहीं (g=10)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "गति नहीं करेगा",
+        "गति करेगा, क्योंकि horizontal component limiting friction से अधिक है",
+        "block ऊपर उठ जाएगा हवा में",
+        "अनिश्चित"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Horizontal component Fx=15×0.94=14.1N। Normal reaction N=mg-Fsinθ=20-15×0.34=14.9N। Limiting friction=μsN=0.5×14.9=7.45N। चूंकि Fx(14.1N) > friction(7.45N), block गति करेगा।"
     },
     {
-      "id": "forces_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Force, Friction, Weight, Tension & Normal Reaction' के संदर्भ में:",
+      "id": "phy_forces_friction_q46",
+      "question": "किसी car के tyres और road के बीच rolling friction का महत्व क्यों है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "इसका कोई प्रयोजन नहीं",
+        "यह गति को असंभव बनाता है",
+        "यह केवल heat उत्पन्न करता है",
+        "यह vehicle को गति नियंत्रण तथा braking में सहायता करता है, बिना अधिक ऊर्जा हानि के"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Rolling friction, tyres और road के बीच पर्याप्त traction प्रदान करता है जिससे vehicle नियंत्रित रूप से गति व ब्रेकिंग कर सके, जबकि sliding friction की तुलना में ऊर्जा हानि बहुत कम होती है।"
     },
     {
-      "id": "forces_q47",
-      "question": "यदि x = 5 है, तो Force, Friction, Weight, Tension & Normal Reaction का मान क्या होगा?",
+      "id": "phy_forces_friction_q47",
+      "question": "एक वस्तु पानी में गिरते समय जिस friction का अनुभव करती है, उसे क्या कहते हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Fluid friction (viscous drag)",
+        "Static friction",
+        "Rolling friction",
+        "Limiting friction"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "तरल पदार्थ (liquid या gas) में गति करते समय वस्तु जो प्रतिरोध अनुभव करती है, उसे fluid friction या viscous drag कहते हैं, यह गति के वेग पर निर्भर करता है।"
     },
     {
-      "id": "forces_q48",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का practical application कहां होता है?",
+      "id": "phy_forces_friction_q48",
+      "question": "दो blocks (m1 ऊपर, m2 नीचे) एक के ऊपर एक रखे हैं और m2 को क्षैतिज सतह पर force F से खींचा जाता है। यदि blocks के बीच friction coefficient μ है तो m1 पर लगने वाला अधिकतम friction force क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "μm2g",
+        "μ(m1+m2)g",
+        "μm1g",
+        "m1g"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "m1 पर normal reaction केवल m1 के weight के कारण है (m2, m1 के नीचे है), इसलिए m1 और m2 के बीच अधिकतम friction = μ×N = μm1g होगा।"
     },
     {
-      "id": "forces_q49",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' की परिभाषा क्या है?",
+      "id": "phy_forces_friction_q49",
+      "question": "किसी वस्तु को उर्ध्वाधर दीवार के सहारे स्थिर रखने के लिए न्यूनतम coefficient of friction किस समीकरण से मिलता है (यदि केवल एक क्षैतिज force F लगाया जाए)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "μmin = mg-F",
+        "μmin = F/mg",
+        "μmin = mg×F",
+        "μmin = mg/F"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "संतुलन के लिए friction (μN=μF) को weight (mg) संतुलित करना होगा, इसलिए μF≥mg से μmin = mg/F प्राप्त होता है।"
     },
     {
-      "id": "forces_q50",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की गणना करें:",
+      "id": "phy_forces_friction_q50",
+      "question": "Pulley system में जब pulley का mass तथा friction नगण्य (negligible) हो, तो pulley का कार्य क्या होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह केवल mass बढ़ाता है",
+        "यह tension को दोगुना करता है",
+        "यह force को कम करता है",
+        "यह केवल force की दिशा बदलता है, tension का मान नहीं बदलता"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Ideal (massless, frictionless) pulley केवल force/tension की दिशा बदलने का कार्य करता है; string के दोनों तरफ tension का परिमाण समान रहता है।"
     },
     {
-      "id": "forces_q51",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_forces_friction_q51",
+      "question": "GATE स्तर: तीन blocks A(2kg), B(3kg), C(5kg) एक क्षैतिज frictionless सतह पर एक string द्वारा श्रंखला में जुड़े हैं और C पर 40N बल लगाया जाता है (क्रम A-B-C में खींचा जा रहा)। पूरे निकाय का acceleration क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8 m/s²",
+        "4 m/s²",
+        "2 m/s²",
+        "10 m/s²"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "a=F/(mA+mB+mC)=40/(2+3+5)=40/10=4 m/s², संपूर्ण निकाय पर न्यूटन के द्वितीय नियम से यह प्राप्त होता है।"
     },
     {
-      "id": "forces_q52",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_forces_friction_q52",
+      "question": "उपरोक्त प्रश्न में A और B के बीच string में tension ज्ञात करें (A, B के पीछे यानी दूर के छोर पर)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40 N",
+        "20 N",
+        "12 N",
+        "8 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "केवल A पर विचार करने से: T1 = mA×a = 2×4 = 8N, क्योंकि A पर केवल इसे आगे खींचने वाली tension कार्य करती है (frictionless surface)।"
     },
     {
-      "id": "forces_q53",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction के लिए सूत्र क्या है?",
+      "id": "phy_forces_friction_q53",
+      "question": "Weightlessness की अनुभूति astronauts space station में क्यों करते हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Normal reaction अधिक होता है वहाँ",
+        "Space में gravity शून्य होता है पूर्णतः",
+        "वे और station दोनों समान gravitational acceleration से पृथ्वी के चारों ओर free-fall में हैं",
+        "Mass शून्य हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Space station में gravity पूर्णतः शून्य नहीं होता, बल्कि astronaut तथा station दोनों समान centripetal acceleration (orbital free-fall) में होते हैं, जिससे relative normal force शून्य हो जाता है (apparent weightlessness)।"
     },
     {
-      "id": "forces_q54",
-      "question": "वास्तविक जीवन में Force, Friction, Weight, Tension & Normal Reaction का उदाहरण क्या है?",
+      "id": "phy_forces_friction_q54",
+      "question": "किसी वस्तु का true weight तथा apparent weight, lift नीचे की ओर 'a' त्वरण (a<g) से गतिमान होने पर कैसा संबंध रखता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Apparent weight = m(g+a)",
+        "Apparent weight = true weight सदैव",
+        "Apparent weight = m(g-a), यह true weight से कम होता है",
+        "Apparent weight शून्य होता है सदैव"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "नीचे की ओर त्वरण होने पर, mg-N=ma, इससे N=m(g-a) प्राप्त होता है, जो true weight (mg) से कम है।"
     },
     {
-      "id": "forces_q55",
-      "question": "यह किस प्रकार का Force, Friction, Weight, Tension & Normal Reaction है?",
+      "id": "phy_forces_friction_q55",
+      "question": "एक क्षैतिज circular घुमाव पर car बिना skidding के गति कर सके, इसके लिए आवश्यक centripetal force किससे प्राप्त होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Tension",
+        "केवल normal reaction",
+        "Static friction (tyres और road के बीच)",
+        "Gravity सीधे"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "क्षैतिज मुड़ाव पर, static friction ही centripetal force प्रदान करता है जो car को curved path पर बनाए रखता है, इसीलिए wet/slippery roads पर skidding का खतरा बढ़ जाता है।"
     },
     {
-      "id": "forces_q56",
-      "question": "यह numerical problem Force, Friction, Weight, Tension & Normal Reaction पर आधारित है:",
+      "id": "phy_forces_friction_q56",
+      "question": "क्षैतिज वृत्तीय मार्ग पर अधिकतम सुरक्षित गति (v_max) का सूत्र क्या है (r=radius, μ=friction coefficient)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "v_max = √(μgr)",
+        "v_max = μgr",
+        "v_max = √(gr/μ)",
+        "v_max = μg/r"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Centripetal force की आवश्यकता mv²/r को friction μmg से पूरा किया जाता है: mv²/r ≤ μmg, इससे v_max = √(μgr) प्राप्त होता है।"
     },
     {
-      "id": "forces_q57",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का औद्योगिक महत्व क्या है?",
+      "id": "phy_forces_friction_q57",
+      "question": "यदि किसी वृत्तीय मार्ग का radius 100m है और μ=0.4 है, तो अधिकतम safe speed क्या होगी? (g=10 m/s²)",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "40 m/s",
+        "20 m/s",
+        "10 m/s",
+        "200 m/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "v_max=√(μgr)=√(0.4×10×100)=√400=20 m/s, इस गति से अधिक होने पर car बिना banking के फिसल (skid) जाएगी।"
     },
     {
-      "id": "forces_q58",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_forces_friction_q58",
+      "question": "किसी सतह को rough बनाने पर (μ बढ़ाने पर) angle of repose पर क्या प्रभाव पड़ता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Angle of repose घट जाता है",
+        "Angle of repose बढ़ जाता है",
+        "कोई प्रभाव नहीं पड़ता",
+        "Angle of repose शून्य हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "θ=tan⁻¹(μ) है, इसलिए μ बढ़ने पर tanθ बढ़ता है और परिणामस्वरूप angle of repose भी बढ़ जाता है, अर्थात रफ सतह पर वस्तु अधिक झुकाव पर भी स्थिर रह सकती है।"
     },
     {
-      "id": "forces_q59",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_forces_friction_q59",
+      "question": "एक व्यक्ति (mass=60kg) lift में खड़ा है जो 2 m/s² त्वरण से नीचे जा रही है। व्यक्ति का apparent weight ज्ञात करें (g=10 m/s²)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "600 N",
+        "480 N",
+        "720 N",
+        "120 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "N=m(g-a)=60×(10-2)=60×8=480N, यह उस normal reaction को दर्शाता है जो lift का फर्श व्यक्ति पर लगाता है, जो true weight (600N) से कम है।"
     },
     {
-      "id": "forces_q60",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction को कैसे लागू किया जाता है?",
+      "id": "phy_forces_friction_q60",
+      "question": "JEE स्तर: एक block (5kg) क्षैतिज सतह पर μs=0.6, μk=0.5 के साथ रखा है। इस पर 45° के angle पर 40N बल तानने (pulling) से लगाया जाता है (sin45°=cos45°=0.707)। block पर normal reaction ज्ञात करें (g=10)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "78.28 N",
+        "50 N",
+        "28.28 N",
+        "21.72 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Vertical दिशा में संतुलन: N + Fsin45° = mg, इसलिए N = mg - Fsin45° = 50 - 40×0.707 = 50-28.28 = 21.72 N।"
     },
     {
-      "id": "forces_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Force, Friction, Weight, Tension & Normal Reaction' के संदर्भ में:",
+      "id": "phy_forces_friction_q61",
+      "question": "उपरोक्त प्रश्न में जांचें कि block गति करेगा या नहीं (limiting friction की तुलना कर के)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अनिश्चित रहेगा",
+        "गति नहीं करेगा",
+        "block उठ जाएगा हवा में",
+        "गति करेगा, क्योंकि horizontal component (28.28N) limiting friction (13.03N) से अधिक है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Horizontal component Fx=Fcos45°=40×0.707=28.28N। Limiting friction=μsN=0.6×21.72=13.03N। चूंकि 28.28N>13.03N, block गति करना शुरू कर देगा।"
     },
     {
-      "id": "forces_q62",
-      "question": "यदि x = 5 है, तो Force, Friction, Weight, Tension & Normal Reaction का मान क्या होगा?",
+      "id": "phy_forces_friction_q62",
+      "question": "Friction को कम करने की मुख्य विधियाँ कौन सी हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Surface को rough बनाना",
+        "Lubrication, polishing सतह, ball bearings का उपयोग",
+        "Normal reaction बढ़ाना",
+        "Mass बढ़ाना"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Friction कम करने के लिए lubricant का उपयोग, सतहों को polish करना, तथा sliding friction के स्थान पर rolling friction (ball bearings) का उपयोग किया जाता है।"
     },
     {
-      "id": "forces_q63",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का practical application कहां होता है?",
+      "id": "phy_forces_friction_q63",
+      "question": "किसी वस्तु पर कार्यरत सभी बलों का परिणामी (net force) शून्य होने की स्थिति को क्या कहते हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Acceleration",
+        "Equilibrium (संतुलन)",
+        "Momentum",
+        "Impulse"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब किसी वस्तु पर लगने वाले सभी बलों का vector sum शून्य होता है, तो वस्तु equilibrium (संतुलन) में कहलाती है - वह स्थिर रहती है या uniform velocity से गति करती रहती है।"
     },
     {
-      "id": "forces_q64",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' की परिभाषा क्या है?",
+      "id": "phy_forces_friction_q64",
+      "question": "दो व्यक्ति एक rope के विपरीत सिरों को बराबर बल से खींच रहे हैं (tug of war में संतुलन)। यदि प्रत्येक व्यक्ति 200N बल लगाता है और rope स्थिर संतुलन में है, तो rope में tension क्या होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "100 N",
+        "400 N",
+        "0 N",
+        "200 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "स्थैतिक संतुलन में rope के प्रत्येक भाग में tension उतना ही होता है जितना एक सिरे पर लगाया गया बल, अतः tension = 200N, यह दोनों बलों का जोड़ नहीं होता।"
     },
     {
-      "id": "forces_q65",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की गणना करें:",
+      "id": "phy_forces_friction_q65",
+      "question": "एक block string से एक दीवार से जुड़ा है और दूसरी तरफ से क्षैतिज बल F से खींचा जा रहा है, block स्थिर है (frictionless सतह)। string में tension कितना होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2F",
+        "शून्य",
+        "F के बराबर",
+        "F/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Block स्थिर संतुलन में है, इसलिए block पर लगने वाला net force शून्य होना चाहिए: applied force F और string tension T विपरीत दिशा में बराबर होंगे, अतः T=F।"
     },
     {
-      "id": "forces_q66",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_forces_friction_q66",
+      "question": "GATE स्तर: एक block (mass=4kg) दो inclined planes के जोड़ पर रखा है, जिसमें एक तरफ 30° और दूसरी तरफ स्ट्रिंग pulley से जुड़ा दूसरा block (mass=2kg) 60° incline पर है (दोनों frictionless)। निकाय स्थिर है या नहीं, जांचें (g=10)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "m2 की ओर गति होगी",
+        "निकाय स्थिर रहेगा",
+        "स्थिर नहीं, m1 (4kg, 30°) की ओर गति होगी",
+        "अनिश्चित"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "m1 sinθ1 = 4×10×sin30°=20N, m2 sinθ2=2×10×sin60°=17.32N। चूंकि m1 का component (20N) अधिक है, निकाय m1 की ओर (30° incline से नीचे) गति करेगा।"
     },
     {
-      "id": "forces_q67",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के मुख्य characteristics क्या हैं?",
+      "id": "phy_forces_friction_q67",
+      "question": "उपरोक्त निकाय (double inclined plane, pulley से जुड़े blocks) का acceleration ज्ञात करें।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.45 m/s²",
+        "2 m/s²",
+        "5 m/s²",
+        "1 m/s²"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "a=(m1gsinθ1-m2gsinθ2)/(m1+m2)=(20-17.32)/(4+2)=2.68/6≈0.45 m/s², यह net driving force को total mass से divide करने पर प्राप्त होता है।"
     },
     {
-      "id": "forces_q68",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction के लिए सूत्र क्या है?",
+      "id": "phy_forces_friction_q68",
+      "question": "Friction के बिना (frictionless world में) चलना (walking) संभव क्यों नहीं होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "चलने के लिए static friction ही forward push (reaction force) प्रदान करता है",
+        "Gravity काम नहीं करेगी",
+        "Normal reaction शून्य हो जाएगा",
+        "Mass शून्य हो जाएगा"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "चलते समय हमारा पैर जमीन को पीछे धकेलता है (क्रिया), और static friction प्रतिक्रिया स्वरूप हमें आगे धकेलता है; frictionless सतह पर पैर फिसल जाएगा और आगे बढ़ना असंभव होगा।"
     },
     {
-      "id": "forces_q69",
-      "question": "वास्तविक जीवन में Force, Friction, Weight, Tension & Normal Reaction का उदाहरण क्या है?",
+      "id": "phy_forces_friction_q69",
+      "question": "एक ब्लॉक (m=1kg) को छत से दो strings द्वारा लटकाया गया है, दोनों strings vertical से 30° का angle बनाते हैं (symmetric)। प्रत्येक string में tension ज्ञात करें (g=10)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5 N",
+        "10 N",
+        "5.77 N",
+        "8.66 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "संतुलन में 2Tcos30°=mg, इसलिए T=mg/(2cos30°)=10/(2×0.866)=10/1.732=5.77N प्रत्येक string में।"
     },
     {
-      "id": "forces_q70",
-      "question": "यह किस प्रकार का Force, Friction, Weight, Tension & Normal Reaction है?",
+      "id": "phy_forces_friction_q70",
+      "question": "न्यूटन के तृतीय नियम के अनुसार, यदि वस्तु A वस्तु B पर बल F लगाती है, तो B, A पर कैसा बल लगाएगी?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "समान परिमाण, समान दिशा में",
+        "समान परिमाण, विपरीत दिशा में (-F)",
+        "आधा परिमाण, विपरीत दिशा में",
+        "इसका कोई निश्चित संबंध नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Newton के तृतीय नियम (क्रिया-प्रतिक्रिया नियम) अनुसार प्रत्येक क्रिया के बराबर तथा विपरीत प्रतिक्रिया होती है, अर्थात F_AB = -F_BA।"
     },
     {
-      "id": "forces_q71",
-      "question": "यह numerical problem Force, Friction, Weight, Tension & Normal Reaction पर आधारित है:",
+      "id": "phy_forces_friction_q71",
+      "question": "किसी लिफ्ट में रखे स्प्रिंग तुला (spring balance) पर वस्तु का पाठ्यांक (reading), लिफ्ट स्थिर रहने पर तथा constant velocity से गति करने पर कैसा होगा?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "निश्चित नहीं किया जा सकता",
+        "गतिमान अवस्था में अधिक होगा",
+        "गतिमान अवस्था में शून्य होगा",
+        "दोनों स्थितियों में समान (mg के बराबर)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "स्थिर या constant velocity (a=0) दोनों स्थितियों में net acceleration शून्य होता है, इसलिए दोनों में N=mg होता है, reading समान रहती है (Newton का प्रथम नियम)।"
     },
     {
-      "id": "forces_q72",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का औद्योगिक महत्व क्या है?",
+      "id": "phy_forces_friction_q72",
+      "question": "किसी वस्तु का momentum p=mv है। इसमें परिवर्तन की दर dp/dt किसके बराबर है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Impulse का व्युत्क्रम",
+        "केवल mass",
+        "केवल acceleration",
+        "Net external force (Newton का द्वितीय नियम)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Newton के द्वितीय नियम का सामान्य रूप F=dp/dt है, जो स्थिर mass के लिए F=ma में बदल जाता है, यह variable mass systems (जैसे rocket) के लिए भी valid है।"
     },
     {
-      "id": "forces_q73",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_forces_friction_q73",
+      "question": "एक कार brake लगाकर रुकती है, tyres तथा road के बीच अधिकतम स्तर friction किस प्रकार का होता है यदि कार बिना skid हुए रुके?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Fluid friction",
+        "Kinetic friction",
+        "Rolling friction केवल",
+        "Static friction (rolling के दौरान, कोई sliding नहीं)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब tyre बिना फिसले (no sliding, pure rolling) ब्रेकिंग करता है, तो tyre और road के बीच relative motion नहीं होता, इसलिए static friction ही कार्यरत होता है (ABS इसी सिद्धांत पर काम करता है)।"
     },
     {
-      "id": "forces_q74",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_forces_friction_q74",
+      "question": "एक 8kg का block एक rough क्षैतिज सतह (μk=0.3) पर गति कर रहा है। कुल retarding friction force की गणना करें (g=10 m/s²)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8 N",
+        "30 N",
+        "24 N",
+        "80 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Friction force f = μk×mg = 0.3×8×10 = 24N, यह वह retarding force है जो गतिमान block पर विपरीत दिशा में कार्य करता है।"
     },
     {
-      "id": "forces_q75",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction को कैसे लागू किया जाता है?",
+      "id": "phy_forces_friction_q75",
+      "question": "किसी वस्तु को किसी सतह पर स्थिर रखने के लिए न्यूनतम आवश्यक शर्त क्या है (यदि कोई external horizontal force ना लगे और सतह क्षैतिज हो)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई शर्त नहीं",
+        "Friction अनिवार्य है सदैव",
+        "Tension होना चाहिए",
+        "Normal reaction, weight के बराबर होना चाहिए (N=mg)"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "क्षैतिज सतह पर स्थिर वस्तु के लिए vertical direction में संतुलन आवश्यक है, अर्थात normal reaction, weight को संतुलित करे: N=mg, कोई friction आवश्यक नहीं अगर कोई horizontal force ना लगे।"
     },
     {
-      "id": "forces_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Force, Friction, Weight, Tension & Normal Reaction' के संदर्भ में:",
+      "id": "phy_forces_friction_q76",
+      "question": "GATE स्तर: एक block (m=3kg) एक vertical दीवार के सहारे एक क्षैतिज सतह से 60° के angle पर लगे force F (=50N) द्वारा दीवार के सहारे दबाया जाता है। यदि μs=0.4 है, तो normal reaction तथा उपलब्ध अधिकतम friction ज्ञात करें (g=10, cos60°=0.5)।",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "N=12.5N, friction=5N",
+        "N=50N, friction=20N",
+        "N=43.3N, friction=17.32N",
+        "N=25N, friction=10N"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Normal reaction N=Fcos60°=50×0.5=25N। अधिकतम उपलब्ध static friction = μsN = 0.4×25 = 10N, यह friction दीवार के सहारे block को नीचे खिसकने से रोकने में सहायक होता है।"
     },
     {
-      "id": "forces_q77",
-      "question": "यदि x = 5 है, तो Force, Friction, Weight, Tension & Normal Reaction का मान क्या होगा?",
+      "id": "phy_forces_friction_q77",
+      "question": "Skating करते समय ice पर friction कम क्यों होता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ice में gravity कम होती है",
+        "Ice की सतह smooth होती है और दबाव से पिघलकर पतली water film बनती है जो lubricant का कार्य करती है",
+        "Normal reaction शून्य हो जाता है ice पर",
+        "Mass ice पर कम हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Ice की सतह अपेक्षाकृत smooth होती है, तथा skate के blade के दबाव से थोड़ी बर्फ पिघलकर पानी की पतली परत (thin water film) बनाती है, जो lubricant की तरह कार्य करके friction को बहुत कम कर देती है।"
     },
     {
-      "id": "forces_q78",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction का practical application कहां होता है?",
+      "id": "phy_forces_friction_q78",
+      "question": "JEE स्तर: एक ब्लॉक (m=6kg) ceiling से एक vertical string द्वारा तथा साथ ही दीवार से एक horizontal string द्वारा जुड़ा है और स्थिर संतुलन में है। horizontal string में tension क्या होगा (g=10)?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0 N",
+        "60 N",
+        "30 N",
+        "शून्य से अधिक निश्चित नहीं"
       ],
       "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि एक string पूर्णतः vertical है और block केवल इसी से लटका संतुलन में है, तो vertical string ही पूरा weight (T=mg=60N) वहन करती है; horizontal दिशा में कोई अन्य बल न होने से horizontal string में tension = 0 N होगा।"
     },
     {
-      "id": "forces_q79",
-      "question": "'Force, Friction, Weight, Tension & Normal Reaction' की परिभाषा क्या है?",
+      "id": "phy_forces_friction_q79",
+      "question": "किसी वस्तु का mass, स्थान (location) बदलने पर (पृथ्वी से चाँद पर जाने पर) कैसा रहता है?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोगुना हो जाता है",
+        "आधा हो जाता है",
+        "अपरिवर्तित रहता है (constant)",
+        "शून्य हो जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Mass पदार्थ की मात्रा (inertia) का माप है, जो स्थान या gravitational field पर निर्भर नहीं करता, इसलिए यह पृथ्वी से चाँद पर जाने पर भी अपरिवर्तित (constant) रहता है, जबकि weight बदल जाता है।"
     },
     {
-      "id": "forces_q80",
-      "question": "Force, Friction, Weight, Tension & Normal Reaction की गणना करें:",
+      "id": "phy_forces_friction_q80",
+      "question": "किसी निकाय में यदि सभी internal forces (जैसे tension, normal reaction between parts) पर विचार किया जाए, तो Newton के तृतीय नियम अनुसार वे किस प्रकार cancel होते हैं?",
       "options": [
-        "विकल्प A: Force, Friction, Weight, Tension & Normal Reaction से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वे कभी cancel नहीं होते",
+        "निकाय के अंदर प्रत्येक internal action-reaction pair बराबर व् विपरीत होने के कारण net internal force शून्य होता है",
+        "केवल आधे cancel होते हैं",
+        "वे केवल external force के बराबर होते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Force, Friction, Weight, Tension & Normal Reaction के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "न्यूटन के तृतीय नियम अनुसार प्रत्येक internal force का एक बराबर व विपरीत जोड़ीदार (pair) होता है, जब पूरे निकाय पर विचार करते हैं, तो ये सभी pairs जोड़े में cancel हो जाते हैं और केवल net external force शेष रहता है, जो निकाय के कुल momentum को बदलता है।"
     }
   ]
 }

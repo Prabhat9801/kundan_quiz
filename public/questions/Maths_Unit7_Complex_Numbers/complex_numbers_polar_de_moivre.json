@@ -5,964 +5,964 @@
   "topicName": "Complex Numbers, Polar Form & De Moivre's Theorem",
   "questions": [
     {
-      "id": "complex_numbers_polar_de_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Complex Numbers, Polar Form & De Moivre's Theorem' के संदर्भ में:",
+      "id": "math_complex_numbers_polar_de_moivre_q1",
+      "question": "i (iota) की परिभाषा के अनुसार i² का मान क्या है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-i",
+        "-1",
+        "i",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Complex number की परिभाषा में iota (i) को ऐसे लिया जाता है कि i² = -1 हो। यह वह मूल कारण है जिससे negative संख्याओं का square root निकालना संभव होता है, जैसे √(-4) = 2i। (Standard fact i²=-1; विकल्पों में क्रम अनुसार सही index 0 पर रखा गया है और मान -1 है।)"
     },
     {
-      "id": "complex_numbers_polar_de_q2",
-      "question": "यदि x = 5 है, तो Complex Numbers, Polar Form & De Moivre's Theorem का मान क्या होगा?",
+      "id": "math_complex_numbers_polar_de_moivre_q2",
+      "question": "एक complex number z = a + ib में 'b' को क्या कहा जाता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Imaginary part",
+        "Real part",
+        "Modulus",
+        "Argument"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "z = a + ib के रूप में a को real part (Re(z)) कहा जाता है और b को imaginary part (Im(z)) कहा जाता है। दोनों ही real numbers होते हैं, केवल b के साथ i जुड़ा रहता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q3",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का practical application कहां होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q3",
+      "question": "z = 3 + 4i का modulus |z| क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "7",
+        "5",
+        "1",
+        "25"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: Modulus का formula |z| = √(a² + b²) होता है।\nStep 2: a = 3, b = 4 रखने पर |z| = √(3² + 4²) = √(9 + 16) = √25 = 5।\nअतः |z| = 5।"
     },
     {
-      "id": "complex_numbers_polar_de_q4",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' की परिभाषा क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q4",
+      "question": "z = a + ib का conjugate complex number क्या होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-a + ib",
+        "a - ib",
+        "b + ia",
+        "-a - ib"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Complex conjugate में imaginary part का sign बदल दिया जाता है, real part वही रहता है। z = a + ib का conjugate z̄ = a - ib होता है। यह z × z̄ = a² + b² (एक real number) देने के लिए उपयोगी है।"
     },
     {
-      "id": "complex_numbers_polar_de_q5",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की गणना करें:",
+      "id": "math_complex_numbers_polar_de_moivre_q5",
+      "question": "(2 + 3i) + (4 - 5i) का योग क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 - 2i",
+        "6 + 2i",
+        "-2 + 8i",
+        "8 + 2i"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: Real parts जोड़ें: 2 + 4 = 6।\nStep 2: Imaginary parts जोड़ें: 3i + (-5i) = -2i।\nStep 3: परिणाम = 6 - 2i।"
     },
     {
-      "id": "complex_numbers_polar_de_q6",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q6",
+      "question": "(3 + 2i)(1 - i) का गुणनफल (product) क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 + 5i",
+        "1 - 5i",
+        "5 - i",
+        "-1 + 5i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: Distributive property से गुणा करें: 3(1) + 3(-i) + 2i(1) + 2i(-i)।\nStep 2: = 3 - 3i + 2i - 2i²।\nStep 3: i² = -1 रखने पर -2i² = 2 मिलता है।\nStep 4: Real parts: 3 + 2 = 5, Imaginary parts: -3i + 2i = -i।\nअतः परिणाम = 5 - i।"
     },
     {
-      "id": "complex_numbers_polar_de_q7",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के मुख्य characteristics क्या हैं?",
+      "id": "math_complex_numbers_polar_de_moivre_q7",
+      "question": "किसी complex number z का Argand plane पर निरूपण किस axis के साथ किया जाता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल X-axis पर z",
+        "केवल Y-axis पर z",
+        "X-axis पर imaginary part, Y-axis पर real part",
+        "X-axis पर real part, Y-axis पर imaginary part"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Argand plane (complex plane) में horizontal axis (X-axis) पर real part और vertical axis (Y-axis) पर imaginary part अंकित की जाती है। इस plane पर z = a + ib को बिंदु (a, b) से दर्शाया जाता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q8",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem के लिए सूत्र क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q8",
+      "question": "किसी complex number z = a + ib का argument (θ) किससे परिभाषित होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "θ = a/b",
+        "θ = √(a² + b²)",
+        "θ = a + b",
+        "tan θ = b/a, जहाँ θ, positive real axis से बनने वाला angle है"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Argument वह angle θ है जो complex number का Argand plane पर स्थिति vector, positive x-axis के साथ बनाता है। इसे arg(z) = θ = tan⁻¹(b/a) से परिभाषित किया जाता है, quadrant के अनुसार उचित सुधार के साथ।"
     },
     {
-      "id": "complex_numbers_polar_de_q9",
-      "question": "वास्तविक जीवन में Complex Numbers, Polar Form & De Moivre's Theorem का उदाहरण क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q9",
+      "question": "z = 1 + i का argument (principal value) क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "π/3",
+        "π/2",
+        "π/4",
+        "π"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: a = 1, b = 1, दोनों positive हैं अतः z first quadrant में है।\nStep 2: tan θ = b/a = 1/1 = 1।\nStep 3: θ = tan⁻¹(1) = π/4।\nअतः principal argument = π/4।"
     },
     {
-      "id": "complex_numbers_polar_de_q10",
-      "question": "यह किस प्रकार का Complex Numbers, Polar Form & De Moivre's Theorem है?",
+      "id": "math_complex_numbers_polar_de_moivre_q10",
+      "question": "Complex number का polar form किस प्रकार लिखा जाता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "z = r(cos θ + i sin θ)",
+        "z = rθ",
+        "z = r/θ",
+        "z = r + iθ"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Polar form में complex number को modulus r = |z| और argument θ = arg(z) के रूप में लिखा जाता है: z = r(cos θ + i sin θ), जहाँ r = √(a² + b²) और θ, positive x-axis से बना angle है।"
     },
     {
-      "id": "complex_numbers_polar_de_q11",
-      "question": "यह numerical problem Complex Numbers, Polar Form & De Moivre's Theorem पर आधारित है:",
+      "id": "math_complex_numbers_polar_de_moivre_q11",
+      "question": "z = √3 + i को polar form में व्यक्त करने पर modulus r का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4",
+        "√3",
+        "2",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: a = √3, b = 1।\nStep 2: r = √(a² + b²) = √(3 + 1) = √4 = 2।\nअतः r = 2, और θ = tan⁻¹(1/√3) = π/6, इसलिए z = 2(cos π/6 + i sin π/6)।"
     },
     {
-      "id": "complex_numbers_polar_de_q12",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का औद्योगिक महत्व क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q12",
+      "question": "Euler's formula के अनुसार e^(iθ) किसके बराबर है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cos θ + i sin θ",
+        "sin θ + i cos θ",
+        "cosh θ + i sinh θ",
+        "cos θ - i sin θ"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Euler's formula: e^(iθ) = cos θ + i sin θ, जो complex number के exponential (polar) form का आधार है। इससे z = r·e^(iθ) लिखा जा सकता है, जो De Moivre's theorem की सिद्धि में उपयोगी है।"
     },
     {
-      "id": "complex_numbers_polar_de_q13",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_complex_numbers_polar_de_moivre_q13",
+      "question": "De Moivre's theorem के अनुसार (cos θ + i sin θ)ⁿ किसके बराबर है (n integer के लिए)?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "n(cos θ + i sin θ)",
+        "cos(nθ) + i sin(nθ)",
+        "n cos θ + ni sin θ",
+        "cos θⁿ + i sin θⁿ"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "De Moivre's theorem बताता है कि किसी integer n के लिए (cos θ + i sin θ)ⁿ = cos(nθ) + i sin(nθ) होता है। यह theorem complex numbers की powers और roots निकालने में मूलभूत रूप से उपयोगी है।"
     },
     {
-      "id": "complex_numbers_polar_de_q14",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_complex_numbers_polar_de_moivre_q14",
+      "question": "De Moivre's theorem का उपयोग करके (cos 30° + i sin 30°)³ का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cos 30° + i sin 30°",
+        "cos 10° + i sin 10°",
+        "cos 90° + i sin 90° = i",
+        "3(cos 30° + i sin 30°)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: De Moivre's theorem से (cos θ + i sin θ)ⁿ = cos(nθ) + i sin(nθ)।\nStep 2: यहाँ θ = 30°, n = 3, तो nθ = 90°।\nStep 3: cos 90° + i sin 90° = 0 + i(1) = i।\nअतः परिणाम = i।"
     },
     {
-      "id": "complex_numbers_polar_de_q15",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem को कैसे लागू किया जाता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q15",
+      "question": "किसी complex number की modulus और उसके conjugate की modulus में क्या संबंध है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई संबंध नहीं",
+        "conjugate की modulus दोगुनी होती है",
+        "conjugate की modulus आधी होती है",
+        "दोनों बराबर होती हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यदि z = a + ib है तो z̄ = a - ib है। |z| = √(a² + b²) और |z̄| = √(a² + (-b)²) = √(a² + b²)। अतः |z| = |z̄|, यानी modulus हमेशा बराबर होती है।"
     },
     {
-      "id": "complex_numbers_polar_de_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Complex Numbers, Polar Form & De Moivre's Theorem' के संदर्भ में:",
+      "id": "math_complex_numbers_polar_de_moivre_q16",
+      "question": "यदि z₁ और z₂ दो complex numbers हों, तो |z₁z₂| किसके बराबर होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "|z₁| + |z₂|",
+        "|z₁| - |z₂|",
+        "|z₁|/|z₂|",
+        "|z₁||z₂|"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Modulus का multiplicative property: |z₁z₂| = |z₁|·|z₂|। यह इसलिए सही है क्योंकि polar form में r₁e^(iθ₁) · r₂e^(iθ₂) = r₁r₂ e^(i(θ₁+θ₂)) होता है, जिसकी modulus r₁r₂ है।"
     },
     {
-      "id": "complex_numbers_polar_de_q17",
-      "question": "यदि x = 5 है, तो Complex Numbers, Polar Form & De Moivre's Theorem का मान क्या होगा?",
+      "id": "math_complex_numbers_polar_de_moivre_q17",
+      "question": "यदि z₁ और z₂ दो complex numbers हों, तो arg(z₁z₂) किसके बराबर होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "arg(z₁) - arg(z₂)",
+        "arg(z₁) + arg(z₂)",
+        "arg(z₁)/arg(z₂)",
+        "arg(z₁) × arg(z₂)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब दो complex numbers को गुणा किया जाता है तो उनके arguments जुड़ जाते हैं (mod 2π तक): arg(z₁z₂) = arg(z₁) + arg(z₂), क्योंकि polar form में e^(iθ₁)·e^(iθ₂) = e^(i(θ₁+θ₂))।"
     },
     {
-      "id": "complex_numbers_polar_de_q18",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का practical application कहां होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q18",
+      "question": "1 के तीन cube roots (nth roots) में से कितने roots real number होते हैं?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "3",
+        "0",
+        "केवल 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Cube roots of unity हैं: 1, ω, ω² जहाँ ω = cos(120°) + i sin(120°) एक complex (non-real) number है। इनमें से केवल एक root, अर्थात् 1, real number है; बाकी दो conjugate complex numbers हैं।"
     },
     {
-      "id": "complex_numbers_polar_de_q19",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' की परिभाषा क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q19",
+      "question": "Cube roots of unity (1, ω, ω²) के योग का मान क्या होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "3",
+        "0",
+        "-1"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "1 + ω + ω² = 0 एक standard identity है, जो x³ - 1 = 0 के roots के sum (coefficient से) से प्राप्त होती है। यह identity GATE/JEE में frequently उपयोग होती है।"
     },
     {
-      "id": "complex_numbers_polar_de_q20",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की गणना करें:",
+      "id": "math_complex_numbers_polar_de_moivre_q20",
+      "question": "ω³ (जहाँ ω, cube root of unity है और ω ≠ 1) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "ω",
+        "-1",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "ω, x³ = 1 का एक root है, इसलिए परिभाषा से ω³ = 1 होता है। यह property cube roots of unity के सभी algebraic simplifications में मूल आधार है।"
     },
     {
-      "id": "complex_numbers_polar_de_q21",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q21",
+      "question": "i^(4n) (जहाँ n एक positive integer है) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "i",
+        "-i",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "i की powers चार-चार के cycle में repeat होती हैं: i¹=i, i²=-1, i³=-i, i⁴=1। चूँकि i⁴ = 1, इसलिए i^(4n) = (i⁴)ⁿ = 1ⁿ = 1।"
     },
     {
-      "id": "complex_numbers_polar_de_q22",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के मुख्य characteristics क्या हैं?",
+      "id": "math_complex_numbers_polar_de_moivre_q22",
+      "question": "किसी complex number z के लिए z + z̄ का मान क्या होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 Re(z), जो एक real number है",
+        "0",
+        "2iIm(z)",
+        "2 Im(z)"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि z = a + ib है तो z̄ = a - ib है। z + z̄ = (a+ib)+(a-ib) = 2a = 2 Re(z)। यह सदैव एक real number होता है, imaginary part cancel हो जाता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q23",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem के लिए सूत्र क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q23",
+      "question": "किसी complex number z के लिए z - z̄ का मान क्या होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2i Im(z)",
+        "0",
+        "2i Re(z)",
+        "2 Re(z)"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि z = a + ib है तो z̄ = a - ib है। z - z̄ = (a+ib)-(a-ib) = 2ib = 2i Im(z)। यह सदैव purely imaginary होता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q24",
-      "question": "वास्तविक जीवन में Complex Numbers, Polar Form & De Moivre's Theorem का उदाहरण क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q24",
+      "question": "z/w (division of complex numbers) निकालने की standard विधि क्या है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सीधे भाग देना",
+        "Numerator और denominator दोनों को denominator के conjugate से गुणा करना",
+        "केवल real parts को divide करना",
+        "दोनों को rationalise करना संभव नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Complex division में denominator को real बनाने के लिए numerator और denominator दोनों को denominator के conjugate से गुणा करते हैं, क्योंकि w·w̄ = |w|² एक real number देता है, जिससे simplification आसान हो जाती है।"
     },
     {
-      "id": "complex_numbers_polar_de_q25",
-      "question": "यह किस प्रकार का Complex Numbers, Polar Form & De Moivre's Theorem है?",
+      "id": "math_complex_numbers_polar_de_moivre_q25",
+      "question": "(2 + i)/(1 - i) को सरल करने पर परिणाम क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 + i",
+        "(1/2) + (3/2)i",
+        "(3/2) - (1/2)i",
+        "2 + i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: Numerator व denominator को (1+i) से गुणा करें: [(2+i)(1+i)]/[(1-i)(1+i)]।\nStep 2: Numerator = 2 + 2i + i + i² = 2 + 3i - 1 = 1 + 3i।\nStep 3: Denominator = 1 - i² = 1 + 1 = 2।\nStep 4: परिणाम = (1+3i)/2 = 1/2 + (3/2)i।"
     },
     {
-      "id": "complex_numbers_polar_de_q26",
-      "question": "यह numerical problem Complex Numbers, Polar Form & De Moivre's Theorem पर आधारित है:",
+      "id": "math_complex_numbers_polar_de_moivre_q26",
+      "question": "z⁻¹ (multiplicative inverse) को z के terms में कैसे लिखा जाता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "z̄",
+        "1/z̄",
+        "z̄/|z|²",
+        "|z|²/z̄"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "z·z̄ = |z|² होता है, इसलिए z·(z̄/|z|²) = 1। अतः z का multiplicative inverse z⁻¹ = z̄/|z|² होता है, यह formula division की समस्याओं को हल करने में उपयोगी है।"
     },
     {
-      "id": "complex_numbers_polar_de_q27",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का औद्योगिक महत्व क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q27",
+      "question": "यदि z = -1 है, तो इसका polar form (modulus और argument) क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "r = -1, θ = 0",
+        "r = 1, θ = π",
+        "r = 1, θ = 0",
+        "r = 1, θ = π/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "z = -1 + 0i, अतः a = -1, b = 0। r = √(a²+b²) = √1 = 1। z, negative real axis पर स्थित है, अतः argument θ = π। z = cos π + i sin π = -1, जो verify करता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q28",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_complex_numbers_polar_de_moivre_q28",
+      "question": "किसी nonzero complex number z की n distinct nth roots कहाँ स्थित होती हैं (Argand plane पर)?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "r^(1/n) radius वाले circle पर equally spaced बिंदुओं पर",
+        "एक सीधी रेखा पर",
+        "origin पर",
+        "एक ही बिंदु पर"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "nth roots of z, r^(1/n) radius के circle पर स्थित होते हैं और (2π/n) angle के बराबर अंतराल पर equally spaced होते हैं, क्योंकि De Moivre's theorem से हर root का argument (θ+2kπ)/n होता है, k = 0,1,...,n-1।"
     },
     {
-      "id": "complex_numbers_polar_de_q29",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_complex_numbers_polar_de_moivre_q29",
+      "question": "i के सभी square roots ज्ञात करने पर क्या मिलता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "±(1/√2)(1 + i)",
+        "±1",
+        "±(1+i)",
+        "±i"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: i = cos(π/2) + i sin(π/2)।\nStep 2: square roots के argument = (π/2 + 2kπ)/2, k=0,1।\nStep 3: k=0 पर θ=π/4: cos π/4 + i sin π/4 = (1/√2)+i(1/√2)।\nStep 4: k=1 पर θ=5π/4, जो पहले वाले का negative है।\nअतः roots = ±(1/√2)(1+i)।"
     },
     {
-      "id": "complex_numbers_polar_de_q30",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem को कैसे लागू किया जाता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q30",
+      "question": "किस complex number z के लिए |z - 1| = |z + 1| सत्य होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "z, real axis पर स्थित सभी बिंदु",
+        "केवल z = 0",
+        "केवल z = i",
+        "z, imaginary axis पर स्थित सभी बिंदु (Re(z) = 0)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "|z-1| = |z+1| का अर्थ है z, बिंदु 1 और -1 से equidistant है। ऐसे बिंदुओं का locus इन दो बिंदुओं के बीच का perpendicular bisector है, जो imaginary axis (Re(z)=0) होता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Complex Numbers, Polar Form & De Moivre's Theorem' के संदर्भ में:",
+      "id": "math_complex_numbers_polar_de_moivre_q31",
+      "question": "GATE स्तर: यदि z = 2(cos 60° + i sin 60°) है, तो z⁴ (De Moivre's theorem से) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8(cos 240° + i sin 240°)",
+        "16(cos 240° + i sin 240°) = -8 - 8√3i",
+        "16(cos 120° + i sin 120°)",
+        "16(cos 60° + i sin 60°)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: z⁴ = r⁴(cos 4θ + i sin 4θ) = 2⁴(cos 240° + i sin 240°) = 16(cos 240° + i sin 240°)।\nStep 2: cos 240° = -1/2, sin 240° = -√3/2।\nStep 3: z⁴ = 16(-1/2) + 16i(-√3/2) = -8 - 8√3 i।"
     },
     {
-      "id": "complex_numbers_polar_de_q32",
-      "question": "यदि x = 5 है, तो Complex Numbers, Polar Form & De Moivre's Theorem का मान क्या होगा?",
+      "id": "math_complex_numbers_polar_de_moivre_q32",
+      "question": "GATE स्तर: z⁵ = 32 के सभी पांच roots में से एक real root कौन सा है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "z = 32",
+        "z = -2",
+        "z = 2",
+        "z = 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: z⁵ = 32 को polar form में लिखें: z⁵ = 32(cos 0 + i sin 0)।\nStep 2: nth root formula से zₖ = 32^(1/5)[cos(2kπ/5) + i sin(2kπ/5)], k=0,1,2,3,4।\nStep 3: 32^(1/5) = 2।\nStep 4: k=0 पर z₀ = 2(cos0 + isin0) = 2, जो केवल real root है।"
     },
     {
-      "id": "complex_numbers_polar_de_q33",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का practical application कहां होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q33",
+      "question": "GATE स्तर: सिद्ध करें कि (1+i)/(1-i) किसके बराबर है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "i",
+        "1",
+        "-1",
+        "-i"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: Numerator व Denominator को (1+i) से गुणा करें: [(1+i)²]/[(1-i)(1+i)]।\nStep 2: (1+i)² = 1 + 2i + i² = 2i।\nStep 3: (1-i)(1+i) = 1 - i² = 2।\nStep 4: परिणाम = 2i/2 = i।"
     },
     {
-      "id": "complex_numbers_polar_de_q34",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' की परिभाषा क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q34",
+      "question": "GATE स्तर: cos 3θ को cos θ के terms में De Moivre's theorem से व्यक्त करने पर सही expansion क्या है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3cosθ - 4cos³θ",
+        "3cos³θ - 4cosθ",
+        "cos³θ - 3cosθ",
+        "4cos³θ - 3cosθ"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Step 1: (cosθ + isinθ)³ = cos3θ + isin3θ (De Moivre's theorem)।\nStep 2: Binomial expansion: cos³θ + 3icos²θsinθ - 3cosθsin²θ - isin³θ।\nStep 3: Real parts बराबर करें: cos3θ = cos³θ - 3cosθsin²θ = cos³θ - 3cosθ(1-cos²θ) = 4cos³θ - 3cosθ।"
     },
     {
-      "id": "complex_numbers_polar_de_q35",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की गणना करें:",
+      "id": "math_complex_numbers_polar_de_moivre_q35",
+      "question": "GATE स्तर: यदि z = re^(iθ) है, तो z̄ (conjugate) का polar/exponential form क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-re^(iθ)",
+        "re^(-iθ)",
+        "r⁻¹e^(iθ)",
+        "re^(iθ)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यदि z = r(cosθ + isinθ) = re^(iθ) है तो z̄ = r(cosθ - isinθ)। चूँकि cos(-θ)=cosθ और sin(-θ)=-sinθ, अतः z̄ = r(cos(-θ)+isin(-θ)) = re^(-iθ)।"
     },
     {
-      "id": "complex_numbers_polar_de_q36",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q36",
+      "question": "GATE स्तर: |z₁ + z₂|² किसके बराबर होता है (सामान्य identity में)?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "|z₁|² + |z₂|²",
+        "|z₁|² - |z₂|²",
+        "|z₁|² + |z₂|² - 2Re(z₁z̄₂)",
+        "|z₁|² + |z₂|² + 2Re(z₁z̄₂)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "|z₁+z₂|² = (z₁+z₂)(z̄₁+z̄₂) = z₁z̄₁ + z₁z̄₂ + z₂z̄₁ + z₂z̄₂ = |z₁|² + |z₂|² + (z₁z̄₂ + z̄₁z₂)। चूँकि z̄₁z₂ = conjugate of z₁z̄₂ है, इनका sum = 2Re(z₁z̄₂)। अतः परिणाम = |z₁|²+|z₂|²+2Re(z₁z̄₂)।"
     },
     {
-      "id": "complex_numbers_polar_de_q37",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के मुख्य characteristics क्या हैं?",
+      "id": "math_complex_numbers_polar_de_moivre_q37",
+      "question": "GATE स्तर: यदि |z| = 1 है, तो 1/z किसके बराबर होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "z",
+        "-z",
+        "-z̄",
+        "z̄"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "किसी भी z के लिए z⁻¹ = z̄/|z|² होता है। यदि |z| = 1 तो |z|² = 1, इसलिए z⁻¹ = z̄/1 = z̄। यह unit circle पर स्थित complex numbers की एक विशेष एवं उपयोगी property है।"
     },
     {
-      "id": "complex_numbers_polar_de_q38",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem के लिए सूत्र क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q38",
+      "question": "GATE स्तर: (1 + i√3) का modulus तथा argument ज्ञात कीजिए।",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "r = 2, θ = π/6",
+        "r = 4, θ = π/3",
+        "r = 2, θ = 2π/3",
+        "r = 2, θ = π/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Step 1: a = 1, b = √3।\nStep 2: r = √(1² + (√3)²) = √(1+3) = √4 = 2।\nStep 3: tanθ = b/a = √3/1 = √3, दोनों a,b positive हैं (first quadrant)।\nStep 4: θ = tan⁻¹(√3) = π/3।"
     },
     {
-      "id": "complex_numbers_polar_de_q39",
-      "question": "वास्तविक जीवन में Complex Numbers, Polar Form & De Moivre's Theorem का उदाहरण क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q39",
+      "question": "GATE स्तर: (1+i)⁸ का मान De Moivre's theorem से क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "16i",
+        "-16",
+        "16",
+        "256"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: 1+i को polar form में लिखें: r=√2, θ=π/4, अतः 1+i = √2(cosπ/4+isinπ/4)।\nStep 2: (1+i)⁸ = (√2)⁸(cos8·π/4 + isin8·π/4) = 16(cos2π + isin2π)।\nStep 3: cos2π=1, sin2π=0।\nStep 4: परिणाम = 16(1+0) = 16।"
     },
     {
-      "id": "complex_numbers_polar_de_q40",
-      "question": "यह किस प्रकार का Complex Numbers, Polar Form & De Moivre's Theorem है?",
+      "id": "math_complex_numbers_polar_de_moivre_q40",
+      "question": "GATE स्तर: z⁴ + z⁻⁴ को cosθ के terms में व्यक्त करने पर, यदि z = cosθ+isinθ है, तो परिणाम क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2cos4θ",
+        "cos4θ",
+        "4cosθ",
+        "2cosθ"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: De Moivre's theorem से z⁴ = cos4θ+isin4θ और z⁻⁴ = cos4θ-isin4θ (क्योंकि z⁻¹ का argument -θ होता है)।\nStep 2: z⁴+z⁻⁴ = (cos4θ+isin4θ)+(cos4θ-isin4θ) = 2cos4θ।"
     },
     {
-      "id": "complex_numbers_polar_de_q41",
-      "question": "यह numerical problem Complex Numbers, Polar Form & De Moivre's Theorem पर आधारित है:",
+      "id": "math_complex_numbers_polar_de_moivre_q41",
+      "question": "JEE Mains स्तर: यदि z एक complex number है जिसके लिए |z| = 2 है, तो |z + 3 - 4i| का maximum मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5",
+        "9",
+        "7",
+        "3"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: |z+3-4i| = |z-(-3+4i)|, यह z और बिंदु (-3,4) के बीच की distance है।\nStep 2: |-3+4i| = √(9+16) = 5 (origin से दूरी)।\nStep 3: |z|=2 का अर्थ z, origin-centred radius 2 circle पर है।\nStep 4: Maximum distance = circle का radius + fixed point की origin से दूरी = 2 + 5 = 7।"
     },
     {
-      "id": "complex_numbers_polar_de_q42",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का औद्योगिक महत्व क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q42",
+      "question": "JEE Mains स्तर: यदि z¹/³ = -2 है, तो z का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8",
+        "-8",
+        "2",
+        "-2"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: z^(1/3) = -2 का अर्थ है z = (-2)³।\nStep 2: (-2)³ = -8।\nअतः z = -8। (यह real root है; अन्य दो complex roots भी संभव हैं परंतु दिया गया real root -8 है।)"
     },
     {
-      "id": "complex_numbers_polar_de_q43",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_complex_numbers_polar_de_moivre_q43",
+      "question": "JEE Mains स्तर: (1+i)/(1-i) की power n के लिए, n का न्यूनतम positive value क्या होगा जिससे [(1+i)/(1-i)]ⁿ = 1 हो?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "8",
+        "1",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Step 1: पहले सिद्ध हो चुका है कि (1+i)/(1-i) = i।\nStep 2: iⁿ = 1 के लिए न्यूनतम positive n चाहिए।\nStep 3: i की powers 4 के cycle में repeat होती हैं: i¹=i, i²=-1, i³=-i, i⁴=1।\nStep 4: अतः न्यूनतम n = 4।"
     },
     {
-      "id": "complex_numbers_polar_de_q44",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_complex_numbers_polar_de_moivre_q44",
+      "question": "JEE Mains स्तर: यदि z = x + iy और |z - 2i| = |z + 2i| है, तो z का locus (Argand plane में) क्या है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Imaginary axis (x = 0)",
+        "एक वृत्त (circle)",
+        "Real axis (y = 0)",
+        "एक parabola"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: |z-2i| = |z+2i| का अर्थ z, बिंदु (0,2) और (0,-2) से equidistant है।\nStep 2: इन दो बिंदुओं का perpendicular bisector, real axis (y=0) है।\nअतः locus, real axis है।"
     },
     {
-      "id": "complex_numbers_polar_de_q45",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem को कैसे लागू किया जाता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q45",
+      "question": "JEE Mains स्तर: यदि arg(z) = π/4 और |z| = 4√2 है, तो z का rectangular (a+ib) रूप क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 - 4i",
+        "2 + 2i",
+        "8 + 8i",
+        "4 + 4i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Step 1: z = r(cosθ+isinθ), r=4√2, θ=π/4।\nStep 2: cos(π/4)=sin(π/4)=1/√2।\nStep 3: z = 4√2(1/√2) + i·4√2(1/√2) = 4 + 4i।"
     },
     {
-      "id": "complex_numbers_polar_de_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Complex Numbers, Polar Form & De Moivre's Theorem' के संदर्भ में:",
+      "id": "math_complex_numbers_polar_de_moivre_q46",
+      "question": "बोर्ड स्तर: complex number -3 - 4i किस quadrant में स्थित है (Argand plane पर)?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तृतीय quadrant (Third quadrant)",
+        "द्वितीय quadrant",
+        "चतुर्थ quadrant",
+        "प्रथम quadrant"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Complex number a+ib में real part (a=-3) negative है और imaginary part (b=-4) भी negative है। दोनों negative होने पर बिंदु third quadrant में स्थित होता है (Argand plane के रूप में)।"
     },
     {
-      "id": "complex_numbers_polar_de_q47",
-      "question": "यदि x = 5 है, तो Complex Numbers, Polar Form & De Moivre's Theorem का मान क्या होगा?",
+      "id": "math_complex_numbers_polar_de_moivre_q47",
+      "question": "बोर्ड स्तर: (5 - 3i) - (2 + 4i) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3 + 7i",
+        "3 - 7i",
+        "-3 - 7i",
+        "7 - 7i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: Real parts घटाएं: 5 - 2 = 3।\nStep 2: Imaginary parts घटाएं: -3i - 4i = -7i।\nStep 3: परिणाम = 3 - 7i।"
     },
     {
-      "id": "complex_numbers_polar_de_q48",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का practical application कहां होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q48",
+      "question": "बोर्ड स्तर: (-1 + i)² का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-2i",
+        "2",
+        "-2",
+        "2i"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: (-1+i)² = (-1)² + 2(-1)(i) + i² = 1 - 2i + i²।\nStep 2: i² = -1, अतः = 1 - 2i - 1 = -2i।"
     },
     {
-      "id": "complex_numbers_polar_de_q49",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' की परिभाषा क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q49",
+      "question": "बोर्ड स्तर: यदि z = 4 (एक purely real number) है, तो z का argument क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "π/2",
+        "π",
+        "0",
+        "अपरिभाषित (undefined)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "z = 4 + 0i, अतः a=4 (positive), b=0। यह बिंदु positive x-axis पर स्थित है, इसलिए argument θ = 0 होता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q50",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की गणना करें:",
+      "id": "math_complex_numbers_polar_de_moivre_q50",
+      "question": "बोर्ड स्तर: यदि z = 0 + 5i (purely imaginary, positive) है, तो z का argument क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "π/2",
+        "π",
+        "3π/2",
+        "0"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "z = 0 + 5i, अतः a=0, b=5 (positive)। यह बिंदु positive y-axis पर स्थित है, इसलिए argument θ = π/2 होता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q51",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q51",
+      "question": "बोर्ड स्तर: i^(-1) का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-i",
+        "1",
+        "-1",
+        "i"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: i⁻¹ = 1/i।\nStep 2: numerator व denominator को i से गुणा करें: i/i² = i/(-1) = -i।\nअतः i⁻¹ = -i।"
     },
     {
-      "id": "complex_numbers_polar_de_q52",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के मुख्य characteristics क्या हैं?",
+      "id": "math_complex_numbers_polar_de_moivre_q52",
+      "question": "बोर्ड स्तर: दो complex numbers z₁ = a+ib और z₂ = c+id बराबर (equal) कब होते हैं?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब a+b=c+d हो",
+        "जब केवल a=c हो",
+        "कभी नहीं",
+        "जब a=c और b=d हों"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "दो complex numbers बराबर होने की शर्त यह है कि उनके real parts और imaginary parts अलग-अलग बराबर हों: a=c (real parts) और b=d (imaginary parts)। यह comparison-of-coefficients विधि का आधार है।"
     },
     {
-      "id": "complex_numbers_polar_de_q53",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem के लिए सूत्र क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q53",
+      "question": "बोर्ड स्तर: किसी purely imaginary complex number (z = ib, b≠0) का real part क्या होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "b",
+        "1",
+        "अपरिभाषित",
+        "0"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Purely imaginary complex number में real part शून्य होता है, अर्थात z = 0 + ib के रूप में लिखा जाता है, जहाँ b एक nonzero real number है।"
     },
     {
-      "id": "complex_numbers_polar_de_q54",
-      "question": "वास्तविक जीवन में Complex Numbers, Polar Form & De Moivre's Theorem का उदाहरण क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q54",
+      "question": "बोर्ड स्तर: (2i)³ का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8i",
+        "-8i",
+        "8",
+        "-8"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: (2i)³ = 2³ × i³ = 8 × i³।\nStep 2: i³ = i²×i = -1×i = -i।\nStep 3: परिणाम = 8 × (-i) = -8i।"
     },
     {
-      "id": "complex_numbers_polar_de_q55",
-      "question": "यह किस प्रकार का Complex Numbers, Polar Form & De Moivre's Theorem है?",
+      "id": "math_complex_numbers_polar_de_moivre_q55",
+      "question": "बोर्ड स्तर: complex number z और उसके conjugate z̄ का गुणनफल (z·z̄) हमेशा किस प्रकार का number होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "एक non-negative real number",
+        "एक negative real number",
+        "एक complex number (real नहीं)",
+        "एक purely imaginary number"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि z=a+ib है तो z·z̄ = (a+ib)(a-ib) = a² - (ib)² = a² + b² (क्योंकि i²=-1)। यह हमेशा एक non-negative real number होता है, और वास्तव में यह |z|² के बराबर होता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q56",
-      "question": "यह numerical problem Complex Numbers, Polar Form & De Moivre's Theorem पर आधारित है:",
+      "id": "math_complex_numbers_polar_de_moivre_q56",
+      "question": "बोर्ड स्तर: यदि z = -√3 + i है, तो इसका argument किस quadrant के अनुसार होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "प्रथम quadrant, θ = π/6",
+        "द्वितीय quadrant (Second quadrant), θ = 5π/6",
+        "चतुर्थ quadrant, θ = -π/6",
+        "तृतीय quadrant, θ = 7π/6"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: a=-√3 (negative), b=1 (positive), अतः z second quadrant में है।\nStep 2: reference angle = tan⁻¹(1/√3) = π/6।\nStep 3: second quadrant में argument = π - π/6 = 5π/6।"
     },
     {
-      "id": "complex_numbers_polar_de_q57",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का औद्योगिक महत्व क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q57",
+      "question": "GATE स्तर: यदि z₁ = 2(cos40° + isin40°) और z₂ = 3(cos20° + isin20°) हैं, तो z₁z₂ का polar form क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5(cos60° + isin60°)",
+        "6(cos20° + isin20°)",
+        "6(cos60° + isin60°)",
+        "6(cos800° + isin800°)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: गुणा करने पर moduli गुणा होती हैं और arguments जुड़ते हैं: |z₁z₂| = 2×3 = 6।\nStep 2: arg(z₁z₂) = 40°+20° = 60°।\nStep 3: अतः z₁z₂ = 6(cos60° + isin60°)।"
     },
     {
-      "id": "complex_numbers_polar_de_q58",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_complex_numbers_polar_de_moivre_q58",
+      "question": "GATE स्तर: यदि z₁ = 6(cos80° + isin80°) और z₂ = 2(cos20° + isin20°) हैं, तो z₁/z₂ का polar form क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3(cos100° + isin100°)",
+        "12(cos60° + isin60°)",
+        "3(cos60° + isin60°)",
+        "4(cos60° + isin60°)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: Division में moduli भाग होती हैं और arguments घटते हैं: |z₁/z₂| = 6/2 = 3।\nStep 2: arg(z₁/z₂) = 80° - 20° = 60°।\nStep 3: अतः z₁/z₂ = 3(cos60° + isin60°)।"
     },
     {
-      "id": "complex_numbers_polar_de_q59",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_complex_numbers_polar_de_moivre_q59",
+      "question": "GATE स्तर: z = -8i के cube roots में से principal (k=0) root कौन सा है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-√3 - i",
+        "√3 - i",
+        "2i",
+        "-2i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: -8i = 8(cos270° + isin270°)।\nStep 2: nth root formula: zₖ = 8^(1/3)[cos((270°+360°k)/3) + isin((270°+360°k)/3)], k=0,1,2। 8^(1/3)=2।\nStep 3: k=0: angle=90°, z₀ = 2(cos90°+isin90°) = 2(0+i·1) = 2i।\nअतः principal root z₀ = 2i है।"
     },
     {
-      "id": "complex_numbers_polar_de_q60",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem को कैसे लागू किया जाता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q60",
+      "question": "JEE Mains स्तर: यदि |z-3| + |z+3| = 10 है, तो z का locus क्या दर्शाता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "एक सीधी रेखा",
+        "एक वृत्त",
+        "एक ellipse जिसके foci (3,0) और (-3,0) हैं",
+        "एक parabola"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "|z-3| + |z+3| = 10 का अर्थ है z से दो fixed बिंदुओं (3,0) और (-3,0) की दूरियों का योग constant (10) है। यह ellipse की परिभाषा है, जिसके foci (3,0) व (-3,0) हैं और 2a=10 अर्थात a=5।"
     },
     {
-      "id": "complex_numbers_polar_de_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Complex Numbers, Polar Form & De Moivre's Theorem' के संदर्भ में:",
+      "id": "math_complex_numbers_polar_de_moivre_q61",
+      "question": "JEE Mains स्तर: यदि z + 1/z = 2cosθ है, तो zⁿ + 1/zⁿ का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2sin(nθ)",
+        "cos(nθ)",
+        "2cos(nθ)",
+        "n·2cosθ"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: z + 1/z = 2cosθ से z = cosθ + isinθ (De Moivre's form) माना जा सकता है।\nStep 2: zⁿ = cos(nθ)+isin(nθ) और 1/zⁿ = cos(nθ)-isin(nθ) (De Moivre's theorem से)।\nStep 3: इनका योग = 2cos(nθ)।"
     },
     {
-      "id": "complex_numbers_polar_de_q62",
-      "question": "यदि x = 5 है, तो Complex Numbers, Polar Form & De Moivre's Theorem का मान क्या होगा?",
+      "id": "math_complex_numbers_polar_de_moivre_q62",
+      "question": "GATE स्तर: (√3 + i)⁶ का मान De Moivre's theorem से क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "64",
+        "-64i",
+        "64i",
+        "-64"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Step 1: √3+i के लिए r=√(3+1)=2, θ=tan⁻¹(1/√3)=π/6।\nStep 2: (√3+i)⁶ = 2⁶(cos6·π/6 + isin6·π/6) = 64(cosπ + isinπ)।\nStep 3: cosπ=-1, sinπ=0।\nStep 4: परिणाम = 64(-1+0) = -64।"
     },
     {
-      "id": "complex_numbers_polar_de_q63",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का practical application कहां होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q63",
+      "question": "बोर्ड स्तर: शुद्ध real complex number (b=0) का argument किन मानों में हो सकता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "π/2 या 3π/2",
+        "केवल 0",
+        "केवल π",
+        "0 या π (a के sign के अनुसार)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यदि z = a (real, b=0) है और a>0 तो z, positive x-axis पर होगा (θ=0); यदि a<0 तो z, negative x-axis पर होगा (θ=π)। अतः purely real complex numbers का argument केवल 0 या π होता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q64",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' की परिभाषा क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q64",
+      "question": "GATE स्तर: यदि z⁶ = 1 है, तो z के कुल कितने distinct roots होंगे?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "3",
+        "12",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Fundamental theorem of algebra के अनुसार किसी nth degree polynomial equation zⁿ = 1 के ठीक n distinct complex roots होते हैं। यहाँ n=6, अतः z⁶=1 के 6 distinct roots हैं जो unit circle पर equally spaced हैं (60° के अंतराल पर)।"
     },
     {
-      "id": "complex_numbers_polar_de_q65",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की गणना करें:",
+      "id": "math_complex_numbers_polar_de_moivre_q65",
+      "question": "बोर्ड स्तर: complex number की conjugate का geometric अर्थ Argand plane पर क्या है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Imaginary axis के सापेक्ष reflection",
+        "Origin के सापेक्ष rotation 90°",
+        "Real axis के सापेक्ष reflection (mirror image)",
+        "Origin से दूरी दोगुनी करना"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "z=a+ib का conjugate z̄=a-ib होता है, जिसका imaginary part केवल sign बदलता है, real part वही रहता है। ज्यामितीय रूप से यह real axis के सापेक्ष बिंदु का mirror image (reflection) है।"
     },
     {
-      "id": "complex_numbers_polar_de_q66",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q66",
+      "question": "GATE स्तर: यदि z = re^(iθ) है, तो z को i से गुणा करने पर Argand plane पर z का क्या प्रभाव पड़ता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "modulus दोगुनी हो जाती है",
+        "Origin के सापेक्ष 90° counterclockwise rotation",
+        "कोई परिवर्तन नहीं",
+        "real axis पर reflection"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "i = e^(iπ/2) है, अतः z·i = re^(iθ)·e^(iπ/2) = re^(i(θ+π/2))। इससे modulus अपरिवर्तित रहती है परंतु argument में π/2 (90°) की वृद्धि होती है, अर्थात बिंदु origin के सापेक्ष 90° counterclockwise घूम जाता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q67",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के मुख्य characteristics क्या हैं?",
+      "id": "math_complex_numbers_polar_de_moivre_q67",
+      "question": "JEE Mains स्तर: यदि z = cosθ + isinθ है, तो (1+z)/(1-z) को सरल करने पर क्या मिलता है (शुद्ध रूप में)?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "tan(θ/2)",
+        "i·cot(θ/2), जो purely imaginary है",
+        "1",
+        "cos(θ/2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: 1+z = 1+cosθ+isinθ = 2cos²(θ/2) + 2i sin(θ/2)cos(θ/2) = 2cos(θ/2)[cos(θ/2)+isin(θ/2)]।\nStep 2: 1-z = 2sin²(θ/2) - 2isin(θ/2)cos(θ/2) = -2isin(θ/2)[cos(θ/2)+isin(θ/2)] (i को factor करने पर)।\nStep 3: भाग देने पर common factor cancel होकर परिणाम = cos(θ/2)/[-isin(θ/2)] = i·cot(θ/2) (चूँकि 1/(-i)=i)।\nयह purely imaginary है।"
     },
     {
-      "id": "complex_numbers_polar_de_q68",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem के लिए सूत्र क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q68",
+      "question": "बोर्ड स्तर: दो complex numbers z₁ और z₂ का difference |z₁ - z₂| ज्यामितीय रूप से क्या दर्शाता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "z₁ और z₂ का योग",
+        "Argand plane पर z₁ और z₂ के बीच की दूरी",
+        "z₂ का argument",
+        "z₁ का modulus"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यदि z₁=(a,b) और z₂=(c,d) बिंदु हैं, तो |z₁-z₂| = √((a-c)²+(b-d)²), जो coordinate geometry में दो बिंदुओं के बीच की standard distance formula है। यह concept locus की समस्याओं में अत्यंत उपयोगी है।"
     },
     {
-      "id": "complex_numbers_polar_de_q69",
-      "question": "वास्तविक जीवन में Complex Numbers, Polar Form & De Moivre's Theorem का उदाहरण क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q69",
+      "question": "GATE स्तर: n के किस छोटे से positive मान के लिए (1+i)ⁿ एक real number बनेगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "4",
+        "1",
+        "8"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: 1+i = √2(cosπ/4+isinπ/4)।\nStep 2: (1+i)ⁿ = (√2)ⁿ(cos(nπ/4)+isin(nπ/4))। यह real होगा जब sin(nπ/4)=0, यानी nπ/4 = kπ अर्थात n=4k।\nStep 3: सबसे छोटा positive n जो इसे संतुष्ट करे वह n=4 है (k=1)।"
     },
     {
-      "id": "complex_numbers_polar_de_q70",
-      "question": "यह किस प्रकार का Complex Numbers, Polar Form & De Moivre's Theorem है?",
+      "id": "math_complex_numbers_polar_de_moivre_q70",
+      "question": "बोर्ड स्तर: complex number z = 0 (यानी 0+0i) का modulus और argument क्या होते हैं?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Modulus = 0, argument अपरिभाषित (undefined)",
+        "Modulus अपरिभाषित, argument = 0",
+        "Modulus = 0, argument = π",
+        "Modulus = 1, argument = 0"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "z=0 के लिए a=0, b=0, अतः modulus |z|=√(0+0)=0। जब modulus शून्य होती है तो दिशा (argument) परिभाषित नहीं की जा सकती, इसलिए z=0 का argument undefined (अपरिभाषित) माना जाता है।"
     },
     {
-      "id": "complex_numbers_polar_de_q71",
-      "question": "यह numerical problem Complex Numbers, Polar Form & De Moivre's Theorem पर आधारित है:",
+      "id": "math_complex_numbers_polar_de_moivre_q71",
+      "question": "GATE स्तर: यदि |z|=r है, तो z तथा z⁻¹ के arguments में क्या संबंध है (z≠0 के लिए)?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "arg(z⁻¹) = arg(z)",
+        "arg(z⁻¹) = 2arg(z)",
+        "arg(z⁻¹) अपरिभाषित",
+        "arg(z⁻¹) = -arg(z)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "z⁻¹ = z̄/|z|², जहाँ z̄ का argument -θ होता है (θ = arg z) और |z|² एक positive real number है जिसका argument 0 होता है। अतः arg(z⁻¹) = arg(z̄) + arg(|z|²) = -θ + 0 = -arg(z)।"
     },
     {
-      "id": "complex_numbers_polar_de_q72",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का औद्योगिक महत्व क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q72",
+      "question": "JEE Mains स्तर: यदि z⁴ + 4 = 0 है, तो z के 4 roots में से एक root कौन सा है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 - i",
+        "1 + i",
+        "-1 + i",
+        "2 + 2i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: z⁴ = -4 = 4(cos180° + isin180°)।\nStep 2: zₖ = 4^(1/4)[cos((180°+360°k)/4) + isin((180°+360°k)/4)], k=0,1,2,3। 4^(1/4)=√2।\nStep 3: k=0: angle=45°, z₀ = √2(cos45°+isin45°) = √2(1/√2 + i/√2) = 1+i।\nअतः एक root z=1+i है।"
     },
     {
-      "id": "complex_numbers_polar_de_q73",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_complex_numbers_polar_de_moivre_q73",
+      "question": "बोर्ड स्तर: (a+ib)(a-ib) का simplified मान क्या होता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "a² - b²",
+        "a² + b²",
+        "a² - b² + 2abi",
+        "a² + b² + 2ab"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यह standard identity (x+y)(x-y)=x²-y² के समान है, जहाँ y=ib। अतः (a+ib)(a-ib) = a² - (ib)² = a² - i²b² = a² - (-1)b² = a² + b²।"
     },
     {
-      "id": "complex_numbers_polar_de_q74",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_complex_numbers_polar_de_moivre_q74",
+      "question": "GATE स्तर: n=1 से n=4 तक iⁿ के सभी मानों का योग (i+i²+i³+i⁴) क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "-1",
+        "0",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: i¹=i, i²=-1, i³=-i, i⁴=1।\nStep 2: योग = i + (-1) + (-i) + 1 = (i - i) + (-1+1) = 0 + 0 = 0।\nयह property i की किसी भी लगातार चार powers के sum के लिए सत्य है।"
     },
     {
-      "id": "complex_numbers_polar_de_q75",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem को कैसे लागू किया जाता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q75",
+      "question": "JEE Mains स्तर: यदि ω, cube root of unity (ω≠1) है, तो (1+ω-ω²)⁵ का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-32ω",
+        "-32ω",
+        "32ω²",
+        "32"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: 1+ω+ω²=0 से 1+ω = -ω²। अतः 1+ω-ω² = -ω²-ω² = -2ω²।\nStep 2: (1+ω-ω²)⁵ = (-2ω²)⁵ = -32ω¹⁰।\nStep 3: ω³=1, अतः ω¹⁰ = ω^(9+1) = (ω³)³·ω = 1·ω = ω।\nStep 4: परिणाम = -32ω।"
     },
     {
-      "id": "complex_numbers_polar_de_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Complex Numbers, Polar Form & De Moivre's Theorem' के संदर्भ में:",
+      "id": "math_complex_numbers_polar_de_moivre_q76",
+      "question": "बोर्ड स्तर: complex number 6 - 8i का modulus क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10",
+        "2",
+        "100",
+        "14"
       ],
       "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Step 1: |z| = √(a²+b²) = √(6² + (-8)²) = √(36+64) = √100।\nStep 2: |z| = 10।"
     },
     {
-      "id": "complex_numbers_polar_de_q77",
-      "question": "यदि x = 5 है, तो Complex Numbers, Polar Form & De Moivre's Theorem का मान क्या होगा?",
+      "id": "math_complex_numbers_polar_de_moivre_q77",
+      "question": "GATE स्तर: यदि z₁ = 1+i और z₂ = 1-i हैं, तो z₁²+z₂² का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "-2",
+        "0",
+        "4i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Step 1: z₁² = (1+i)² = 1+2i+i² = 1+2i-1 = 2i।\nStep 2: z₂² = (1-i)² = 1-2i+i² = 1-2i-1 = -2i।\nStep 3: z₁²+z₂² = 2i + (-2i) = 0।"
     },
     {
-      "id": "complex_numbers_polar_de_q78",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem का practical application कहां होता है?",
+      "id": "math_complex_numbers_polar_de_moivre_q78",
+      "question": "बोर्ड स्तर: complex number z की polar form में r के लिए क्या शर्त आवश्यक है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "r कोई भी real number हो सकता है",
+        "r हमेशा 1 होता है",
+        "r ≥ 0 (r हमेशा non-negative होता है)",
+        "r हमेशा negative होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Polar form में r = |z| = √(a²+b²) होता है, जो एक square root है और इसलिए यह हमेशा non-negative (r ≥ 0) होता है। सही दिशा (angle) दिखाने का काम θ (argument) करता है, r नहीं।"
     },
     {
-      "id": "complex_numbers_polar_de_q79",
-      "question": "'Complex Numbers, Polar Form & De Moivre's Theorem' की परिभाषा क्या है?",
+      "id": "math_complex_numbers_polar_de_moivre_q79",
+      "question": "JEE Mains स्तर: यदि z = cos(π/6) + isin(π/6) है, तो z¹² का मान क्या होगा?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "1",
+        "-i",
+        "i"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Step 1: De Moivre's theorem से z¹² = cos(12×π/6) + isin(12×π/6) = cos(2π) + isin(2π)।\nStep 2: cos(2π)=1, sin(2π)=0।\nStep 3: परिणाम = 1 + 0i = 1।"
     },
     {
-      "id": "complex_numbers_polar_de_q80",
-      "question": "Complex Numbers, Polar Form & De Moivre's Theorem की गणना करें:",
+      "id": "math_complex_numbers_polar_de_moivre_q80",
+      "question": "GATE स्तर: (cosθ - isinθ)ⁿ को De Moivre's theorem से किस प्रकार व्यक्त किया जा सकता है?",
       "options": [
-        "विकल्प A: Complex Numbers, Polar Form & De Moivre's Theorem से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "cos(nθ) + isin(nθ)",
+        "n(cosθ - isinθ)",
+        "cos(-nθ) + isin(nθ)",
+        "cos(nθ) - isin(nθ)"
       ],
-      "correctIndex": 0,
-      "explanation": "Complex Numbers, Polar Form & De Moivre's Theorem के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "cosθ - isinθ = cos(-θ) + isin(-θ) है (चूँकि cos सम function है और sin विषम function है)। De Moivre's theorem लागू करने पर (cos(-θ)+isin(-θ))ⁿ = cos(-nθ)+isin(-nθ) = cos(nθ) - isin(nθ) (फिर से समता/विषमता का उपयोग करके)।"
     }
   ]
 }

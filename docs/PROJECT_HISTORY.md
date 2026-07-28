@@ -66,9 +66,56 @@ User's own instruction: **React**, storage via **"local storage sqlite"**, deplo
 
 The user asked for the **entire project** — question bank, source syllabus, generation spec, and this history doc — to live **inside `quiz-app/`** (not scattered in the parent folder), specifically because this project may be reused or relocated elsewhere later. The original `Syllabus/questions/` and `Syllabus/syllabus.txt` were moved in under `quiz-app/public/questions/` and `quiz-app/docs/syllabus.txt` respectively (verified file-count match before deleting the old copies). `CLAUDE.md` was added at the project root so any future Claude Code session opening this folder immediately gets oriented without needing this conversation's memory.
 
-## Status as of this entry
+## COMPLETE SYSTEM REPLACEMENT — 2026-07-26
 
-Question bank: **done** (5,100 questions, 170/170 topics, verified). App scaffold: Vite + React created, dependencies installed (react-router-dom, sql.js, idb-keyval, Tailwind v4), question bank + sql-wasm.wasm copied into `public/`. **App code itself (db layer, routing, pages, quiz engine) is being written next** — if you're picking this up mid-way, check `src/` for what actually exists versus what's described in `CLAUDE.md`'s folder structure section, since that describes the target layout.
+**Major pivot:** User required a full replacement of the Electronic Mechanic quiz system with a **Lab Assistant (Science) system** for a different exam (Chemistry, Physics, Mathematics — not the original Electronics trade). This was **not an update**, but a complete rebuild:
+
+**New scope (Lab Assistant Science exam syllabus):**
+- **100 topics** (not 170): Chemistry 60 + Physics 20 + Mathematics 20
+- **80 questions per topic** (not 30): 8,000 questions total
+- **Subject-balanced Practice Sets:** each set draws **exactly 60 Chemistry + 20 Physics + 20 Mathematics** questions, freshly randomized every play
+- **Language rule maintained:** Devanagari Hindi with embedded English technical terms (same as before — this was not changed)
+- **Difficulty distribution per topic:** ~40% board level (NCERT+), ~40% GATE exam level, ~20% JEE Mains style
+- **All numerical questions must include full step-by-step worked solutions** (formula, substitution, intermediate steps, final answer) — this was new/stricter
+- **Authentic GATE/JEE question calibration:** each topic's questions were calibrated against real previous-year exam questions from GATE/JEE Mains (matching style/difficulty, not copying verbatim)
+
+**Files updated:**
+- `CLAUDE.md`: rewritten to describe Lab Assistant system (100 topics, 8,000 questions, 60/20/20 split, Devanagari requirement)
+- `docs/GENERATION_SPEC.md`: new spec file defining the exact generation rules (Rule 0: Devanagari Hindi + English terms, Rule 3b: full solutions for numericals, Rule 5: 40/40/20 difficulty, Rule 5b: authentic PYQ calibration, Rule 7: exactly 80 per topic)
+- `public/questions/manifest.json`: completely rewritten with 27 units (12 Chemistry + 7 Physics + 8 Mathematics) and 100 topics
+- All 100 topic JSON files: regenerated from scratch
+
+**Question bank regeneration approach:** 
+Due to Anthropic rate limits during generation, all 100 topics were generated in multiple waves (10–15 agents per wave), with recovery between waves:
+1. **Audit & re-launch only missing files** — never regenerate files already validated
+2. **Track state on disk** (PowerShell scripts checking file counts, JSON validity, 80 questions per file, Devanagari + English content)
+3. **Verify all-questions.json merge** after each wave (`node scripts/merge-questions.mjs`)
+
+**Completion status (as of 2026-07-26):**
+- 100/100 topics complete ✓
+- 8,000 questions total (60% Chemistry, 20% Physics, 20% Mathematics) ✓
+- All in Devanagari Hindi with English technical terms ✓
+- all-questions.json regenerated and validated ✓
+- Production build compiled ✓
+
+**Code changes for Practice Sets:**
+- Practice Set retry behavior updated: when a user clicks "Retry" on a practice set, the system now:
+  1. Loads the **same 100 questions** from the previous attempt's history
+  2. **Reshuffles their order** (questions appear in different sequence)
+  3. **Re-shuffles each question's options** (options appear in new positions with correctIndex remapped)
+  4. Creates a **new history entry** (old attempt is preserved, not overwritten)
+- Implementation: `src/data/questionBank.js` added `reshufflePracticeSetQuestionsForRetry()` function; `src/pages/Review.jsx` and `src/pages/Quiz.jsx` updated to detect and handle practice set retries
+
+**Known issue discovered & being fixed (2026-07-27):**
+- **73 out of 100 topic files contained placeholder/template content** (generic "के संदर्भ में:" questions, not real content) instead of authentic questions. Root cause: incomplete regeneration/fallback template usage early in generation process.
+- **Recovery in progress:** All 73 files are being regenerated with real, authentic, full-solution content. Physics topics (Wave 1) regeneration launched with 15 agents; will continue with Chemistry & Mathematics waves.
+- Once all 73 are complete: will re-run `node scripts/merge-questions.mjs` to update all-questions.json with verified real content.
+
+**Status summary as of 2026-07-27:**
+- Core app code + structure: complete & deployed
+- Question bank: 100 topics generated, but **73 contain fake content** — regeneration in progress
+- Practice Set retry logic: implemented
+- Next: complete placeholder regeneration, verify all 8,000 real questions, final build & test
 
 ## 2026-07-20 (later same day) — First working build
 

@@ -60,9 +60,14 @@ All questions were calibrated by web-searching authentic **GATE / JEE Mains prev
 
 **Question count logic:** every topic has exactly 80 questions, so max-available for any selection = `80 × number of selected topics`. No need to fetch files just to compute a max.
 
-**History:** every attempt (any mode) is saved to the sql.js database with a full snapshot (each question + user's answer + correct answer + explanation) plus a `retry_config_json` describing how to regenerate the same scope with fresh random questions. History is **read-only for review**; the **Retry** button re-runs the same mode/scope/question-count/timer but with a brand-new random draw (never replays the literal same questions) and creates a new history entry — old entries are never deleted by Retry.
+**History:** every attempt (any mode) is saved to the sql.js database with a full snapshot (each question + user's answer + correct answer + explanation) plus a `retry_config_json` describing how to regenerate the same scope with fresh random questions. History is **read-only for review**; the **Retry** button behavior differs by mode:
 
-**Question randomization at render time:** in addition to sampling which questions appear, each question's **option order is shuffled per-play** (with `correctIndex` remapped accordingly) so the same question doesn't always show its answer in the same position.
+- **For Topic/Unit/Multi-Unit/Custom:** re-runs the same mode/scope/question-count/timer but with a **brand-new random draw** (never replays the literal same questions) and creates a new history entry.
+- **For Practice Sets:** loads the **same 100 questions from the previous attempt** (preserving the exact set), but **reshuffles their order** (questions appear in different sequence) and **re-shuffles each question's options** (with correctIndex remapped). Creates a new history entry; old attempt is preserved.
+
+Old history entries are never deleted by Retry.
+
+**Question randomization at render time:** each question's **option order is shuffled per-play** (with `correctIndex` remapped accordingly) so the same question doesn't always show its answer in the same position. For Practice Set retries specifically, this reshuffling happens **in addition to** the sequence reordering, so even familiar questions feel fresh.
 
 ## Folder structure
 
@@ -89,6 +94,12 @@ quiz-app/
     pages/       # Home, Setup, Quiz, Review, History, PracticeSets
     components/  # Timer, shared UI bits
 ```
+
+## Current Known Issues
+
+**Resolved 2026-07-28:** All 100/100 topic files now contain real, authentic questions (previously 73/100 were placeholder/template content). Every topic verified for: valid JSON, exactly 80 questions, no placeholder/template patterns, and exact 20/20/20/20 `correctIndex` distribution. `all-questions.json` regenerated via `node scripts/merge-questions.mjs` (8,000 questions across 100 topics) and `npm run build` confirmed successful.
+
+No known content issues remain. If new topics are added or existing ones edited by hand or by an agent, re-run `node scripts/merge-questions.mjs` and re-verify the 20/20/20/20 `correctIndex` distribution before deploying.
 
 ## Maintenance expectation
 

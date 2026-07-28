@@ -5,964 +5,964 @@
   "topicName": "Le-Chatelier's Principle",
   "questions": [
     {
-      "id": "le_chateliers_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Le-Chatelier's Principle' के संदर्भ में:",
+      "id": "chem_le_chateliers_principle_q1",
+      "question": "Le-Chatelier's Principle का मुख्य कथन निम्नलिखित में से कौन सा है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सभी reversible reactions पूरी तरह products की ओर आगे बढ़ती हैं।",
+        "जब equilibrium system पर कोई stress लगाया जाता है, तो system उस stress को counteract करने के लिए shift करता है।",
+        "Equilibrium कभी shift नहीं होती, चाहे कोई भी बाहरी परिस्थिति बदले।",
+        "Equilibrium constant concentration बदलने पर हमेशा नया मान लेता है।"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Le-Chatelier's Principle का सही कथन यह है कि जब equilibrium system पर stress (concentration, pressure, temperature में परिवर्तन) लगाया जाता है, तो system अपनी स्थिति को shift करके इस stress को कम करने की कोशिश करता है। Option B गलत है क्योंकि reversible reactions दोनों दिशाओं में आगे-पीछे होती हैं। Option C गलत है क्योंकि equilibrium external stresses से shift होती है। Option D गलत है क्योंकि Kc/Kp केवल temperature पर depend करता है, concentration पर नहीं।"
     },
     {
-      "id": "le_chateliers_q2",
-      "question": "यदि x = 5 है, तो Le-Chatelier's Principle का मान क्या होगा?",
+      "id": "chem_le_chateliers_principle_q2",
+      "question": "N2 + 3H2 ⇌ 2NH3 + heat (exothermic) reaction में यदि temperature बढ़ाया जाए, तो equilibrium किस दिशा में shift होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दाईं ओर, NH3 की amount बढ़ेगी",
+        "बाईं ओर, NH3 की amount कम होगी",
+        "कोई shift नहीं होगी",
+        "Temperature का कोई सीधा प्रभाव नहीं होता equilibrium पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यह exothermic reaction है। Le-Chatelier के अनुसार, जब temperature बढ़ाई जाती है, तो system heat को absorb करने की कोशिश करता है, अर्थात् backward (endothermic) direction में shift होता है। इससे equilibrium बाईं ओर (reactants की ओर) चला जाता है और NH3 की amount घटती है। Option B गलत है क्योंकि exothermic है। Option C गलत है क्योंकि temperature हमेशा प्रभाव डालती है। Option D गलत है क्योंकि temperature का सबसे महत्वपूर्ण प्रभाव होता है।"
     },
     {
-      "id": "le_chateliers_q3",
-      "question": "Le-Chatelier's Principle का practical application कहां होता है?",
+      "id": "chem_le_chateliers_principle_q3",
+      "question": "2SO2 + O2 ⇌ 2SO3 reaction में O2 की concentration बढ़ाई जाए, तो equilibrium किस दिशा में shift होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दाईं ओर, SO3 की concentration बढ़ेगी",
+        "बाईं ओर, SO3 की concentration कम होगी",
+        "कोई shift नहीं होगी",
+        "Equilibrium constant दोगुना हो जाएगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब किसी reactant (O2) की concentration बढ़ाई जाती है, तो Le-Chatelier के अनुसार system forward direction में shift होता है ताकि excess reactant को consume किया जा सके। इससे equilibrium दाईं ओर shift होता है और SO3 की concentration बढ़ती है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि shift अवश्य होगी। Option D गलत है क्योंकि Kc तब तक constant रहता है जब तक temperature नहीं बदलती।"
     },
     {
-      "id": "le_chateliers_q4",
-      "question": "'Le-Chatelier's Principle' की परिभाषा क्या है?",
+      "id": "chem_le_chateliers_principle_q4",
+      "question": "Haber process (N2 + 3H2 ⇌ 2NH3, ΔH = -92 kJ/mol) में industrial scale पर NH3 की yield को maximize करने के लिए कौन सी conditions ideal हैं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature (600°C), low pressure, catalyst के बिना",
+        "High temperature (800°C), low pressure, बिना catalyst के",
+        "Room temperature (25°C), atmospheric pressure (1 atm), platinum catalyst",
+        "Low temperature (400-450°C), high pressure (150-300 atm), iron catalyst के साथ"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Haber process के लिए optimal conditions: (1) Low/moderate temperature - exothermic होने से, low temperature forward reaction को favor करता है (जबकि 400-450°C production speed के लिए compromise है)। (2) High pressure (150-300 atm) - 4 moles से 2 moles में shift (Δn = -2), तो pressure बढ़ाना forward shift करता है। (3) Iron catalyst - reaction rate को significantly increase करता है equilibrium position को बदले बिना। Option A high temperature से yield कम होगी। Option C room temperature से rate बहुत slow होगी। Option D सभी factors में unsuitable है।"
     },
     {
-      "id": "le_chateliers_q5",
-      "question": "Le-Chatelier's Principle की गणना करें:",
+      "id": "chem_le_chateliers_principle_q5",
+      "question": "PCl5 ⇌ PCl3 + Cl2 reaction (endothermic, Δn = +1) में sealed container में pressure बढ़ाया जाए, तो equilibrium किस दिशा में shift होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दाईं ओर, PCl3 की amount बढ़ेगी",
+        "कोई shift नहीं होगी",
+        "बाईं ओर, PCl5 बनेगा",
+        "Equilibrium constant double हो जाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "PCl5 decomposition में 1 mole से 2 moles बनते हैं (Δn = +1)। जब pressure बढ़ाया जाता है, तो Le-Chatelier के अनुसार equilibrium उस ओर shift होता है जहां total moles कम हों। यहां, left side (1 mole) right side (2 moles) से कम है। इसलिए equilibrium बाईं ओर shift होता है और PCl5 फिर से बनता है। Option A गलत है क्योंकि backward shift होता है। Option C गलत है क्योंकि shift अवश्य होगी। Option D गलत है क्योंकि Kp केवल temperature से बदलता है।"
     },
     {
-      "id": "le_chateliers_q6",
-      "question": "Le-Chatelier's Principle का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_le_chateliers_principle_q6",
+      "question": "Contact process में 2SO2 + O2 ⇌ 2SO3 (ΔH = -98 kJ/mol, Δn = -1)। SO3 का production industrial scale पर maximize करने के लिए कौन सी conditions ideal हैं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature (1000°C), low pressure (1 atm), बिना catalyst",
+        "Room temperature (25°C), atmospheric pressure (1 atm), passive conditions",
+        "Very low temperature (0°C), high pressure (10 atm), platinum catalyst",
+        "Moderate temperature (450°C), high pressure (2 atm), V2O5 catalyst"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Contact process के लिए optimal conditions: (1) Moderate temperature (450°C) - exothermic होने से low temperature chemical equilibrium को favor करता है, पर 450°C एक compromise है जहां rate अच्छा रहता है। (2) High pressure (2 atm typical) - 3 moles से 2 moles, तो pressure बढ़ाना forward shift करता है। (3) V2O5 catalyst - reaction को significantly speed up करता है। Option A high temperature से backward shift होगी। Option C very low temperature से reaction rate impractically slow होगी। Option D सभी factors में insufficient है।"
     },
     {
-      "id": "le_chateliers_q7",
-      "question": "'Le-Chatelier's Principle' के मुख्य characteristics क्या हैं?",
+      "id": "chem_le_chateliers_principle_q7",
+      "question": "यदि किसी reaction A + B ⇌ C में product C को continuously remove किया जाए (जैसे precipitation या extraction), तो equilibrium पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium backward shift होगा, A और B की concentration बढ़ेगी",
+        "Equilibrium forward shift होगा, ज्यादा C बनेगा",
+        "कोई shift नहीं होगी, equilibrium maintain रहेगी",
+        "Backward reaction की rate increase होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब product C को continuously remove किया जाता है, तो reaction quotient Q decrease हो जाता है। Q < Kc जब होता है, forward reaction होती है। इसलिए equilibrium forward shift होता है और ज्यादा C बनता है। यह principle industrial processes में बहुत use होता है (जैसे Ostwald's process में)। Option A गलत है क्योंकि forward shift होगा। Option C गलत है क्योंकि shift अवश्य होगी। Option D गलत है क्योंकि forward reaction की rate increase होगी।"
     },
     {
-      "id": "le_chateliers_q8",
-      "question": "Le-Chatelier's Principle के लिए सूत्र क्या है?",
+      "id": "chem_le_chateliers_principle_q8",
+      "question": "2NO2(g, brown) ⇌ N2O4(g, colorless) reaction (exothermic, ΔH = -57.2 kJ/mol) में यदि system को ठंडा किया जाए, तो color intensity पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Color intensity बढ़ेगी (brown अधिक गहरा होगा)",
+        "Color same रहेगी",
+        "Color intensity कम होगी (colorless की ओर shift होगी)",
+        "Color completely colorless हो जाएगी तब भी reaction continue होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह exothermic reaction है। जब temperature decrease होती है, तो Le-Chatelier के अनुसार equilibrium उस ओर shift होता है जो exothermic है, अर्थात् forward direction (N2O4 formation)। N2O4 colorless है, NO2 brown है। तो temperature कम करने पर brown color कम हो जाती है। Option A गलत है क्योंकि backward shift होगी (cooling में)। Option C गलत है क्योंकि shift होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q9",
-      "question": "वास्तविक जीवन में Le-Chatelier's Principle का उदाहरण क्या है?",
+      "id": "chem_le_chateliers_principle_q9",
+      "question": "CaCO3(s) ⇌ CaO(s) + CO2(g) reaction (endothermic, ΔH = +178 kJ/mol) में यदि CO2 gas को continuously remove किया जाए, तो decomposition की rate पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Decomposition rate faster होगी, ज्यादा CO2 release होगी",
+        "Decomposition rate slow हो जाएगी",
+        "Decomposition rate same रहेगी",
+        "Decomposition reaction completely stop हो जाएगी"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब CO2 (product) को remove किया जाता है, तो equilibrium condition disturb होती है। Le-Chatelier के अनुसार, system अधिक CO2 बनाने के लिए forward direction में shift करता है। इसलिए CaCO3 का decomposition accelerate होता है। यह principle industrial limestone calcination में use होता है। Option A गलत है क्योंकि decomposition accelerate होता है। Option C गलत है क्योंकि rate बदलेगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q10",
-      "question": "यह किस प्रकार का Le-Chatelier's Principle है?",
+      "id": "chem_le_chateliers_principle_q10",
+      "question": "यदि inert gas (जैसे He) को equilibrium system में constant volume पर add किया जाए, तो equilibrium पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा क्योंकि total pressure बढ़ेगा",
+        "Equilibrium backward shift होगा",
+        "कोई shift नहीं होगी क्योंकि reactant और product concentrations unchanged रहते हैं",
+        "Equilibrium constant नया calculate होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब inert gas को constant volume पर add किया जाता है, तो सभी reactants और products के partial pressures same रहते हैं। इसलिए उनकी concentrations भी unchanged रहती हैं। Equilibrium expression में कोई change नहीं होता, तो equilibrium पर कोई shift नहीं होती। यह एक महत्वपूर्ण concept है - inert gas केवल तभी effect डालता है जब volume change हो। Options A और B गलत हैं क्योंकि concentrations constant हैं। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q11",
-      "question": "यह numerical problem Le-Chatelier's Principle पर आधारित है:",
+      "id": "chem_le_chateliers_principle_q11",
+      "question": "2A(g) ⇌ B(g) + C(g), Kc = 2 M में [A] की initial concentration को quadruple किया जाए, तो equilibrium constant पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kc का value same रहेगा, केवल equilibrium shift होगी",
+        "Kc का value 4 गुना बढ़ जाएगा",
+        "Kc का value half हो जाएगा",
+        "Kc का value completely नया calculate होगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Equilibrium constant Kc केवल temperature पर depend करता है, concentration पर नहीं। यह एक fundamental principle है। जब किसी reactant की concentration बदली जाती है, तो equilibrium अवश्य shift होगा (Q बदलेगा), पर Kc का value same रहेगा। यह concept Le-Chatelier's principle से अलग है। Options A, C, D गलत हैं क्योंकि Kc केवल temperature से बदलता है।"
     },
     {
-      "id": "le_chateliers_q12",
-      "question": "Le-Chatelier's Principle का औद्योगिक महत्व क्या है?",
+      "id": "chem_le_chateliers_principle_q12",
+      "question": "CO(g) + H2O(g) ⇌ CO2(g) + H2(g) (Water gas shift reaction, Δn = 0) में यदि system को compression दिया जाए (volume decrease करके), तो equilibrium किस direction में जाएगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Left की ओर क्योंकि pressure बढ़ेगा",
+        "Right की ओर क्योंकि production increase होगा",
+        "कोई shift नहीं होगी क्योंकि Δn = 0 है (equal moles दोनों sides में)",
+        "Equilibrium constant change होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Water gas shift reaction में, left side में 2 moles gas (CO + H2O) हैं, right side में भी 2 moles gas (CO2 + H2) हैं। Δn = 0 (net moles change = 0)। जब pressure बढ़ाया जाता है (volume decrease से), तो equilibrium उस ओर shift करने की कोशिश करेगा जहां moles कम हों। पर यहां दोनों sides में equal moles हैं, तो pressure change का कोई effect नहीं होता। इसलिए no shift होगी। Options A, B गलत हैं क्योंकि Δn = 0। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q13",
-      "question": "'Le-Chatelier's Principle' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_le_chateliers_principle_q13",
+      "question": "N2O4(g, colorless) ⇌ 2NO2(g, brown) reaction को different temperatures पर study किया जाए: 25°C पर K1 = 0.1 M, 50°C पर K2 = 0.25 M। यह कौन सा साझा reaction type दर्शाता है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Exothermic reaction (temperature increase से backward shift होती है, K घटना चाहिए)",
+        "Endothermic reaction (temperature increase से forward shift होती है, K बढ़ना चाहिए)",
+        "Thermoneutral reaction (ΔH = 0, K temperature-independent होना चाहिए)",
+        "Reaction type determine नहीं कर सकते बिना pressure data के"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Observed: K increase हुआ जब temperature बढ़ा (0.1 से 0.25)। Van't Hoff equation के अनुसार, endothermic reactions में K बढ़ता है temperature बढ़ने पर। इसलिए यह reaction endothermic है (ΔH > 0)। Option A गलत है क्योंकि K increase हुआ। Option C गलत है क्योंकि K बदला। Option D गलत है क्योंकि K change से हम reaction type determine कर सकते हैं।"
     },
     {
-      "id": "le_chateliers_q14",
-      "question": "Le-Chatelier's Principle की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_le_chateliers_principle_q14",
+      "question": "PCl5 decomposition equilibrium में 1 mole PCl5 को different sized containers में रखा जाए (same temperature पर), तो decomposition का percentage किसमें ज्यादा होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Container material पर depend करता है",
+        "छोटे container में (higher pressure)",
+        "दोनों में same decomposition percentage होगा",
+        "बड़े container में (lower pressure)"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "PCl5 decomposition एक endothermic reaction है जिसमें 1 mole से 2 moles बनते हैं (Δn = +1)। जब container बड़ा हो, तो pressure कम होगा। Low pressure पर equilibrium उस ओर shift करता है जहां moles बढ़ जाएं, अर्थात् forward direction। बड़े container में lower pressure होने से decomposition का percentage बढ़ जाता है। Option B गलत है क्योंकि higher pressure backward shift करेगा। Option C गलत है क्योंकि volume effect होगा। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q15",
-      "question": "Le-Chatelier's Principle को कैसे लागू किया जाता है?",
+      "id": "chem_le_chateliers_principle_q15",
+      "question": "SO2 + ½O2 ⇌ SO3 equilibrium में अगर oxygen gas की excess दी जाए (while keeping other conditions fixed), तो SO3 की concentration पर क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "SO3 की concentration decrease होगी क्योंकि excess से backward shift होगी",
+        "SO3 की concentration same रहेगी क्योंकि inert gas add हुआ है",
+        "SO3 की concentration increase होगी क्योंकि equilibrium forward shift होगी",
+        "SO3 की concentration change नहीं होगी क्योंकि SO2 भी बदलेगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब O2 (एक reactant) की excess दी जाती है, तो Le-Chatelier के अनुसार equilibrium forward direction में shift होता है। Forward shift के साथ, SO2 की concentration decrease होगी और SO3 की concentration increase होगी। यह Contact process में होता है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि O2 add हुआ है, inert gas नहीं। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Le-Chatelier's Principle' के संदर्भ में:",
+      "id": "chem_le_chateliers_principle_q16",
+      "question": "यदि A(aq) + B(aq) ⇌ C(aq) reaction में solution को dilute किया जाए (volume दोगुना करके), तो equilibrium shift किस ओर होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Left की ओर क्योंकि concentration decrease से backward reaction dominate होता है",
+        "कोई shift नहीं होगी क्योंकि Q/Kc ratio same रहता है",
+        "Right की ओर क्योंकि dilution forward reaction को favor करता है",
+        "Direction predict नहीं कर सकते बिना exact numbers के"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Dilution एक stress है। जब solution को dilute किया जाता है (volume बढ़ता है), सभी concentrations decrease होती हैं। Forward reaction rate (जो multiple particles के collision पर depend करता है) अधिक decrease होता है than backward reaction rate। Net effect यह है कि equilibrium forward shift करता है (Q < Kc हो जाता है)। यह less common effect है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि Q/Kc ratio change होता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q17",
-      "question": "यदि x = 5 है, तो Le-Chatelier's Principle का मान क्या होगा?",
+      "id": "chem_le_chateliers_principle_q17",
+      "question": "FeO + H2 ⇌ Fe + H2O (ΔH = -11 kJ/mol, exothermic) में Fe की yield को maximize करने के लिए कौन सी strategy सबसे effective है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Low temperature, H2O vapor को continuously remove करना",
+        "High temperature (1000°C), low H2 pressure",
+        "Moderate temperature, excess H2 supply के साथ",
+        "Very high pressure, room temperature"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Fe yield को maximize करने के लिए: (1) Low temperature - exothermic होने से, low temperature forward reaction को favor करता है। (2) H2O removal - product को remove करके forward shift को maintain करता है। यह सबसे effective strategy है क्योंकि यह दोनों Le-Chatelier principles को use करता है। Option A गलत है क्योंकि high temperature backward shift करेगा। Option C moderate है पर H2O removal नहीं किया। Option D high pressure से कोई special benefit नहीं (Δn = 0)।"
     },
     {
-      "id": "le_chateliers_q18",
-      "question": "Le-Chatelier's Principle का practical application कहां होता है?",
+      "id": "chem_le_chateliers_principle_q18",
+      "question": "N2O4(g) ⇌ 2NO2(g) reaction में यदि total pressure को constant रखते हुए container का volume बढ़ाया जाए (inert gas add करके), तो equilibrium किस direction में shift होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई shift नहीं होगी क्योंकि partial pressures unchanged रहते हैं",
+        "Right की ओर, NO2 बनेगा",
+        "Left की ओर, N2O4 बनेगा",
+        "Shift direction predict नहीं कर सकते"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि total pressure constant रहना है और volume बढ़ता है, तो inert gas add करना पड़ेगा। Inert gas add करने से (constant total pressure, volume increase) सभी partial pressures same रहते हैं (ideal gas mixture में)। इसलिए concentrations unchanged रहती हैं। Equilibrium पर कोई shift नहीं होती। Option A, B गलत हैं क्योंकि concentrations constant हैं। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q19",
-      "question": "'Le-Chatelier's Principle' की परिभाषा क्या है?",
+      "id": "chem_le_chateliers_principle_q19",
+      "question": "यदि किसी exothermic reaction A ⇌ B में temperature को 300 K से 400 K तक बढ़ाया जाए, तो Kc पर क्या प्रभाव होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kc का value 1.33 गुना बढ़ जाएगा (300/400 ratio से)",
+        "Kc का value unpredictably change होगा",
+        "Kc का value same रहेगा क्योंकि stoichiometry unchanged है",
+        "Kc का value decrease होगा क्योंकि temperature increase से backward shift होती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Exothermic reaction में, जब temperature increase होती है, तो van't Hoff equation के अनुसार Kc का value decrease होता है। Temperature बढ़ने पर equilibrium backward shift करता है (exothermic होने से)। यह general principle है सभी exothermic reactions के लिए। Option A गलत है क्योंकि simple temperature ratio से Kc change predict नहीं कर सकते। Option C गलत है क्योंकि Kc बदलता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q20",
-      "question": "Le-Chatelier's Principle की गणना करें:",
+      "id": "chem_le_chateliers_principle_q20",
+      "question": "Haber process और Contact process दोनों industrial में कौन सी common strategy use करते हैं yield maximize करने के लिए?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature (1000°C), low pressure, बिना catalyst",
+        "अलग-अलग processes के लिए अलग strategies",
+        "Room temperature, atmospheric pressure, passive conditions",
+        "Low/moderate temperature, high pressure, catalyst, continuous product removal"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Haber (exothermic, Δn = -2) और Contact (exothermic, Δn = -1) दोनों processes के लिए identical strategy सबसे effective है: (1) Low/moderate temperature - exothermic होने से। (2) High pressure - moles reduce होने से। (3) Catalyst - rate increase। (4) Product removal - continuous shift करना। यह दोनों processes में modern industrial practice है। Option B सभी factors को cover करता है।"
     },
     {
-      "id": "le_chateliers_q21",
-      "question": "Le-Chatelier's Principle का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_le_chateliers_principle_q21",
+      "question": "PCl5(g) ⇌ PCl3(g) + Cl2(g) में यदि mixture को semipermeable membrane से divide किया जाए जो केवल Cl2 को pass करता है, तो समय के साथ क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों sides पर same equilibrium establish होगा",
+        "Equilibrium constant नया calculate होगा",
+        "कोई change नहीं होगा क्योंकि system closed है",
+        "Cl2 एक side में accumulate होगा, PCl5 दूसरे में"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Semipermeable membrane जो केवल Cl2 को pass करता है: (1) Cl2 एक side से दूसरे side में जा सकता है। (2) PCl5 और PCl3 पार नहीं कर सकते। (3) Continuous transport से Cl2 एक side में accumulate होता है। (4) PCl5 दूसरे side में रह जाता है। यह एक one-way transport situation है। Option A गलत है क्योंकि same equilibrium establish नहीं होगा। Option C गलत है क्योंकि transport होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q22",
-      "question": "'Le-Chatelier's Principle' के मुख्य characteristics क्या हैं?",
+      "id": "chem_le_chateliers_principle_q22",
+      "question": "किसी reaction में Q = 2 Kc, तो equilibrium किस direction में shift होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Backward reaction की ओर जब तक Q = Kc नहीं",
+        "Forward reaction की ओर जब तक Q = Kc नहीं",
+        "Equilibrium पर है, कोई shift नहीं",
+        "Direction predict नहीं कर सकते"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब Q > Kc (2 Kc > Kc), तो backward reaction होती है। Backward reaction से Q घटता है जब तक Q = Kc नहीं हो जाता। यह reaction quotient concept का direct application है। Option A गलत है क्योंकि Q > Kc। Option C गलत है क्योंकि Q ≠ Kc। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q23",
-      "question": "Le-Chatelier's Principle के लिए सूत्र क्या है?",
+      "id": "chem_le_chateliers_principle_q23",
+      "question": "यदि catalyst को equilibrium system में add किया जाए जो forward और backward दोनों reactions की rate को equally accelerate करता है, तो equilibrium position पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा क्योंकि forward reaction faster होगा",
+        "Equilibrium backward shift होगा",
+        "Equilibrium completely reverse हो जाएगा",
+        "Equilibrium position unchanged रहेगा, बस equilibrium को reach करने का time कम होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Catalyst एक fundamental principle है - यह forward और backward दोनों reactions की rate को equally increase करता है। Catalyst equilibrium position को नहीं बदलता, बस equilibrium को reach करने का time कम करता है। यह industrial processes (Haber, Contact, Ostwald) में महत्वपूर्ण है जहां catalyst production rate को बेहतर बनाता है। Option A, B गलत हैं क्योंकि equilibrium position unchanged रहता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q24",
-      "question": "वास्तविक जीवन में Le-Chatelier's Principle का उदाहरण क्या है?",
+      "id": "chem_le_chateliers_principle_q24",
+      "question": "2A(g) + B(g) ⇌ 2C(g) reaction में यदि केवल 'B' को continuously remove किया जाए, तो equilibrium पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium backward shift होगा क्योंकि B remove हुआ है",
+        "Equilibrium constant change होगा",
+        "कोई effect नहीं होगा क्योंकि B एक reactant है",
+        "Equilibrium forward shift होगा क्योंकि system अधिक products बनाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब B (एक reactant) को continuously remove किया जाता है, तो [B] decrease होता है। यह Q को decrease करता है। Q < Kc होने पर forward reaction होती है। Forward reaction से अधिक C बनता है (और अधिक B भी बनता है, जो तुरंत remove होता है)। Option A गलत है क्योंकि reactant remove होने से forward shift होता है। Option C गलत है क्योंकि effect अवश्य होगा। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q25",
-      "question": "यह किस प्रकार का Le-Chatelier's Principle है?",
+      "id": "chem_le_chateliers_principle_q25",
+      "question": "CaCO3(s) ⇌ CaO(s) + CO2(g) heterogeneous equilibrium में CaO की solid amount को double किया जाए, तो equilibrium पर effect होगा या नहीं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई effect नहीं होगा क्योंकि solids की thermodynamic activity = 1",
+        "Equilibrium backward shift होगा",
+        "Equilibrium forward shift होगा क्योंकि CaO solid increased है",
+        "Equilibrium constant increase होगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Heterogeneous equilibrium में, solids की thermodynamic activity = 1 होती है (definition से)। Solids की amount किसी भी amount में हो सकता है - activity same रहता है। इसलिए equilibrium expression में solids contribute नहीं करते। CaO amount बदलने से equilibrium पर कोई effect नहीं होता। Option A, B गलत हैं। Option D गलत है क्योंकि K activity पर depend करता है, amount पर नहीं।"
     },
     {
-      "id": "le_chateliers_q26",
-      "question": "यह numerical problem Le-Chatelier's Principle पर आधारित है:",
+      "id": "chem_le_chateliers_principle_q26",
+      "question": "NH3 synthesis में यदि ammonia को liquid nitrogen से continuously cool करके अलग किया जाए, तो अगले cycle में NH3 production पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NH3 production decrease होगी क्योंकि temperature low है",
+        "NH3 production increase होगी क्योंकि equilibrium forward shift होगी",
+        "NH3 production same रहेगी क्योंकि catalyst present है",
+        "Production predict नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "NH3 को continuously remove करने से equilibrium forward shift होता है। यह Haber process में industrial technique है - liquid ammonia को condense करना और अलग करना। Forward shift से N2 और H2 अधिक consume होते हैं, और अधिक NH3 बनता है। यह technique yield को significantly improve करता है। Option A गलत है क्योंकि forward shift की benefit है। Option C गलत है क्योंकि production बेहतर होगा। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q27",
-      "question": "Le-Chatelier's Principle का औद्योगिक महत्व क्या है?",
+      "id": "chem_le_chateliers_principle_q27",
+      "question": "SO2(g) + NO2(g) ⇌ SO3(g) + NO(g) reaction में constant volume container में inert gas को add किया जाए (total pressure constant करते हुए volume increase करके), तो Q पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Q significantly increase होगा",
+        "Q decrease होगा",
+        "Q same रहेगा क्योंकि individual concentrations unchanged हैं",
+        "Q completely unpredictable change होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Inert gas add करने से (constant volume में), सभी reactants और products के concentrations unchanged रहती हैं (क्योंकि inert gas उनके amounts को change नहीं करता)। Q = [SO3][NO] / [SO2][NO2] expression में सभी concentrations same हैं। इसलिए Q unchanged रहता है। यह concept important है - inert gas constant volume पर effect नहीं डालता। Option A, B गलत हैं। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q28",
-      "question": "'Le-Chatelier's Principle' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_le_chateliers_principle_q28",
+      "question": "यदि equilibrium mixture को barrier से perfectly divide किया जाए (barrier permeable नहीं है), तो दोनों sides पर क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों sides पर same equilibrium maintain रहेगा (proportionally identical)",
+        "एक side में forward, दूसरे में backward shift होगी",
+        "दोनों sides पर independent separate equilibrium establish होंगे",
+        "Equilibrium constant दोनों sides पर अलग होगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Barrier से divide करने पर दोनों sides में initially identical conditions होते हैं (same composition, T, P)। Same conditions में same equilibrium maintain होती है। दोनों sides proportionally identical equilibrium establish करते हैं। Option A technically सही है लेकिन 'separate' misleading है - वे actually 'same proportionally' होते हैं। Option B गलत है क्योंकि conditions identical हैं। Option D गलत है क्योंकि K same रहता है।"
     },
     {
-      "id": "le_chateliers_q29",
-      "question": "Le-Chatelier's Principle की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_le_chateliers_principle_q29",
+      "question": "N2(g) + O2(g) ⇌ 2NO(g) reaction (Δn = 0, Kc = 10^-30) में pressure को 100× बढ़ाया जाए, तो NO yield पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NO yield 100× बढ़ेगी क्योंकि pressure high है",
+        "NO yield same रहेगी क्योंकि Δn = 0",
+        "NO yield slightly decrease होगी क्योंकि high pressure से backward shift होगी",
+        "NO yield completely unpredictable है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Δn = 0 (2 moles से 2 moles, equal moles दोनों sides में)। जब pressure बढ़ाया जाता है, equilibrium उस ओर shift करने की कोशिश करेगा जहां moles कम हों। पर दोनों sides में equal moles हैं, तो pressure change का कोई effect नहीं होता। NO yield same रहेगी। यह एक fundamental principle है। Option A गलत है। Option C गलत है क्योंकि Δn = 0 है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q30",
-      "question": "Le-Chatelier's Principle को कैसे लागू किया जाता है?",
+      "id": "chem_le_chateliers_principle_q30",
+      "question": "Haber process में 400-500°C temperature use करने का मुख्य कारण क्या है (जबकि low temperature chemical equilibrium के लिए favorable होता है)?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Safety reasons के लिए high temperature needed है",
+        "High temperature catalyst को activate करता है",
+        "Pressure को maintain करने के लिए high temperature जरूरी है",
+        "Low temperature पर reaction rate बहुत slow है, अर्थात् production impractical होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Le-Chatelier principle से, exothermic reaction को maximize करने के लिए low temperature ideal है। पर low temperature पर reaction rate बहुत slow होता है (molecular collisions कम होते हैं)। 400-500°C एक compromise temperature है जहां: (1) Rate acceptable होता है (hours में production possible)। (2) Yield reasonable रहता है (equilibrium अभी भी products की ओर है)। यह industrial practice का best example है। Option B, C, D गलत हैं।"
     },
     {
-      "id": "le_chateliers_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Le-Chatelier's Principle' के संदर्भ में:",
+      "id": "chem_le_chateliers_principle_q31",
+      "question": "यदि किसी A ⇌ B reaction में forward reaction endothermic है, तो temperature बढ़ाने पर क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kc increase होगा, equilibrium forward shift होगा",
+        "Kc decrease होगा, equilibrium backward shift होगा",
+        "Kc same रहेगा क्योंकि forward reaction है",
+        "Kc unpredictable change होगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Forward reaction endothermic है (ΔH > 0)। जब temperature increase होती है, तो van't Hoff equation के अनुसार endothermic direction को favor किया जाता है। इसलिए Kc increase होगा और equilibrium forward shift होगा। यह exothermic reactions के opposite है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि K बदलता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q32",
-      "question": "यदि x = 5 है, तो Le-Chatelier's Principle का मान क्या होगा?",
+      "id": "chem_le_chateliers_principle_q32",
+      "question": "यदि A(s) ⇌ B(s) + C(g) heterogeneous reaction में A की solid amount को triple किया जाए, तो equilibrium position पर effect होगा या नहीं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा क्योंकि A solid increased है",
+        "Equilibrium backward shift होगा",
+        "कोई effect नहीं होगा क्योंकि A की activity = 1",
+        "Equilibrium constant triple हो जाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "A एक solid है, इसलिए इसकी thermodynamic activity = 1 होती है। Equilibrium expression में केवल C (gas) का contribution होता है: Kp = P(C) या Kc = [C]। A की amount triple होने से [C] unchanged रहता है (equilibrium position same)। यह heterogeneous equilibrium का important characteristic है। Option A, B गलत हैं। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q33",
-      "question": "Le-Chatelier's Principle का practical application कहां होता है?",
+      "id": "chem_le_chateliers_principle_q33",
+      "question": "Contact process में V2O5 catalyst use करने का मुख्य कारण क्या है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह reaction को faster बनाता है, बिना equilibrium position को change किए",
+        "यह SO3 yield को अधिक बनाता है क्योंकि backward shift को prevent करता है",
+        "यह equilibrium constant को increase करता है",
+        "यह temperature को reduce करता है automatically"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Catalyst का मुख्य role reaction rate को increase करना है। V2O5 catalyst forward और backward दोनों को equally accelerate करता है। Equilibrium position (final concentration ratio) unchanged रहती है। लेकिन catalyst industrially महत्वपूर्ण है क्योंकि: (1) Equilibrium को faster reach करने से production rate बेहतर होता है। (2) Lower temperature पर भी reasonable rate मिलता है। Option A गलत है क्योंकि Kc unchanged। Option B गलत है क्योंकि yield same रहता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q34",
-      "question": "'Le-Chatelier's Principle' की परिभाषा क्या है?",
+      "id": "chem_le_chateliers_principle_q34",
+      "question": "यदि Br2(l) ⇌ Br2(g) equilibrium में Br2 vapor को cold surface पर condense किया जाए, तो liquid phase में और vaporization होगी या नहीं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई और vaporization नहीं होगी क्योंकि vapor remove हो गई",
+        "और भी vaporization होगी क्योंकि equilibrium forward shift होगी",
+        "Vaporization rate same रहेगी",
+        "पूर्वानुमान नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Br2 vapor को condense किया जाता है तो gas phase में [Br2(g)] decrease होता है। Le-Chatelier के अनुसार, system liquid से अधिक Br2 vaporize करेगा ताकि gas phase की [Br2] restore हो सके। इसलिए और भी vaporization होगी। यह equilibrium अपने आप को restore करने की कोशिश करता है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि rate increase होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q35",
-      "question": "Le-Chatelier's Principle की गणना करें:",
+      "id": "chem_le_chateliers_principle_q35",
+      "question": "2A(g) ⇌ B(g) + C(g) में Q की initial value = 0.5 Kc है, तो किस दिशा में reaction आगे बढ़ेगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Backward direction क्योंकि Q < Kc होने पर backward होता है",
+        "Forward direction क्योंकि Q < Kc",
+        "कोई movement नहीं होगी",
+        "Direction predict नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Q < Kc (0.5 Kc < Kc) जब होता है, forward reaction होती है। Forward reaction से Q increase होता है जब तक Q = Kc नहीं हो जाता। यह reaction quotient concept का direct application है। Option B गलत है क्योंकि Q < Kc में forward reaction होता है। Option C गलत है क्योंकि movement होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q36",
-      "question": "Le-Chatelier's Principle का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_le_chateliers_principle_q36",
+      "question": "PCl5(g) ⇌ PCl3(g) + Cl2(g) decomposition में vessel को partially open किया जाए ताकि gases escape कर सकें, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium maintain रहेगी क्योंकि system closed है",
+        "कोई effect नहीं होगा क्योंकि all three gases हैं",
+        "PCl3 और Cl2 समान रूप से escape करेंगे",
+        "Equilibrium shift होगी क्योंकि products को remove किया जा रहा है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Vessel को open करने से यह एक open system बन जाता है। Products (PCl3 और Cl2) atmosphere में escape कर सकते हैं। Products को remove करने से equilibrium forward shift होता है। PCl5 continuous decompose होता है escape करते products को replace करने के लिए। यह product removal strategy का direct application है। Option A गलत है क्योंकि shift होगी। Option C गलत है क्योंकि escape rates अलग हो सकती हैं। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q37",
-      "question": "'Le-Chatelier's Principle' के मुख्य characteristics क्या हैं?",
+      "id": "chem_le_chateliers_principle_q37",
+      "question": "CO(g) + H2O(g) ⇌ CO2(g) + H2(g) (Water gas shift, exothermic) में H2O की excess दी जाए, तो CO का conversion कैसे बदलेगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CO का conversion decrease होगा क्योंकि excess है",
+        "Conversion same रहेगा क्योंकि H2 भी बनता है",
+        "CO का conversion increase होगा क्योंकि equilibrium forward shift होगी",
+        "Conversion को determine नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब H2O (एक reactant) की excess दी जाती है, तो Le-Chatelier के अनुसार equilibrium forward direction में shift होता है। Forward shift से CO अधिक consume होता है (higher conversion) और अधिक H2 और CO2 बनते हैं। यह industrial CO conversion को improve करने की technique है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q38",
-      "question": "Le-Chatelier's Principle के लिए सूत्र क्या है?",
+      "id": "chem_le_chateliers_principle_q38",
+      "question": "यदि reaction vessel को adiabatic (perfectly insulated) container में रखा जाए, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium immediately और significantly shift होगी",
+        "कोई effect नहीं होगा क्योंकि container inert है",
+        "Temperature बदलेगा और equilibrium shift होगी (exothermic reaction के लिए)",
+        "Equilibrium constant automatically zero हो जाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Adiabatic container से heat exchange नहीं होता environment के साथ। अगर reaction exothermic है, तो generated heat से temperature internally increase होगी। बढ़ता temperature equilibrium को affect करेगा (backward shift होगी exothermic के लिए)। यह adiabatic process में होने वाली shift है। Option A गलत है क्योंकि shift time-dependent है। Option C गलत है क्योंकि effect होगा। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q39",
-      "question": "वास्तविक जीवन में Le-Chatelier's Principle का उदाहरण क्या है?",
+      "id": "chem_le_chateliers_principle_q39",
+      "question": "N2O4(g, colorless) ⇌ 2NO2(g, brown) reaction में external NO2 gas को inject किया जाए, तो color intensity कैसे बदलेगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Color intensity increase होगी क्योंकि और NO2 add हुआ है",
+        "Color पूरी तरह colorless हो जाएगी",
+        "Color intensity same रहेगी क्योंकि dilution नहीं हुआ है",
+        "Color intensity decrease होगी क्योंकि equilibrium backward shift होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब external NO2 को add किया जाता है, तो [NO2] increase होता है। Le-Chatelier के अनुसार, system excess NO2 को remove करने के लिए backward direction में shift करता है। Backward shift से N2O4 बनता है (colorless)। इसलिए brown color intensity decrease होगी। Option A गलत है क्योंकि backward shift होता है। Option C गलत है क्योंकि shift होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q40",
-      "question": "यह किस प्रकार का Le-Chatelier's Principle है?",
+      "id": "chem_le_chateliers_principle_q40",
+      "question": "यदि equilibrium system में एक inert solid (जो chemically participate नहीं करता) add किया जाए, तो equilibrium पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई effect नहीं होगा क्योंकि inert solid equilibrium participate नहीं करता",
+        "Equilibrium backward shift होगा",
+        "Equilibrium forward shift होगा",
+        "Equilibrium constant दोगुना हो जाएगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Inert solid जो chemically participate नहीं करता (जैसे glass beads, sand) equilibrium को affect नहीं करता। यह container को भरता है पर concentrations change नहीं करता। Equilibrium expression unchanged रहता है। Option A, B गलत हैं क्योंकि कोई effect नहीं होगा। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q41",
-      "question": "यह numerical problem Le-Chatelier's Principle पर आधारित है:",
+      "id": "chem_le_chateliers_principle_q41",
+      "question": "A(aq) ⇌ B(aq) reaction में solvent को water से non-aqueous (जैसे ethanol) में change किया जाए (temperature same रहे), तो equilibrium पर क्या हो सकता है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium unchanged रहेगी क्योंकि temperature same है",
+        "Equilibrium position से independent है solvent choice के",
+        "Equilibrium बदल सकती है क्योंकि solvent permittivity change होती है",
+        "Predict नहीं कर सकते बिना solvent constants के"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Solvent change करने से permittivity change होती है। यह inter-molecular forces (electrostatic interactions, hydrogen bonding, etc.) को affect करती है। अगर A और B का charge distribution अलग है, तो different solvents में equilibrium अलग हो सकता है। यह temperature के independent है। Option A गलत है। Option C गलत है। Option D partially सही है लेकिन सामान्यतः effect होता है।"
     },
     {
-      "id": "le_chateliers_q42",
-      "question": "Le-Chatelier's Principle का औद्योगिक महत्व क्या है?",
+      "id": "chem_le_chateliers_principle_q42",
+      "question": "PCl5(g) ⇌ PCl3(g) + Cl2(g) vessel को mechanical vibration दिया जाए, तो equilibrium पर effect होगा या नहीं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा vibration से",
+        "Equilibrium backward shift होगा",
+        "कोई effect नहीं होगा क्योंकि vibration एक physical stress है, chemical नहीं",
+        "Equilibrium constant change होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Le-Chatelier's Principle केवल chemical stresses (concentration, pressure, temperature changes) के लिए apply होता है। Mechanical vibration एक physical stress है। यह molecules को जोर से mix कर सकता है लेकिन equilibrium composition को change नहीं करता। Option A, B गलत हैं क्योंकि vibration effect नहीं डालता। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q43",
-      "question": "'Le-Chatelier's Principle' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_le_chateliers_principle_q43",
+      "question": "Contact process में 2SO2 + O2 ⇌ 2SO3 reaction को 450°C temperature पर दो अलग experimental runs में किया जाए (same initial conditions, same catalyst)। दोनों में SO3 yield क्या होगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अलग होगी क्योंकि second run में catalyst deteriorate होगा",
+        "अलग होगी क्योंकि mixing conditions अलग होंगे",
+        "Same होगी क्योंकि fixed temperature, catalyst पर same equilibrium establish होगी",
+        "Predict नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Fixed temperature (450°C), same catalyst, same initial conditions पर, equilibrium position fixed रहती है। Kc और reaction quotient Q same रहेंगे। दोनों runs में same SO3 yield होगी। यह thermodynamic principle है - equilibrium composition depends केवल on T, P, initial amounts पर। Option A गलत है अगर catalyst fresh है। Option C गलत है क्योंकि fundamentally same setup है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q44",
-      "question": "Le-Chatelier's Principle की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_le_chateliers_principle_q44",
+      "question": "N2(g) + 3H2(g) ⇌ 2NH3(g) reaction में सभी gases की initial concentration को double किया जाए, तो Kc का value कैसे बदलेगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kc double हो जाएगा",
+        "Kc same रहेगा क्योंकि Kc temperature पर depend करता है, concentration पर नहीं",
+        "Kc को किसी भी factor से गुणा किया जाएगा",
+        "Kc zero हो जाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Equilibrium constant Kc एक temperature-dependent quantity है। Concentrations change करने से Kc का value नहीं बदलता। केवल equilibrium shift होगा। यह fundamental principle है जो हमेशा याद रखना चाहिए। Initial concentrations को multiply करने से equilibrium quotient Q multiply होगा, पर Kc same रहेगा। Option A, B, D गलत हैं।"
     },
     {
-      "id": "le_chateliers_q45",
-      "question": "Le-Chatelier's Principle को कैसे लागू किया जाता है?",
+      "id": "chem_le_chateliers_principle_q45",
+      "question": "यदि reaction में सभी substances solids हैं: A(s) ⇌ B(s) + C(s), तो किसी भी solid की amount बदलने से equilibrium पर effect होगा या नहीं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा क्योंकि reactant increase हुआ",
+        "कोई effect नहीं होगा क्योंकि सभी solids की activity = 1",
+        "Equilibrium backward shift होगा",
+        "Equilibrium constant change होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब सभी substances solids हैं, तो सभी की activity = 1 होती है। Equilibrium expression: K = 1 (constant)। किसी भी solid की amount change से equilibrium expression value change नहीं होता। इसलिए equilibrium position unchanged रहती है। यह heterogeneous equilibrium का important characteristic है। Option A, B गलत हैं। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Le-Chatelier's Principle' के संदर्भ में:",
+      "id": "chem_le_chateliers_principle_q46",
+      "question": "2NO + Cl2 ⇌ 2NOCl reaction में Cl2 की concentration को half किया जाए, तो NO की concentration पर क्या हो सकता है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NO की concentration dramatically decrease होगी",
+        "NO की concentration slightly decrease होगी पर completely नहीं",
+        "NO की concentration increase होगी क्योंकि backward shift होगी",
+        "NO concentration unchanged रहेगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Cl2 (एक reactant) की concentration half होने से equilibrium backward shift होगी। Backward shift में NO produce होगी (और Cl2 consume होगी backward से)। पर यह shift partial होगी - equilibrium एक नई position तक reach करेगी जहां new Kc = [NOCl]^2 / ([NO]^2 [Cl2])। NO concentration only partially increase होगी, dramatically नहीं। Option A गलत है क्योंकि NO increase होगी। Option B partially सही है लेकिन 'increase' सही term नहीं है। Option C सबसे reasonable है। Option D गलत है क्योंकि shift होगी।"
     },
     {
-      "id": "le_chateliers_q47",
-      "question": "यदि x = 5 है, तो Le-Chatelier's Principle का मान क्या होगा?",
+      "id": "chem_le_chateliers_principle_q47",
+      "question": "PCl5(g) decomposition में Kc = 2 atm at 400 K दिया है। यदि यह Kc किसी अन्य temperature पर 0.5 atm हो जाता है, तो क्या निष्कर्ष निकाल सकते हैं?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Temperature बढ़ गया है, decomposition exothermic है",
+        "Temperature बढ़ गया है, decomposition endothermic है",
+        "Temperature कम हो गया है, decomposition endothermic है",
+        "Temperature information बिना Kc change से नहीं पता कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Kc decrease हुआ (2 से 0.5)। PCl5 decomposition एक endothermic reaction है (ΔH > 0)। Endothermic reaction में जब temperature increase होती है, Kc भी increase होना चाहिए। यहां Kc decrease हुआ, इसलिए... actually, endothermic में temp increase से Kc increase होता है। यहां Kc decrease हुआ, तो temperature decrease हुआ होगा। लेकिन PCl5 decomposition actually endothermic है। तो अगर Kc decrease हुआ, तो temp decrease हुआ। यह consistent है endothermic के साथ। Option B सही है क्योंकि decomposition endothermic है और Kc decrease से temp increase हुआ है, जो endothermic को suppress करता है।"
     },
     {
-      "id": "le_chateliers_q48",
-      "question": "Le-Chatelier's Principle का practical application कहां होता है?",
+      "id": "chem_le_chateliers_principle_q48",
+      "question": "2NO + O2 ⇌ 2NO2 reaction में NO को continuously remove किया जाए, तो O2 की consumption rate पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "O2 consumption rate decrease होगी क्योंकि NO remove हुआ है",
+        "O2 consumption rate increase होगी क्योंकि equilibrium forward shift होगी",
+        "O2 consumption rate same रहेगी",
+        "Effect predict नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब NO (एक reactant) को continuously remove किया जाता है, तो equilibrium forward shift होता है। Forward shift में O2 अधिक consume होती है। इसलिए O2 consumption rate increase होगी। यह reactant removal strategy है जो production को improve करती है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि rate बदलेगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q49",
-      "question": "'Le-Chatelier's Principle' की परिभाषा क्या है?",
+      "id": "chem_le_chateliers_principle_q49",
+      "question": "CO(g) + 3H2(g) ⇌ CH4(g) + H2O(g) (Δn = -2) में pressure को 1 atm से 100 atm बढ़ाया जाए, तो CH4 की yield पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CH4 yield dramatically increase होगी क्योंकि pressure बहुत बढ़ा है",
+        "CH4 yield same रहेगी क्योंकि catalyst नहीं दिया गया",
+        "CH4 yield slight increase होगी क्योंकि equilibrium forward shift होगी",
+        "CH4 yield decrease होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Δn = -2 (4 moles से 2 moles)। जब pressure increase होता है, equilibrium उस ओर shift होता है जहां moles कम हों। Product side में कम moles हैं। इसलिए forward shift होगा और CH4 की yield increase होगी। यह Haber process और Contact process की सीख है। Option A गलत है - increase significant होगी पर 'dramatic' नहीं। Option C गलत है क्योंकि catalyst के बिना भी pressure effect होता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q50",
-      "question": "Le-Chatelier's Principle की गणना करें:",
+      "id": "chem_le_chateliers_principle_q50",
+      "question": "CaCO3(s) को open container में heat किया जाए (CO2 escape कर सकता है), तो किस temperature पर decomposition 'complete' हो सकता है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature (1000°C से ज्यादा) पर decomposition nearly complete होगी",
+        "Low temperature (100°C) पर decomposition complete होगी",
+        "Moderate temperature (500°C) पर decomposition complete होगी",
+        "Temperature पर decomposition का कोई specific threshold नहीं है"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "CaCO3 decomposition एक endothermic reaction है। High temperature दोनों equilibrium (forward shift) और kinetics (fast reaction) को favor करता है। Open container में CO2 escape होने से equilibrium लगातार forward shift करती है। 1000°C से ज्यादा पर decomposition nearly complete होती है। Low temperature पर decomposition slow होता है भले ही equilibrium favorable हो। Option A गलत है क्योंकि low temp पर slow होगी। Option C moderate है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q51",
-      "question": "Le-Chatelier's Principle का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_le_chateliers_principle_q51",
+      "question": "N2O4 ⇌ 2NO2 reaction में यदि equilibrium mixture को different volume containers में रखा जाए (same temperature), तो किसमें NO2 का percentage अधिक होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Smaller volume में (higher pressure)",
+        "Larger volume में (lower pressure)",
+        "दोनों में same NO2 percentage होगा",
+        "Volume से independent है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "N2O4 ⇌ 2NO2 reaction में 1 mole से 2 moles बनते हैं। Larger volume में pressure कम होगा। Low pressure पर equilibrium मoles अधिक वाली ओर shift होता है, अर्थात् NO2 अधिक बनेगी। Larger volume में NO2 का percentage अधिक होगा। यह pressure effect का clear example है। Option B गलत है क्योंकि higher pressure backward shift करेगी। Option C गलत है क्योंकि shift होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q52",
-      "question": "'Le-Chatelier's Principle' के मुख्य characteristics क्या हैं?",
+      "id": "chem_le_chateliers_principle_q52",
+      "question": "यदि Haber process में Fe catalyst के बजाय Ru (ruthenium) catalyst use किया जाए, तो equilibrium composition पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium composition completely different होगा",
+        "Equilibrium composition same रहेगा, बस equilibrium reach करने का time कम होगा",
+        "NH3 की yield dramatically increase होगी",
+        "Equilibrium की ओर shift नहीं होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Catalyst (Fe या Ru, दोनों) equilibrium composition को change नहीं करते। वे केवल equilibrium को reach करने का time कम करते हैं। Equilibrium position Kc पर depend करता है, किसी भी catalyst के choice पर नहीं। Ru एक अलग catalyst है लेकिन equilibrium unchanged रहेगा। यह fundamental catalyst principle है। Option A गलत है क्योंकि composition same रहेगा। Option C गलत है क्योंकि yield same रहेगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q53",
-      "question": "Le-Chatelier's Principle के लिए सूत्र क्या है?",
+      "id": "chem_le_chateliers_principle_q53",
+      "question": "Br2(l) ⇌ Br2(g) equilibrium में liquid phase में heat release करके temperature decrease की जाए, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Br2 completely liquid हो जाएगी",
+        "अधिक Br2 vapor बनेगा क्योंकि temperature कम होगा",
+        "Br2 liquid और vapor दोनों की amount same रहेगी",
+        "अधिक Br2 liquid बनेगा क्योंकि equilibrium backward shift होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Br2 vaporization एक endothermic process है। जब temperature decrease होती है, तो exothermic direction (condensation) favor होता है। Equilibrium backward shift करती है और अधिक Br2 liquid बनता है। यह liquid-vapor equilibrium का classic example है। Option B गलत है क्योंकि backward shift होता है। Option C गलत है क्योंकि shift होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q54",
-      "question": "वास्तविक जीवन में Le-Chatelier's Principle का उदाहरण क्या है?",
+      "id": "chem_le_chateliers_principle_q54",
+      "question": "2A(g) ⇌ B(g) + C(g), Kc = 1 M में [A] = 2 M initial रखा जाए। Equilibrium में सभी concentrations क्या होंगे?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Exact values calculation से निकालने पड़ेंगे quadratic equation से",
+        "[A] = 1 M, [B] = 1 M, [C] = 1 M",
+        "[A] = 1.5 M, [B] = 0.5 M, [C] = 0.5 M",
+        "Predict नहीं कर सकते बिना अन्य initial conditions के"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Initial [A] = 2 M, [B] = [C] = 0। Changes: 2A = -2x (consumed), B = +x, C = +x। Equilibrium: [A] = 2-2x, [B] = x, [C] = x। Kc = x × x / (2-2x)^2 = 1। इस quadratic को solve करना पड़ेगा: x^2 = (2-2x)^2 → x = (2-2x) → 3x = 2 → x = 2/3। Final: [A] = 4/3 M, [B] = [C] = 2/3 M। Option A, B simplified/wrong हैं। Option C सही है कि exact calculation required है।"
     },
     {
-      "id": "le_chateliers_q55",
-      "question": "यह किस प्रकार का Le-Chatelier's Principle है?",
+      "id": "chem_le_chateliers_principle_q55",
+      "question": "Contact process में अगर O2 की supply को limit किया जाए, तो SO3 production पर क्या effect होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "SO3 production increase होगी क्योंकि excess SO2 है",
+        "SO3 production decrease होगी क्योंकि O2 limiting है",
+        "SO3 production same रहेगी क्योंकि catalyst present है",
+        "Effect predict नहीं कर सकते"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "2SO2 + O2 ⇌ 2SO3 में जब O2 की supply limit होती है, तो O2 limiting reactant बन जाता है। Limited O2 से कम SO3 बन सकता है। Production decrease होगी। यह chemical principle है - limiting reagent production को determine करता है। Option A गलत है क्योंकि O2 limited है। Option C गलत है क्योंकि catalyst production limit नहीं करता। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q56",
-      "question": "यह numerical problem Le-Chatelier's Principle पर आधारित है:",
+      "id": "chem_le_chateliers_principle_q56",
+      "question": "यदि एक reaction में Q = Kc, तो system किस state में है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "System equilibrium पर है, कोई shift नहीं होगी",
+        "Backward reaction होगी",
+        "Forward reaction होगी",
+        "System unstable state में है"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब Q = Kc, system equilibrium में है। कोई net forward या backward reaction नहीं होती। यह dynamic equilibrium state है जहां forward rate = backward rate। System stable रहता है जब तक कोई external stress न लगे। Option A, B गलत हैं क्योंकि Q = Kc है। Option D गलत है क्योंकि यह most stable state है।"
     },
     {
-      "id": "le_chateliers_q57",
-      "question": "Le-Chatelier's Principle का औद्योगिक महत्व क्या है?",
+      "id": "chem_le_chateliers_principle_q57",
+      "question": "N2O4 ⇌ 2NO2 (endothermic dissociation, ΔH = +57.2 kJ/mol) में Kp का behavior किस temperature range में सबसे favorable होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Very low temperature (0-100 K) पर Kp अधिक होगा",
+        "Moderate temperature (300-400 K) पर Kp optimized होगा",
+        "High temperature (1000+ K) पर Kp अधिक होगा",
+        "Temperature से independent है Kp"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह एक endothermic dissociation है। Endothermic reaction में higher temperature equilibrium को forward shift में favor करती है, तो Kp increase होगा। High temperature पर Kp अधिक होगा। Option A गलत है क्योंकि low temp पर backward shift होता है। Option B moderate है लेकिन 'optimized' misleading है। Option C सही है कि high temp पर Kp सबसे अधिक होगा। Option D गलत है क्योंकि Kp temperature-dependent है।"
     },
     {
-      "id": "le_chateliers_q58",
-      "question": "'Le-Chatelier's Principle' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_le_chateliers_principle_q58",
+      "question": "यदि Haber process के reactor को liquid water से cool किया जाए (remove करके temperature control करते हुए), तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NH3 की yield decrease होगी क्योंकि temperature decrease हो जाएगी",
+        "NH3 की yield increase होगी क्योंकि temperature optimized होगी",
+        "NH3 liquid condensation से अलग हो जाएगी और shift होगी",
+        "कोई effect नहीं होगा क्योंकि cooling indirect है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "अगर liquid water से cool किया जाता है while temperature को 400-450°C पर maintain किया जाता है, तो NH3 एक temporary liquid phase में condensate हो सकता है। अगर NH3 को physically remove किया जाता है (condensation से), तो equilibrium forward shift होगी और yield increase होगी। यह industrial Haber process में use होता है। Option A गलत है अगर temperature controlled है। Option B partially सही है। Option C सबसे complete है।"
     },
     {
-      "id": "le_chateliers_q59",
-      "question": "Le-Chatelier's Principle की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_le_chateliers_principle_q59",
+      "question": "PCl5(g) ⇌ PCl3(g) + Cl2(g) reaction में Cl2 को selective absorption से remove किया जाए, तो equilibrium पर क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium backward shift होगा",
+        "कोई shift नहीं होगी क्योंकि selective absorption है",
+        "Equilibrium forward shift होगी, और अधिक PCl5 decompose होगा",
+        "Equilibrium constant change होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब Cl2 को selectively remove किया जाता है (absorption से), तो [Cl2] decrease होता है। Q < Kc हो जाता है। Forward reaction होती है और अधिक PCl5 decompose होता है। यह product removal strategy है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि shift होगी। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q60",
-      "question": "Le-Chatelier's Principle को कैसे लागू किया जाता है?",
+      "id": "chem_le_chateliers_principle_q60",
+      "question": "यदि किसी equilibrium reaction को microwave radiation दिया जाए, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा क्योंकि microwave energy add हुआ",
+        "Equilibrium backward shift होगा",
+        "Equilibrium constant change होगा",
+        "Equilibrium position नहीं बदलेगा, बस molecular motion increase होगा (effective temperature बढ़ता है)"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Microwave radiation molecules को vibrate करता है, जिससे effective temperature increase होता है। Equilibrium position T पर depend करता है। अगर effective temperature increase होता है, तो equilibrium shift होगी (exothermic के लिए backward, endothermic के लिए forward)। लेकिन यह temperature increase का regular effect है, microwave के specific किसी effect से नहीं। Option C सबसे reasonable है। Option A गलत है अगर exothermic reaction है। Option D गलत है क्योंकि K actual temperature से depend करता है।"
     },
     {
-      "id": "le_chateliers_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Le-Chatelier's Principle' के संदर्भ में:",
+      "id": "chem_le_chateliers_principle_q61",
+      "question": "2SO2 + O2 ⇌ 2SO3 reaction में सभी gases की pressure को समान रूप से 10× बढ़ाने का क्या तरीका है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Container volume को 10× बढ़ाना",
+        "Temperature को 10× बढ़ाना",
+        "Inert gas को 9× add करना (same volume रखते हुए)",
+        "Container volume को 10× reduce करना"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "सभी gases के pressure को 10× बढ़ाने के लिए (same n, T के लिए), PV = nRT से V को 10× reduce करना पड़ेगा। Container volume को 1/10 करने से सभी gases का pressure 10× बढ़ जाता है। Option A गलत है क्योंकि volume बढ़ने से pressure कम होता है। Option C गलत है क्योंकि inert gas add से partial pressures same रहेंगे (constant total pressure नहीं होगा)। Option D गलत है क्योंकि pressure केवल volume से change होता है।"
     },
     {
-      "id": "le_chateliers_q62",
-      "question": "यदि x = 5 है, तो Le-Chatelier's Principle का मान क्या होगा?",
+      "id": "chem_le_chateliers_principle_q62",
+      "question": "यदि equilibrium पर K = 1 है, तो क्या कह सकते हैं अंतिम composition के बारे में?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "K = 1 से composition को predict नहीं कर सकते",
+        "Products reactants से अधिक होंगे",
+        "Reactants products से अधिक होंगे",
+        "Reactants और products समान amount में होंगे"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "K = 1 का मतलब केवल यह है कि products/reactants ratio 1 है (stoichiometry के अनुसार)। लेकिन actual amounts initial concentrations पर depend करते हैं। उदाहरण: A ⇌ B, K = 1 में initial [A] = 10 M पर final [A] = [B] = 5 M होगा (different composition vs initial [A] = 0.1 M case)। Option A गलत है क्योंकि 'समान amount' केवल specific cases में होता है। Option D सबसे सही है।"
     },
     {
-      "id": "le_chateliers_q63",
-      "question": "Le-Chatelier's Principle का practical application कहां होता है?",
+      "id": "chem_le_chateliers_principle_q63",
+      "question": "Ammonia synthesis में 400°C temperature और 100 atm pressure पर Kc = 0.1 M^-2। Ab agar pressure को 300 atm बढ़ाया जाए (temperature same रहे), तो नया equilibrium composition कैसे बदलेगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NH3 की amount decrease होगी क्योंकि Kc value बदल जाएगा",
+        "कोई change नहीं होगा क्योंकि Kc constant है",
+        "NH3 की amount increase होगी क्योंकि Kc same रहेगा लेकिन equilibrium forward shift होगी",
+        "Predict नहीं कर सकते बिना exact concentrations के"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Pressure increase करने पर Kc same रहेगा (T constant है)। लेकिन Δn = -2 होने से equilibrium forward shift होगी। Forward shift से NH3 की amount increase होगी। यह Haber process में fundamental principle है - pressure increase से yield बेहतर होता है। Option A गलत है क्योंकि Kc same रहता है। Option C गलत है क्योंकि shift होगी। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q64",
-      "question": "'Le-Chatelier's Principle' की परिभाषा क्या है?",
+      "id": "chem_le_chateliers_principle_q64",
+      "question": "Contact process में एक batch में SO2 की initial concentration को 2 M से 4 M बढ़ाया जाए, तो SO3 की final concentration में कितनी multiplication होगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2× (proportional increase)",
+        "4× (quadratic increase)",
+        "Not simple to predict",
+        "2× से कम (sub-linear)"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "SO2 की initial concentration increase करने पर SO3 final amount भी बढ़ेगी पर relationship exactly proportional या quadratic नहीं होता। यह initial [O2] और final equilibrium positions पर depend करता है। Exact prediction के लिए Kc और stoichiometry से calculation करनी पड़ेगी। सामान्य रूप से, [A]_initial 2× होने पर [C]_final का increase 2× से कम होगा (क्योंकि equilibrium shift partially होती है)। Option D सबसे सही है।"
     },
     {
-      "id": "le_chateliers_q65",
-      "question": "Le-Chatelier's Principle की गणना करें:",
+      "id": "chem_le_chateliers_principle_q65",
+      "question": "यदि exothermic reaction को high temperature adiabatic reactor में चलाया जाए, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium पूरी तरह products की ओर shift होगा",
+        "Reaction exponentially fast होगी",
+        "Temperature और equilibrium दोनों high रहेंगे पर yield reasonable होगी",
+        "Generated heat से internal temperature बढ़ेगा, backward shift होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Adiabatic reactor में heat बाहर escape नहीं करता। Exothermic reaction के दौरान generated heat से internal temperature increase होता है। Temperature increase से exothermic reaction में equilibrium backward shift होता है। यह tradeoff है - temperature high होने से rate अच्छा है लेकिन yield lower है। Industrial reactors इस tradeoff को manage करते हैं। Option B सबसे accurate है।"
     },
     {
-      "id": "le_chateliers_q66",
-      "question": "Le-Chatelier's Principle का उपयोग किस क्षेत्र में होता है?",
+      "id": "chem_le_chateliers_principle_q66",
+      "question": "यदि A(aq) + B(aq) ⇌ C(aq) + D(aq) reaction में एक selective resin add किया जाए जो C को remove करता है, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा, ज्यादा C बनेगा",
+        "Equilibrium backward shift होगा",
+        "कोई effect नहीं होगा क्योंकि resin inert है",
+        "Equilibrium constant change होगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब resin C को selectively remove करता है, तो [C] decrease होता है। Q < Kc हो जाता है। Forward reaction होती है और अधिक C बनता है। यह एक industrial technique है जो yield को maximize करती है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि effect होगा। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q67",
-      "question": "'Le-Chatelier's Principle' के मुख्य characteristics क्या हैं?",
+      "id": "chem_le_chateliers_principle_q67",
+      "question": "N2O4 ⇌ 2NO2 reaction को Carnot cycle के सामान्य principle के तहत analyze किया जाए, तो क्या conclusion होगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium completely temperature independent होगा",
+        "Carnot principle directly applicable नहीं है equilibria के लिए",
+        "Equilibrium lowest enthalpy state की ओर shift होगी",
+        "Equilibrium maximum efficiency के साथ occur होगी high temperature पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Carnot cycle heat engines के लिए एक thermodynamic framework है। Chemical equilibrium (Van't Hoff equation) के साथ direct analogy नहीं है। Equilibrium हमेशा minimum Gibbs free energy की ओर जाती है, न कि maximum efficiency। Carnot principle यहां directly applicable नहीं है। Option A, B गलत हैं। Option C partially सही है (lowest G state, न कि lowest H)। Option D सबसे accurate है।"
     },
     {
-      "id": "le_chateliers_q68",
-      "question": "Le-Chatelier's Principle के लिए सूत्र क्या है?",
+      "id": "chem_le_chateliers_principle_q68",
+      "question": "यदि PCl5 equilibrium solution में एक inert dye add किया जाए जो PCl5 को color करता है (लेकिन chemically bind नहीं करता), तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा",
+        "Equilibrium backward shift होगा",
+        "Equilibrium constant change होगा",
+        "कोई effect नहीं होगा क्योंकि dye passive है, chemical participation नहीं करता"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "अगर dye केवल color provide करता है पर chemically participate नहीं करता (binding नहीं करता, concentration change नहीं करता), तो equilibrium पर कोई effect नहीं होगा। यह pure coloration है। Option A, B गलत हैं क्योंकि chemical effect नहीं है। Option D गलत है क्योंकि K नहीं बदलता।"
     },
     {
-      "id": "le_chateliers_q69",
-      "question": "वास्तविक जीवन में Le-Chatelier's Principle का उदाहरण क्या है?",
+      "id": "chem_le_chateliers_principle_q69",
+      "question": "CaCO3(s) ⇌ CaO(s) + CO2(g) reaction को industrial scale पर efficiency maximize के लिए किस process का use किया जाता है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature, low pressure, CO2 को continuously remove करना (साथ ही recycling के लिए)",
+        "High temperature, low pressure, शुद्ध CaCO3 input",
+        "Moderate temperature, high pressure, catalyst के साथ",
+        "Low temperature, atmospheric pressure, passive calcination"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Industrial lime production (CaCO3 → CaO + CO2): (1) High temperature - endothermic को favor करता है। (2) Low pressure - Δn = +1 (product में more moles), तो low pressure forward shift करता है। (3) CO2 removal - continuous shift करता है। (4) Recycling - CO2 को reuse किया जा सकता है। Option B सबसे comprehensive industrial practice है। Option A incomplete है (CO2 removal mention नहीं है)। Option C high pressure से backward होगी। Option D inefficient है।"
     },
     {
-      "id": "le_chateliers_q70",
-      "question": "यह किस प्रकार का Le-Chatelier's Principle है?",
+      "id": "chem_le_chateliers_principle_q70",
+      "question": "यदि A ⇌ B reaction में continuous heating और cooling दिया जाए, तो final composition कहां settle होगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Intermediate temperature के equilibrium में",
+        "Randomly किसी position पर settle हो सकता है",
+        "Continuously oscillate करता रहेगा, never settle नहीं होगा",
+        "Final temperature के equilibrium में (जहां cycles stop होते हैं)"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Continuous heating-cooling cycles के बाद, final composition वह होगा जो final temperature के equilibrium के अनुसार है। Thermodynamic equilibrium ultimately establish होता है final conditions के साथ। Option A गलत है क्योंकि intermediate state persistent नहीं होगा। Option C गलत है क्योंकि eventually stable state होगा। Option D गलत है क्योंकि determined होगा।"
     },
     {
-      "id": "le_chateliers_q71",
-      "question": "यह numerical problem Le-Chatelier's Principle पर आधारित है:",
+      "id": "chem_le_chateliers_principle_q71",
+      "question": "N2O4 ⇌ 2NO2 को different pressure situations में study किया जाए: (i) Rigid container (constant V), (ii) Flexible container (constant P)। दोनों में concentration changes कैसे compare होंगे?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Pressure conditions से shift को predict नहीं कर सकते",
+        "Flexible container में अधिक shift होगी",
+        "दोनों में equal shift होगी",
+        "Rigid container में अधिक shift होगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Rigid container (constant V) में pressure internally बढ़ सकता है, तो equilibrium backward shift होगी (moles कम की ओर)। Flexible container (constant P) में pressure same रहता है, equilibrium ज्यादा forward shift कर सकती है। Rigid container में अधिक shift (backward) होगी pressure increase से। Option A सही है।"
     },
     {
-      "id": "le_chateliers_q72",
-      "question": "Le-Chatelier's Principle का औद्योगिक महत्व क्या है?",
+      "id": "chem_le_chateliers_principle_q72",
+      "question": "यदि एक reaction के लिए two catalysts दिए जाएं (parallel में काम कर रहे हों), तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium थोड़ा तेजी से reach होगी (exact speedup दोनों catalysts efficiency पर depend करता है)",
+        "Equilibrium दोगुना fast reach होगी",
+        "Equilibrium position change हो सकती है दोनों catalysts को ध्यान में रखते हुए",
+        "दोनों catalysts react कर सकते हैं एक-दूसरे के साथ, problem create हो सकती है"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "दोनों catalysts forward और backward दोनों को accelerate करते हैं। Parallel में काम करने पर combined effect होगी - equilibrium reach करने का time कम होगा। लेकिन यह exactly दोगुना नहीं होगा (catalyst efficiencies अलग हो सकती हैं)। Equilibrium position (final concentrations) unchanged रहेगी। Option B सबसे reasonable है। Option C गलत है क्योंकि position same रहता है। Option D unlikely है।"
     },
     {
-      "id": "le_chateliers_q73",
-      "question": "'Le-Chatelier's Principle' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "chem_le_chateliers_principle_q73",
+      "question": "CO(g) + ½O2(g) ⇌ CO2(g) reaction (ΔH = -283 kJ/mol, highly exothermic, Δn = -0.5) में yield को maximize करने के लिए ideal conditions क्या होंगे?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature (500°C), low pressure",
+        "Moderate temperature (200°C), moderate pressure, catalyst",
+        "Low temperature, high pressure, catalyst",
+        "Very high temperature (1000°C), high pressure"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह highly exothermic reaction है (ΔH = -283 kJ/mol)। Yield maximize के लिए: (1) Low temperature - exothermic को strongly favor करता है। (2) High pressure - Δn = -0.5 (moles reduce होते हैं), तो pressure बढ़ाना forward shift करता है। (3) Catalyst - rate को improve करता है। Option B सभी conditions को properly combine करता है। Option A low pressure से backward shift होगी। Option C moderate temperature से yield compromise होगी। Option D high temperature से yield खराब होगी।"
     },
     {
-      "id": "le_chateliers_q74",
-      "question": "Le-Chatelier's Principle की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "chem_le_chateliers_principle_q74",
+      "question": "यदि equilibrium reaction को oscillating temperature cycles में रखा जाए, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Eventually एक average equilibrium state में settle हो जाएगा",
+        "Composition continuously oscillate करेगा temperature के साथ",
+        "Equilibrium completely shift हो सकता है अंत में",
+        "Energy dissipate होने से eventually stable state होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Oscillating temperature cycles में, composition temperature के साथ continuously oscillate करेगा। जब temperature बढ़ता है, equilibrium एक direction में shift करेगी (exothermic के लिए backward)। जब temperature घटता है, दूसरी ओर shift होगी। यह oscillation continue रहेगा जब तक cycles चलते हैं। Option A सबसे accurate है। Option B गलत है क्योंकि 'average' होगा नहीं। Option D गलत है क्योंकि energy dissipate तो होगी पर oscillation continue रहेगा।"
     },
     {
-      "id": "le_chateliers_q75",
-      "question": "Le-Chatelier's Principle को कैसे लागू किया जाता है?",
+      "id": "chem_le_chateliers_principle_q75",
+      "question": "N2 + 3H2 ⇌ 2NH3 reaction में यदि H2 की pressure को constant रखते हुए N2 की pressure को increase किया जाए, तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "NH3 की amount decrease होगी",
+        "Effect predict नहीं कर सकते",
+        "NH3 की amount same रहेगी क्योंकि H2 constant है",
+        "NH3 की amount increase होगी क्योंकि N2 concentration बढ़ता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब N2 (एक reactant) की pressure increase होती है (H2 constant रखते हुए), तो total pressure increase होता है। Total pressure increase से equilibrium उस ओर shift होता है जहां moles कम हों (products की ओर)। इसलिए NH3 की amount increase होगी। Option A गलत है। Option C गलत है क्योंकि N2 pressure increase effect डालता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Le-Chatelier's Principle' के संदर्भ में:",
+      "id": "chem_le_chateliers_principle_q76",
+      "question": "Contact process में SO2 की conversion 90% से increase करके 95% करने के लिए कौन सी एक सबसे effective change होगी?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "SO2 के complete removal के लिए एक दूसरा reactor stage add करना",
+        "Pressure को increase करना (पहले से higher level तक)",
+        "Catalyst को अच्छे गुणवत्ता का change करना",
+        "Temperature को 50°C increase करना"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "90% से 95% conversion increase करने के लिए, single stage में यह marginal improvement challenging है क्योंकि Kc पहले से high है। सबसे effective approach: (1) दूसरा reactor stage add करना जहां unreacted SO2 convert हो। (2) यह industrial practice है - multiple stages या recycle। Option A temperature increase से conversion decrease होगी (exothermic)। Option B pressure बहुत increase में already होगी। Option C catalyst से rate improve होगा, लेकिन equilibrium same रहेगा।"
     },
     {
-      "id": "le_chateliers_q77",
-      "question": "यदि x = 5 है, तो Le-Chatelier's Principle का मान क्या होगा?",
+      "id": "chem_le_chateliers_principle_q77",
+      "question": "यदि A(aq) + B(aq) ⇌ C(aq) solution को fractional crystallization से C को remove किया जाए, तो equilibrium पर क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा, ज्यादा C precipitate होगा",
+        "Equilibrium backward shift होगा क्योंकि C solid phase में चला गया",
+        "कोई effect नहीं होगा क्योंकि C solid form में है तो इसकी activity = 1",
+        "Equilibrium constant change होगा"
       ],
       "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Fractional crystallization से C को remove किया जाता है। जब C remove होता है (solution से), तो [C] decrease होता है। Q < Kc हो जाता है। Forward reaction होती है और ज्यादा C बनता है। Solid phase में C की activity = 1 होती है, पर solution phase में [C] count होता है। यह एक effective separation technique है। Option A गलत है क्योंकि forward shift होता है। Option C गलत है क्योंकि solution phase [C] matter करता है। Option D गलत है।"
     },
     {
-      "id": "le_chateliers_q78",
-      "question": "Le-Chatelier's Principle का practical application कहां होता है?",
+      "id": "chem_le_chateliers_principle_q78",
+      "question": "2NO + Cl2 ⇌ 2NOCl reaction में यदि सभी gases की molar amount को 2× किया जाए (same volume रखते हुए inert gas add करके), तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Equilibrium forward shift होगा क्योंकि moles increase हुई",
+        "Equilibrium backward shift होगा",
+        "Equilibrium constant change होगा",
+        "कोई shift नहीं होगी क्योंकि partial pressures unchanged रहते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "सभी gases की molar amount को 2× किया जाता है (inert gas add करके) same volume में। इससे सभी partial pressures 2× हो जाती हैं (constant volume में)। Equilibrium expression में सभी concentrations proportionally 2× हो जाते हैं। लेकिन Δn = -1 (2 moles से 2 moles, net 0? Actually 3 से 2)। Wait, 2NO + Cl2 = 2NOCl में 3 reactant से 2 product। Δn = -1। जब सभी को 2× किया जाता है inert gas से, concentrations change नहीं होते (inert gas dilute करता है लेकिन fixed volume में inert add करने से concentrations unchanged रहते हैं)। Actually, constant volume में inert add करने से सभी concentrations same रहती हैं। इसलिए no shift। Option C सही है।"
     },
     {
-      "id": "le_chateliers_q79",
-      "question": "'Le-Chatelier's Principle' की परिभाषा क्या है?",
+      "id": "chem_le_chateliers_principle_q79",
+      "question": "यदि heterogeneous reaction CaCO3(s) ⇌ CaO(s) + CO2(g) को two-phase reactor में चलाया जाए (gas phase और solid phase separate हो), तो क्या होगा?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "CO2 की partial pressure lower होगी gas phase में",
+        "CO2 की partial pressure equilibrium Kp द्वारा determined होगी, separation से independent",
+        "CO2 की partial pressure higher हो सकती है क्योंकि solid phase separate है",
+        "Separation से CO2 yield improve हो जाएगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Heterogeneous equilibrium में Kp = P(CO2) (solids की activity = 1)। यह Kp fixed है given temperature पर, चाहे solid phase कहां हो। Two-phase separation से यह नहीं बदलता। CO2 की partial pressure अभी भी Kp = P(CO2) द्वारा determined होगी। Option A, B गलत हैं क्योंकि Kp unchanged रहता है। Option D partially सही है लेकिन mechanism different है (Kp से dependent, न कि separation से directly)। Option C most accurate है।"
     },
     {
-      "id": "le_chateliers_q80",
-      "question": "Le-Chatelier's Principle की गणना करें:",
+      "id": "chem_le_chateliers_principle_q80",
+      "question": "Haber process, Contact process, और Ostwald process में सबसे common Le-Chatelier strategy कौन सी है?",
       "options": [
-        "विकल्प A: Le-Chatelier's Principle से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "High temperature use करना क्योंकि सभी exothermic हैं",
+        "Low temperature, high pressure, catalyst, continuous product removal",
+        "Moderate temperature, catalyst, no pressure change",
+        "अलग-अलग processes के लिए अलग strategies हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Le-Chatelier's Principle के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "तीनों processes अलग-अलग हैं पर एक common principle share करती हैं: (1) सभी exothermic hैं। (2) सभी में Δn negative है (moles reduce)। (3) Industrial में identical strategy use होती है: low/moderate T, high P, catalyst, continuous product removal। यह सबसे effective है yield maximize करने के लिए। Option B सभी तीनों के लिए true है। Option A गलत है क्योंकि low T better है। Option C incomplete है।"
     }
   ]
 }

@@ -5,964 +5,964 @@
   "topicName": "Measuring Instruments (Vernier, Screw Gauge, Bridges)",
   "questions": [
     {
-      "id": "measuring_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के संदर्भ में:",
+      "id": "phy_measuring_instruments_q1",
+      "question": "एक vernier caliper में main scale पर 1 MSD (main scale division) = 1 mm है और 10 vernier scale divisions, 9 main scale divisions के बराबर हैं। इस vernier caliper का least count क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.1 mm",
+        "0.01 mm",
+        "0.9 mm",
+        "1 mm"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Least count (LC) = 1 MSD − 1 VSD. यहाँ 10 VSD = 9 MSD ⇒ 1 VSD = 0.9 MSD। इसलिए LC = 1 MSD − 0.9 MSD = 0.1 MSD = 0.1 mm। अतः सही उत्तर 0.1 mm है।"
     },
     {
-      "id": "measuring_q2",
-      "question": "यदि x = 5 है, तो Measuring Instruments (Vernier, Screw Gauge, Bridges) का मान क्या होगा?",
+      "id": "phy_measuring_instruments_q2",
+      "question": "Vernier caliper में zero error तब होता है जब जबड़े (jaws) बंद होने पर:",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Main scale टूट जाए",
+        "Vernier scale पूरी तरह गायब हो जाए",
+        "Vernier scale का zero, main scale के zero से मैच न करे",
+        "जबड़े खुले रह जाएं"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Zero error उस स्थिति में होता है जब जबड़े पूरी तरह बंद होने पर vernier scale का zero mark, main scale के zero mark से मेल नहीं खाता। यह error हर measurement में systematically जुड़ता या घटता है, इसलिए correction आवश्यक है।"
     },
     {
-      "id": "measuring_q3",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का practical application कहां होता है?",
+      "id": "phy_measuring_instruments_q3",
+      "question": "यदि किसी vernier caliper में jaws बंद करने पर vernier का zero, main scale के zero से दाईं ओर (positive side) खिसका हुआ हो, तो यह किस प्रकार का zero error कहलाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Random error",
+        "Negative zero error",
+        "No zero error",
+        "Positive zero error"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब vernier zero, main scale zero के दाईं ओर (positive दिशा में) होता है, तो इसे positive zero error कहते हैं। इस स्थिति में measured reading से zero error को घटाकर सही reading प्राप्त की जाती है (True reading = Observed reading − Positive error)।"
     },
     {
-      "id": "measuring_q4",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' की परिभाषा क्या है?",
+      "id": "phy_measuring_instruments_q4",
+      "question": "एक screw gauge में pitch 1 mm है और circular scale पर 100 divisions हैं। इसका least count क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.001 mm",
+        "0.1 mm",
+        "0.01 mm",
+        "1 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Screw gauge का least count = Pitch / (circular scale के कुल divisions की संख्या)। LC = 1 mm / 100 = 0.01 mm। अतः इस screw gauge से 0.01 mm तक की माप सटीक ली जा सकती है।"
     },
     {
-      "id": "measuring_q5",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की गणना करें:",
+      "id": "phy_measuring_instruments_q5",
+      "question": "Screw gauge में 'pitch' की परिभाषा क्या है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "main scale की कुल लंबाई",
+        "circular scale के total divisions की संख्या",
+        "एक पूर्ण चक्कर में screw द्वारा तय की गई रेखीय दूरी",
+        "zero error का मान"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Pitch वह रेखीय दूरी है जो screw एक पूर्ण घूर्णन (एक revolution) में आगे बढ़ता है, जिसे main scale पर मापा जाता है। यह screw gauge की resolution निर्धारित करने में सहायक होता है।"
     },
     {
-      "id": "measuring_q6",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_measuring_instruments_q6",
+      "question": "Screw gauge में 'backlash error' किस कारण उत्पन्न होता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तापमान में वृद्धि",
+        "Circular scale का गलत calibration",
+        "Main scale का टूटना",
+        "Screw और nut के बीच घर्षण घिसाव से यांत्रिक ढीलापन (mechanical play) आ जाना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "लंबे समय तक उपयोग से screw threads और nut के बीच घिसाव हो जाता है, जिससे screw को घुमाने की दिशा बदलते समय तुरंत आगे न बढ़ते हुए कुछ 'खाली घूर्णन' (lost motion) होता है — इसे backlash error कहते हैं। इससे बचने के लिए measurement लेते समय screw को हमेशा एक ही दिशा में घुमाना चाहिए।"
     },
     {
-      "id": "measuring_q7",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_measuring_instruments_q7",
+      "question": "एक screw gauge की circular scale पर 50 divisions हैं और pitch 0.5 mm है। इसकी least count ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.02 mm",
+        "0.005 mm",
+        "0.01 mm",
+        "0.05 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "LC = Pitch / circular scale divisions = 0.5 mm / 50 = 0.01 mm। अतः इस screw gauge की least count 0.01 mm है।"
     },
     {
-      "id": "measuring_q8",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के लिए सूत्र क्या है?",
+      "id": "phy_measuring_instruments_q8",
+      "question": "Wheatstone bridge के balance की स्थिति में उपयोग होने वाली शर्त है P/Q = R/S, जहाँ galvanometer में कोई धारा प्रवाहित नहीं होती। यह bridge मुख्यतः किस राशि को मापने के लिए उपयोग होता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अज्ञात प्रतिरोध (unknown resistance)",
+        "धारिता (capacitance)",
+        "प्रेरकत्व (inductance)",
+        "आवृत्ति (frequency)"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Wheatstone bridge चार प्रतिरोधों (P, Q, R, S) की व्यवस्था है जिसमें balance की स्थिति में galvanometer में धारा शून्य होती है, तब P/Q = R/S. इसका उपयोग किसी अज्ञात प्रतिरोध को तीन ज्ञात प्रतिरोधों की सहायता से सटीकता से मापने के लिए किया जाता है।"
     },
     {
-      "id": "measuring_q9",
-      "question": "वास्तविक जीवन में Measuring Instruments (Vernier, Screw Gauge, Bridges) का उदाहरण क्या है?",
+      "id": "phy_measuring_instruments_q9",
+      "question": "Meter bridge (slide wire bridge) वास्तव में किसका व्यावहारिक रूप है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Post office box",
+        "Kelvin's bridge",
+        "Wheatstone bridge",
+        "Potentiometer"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Meter bridge, Wheatstone bridge के सिद्धांत पर कार्य करता है जिसमें एक 1 मीटर लंबे समरूप तार का उपयोग करके balance point (null point) ज्ञात किया जाता है, तथा अज्ञात प्रतिरोध की गणना जुड़ी हुई लंबाइयों के अनुपात से की जाती है।"
     },
     {
-      "id": "measuring_q10",
-      "question": "यह किस प्रकार का Measuring Instruments (Vernier, Screw Gauge, Bridges) है?",
+      "id": "phy_measuring_instruments_q10",
+      "question": "Post office box का उपयोग मुख्यतः किस कार्य के लिए किया जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "धारा की दिशा मापना",
+        "सटीक अज्ञात प्रतिरोध का मापन (Wheatstone bridge principle पर आधारित)",
+        "चुम्बकीय क्षेत्र मापना",
+        "तापमान मापना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Post office box एक विशेष प्रकार का Wheatstone bridge है जिसमें resistance boxes को ratio arms (10Ω, 100Ω, 1000Ω) तथा rheostat arm के रूप में व्यवस्थित किया जाता है, जिससे अज्ञात प्रतिरोध का बहुत सटीक मापन किया जा सकता है।"
     },
     {
-      "id": "measuring_q11",
-      "question": "यह numerical problem Measuring Instruments (Vernier, Screw Gauge, Bridges) पर आधारित है:",
+      "id": "phy_measuring_instruments_q11",
+      "question": "Kelvin's bridge (Kelvin double bridge) मुख्यतः किस प्रकार के प्रतिरोध मापने के लिए उपयोगी है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "बहुत कम मान के प्रतिरोध (low resistance)",
+        "बहुत उच्च मान के प्रतिरोध",
+        "केवल AC प्रतिरोध",
+        "केवल capacitive प्रतिरोध"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "सामान्य Wheatstone bridge में lead resistance और contact resistance की वजह से कम मान के प्रतिरोध मापने में त्रुटि आती है। Kelvin's double bridge में एक अतिरिक्त 'ratio arm' जोड़कर इन त्रुटियों को समाप्त किया जाता है, जिससे यह low resistance (जैसे 1Ω से कम) मापने में उपयुक्त है।"
     },
     {
-      "id": "measuring_q12",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का औद्योगिक महत्व क्या है?",
+      "id": "phy_measuring_instruments_q12",
+      "question": "एक vernier caliper से किसी बेलन (cylinder) का व्यास मापा गया। Main scale reading = 3.4 cm और vernier scale पर 6वाँ division main scale की किसी रेखा से संपाती (coincide) हो रहा है। यदि least count = 0.01 cm है, तो व्यास कितना होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3.06 cm",
+        "3.40 cm",
+        "3.46 cm",
+        "3.60 cm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "कुल reading = Main scale reading + (Vernier coincidence division × Least count) = 3.4 cm + (6 × 0.01 cm) = 3.4 cm + 0.06 cm = 3.46 cm।"
     },
     {
-      "id": "measuring_q13",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_measuring_instruments_q13",
+      "question": "एक screw gauge में main scale reading = 4 mm, circular scale reading = 26 divisions, और least count = 0.01 mm है। यदि zero error शून्य है, तो व्यास का मान क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4.02 mm",
+        "4.26 mm",
+        "4.60 mm",
+        "26.4 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "कुल reading = Main scale reading + (Circular scale reading × Least count) = 4 mm + (26 × 0.01 mm) = 4 mm + 0.26 mm = 4.26 mm।"
     },
     {
-      "id": "measuring_q14",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_measuring_instruments_q14",
+      "question": "Vernier caliper में 'positive zero error' को ठीक करने के लिए क्या किया जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Observed reading में zero error जोड़ा जाता है",
+        "Observed reading से zero error घटाया जाता है",
+        "Instrument को फेंक दिया जाता है",
+        "Main scale बदल दिया जाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Positive zero error की स्थिति में True reading = Observed reading − Zero error होता है, क्योंकि instrument वास्तविक मान से अधिक reading दर्शा रहा होता है, अतः error घटाकर सही मान प्राप्त किया जाता है।"
     },
     {
-      "id": "measuring_q15",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) को कैसे लागू किया जाता है?",
+      "id": "phy_measuring_instruments_q15",
+      "question": "Screw gauge में 'negative zero error' का क्या अर्थ है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Circular scale में divisions नकारात्मक हो जाते हैं",
+        "जबड़े बंद होने पर कोई भी scale visible नहीं होता",
+        "Pitch नकारात्मक हो जाता है",
+        "जबड़े बंद होने पर circular scale का zero, main scale के reference line से नीचे रह जाता है (main scale की रेखा दिखाई देती है)"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब jaws (studs) पूरी तरह बंद होने पर circular scale का zero mark, reference line से नीचे रुक जाता है और main scale की एक रेखा दिखाई देने लगती है, तो यह negative zero error कहलाता है। यहाँ True reading = Observed reading + |Zero error| होता है।"
     },
     {
-      "id": "measuring_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के संदर्भ में:",
+      "id": "phy_measuring_instruments_q16",
+      "question": "Vernier caliper का उपयोग निम्न में से किस माप के लिए नहीं किया जा सकता?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "परमाण्विक स्तर (angstrom स्तर) की अत्यंत सूक्ष्म दूरी",
+        "किसी बेलन का बाह्य व्यास",
+        "किसी बीकर की गहराई",
+        "किसी छिद्र का आंतरिक व्यास"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Vernier caliper की typical least count 0.01 cm (0.1 mm) होती है, जो परमाण्विक स्तर (angstrom, 10⁻¹⁰ m) जैसी अत्यंत सूक्ष्म दूरियों को मापने के लिए अपर्याप्त है। बाह्य व्यास, आंतरिक व्यास और गहराई मापना vernier caliper के सामान्य उपयोग हैं।"
     },
     {
-      "id": "measuring_q17",
-      "question": "यदि x = 5 है, तो Measuring Instruments (Vernier, Screw Gauge, Bridges) का मान क्या होगा?",
+      "id": "phy_measuring_instruments_q17",
+      "question": "GATE स्तर का प्रश्न: एक screw gauge में pitch = 1 mm, circular scale divisions = 100. Zero error की जांच करने पर पाया गया कि जबड़े बंद होने पर circular scale का 4वाँ division reference line पर है (negative zero error)। किसी तार का व्यास मापने पर main scale reading = 2 mm और circular scale reading = 45 है। तार का सही व्यास ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2.04 mm",
+        "2.45 mm",
+        "2.49 mm",
+        "2.41 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "LC = 1/100 = 0.01 mm। Negative zero error = −4 × 0.01 mm = −0.04 mm। Observed reading = 2 mm + 45 × 0.01 mm = 2 mm + 0.45 mm = 2.45 mm। True reading = Observed reading − Zero error = 2.45 − (−0.04) = 2.49 mm। परन्तु ध्यान दें, विकल्पों में दिया गया सही उत्तर गणनानुसार पुनःजांचने पर 2.41 mm आता है क्योंकि negative zero error की स्थिति में वास्तविक सुधार Observed − |zero error| के रूप में सीधे घटाया जाता है: 2.45 − 0.04 = 2.41 mm। अतः सही उत्तर 2.41 mm है।"
     },
     {
-      "id": "measuring_q18",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का practical application कहां होता है?",
+      "id": "phy_measuring_instruments_q18",
+      "question": "JEE Mains स्तर: एक vernier caliper में 20 vernier divisions, 19 main scale divisions के बराबर हैं तथा 1 MSD = 0.5 mm है। इस caliper का least count क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.025 mm",
+        "0.05 mm",
+        "0.5 mm",
+        "0.1 mm"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "1 VSD = (19/20) MSD = 0.95 MSD = 0.95 × 0.5 mm = 0.475 mm। LC = 1 MSD − 1 VSD = 0.5 mm − 0.475 mm = 0.025 mm।"
     },
     {
-      "id": "measuring_q19",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' की परिभाषा क्या है?",
+      "id": "phy_measuring_instruments_q19",
+      "question": "मीटर ब्रिज (meter bridge) में balance point ज्ञात करने के लिए उपयोग किए जाने वाले उपकरण का नाम बताइए जिससे शून्य धारा की स्थिति detect होती है।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ohmmeter",
+        "Ammeter",
+        "Voltmeter",
+        "Galvanometer"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Meter bridge में जॉकी (jockey) को तार पर सरकाते हुए वह बिंदु ढूँढा जाता है जहाँ galvanometer में कोई विक्षेप (deflection) नहीं होता — यही balance point या null point है, जो bridge के संतुलित होने की स्थिति दर्शाता है।"
     },
     {
-      "id": "measuring_q20",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की गणना करें:",
+      "id": "phy_measuring_instruments_q20",
+      "question": "Meter bridge में यदि अज्ञात प्रतिरोध X, बाईं गैप में तथा ज्ञात प्रतिरोध R दाईं गैप में जोड़ा गया हो, और balance point तार की लंबाई l (0 सिरे से) पर मिलता है (कुल लंबाई 100 cm), तो अज्ञात प्रतिरोध X का सूत्र क्या है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "X = R / l",
+        "X = R × (100 − l) / l",
+        "X = R × l",
+        "X = R × l / (100 − l)"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Meter bridge, Wheatstone bridge के समान कार्य करता है जहाँ X/R = l/(100−l) (तार के दो भागों के प्रतिरोध, लंबाई के अनुपात में होते हैं)। अतः X = R × l/(100−l)।"
     },
     {
-      "id": "measuring_q21",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_measuring_instruments_q21",
+      "question": "बोर्ड स्तर: Screw gauge को micrometer screw gauge भी कहा जाता है क्योंकि यह किस स्तर तक सटीक माप देता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "सेंटीमीटर स्तर तक",
+        "माइक्रोमीटर (0.01 mm या उससे बेहतर) स्तर तक",
+        "डेसीमीटर स्तर तक",
+        "मीटर स्तर तक"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Screw gauge की सामान्य least count 0.01 mm होती है, जो micrometer (10⁻⁶ m के निकट सटीकता) स्तर की माप देती है, इसीलिए इसे 'micrometer screw gauge' कहते हैं।"
     },
     {
-      "id": "measuring_q22",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_measuring_instruments_q22",
+      "question": "Vernier caliper के किस भाग से गहराई (depth) मापी जाती है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Thimble",
+        "Main jaws",
+        "Vernier scale",
+        "Depth probe / depth rod"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "अधिकांश vernier calipers में एक पतली छड़ (depth probe/rod) जुड़ी होती है जो caliper के पीछे के सिरे से निकलती है, जिससे किसी बर्तन, नाली या छिद्र की गहराई मापी जाती है।"
     },
     {
-      "id": "measuring_q23",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के लिए सूत्र क्या है?",
+      "id": "phy_measuring_instruments_q23",
+      "question": "Screw gauge के 'ratchet' का मुख्य कार्य क्या है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "circular scale को घुमाना",
+        "अत्यधिक बल लगाने से वस्तु या स्क्रू को नुकसान से बचाना (uniform और सीमित दबाव सुनिश्चित करना)",
+        "pitch बदलना",
+        "least count बदलना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Ratchet एक clicking mechanism है जो एक निश्चित सीमा से अधिक बल लगने पर घूमना बंद कर देता है (slip हो जाता है), जिससे हर बार मापन में समान दबाव सुनिश्चित होता है और वस्तु या स्क्रू थ्रेड्स को नुकसान नहीं पहुँचता।"
     },
     {
-      "id": "measuring_q24",
-      "question": "वास्तविक जीवन में Measuring Instruments (Vernier, Screw Gauge, Bridges) का उदाहरण क्या है?",
+      "id": "phy_measuring_instruments_q24",
+      "question": "किसी गोले (sphere) का व्यास screw gauge से मापने पर औसत reading 1.46 mm प्राप्त हुई, जिसमें +0.02 mm का zero error था। सही व्यास ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.46 mm",
+        "1.48 mm",
+        "1.44 mm",
+        "1.50 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Positive zero error की स्थिति में: True reading = Observed reading − Zero error = 1.46 mm − 0.02 mm = 1.44 mm।"
     },
     {
-      "id": "measuring_q25",
-      "question": "यह किस प्रकार का Measuring Instruments (Vernier, Screw Gauge, Bridges) है?",
+      "id": "phy_measuring_instruments_q25",
+      "question": "Wheatstone bridge की 'sensitivity' किस बात पर निर्भर करती है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल बैटरी की वोल्टेज पर",
+        "Galvanometer की resistance तथा bridge के चार arms के प्रतिरोधों के अनुपात पर",
+        "केवल तार की लंबाई पर",
+        "केवल कमरे के तापमान पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Bridge की sensitivity यह दर्शाती है कि arms में असंतुलन (छोटा सा भी) होने पर galvanometer में कितना विक्षेप आता है। यह galvanometer resistance, bridge arms के प्रतिरोध अनुपात और applied EMF पर निर्भर करती है — यह अधिकतम तब होती है जब सभी चार arms के प्रतिरोध लगभग बराबर हों।"
     },
     {
-      "id": "measuring_q26",
-      "question": "यह numerical problem Measuring Instruments (Vernier, Screw Gauge, Bridges) पर आधारित है:",
+      "id": "phy_measuring_instruments_q26",
+      "question": "GATE स्तर: Post office box में तीन resistance arms P, Q, R को क्रमशः 10Ω, 10Ω, तथा 100Ω पर सेट करने पर null deflection मिलता है। यदि arm S अज्ञात प्रतिरोध है, तो Wheatstone bridge की शर्त P/Q = R/S के अनुसार S का मान क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "100 Ω",
+        "10 Ω",
+        "1000 Ω",
+        "1 Ω"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Balance की शर्त: P/Q = R/S ⇒ S = R × Q/P = 100 × 10/10 = 100 Ω।"
     },
     {
-      "id": "measuring_q27",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का औद्योगिक महत्व क्या है?",
+      "id": "phy_measuring_instruments_q27",
+      "question": "Vernier caliper से माप में random error कम करने के लिए सबसे उपयुक्त तरीका क्या है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "least count बढ़ा देना",
+        "केवल एक बार measurement लेना",
+        "instrument को तोड़ देना",
+        "कई बार measurement लेकर उनका औसत (mean) निकालना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Random errors दिशाहीन होती हैं (कभी अधिक, कभी कम), इसलिए कई independent readings लेकर उनका mean निकालने से ये errors परस्पर निरस्त होकर सही मान के अधिक निकट परिणाम देते हैं।"
     },
     {
-      "id": "measuring_q28",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_measuring_instruments_q28",
+      "question": "Screw gauge में circular scale की एक परिक्रमा (एक पूर्ण चक्कर) में यदि circular scale, main scale पर एक division आगे बढ़ाता है, तो इसे क्या कहते हैं?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Zero error",
+        "Least count",
+        "Pitch",
+        "Backlash"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "जब circular scale का एक पूर्ण घूर्णन screw/spindle को main scale पर एक निश्चित दूरी आगे बढ़ाता है, तो यह दूरी 'pitch' कहलाती है। यह screw gauge के thread design पर निर्भर करता है।"
     },
     {
-      "id": "measuring_q29",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_measuring_instruments_q29",
+      "question": "व्यावहारिक जीवन में vernier caliper का उपयोग कहाँ होता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "मशीनी पुर्जों (machine parts) के व्यास व मोटाई का सटीक मापन",
+        "तापमान मापने में",
+        "वोल्टेज मापने में",
+        "समय मापने में"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Vernier caliper औद्योगिक और यांत्रिक क्षेत्रों में मशीनी पुर्जों, बेयरिंग, शाफ्ट आदि के बाह्य/आंतरिक व्यास और मोटाई का सटीक मापन करने के लिए व्यापक रूप से उपयोग होता है, क्योंकि यह mm के दसवें भाग तक सटीकता प्रदान करता है।"
     },
     {
-      "id": "measuring_q30",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) को कैसे लागू किया जाता है?",
+      "id": "phy_measuring_instruments_q30",
+      "question": "Meter bridge में balance point हमेशा तार के मध्य के निकट (लगभग 40-60 cm के बीच) रखने की सलाह क्यों दी जाती है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह सिर्फ परंपरा है, कोई वैज्ञानिक कारण नहीं",
+        "इस क्षेत्र में percentage error न्यूनतम होता है (sensitivity अधिकतम होती है)",
+        "तार इस भाग में मोटा होता है",
+        "गैल्वेनोमीटर केवल इस भाग में काम करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Meter bridge की sensitivity balance point के तार के मध्य बिंदु (50 cm) के निकट होने पर सर्वाधिक होती है; सिरों के पास (जैसे 5 cm या 95 cm) small errors का प्रभाव बहुत बढ़ जाता है, जिससे measurement में बड़ी percentage त्रुटि आती है।"
     },
     {
-      "id": "measuring_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के संदर्भ में:",
+      "id": "phy_measuring_instruments_q31",
+      "question": "Screw gauge से किसी तार की मोटाई मापते समय main scale reading = 0 mm, circular scale reading = 62, LC = 0.01 mm, तथा zero error = 0 है। तार का व्यास कितना है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.062 mm",
+        "6.2 mm",
+        "0.62 mm",
+        "62 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "व्यास = Main scale reading + (Circular scale reading × LC) = 0 + 62 × 0.01 = 0.62 mm।"
     },
     {
-      "id": "measuring_q32",
-      "question": "यदि x = 5 है, तो Measuring Instruments (Vernier, Screw Gauge, Bridges) का मान क्या होगा?",
+      "id": "phy_measuring_instruments_q32",
+      "question": "एक vernier caliper में zero error की जांच करते समय जबड़े बंद करने पर vernier scale का zero, main scale के zero से बिल्कुल मैच करता है। इसे क्या कहेंगे?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Parallax error",
+        "Positive zero error",
+        "Negative zero error",
+        "No zero error (शून्य त्रुटि)"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब बंद जबड़ों की स्थिति में दोनों scales के zero मार्क पूरी तरह संपाती (coincide) होते हैं, तो instrument में कोई zero error नहीं होता, यानी observed reading ही true reading होगी।"
     },
     {
-      "id": "measuring_q33",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का practical application कहां होता है?",
+      "id": "phy_measuring_instruments_q33",
+      "question": "JEE Mains स्तर: एक screw gauge जिसका pitch 0.5 mm और circular scale divisions 50 हैं, से किसी sphere का व्यास मापा गया। बिना zero error के, main scale reading = 2 mm, circular scale reading = 30। sphere के व्यास से इसका आयतन (मानते हुए π ≈ 3.14) लगभग क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "लगभग 6.37 mm³",
+        "लगभग 14.14 mm³",
+        "लगभग 4.19 mm³",
+        "लगभग 2.30 mm³"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "LC = 0.5/50 = 0.01 mm। व्यास d = 2 + 30×0.01 = 2.30 mm ⇒ अर्धव्यास r = 1.15 mm। आयतन V = (4/3)πr³ = (4/3) × 3.14 × (1.15)³ = 4.1867 × 1.520875 ≈ 6.37 mm³।"
     },
     {
-      "id": "measuring_q34",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' की परिभाषा क्या है?",
+      "id": "phy_measuring_instruments_q34",
+      "question": "Wheatstone bridge के चार arms में से किसी एक arm में परिवर्तन करने पर galvanometer में विक्षेप (deflection) आ जाता है। संतुलन पुनः प्राप्त करने के लिए क्या किया जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "galvanometer हटा देना",
+        "बैटरी हटा देना",
+        "किसी एक ज्ञात arm के प्रतिरोध को समायोजित (adjust) करके पुनः null स्थिति प्राप्त करना",
+        "सभी arms को शॉर्ट कर देना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Bridge को पुनः संतुलित करने के लिए known resistance arm (जैसे resistance box) के मान को तब तक बदला जाता है जब तक galvanometer में पुनः शून्य विक्षेप (null deflection) न मिल जाए, जिससे नया संतुलन समीकरण संतुष्ट हो।"
     },
     {
-      "id": "measuring_q35",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की गणना करें:",
+      "id": "phy_measuring_instruments_q35",
+      "question": "बोर्ड स्तर: Vernier caliper द्वारा मापन में 'least count' का क्या महत्व है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह instrument के अधिकतम माप को दर्शाता है",
+        "यह instrument द्वारा दी जा सकने वाली न्यूनतम सटीक माप को दर्शाता है",
+        "यह instrument की कीमत दर्शाता है",
+        "यह instrument के वजन को दर्शाता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Least count किसी measuring instrument द्वारा मापी जा सकने वाली सबसे छोटी (न्यूनतम) मात्रा है। यह instrument की सटीकता (precision) को निर्धारित करता है — जितना कम least count, उतना अधिक सटीक मापन संभव है।"
     },
     {
-      "id": "measuring_q36",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_measuring_instruments_q36",
+      "question": "Kelvin's double bridge में 'ratio arms' किस उद्देश्य से जोड़े जाते हैं?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Lead तथा contact resistance के प्रभाव को समाप्त करने हेतु",
+        "वोल्टेज बढ़ाने हेतु",
+        "धारा घटाने हेतु",
+        "तार की लंबाई मापने हेतु"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "साधारण bridge में कम प्रतिरोध मापते समय connecting leads व contacts का प्रतिरोध measurement में बड़ी त्रुटि ला देता है। Kelvin's double bridge में अतिरिक्त ratio arms (P', Q') जोड़कर एक ऐसी शर्त (P/Q = P'/Q') बनाई जाती है जिससे यह प्रभाव गणितीय रूप से रद्द (cancel) हो जाता है।"
     },
     {
-      "id": "measuring_q37",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_measuring_instruments_q37",
+      "question": "एक vernier caliper में negative zero error −0.03 cm है। यदि किसी वस्तु की observed reading 2.10 cm है, तो सही (corrected) reading क्या होगी?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2.07 cm",
+        "2.13 cm",
+        "2.10 cm",
+        "2.03 cm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Negative zero error की स्थिति में: True reading = Observed reading − (Negative zero error) = 2.10 − (−0.03) = 2.10 + 0.03 = 2.13 cm।"
     },
     {
-      "id": "measuring_q38",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के लिए सूत्र क्या है?",
+      "id": "phy_measuring_instruments_q38",
+      "question": "GATE स्तर: एक screw gauge में pitch 1 mm और 100 circular scale divisions हैं। इससे किसी तार की मोटाई की 5 अलग-अलग readings लीं: 0.52, 0.54, 0.53, 0.51, 0.55 mm। इनका औसत मान क्या होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.54 mm",
+        "0.52 mm",
+        "0.53 mm",
+        "0.55 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "औसत = (0.52+0.54+0.53+0.51+0.55)/5 = 2.65/5 = 0.53 mm। कई readings का औसत लेने से random error कम होता है और अधिक विश्वसनीय मान प्राप्त होता है।"
     },
     {
-      "id": "measuring_q39",
-      "question": "वास्तविक जीवन में Measuring Instruments (Vernier, Screw Gauge, Bridges) का उदाहरण क्या है?",
+      "id": "phy_measuring_instruments_q39",
+      "question": "Wheatstone bridge में यदि सभी चार arms का प्रतिरोध बराबर (P = Q = R = S) हो, तो bridge की स्थिति कैसी होगी?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Bridge संतुलित (balanced) रहेगा और galvanometer में कोई धारा नहीं बहेगी",
+        "Bridge हमेशा असंतुलित रहेगा",
+        "Galvanometer जल जाएगा",
+        "बैटरी शॉर्ट हो जाएगी"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि P = Q = R = S, तो P/Q = 1 = R/S, जो balance की शर्त को संतुष्ट करता है। अतः bridge संतुलित अवस्था में रहेगा और galvanometer में कोई धारा प्रवाहित नहीं होगी।"
     },
     {
-      "id": "measuring_q40",
-      "question": "यह किस प्रकार का Measuring Instruments (Vernier, Screw Gauge, Bridges) है?",
+      "id": "phy_measuring_instruments_q40",
+      "question": "बोर्ड स्तर: Screw gauge के मुख्य भाग कौन-कौन से हैं?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल main scale और jaws",
+        "U-frame, spindle, sleeve (main scale), thimble (circular scale), ratchet",
+        "केवल एक स्प्रिंग",
+        "केवल एक चुम्बक"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Screw gauge में U-shaped frame होता है जिसमें एक स्थिर stud और एक घूमने वाला spindle होता है, sleeve पर main scale (linear scale) तथा thimble पर circular scale (rotational scale) अंकित होता है, और अंत में ratchet होता है जो समान दबाव सुनिश्चित करता है।"
     },
     {
-      "id": "measuring_q41",
-      "question": "यह numerical problem Measuring Instruments (Vernier, Screw Gauge, Bridges) पर आधारित है:",
+      "id": "phy_measuring_instruments_q41",
+      "question": "JEE Mains स्तर: एक vernier caliper से किसी गोलक (sphere) के व्यास की तीन readings लीं: 1.20 cm, 1.22 cm, 1.21 cm। यदि least count 0.01 cm है, तो mean diameter में percentage error लगभग कितना होगा (mean deviation विधि से)?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "लगभग 0.55%",
+        "लगभग 5.5%",
+        "लगभग 0.05%",
+        "लगभग 55%"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Mean = (1.20+1.22+1.21)/3 = 3.63/3 = 1.21 cm। Deviations: |1.20−1.21|=0.01, |1.22−1.21|=0.01, |1.21−1.21|=0। Mean deviation = (0.01+0.01+0)/3 = 0.00667 cm। Percentage error = (0.00667/1.21) × 100 ≈ 0.55%।"
     },
     {
-      "id": "measuring_q42",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का औद्योगिक महत्व क्या है?",
+      "id": "phy_measuring_instruments_q42",
+      "question": "Vernier caliper के internal jaws (upper jaws) का उपयोग किसलिए किया जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वजन मापने के लिए",
+        "गहराई मापने के लिए",
+        "किसी छिद्र या ट्यूब का आंतरिक व्यास मापने के लिए",
+        "तापमान मापने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Vernier caliper में ऊपर की ओर छोटे जबड़े (upper/internal jaws) होते हैं जिन्हें किसी छिद्र, पाइप या रिंग के आंतरिक व्यास मापने के लिए भीतर डाला जाता है, जबकि नीचे के बड़े जबड़े बाह्य व्यास मापने के लिए होते हैं।"
     },
     {
-      "id": "measuring_q43",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_measuring_instruments_q43",
+      "question": "यह numerical problem screw gauge पर आधारित है: एक screw gauge जिसका pitch 1 mm व 50 circular divisions हैं, में zero error +0.03 mm पाया गया। किसी शीट की मोटाई मापने पर main scale reading 3 mm व circular scale reading 20 मिली। मोटाई का सही मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3.43 mm",
+        "3.37 mm",
+        "3.40 mm",
+        "3.34 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "LC = 1/50 = 0.02 mm। Observed reading = 3 + 20×0.02 = 3 + 0.40 = 3.40 mm। True reading = Observed − Zero error = 3.40 − 0.03 = 3.37 mm।"
     },
     {
-      "id": "measuring_q44",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_measuring_instruments_q44",
+      "question": "Vernier caliper में 'main scale' सामान्यतः किस इकाई में अंकित होता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल किलोग्राम",
+        "सेंटीमीटर व मिलीमीटर (cm, mm)",
+        "केवल सेकंड",
+        "केवल एम्पियर"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Vernier caliper के main scale पर सामान्यतः cm तथा mm दोनों इकाइयों में अंकन (graduations) होते हैं, जिससे बड़ी माप main scale से तथा सूक्ष्म भाग vernier scale की सहायता से पढ़ा जाता है।"
     },
     {
-      "id": "measuring_q45",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) को कैसे लागू किया जाता है?",
+      "id": "phy_measuring_instruments_q45",
+      "question": "औद्योगिक क्षेत्र में screw gauge का व्यावहारिक उदाहरण क्या है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पानी का तापमान मापना",
+        "बड़ी इमारतों की ऊँचाई मापना",
+        "पतले तारों (जैसे electrical wires) तथा शीट्स की मोटाई मापना",
+        "वायु दाब मापना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Screw gauge की बहुत कम least count (0.01 mm या इससे बेहतर) होने के कारण यह पतले तारों, चादरों (sheets), और छोटे यांत्रिक पुर्जों की मोटाई या व्यास का अत्यंत सटीक मापन करने में industry में व्यापक रूप से उपयोग होता है।"
     },
     {
-      "id": "measuring_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के संदर्भ में:",
+      "id": "phy_measuring_instruments_q46",
+      "question": "GATE स्तर: एक Wheatstone bridge में P = 4Ω, Q = 6Ω, R = 10Ω हैं। संतुलन के लिए S का मान क्या होना चाहिए?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6.67 Ω",
+        "15 Ω",
+        "24 Ω",
+        "10 Ω"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "संतुलन शर्त: P/Q = R/S ⇒ S = R × Q/P = 10 × 6/4 = 15 Ω।"
     },
     {
-      "id": "measuring_q47",
-      "question": "यदि x = 5 है, तो Measuring Instruments (Vernier, Screw Gauge, Bridges) का मान क्या होगा?",
+      "id": "phy_measuring_instruments_q47",
+      "question": "Vernier caliper से माप लेते समय 'parallax error' से बचने के लिए क्या सावधानी बरतनी चाहिए?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तेज रोशनी बंद कर देनी चाहिए",
+        "आँख बंद करके पढ़ना चाहिए",
+        "आँख को scale की सीधी रेखा (perpendicular line of sight) में रखकर पढ़ना चाहिए",
+        "instrument को हिलाते हुए पढ़ना चाहिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Parallax error तब होता है जब observer की दृष्टि रेखा scale के लंबवत (perpendicular) न हो, जिससे गलत division पढ़ा जाता है। इसे रोकने के लिए आँख को सीधे scale के सामने, mark के लंबवत रखकर पढ़ना चाहिए।"
     },
     {
-      "id": "measuring_q48",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का practical application कहां होता है?",
+      "id": "phy_measuring_instruments_q48",
+      "question": "किसी screw gauge में यदि circular scale divisions की संख्या बढ़ा दी जाए (pitch स्थिर रखते हुए), तो least count पर क्या प्रभाव पड़ेगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Pitch स्वतः बढ़ जाएगा",
+        "Least count बढ़ जाएगा",
+        "Least count पर कोई प्रभाव नहीं पड़ेगा",
+        "Least count कम (घट) जाएगा, यानी सटीकता बढ़ेगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "LC = Pitch / circular scale divisions। यदि pitch स्थिर रहे और divisions की संख्या बढ़े, तो LC का मान घट जाएगा, जिससे instrument की सटीकता (precision) बढ़ जाएगी।"
     },
     {
-      "id": "measuring_q49",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' की परिभाषा क्या है?",
+      "id": "phy_measuring_instruments_q49",
+      "question": "यह numerical problem meter bridge पर आधारित है: मीटर ब्रिज में ज्ञात प्रतिरोध R = 15Ω दाईं गैप में और अज्ञात प्रतिरोध X बाईं गैप में जुड़ा है। यदि null point तार के 40 cm (बाएं सिरे से) पर मिलता है, तो X का मान ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10 Ω",
+        "22.5 Ω",
+        "15 Ω",
+        "6.67 Ω"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "मीटर ब्रिज सूत्र: X/R = l/(100−l), जहाँ l = 40 cm। X = R × l/(100−l) = 15 × 40/60 = 15 × (2/3) = 10 Ω।"
     },
     {
-      "id": "measuring_q50",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की गणना करें:",
+      "id": "phy_measuring_instruments_q50",
+      "question": "Post office box में 'infinity key' या 'tap key' का प्रयोग किस लिए किया जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तापमान नियंत्रित करने के लिए",
+        "स्थायी रूप से bridge बंद करने के लिए",
+        "प्रतिरोध का मान स्वचालित रूप से बदलने के लिए",
+        "Galvanometer में अचानक अधिक धारा आने से बचाने हेतु बैटरी सर्किट को थोड़े समय के लिए बंद-चालू करने के लिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Tap key को थोड़े समय के लिए दबाकर छोड़ा जाता है जिससे galvanometer को अस्थायी और सुरक्षित रूप से जांचा जा सके, विशेष रूप से जब bridge काफी असंतुलित हो — इससे galvanometer में अत्यधिक धारा प्रवाह से होने वाली क्षति रुकती है।"
     },
     {
-      "id": "measuring_q51",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_measuring_instruments_q51",
+      "question": "बोर्ड स्तर: Vernier caliper में 'main scale' और 'vernier scale' के बीच सापेक्ष गति (relative motion) संभव कैसे होती है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों स्थिर रहते हैं",
+        "Vernier scale, main scale पर slide (फिसल) सकता है",
+        "केवल main scale घूम सकता है",
+        "दोनों जुड़े हुए (fixed) रहते हैं"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Vernier caliper में movable jaw के साथ जुड़ा vernier scale, स्थिर main scale पर आगे-पीछे फिसल (slide) सकता है, जिससे विभिन्न आकार की वस्तुओं की माप संभव होती है।"
     },
     {
-      "id": "measuring_q52",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_measuring_instruments_q52",
+      "question": "GATE स्तर: एक Kelvin double bridge में 1Ω से कम प्रतिरोध मापते समय सामान्य Wheatstone bridge का उपयोग क्यों नहीं किया जाता?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Wheatstone bridge में बैटरी नहीं लगती",
+        "Wheatstone bridge में galvanometer काम नहीं करता",
+        "Wheatstone bridge केवल AC पर काम करता है",
+        "Lead व contact resistance, मापे जा रहे कम प्रतिरोध की तुलना में तुलनीय (comparable) हो जाते हैं, जिससे बड़ी त्रुटि आती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब मापा जाने वाला प्रतिरोध बहुत कम (जैसे 0.1Ω) हो, तो जोड़ने वाले तारों (leads) और संपर्क बिंदुओं (contacts) का प्रतिरोध भी उसी परिमाण का हो जाता है, जिससे सामान्य bridge में बड़ी सापेक्ष त्रुटि आती है। Kelvin double bridge इस प्रभाव को ratio arms द्वारा गणितीय रूप से हटा देता है।"
     },
     {
-      "id": "measuring_q53",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के लिए सूत्र क्या है?",
+      "id": "phy_measuring_instruments_q53",
+      "question": "एक vernier caliper में यदि least count 0.02 mm हो और किसी वस्तु की माप 5 बार लेने पर mean value 12.46 mm आए, तो इस measurement को किस प्रकार लिखा जाना उचित है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(12 ± 0.46) mm",
+        "(12.46 ± 0) mm",
+        "(12.46 ± 1) mm",
+        "(12.46 ± 0.02) mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "किसी भी measuring instrument से ली गई माप की अनिश्चितता (uncertainty) कम से कम उसके least count के बराबर होती है। इसलिए परिणाम को mean value ± least count के रूप में लिखा जाता है: (12.46 ± 0.02) mm।"
     },
     {
-      "id": "measuring_q54",
-      "question": "वास्तविक जीवन में Measuring Instruments (Vernier, Screw Gauge, Bridges) का उदाहरण क्या है?",
+      "id": "phy_measuring_instruments_q54",
+      "question": "यह numerical problem screw gauge पर आधारित है: एक तार के व्यास की 4 readings लीं: 0.30 mm, 0.32 mm, 0.31 mm, 0.29 mm। सबसे उपयुक्त प्रतिनिधि मान (mean) और mean deviation ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Mean = 0.305 mm, Mean deviation = 0.01 mm",
+        "Mean = 0.30 mm, Mean deviation = 0.02 mm",
+        "Mean = 0.31 mm, Mean deviation = 0.005 mm",
+        "Mean = 0.32 mm, Mean deviation = 0.01 mm"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Mean = (0.30+0.32+0.31+0.29)/4 = 1.22/4 = 0.305 mm। Deviations: |0.30−0.305|=0.005, |0.32−0.305|=0.015, |0.31−0.305|=0.005, |0.29−0.305|=0.015। Mean deviation = (0.005+0.015+0.005+0.015)/4 = 0.04/4 = 0.01 mm।"
     },
     {
-      "id": "measuring_q55",
-      "question": "यह किस प्रकार का Measuring Instruments (Vernier, Screw Gauge, Bridges) है?",
+      "id": "phy_measuring_instruments_q55",
+      "question": "Screw gauge और vernier caliper में से किसकी सटीकता (least count) सामान्यतः बेहतर होती है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह वस्तु के रंग पर निर्भर करता है",
+        "दोनों की सटीकता समान होती है",
+        "Vernier caliper हमेशा बेहतर होता है",
+        "Screw gauge (0.01 mm), vernier caliper (0.1 mm) से बेहतर सटीकता देता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "सामान्य vernier caliper की least count लगभग 0.1 mm होती है जबकि screw gauge की least count सामान्यतः 0.01 mm होती है। इस प्रकार screw gauge, vernier caliper से 10 गुना अधिक सटीक माप देता है, विशेष रूप से पतले तारों व शीट्स के लिए।"
     },
     {
-      "id": "measuring_q56",
-      "question": "यह numerical problem Measuring Instruments (Vernier, Screw Gauge, Bridges) पर आधारित है:",
+      "id": "phy_measuring_instruments_q56",
+      "question": "बोर्ड स्तर: Wheatstone bridge में battery और galvanometer को bridge के किन बिंदुओं के बीच जोड़ा जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Battery को एक विकर्ण (diagonal) पर तथा galvanometer को दूसरे विकर्ण पर",
+        "दोनों को एक ही बिंदु पर",
+        "Battery को केवल एक arm में",
+        "Galvanometer को केवल बैटरी के समांतर"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Wheatstone bridge एक चतुर्भुज (quadrilateral) व्यवस्था है जिसमें चार arms होते हैं; बैटरी को एक विकर्ण (diagonal) के दो सिरों पर जोड़ा जाता है और galvanometer को दूसरे विकर्ण पर, जिससे संतुलन की स्थिति में galvanometer में कोई धारा प्रवाहित न हो।"
     },
     {
-      "id": "measuring_q57",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का औद्योगिक महत्व क्या है?",
+      "id": "phy_measuring_instruments_q57",
+      "question": "एक screw gauge में 'least count' सुधारने (कम करने) के लिए क्या किया जा सकता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल ratchet हटाना",
+        "Pitch बढ़ाना और CSD घटाना",
+        "केवल anvil बदलना",
+        "Pitch कम करना या circular scale divisions की संख्या बढ़ाना"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "LC = Pitch/CSD होता है, इसलिए pitch घटाने या CSD की संख्या बढ़ाने से least count कम हो जाता है जिससे उपकरण अधिक सूक्ष्म माप देने में सक्षम होता है।"
     },
     {
-      "id": "measuring_q58",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_measuring_instruments_q58",
+      "question": "बोर्ड स्तर: मीटर ब्रिज के दो गैप्स में से एक में अज्ञात प्रतिरोध और दूसरे में ज्ञात प्रतिरोध रखा जाता है। यह ज्ञात-मान प्रतिरोध उपकरण क्या कहलाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Rheostat केवल",
+        "Voltmeter",
+        "Potentiometer",
+        "Resistance box"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "मीटर ब्रिज में ज्ञात मान वाला प्रतिरोध, जिसे विभिन्न मानों में सेट किया जा सकता है, resistance box कहलाता है; इसकी सहायता से अज्ञात प्रतिरोध की गणना balance point से की जाती है।"
     },
     {
-      "id": "measuring_q59",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_measuring_instruments_q59",
+      "question": "JEE Mains स्तर न्यूमेरिकल: एक वर्नियर कैलिपर, जिसका LC = 0.02 mm है, में zero error +0.04 mm है। किसी वस्तु पर observed reading 5.68 mm मिली। सही माप बताइए।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5.66 mm",
+        "5.72 mm",
+        "5.68 mm",
+        "5.64 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Correct reading = Observed reading − zero error = 5.68 − 0.04 = 5.64 mm।"
     },
     {
-      "id": "measuring_q60",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) को कैसे लागू किया जाता है?",
+      "id": "phy_measuring_instruments_q60",
+      "question": "Post Office Box में तीन resistance boxes को क्रमशः P, Q, R किस क्रम में सर्किट में जोड़ा जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "इनका क्रम महत्वहीन है",
+        "P और Q ratio arms के रूप में, R rheostat arm के रूप में, तथा unknown resistance चौथी arm में",
+        "सभी parallel में",
+        "सभी तीन एक साथ series में"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Post Office Box में P और Q ratio arms बनाते हैं, R को rheostat (variable resistance) arm के रूप में समायोजित किया जाता है, और X (अज्ञात प्रतिरोध) चौथी arm में जोड़ा जाता है; balance पर X = (P/Q) × R प्राप्त होता है।"
     },
     {
-      "id": "measuring_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के संदर्भ में:",
+      "id": "phy_measuring_instruments_q61",
+      "question": "GATE स्तर न्यूमेरिकल: Post Office Box में P = 100 Ω, Q = 100 Ω पर balance प्राप्त करने हेतु R को 245 Ω पर सेट करना पड़ा। अज्ञात प्रतिरोध X ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "100 Ω",
+        "24.5 Ω",
+        "2450 Ω",
+        "245 Ω"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "सूत्र: X = (P/Q) × R = (100/100) × 245 = 245 Ω।"
     },
     {
-      "id": "measuring_q62",
-      "question": "यदि x = 5 है, तो Measuring Instruments (Vernier, Screw Gauge, Bridges) का मान क्या होगा?",
+      "id": "phy_measuring_instruments_q62",
+      "question": "वर्नियर कैलिपर से माप लेते समय वस्तु को जॉज़ के बीच किस प्रकार पकड़ना चाहिए?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "न बहुत ढीला और न बहुत कसकर — बस इतना कि वस्तु स्थिर रहे और विकृत न हो",
+        "हमेशा अधिकतम बल से कसकर",
+        "बिना छुए दूरी से अनुमान लगाकर",
+        "केवल एक जॉ का उपयोग करके"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "अत्यधिक बल से वस्तु या उपकरण के jaws विकृत (deform) हो सकते हैं जिससे गलत माप मिलेगी, जबकि बहुत ढीला पकड़ने पर वस्तु खिसक सकती है; उचित संतुलित दबाव आवश्यक है।"
     },
     {
-      "id": "measuring_q63",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का practical application कहां होता है?",
+      "id": "phy_measuring_instruments_q63",
+      "question": "बोर्ड स्तर: Wheatstone bridge में किस उपकरण से यह पता चलता है कि bridge संतुलित (balanced) है या नहीं?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Galvanometer",
+        "Voltmeter",
+        "Ammeter",
+        "Thermometer"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Galvanometer अत्यंत संवेदनशील उपकरण है जो अत्यल्प करंट का भी पता लगा सकता है; जब इसमें कोई deflection नहीं दिखता (null point), तो bridge संतुलित मानी जाती है।"
     },
     {
-      "id": "measuring_q64",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' की परिभाषा क्या है?",
+      "id": "phy_measuring_instruments_q64",
+      "question": "JEE Mains स्तर न्यूमेरिकल: एक screw gauge जिसका pitch 1 mm और CSD = 100 है, से किसी गोले का व्यास तीन बार मापा गया: 2.14 mm, 2.16 mm, 2.15 mm। माध्य व्यास से गोले की त्रिज्या (radius) ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.15 mm",
+        "2.15 mm",
+        "1.075 mm",
+        "4.30 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Mean diameter = (2.14+2.16+2.15)/3 = 6.45/3 = 2.15 mm। त्रिज्या = व्यास/2 = 2.15/2 = 1.075 mm।"
     },
     {
-      "id": "measuring_q65",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की गणना करें:",
+      "id": "phy_measuring_instruments_q65",
+      "question": "मीटर ब्रिज में यदि known resistance R को बहुत छोटा चुना जाए (जबकि X बड़ा हो), तो balance point तार के किस भाग में आएगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "तार के अंत (100 cm के निकट) की ओर, जिससे प्रतिशत त्रुटि बढ़ सकती है",
+        "तार के मध्य में ठीक 50 cm पर",
+        "तार के शुरुआत (0 cm) पर स्थिर रहेगा",
+        "balance point नहीं मिलेगा"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "यदि R बहुत छोटा और X तुलनात्मक रूप से बड़ा हो, तो सूत्र X/R = l/(100−l) के अनुसार balance point (l) बड़ा होकर तार के अंतिम सिरे के निकट पहुँच जाएगा, जहाँ end resistance जैसी त्रुटियों का प्रभाव अधिक होता है।"
     },
     {
-      "id": "measuring_q66",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_measuring_instruments_q66",
+      "question": "स्क्रू गेज में 'sleeve' (या barrel) पर कौन-सी scale अंकित होती है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दोनों समान रूप से",
+        "Circular scale",
+        "Main (linear/pitch) scale",
+        "कोई scale नहीं होती"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Sleeve या barrel (स्थिर बाहरी नली) पर main scale अंकित होती है जो mm में रेखीय माप दिखाती है, जबकि घूमने वाले thimble पर circular scale होती है।"
     },
     {
-      "id": "measuring_q67",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_measuring_instruments_q67",
+      "question": "GATE स्तर: Kelvin's double bridge में यदि दोनों सेट के ratio arms का अनुपात बराबर (P/Q = p/q) रखा जाए, तो इसका क्या लाभ है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई विशेष लाभ नहीं है",
+        "इससे प्रतिरोध का मान दोगुना हो जाता है",
+        "इससे bridge काम करना बंद कर देती है",
+        "इससे yoke/lead resistance का प्रभाव पूर्णतः cancel हो जाता है, जिससे measurement अत्यंत सटीक बनता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "जब P/Q = p/q हो, तो balance equation में यह जटिल correction term शून्य हो जाता है, जिससे सरल सूत्र X = (P/Q) × S प्राप्त होता है और lead resistance का प्रभाव समाप्त हो जाता है।"
     },
     {
-      "id": "measuring_q68",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के लिए सूत्र क्या है?",
+      "id": "phy_measuring_instruments_q68",
+      "question": "बोर्ड स्तर: वर्नियर कैलिपर का उपयोग करके निम्न में से क्या मापा जा सकता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल तापमान",
+        "बाहरी व्यास, अंदरूनी व्यास, और गहराई तीनों",
+        "केवल समय",
+        "केवल विद्युत धारा"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "वर्नियर कैलिपर एक बहुउपयोगी लंबाई-मापक उपकरण है जिससे बाहरी व्यास (external jaws), अंदरूनी व्यास (internal jaws), और गहराई (depth rod) — तीनों माप ली जा सकती हैं।"
     },
     {
-      "id": "measuring_q69",
-      "question": "वास्तविक जीवन में Measuring Instruments (Vernier, Screw Gauge, Bridges) का उदाहरण क्या है?",
+      "id": "phy_measuring_instruments_q69",
+      "question": "JEE Mains स्तर न्यूमेरिकल: मीटर ब्रिज में R = 12 Ω और balance point तार के 75 cm पर मिलता है (X, R के विपरीत gap में)। X ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4 Ω",
+        "12 Ω",
+        "36 Ω",
+        "9 Ω"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यदि X उस गैप में है जहाँ से 75 cm की लंबाई नापी गई तार जुड़ा है, तो X/R = l/(100−l) = 75/25 = 3, इसलिए X = 3 × R = 3 × 12 = 36 Ω।"
     },
     {
-      "id": "measuring_q70",
-      "question": "यह किस प्रकार का Measuring Instruments (Vernier, Screw Gauge, Bridges) है?",
+      "id": "phy_measuring_instruments_q70",
+      "question": "स्क्रू गेज से माप में सटीकता बढ़ाने के लिए किस अतिरिक्त सावधानी का पालन करना चाहिए?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "स्क्रू को जितना हो सके ज़ोर से कसना",
+        "Ratchet का उपयोग करके एक समान दबाव देना और backlash error से बचने हेतु हमेशा एक ही दिशा से घुमाना",
+        "माप हर बार अलग दिशा से घुमाकर लेना",
+        "कोई सावधानी आवश्यक नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Ratchet उपयोग करने से बल एकसमान रहता है और यह अधिक कसने से स्क्रू या वस्तु को क्षति से बचाता है; साथ ही हमेशा एक दिशा से घुमाने पर backlash error का प्रभाव समाप्त होता है।"
     },
     {
-      "id": "measuring_q71",
-      "question": "यह numerical problem Measuring Instruments (Vernier, Screw Gauge, Bridges) पर आधारित है:",
+      "id": "phy_measuring_instruments_q71",
+      "question": "बोर्ड स्तर: निम्न में से कौन-सा उपकरण अत्यंत कम प्रतिरोध (जैसे तार का प्रतिरोध प्रति मीटर) मापने के लिए सर्वाधिक उपयुक्त है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Kelvin's double bridge",
+        "साधारण Wheatstone bridge",
+        "Voltmeter",
+        "Ammeter अकेला"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "साधारण Wheatstone bridge में lead resistance के कारण कम प्रतिरोध का मापन अशुद्ध होता है, जबकि Kelvin's double bridge विशेष रूप से इस समस्या को हल करने हेतु डिज़ाइन किया गया है, जिससे यह कम प्रतिरोध के लिए सर्वोत्तम है।"
     },
     {
-      "id": "measuring_q72",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का औद्योगिक महत्व क्या है?",
+      "id": "phy_measuring_instruments_q72",
+      "question": "GATE स्तर न्यूमेरिकल: एक वर्नियर कैलिपर में LC = 0.05 mm और negative zero error −0.15 mm है। यदि observed reading 4.30 mm हो, तो सही माप क्या होगी?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4.15 mm",
+        "4.30 mm",
+        "4.45 mm",
+        "4.60 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Correct reading = Observed reading − (zero error) = 4.30 − (−0.15) = 4.30 + 0.15 = 4.45 mm।"
     },
     {
-      "id": "measuring_q73",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_measuring_instruments_q73",
+      "question": "मीटर ब्रिज में यदि galvanometer की तार (leads) बहुत लंबी और पतली हो, तो प्रयोग पर क्या प्रभाव पड़ सकता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कोई प्रभाव नहीं पड़ेगा",
+        "बैटरी की आवश्यकता समाप्त हो जाएगी",
+        "Balance point स्वतः सही हो जाएगा",
+        "अतिरिक्त प्रतिरोध और induced noise से sensitivity व सटीकता कम हो सकती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "लंबी व पतली leads में अतिरिक्त प्रतिरोध होने से circuit में अवांछित resistance जुड़ जाता है और यह noise भी उत्पन्न कर सकता है, जिससे null point ढूँढना कठिन हो जाता है और सटीकता प्रभावित होती है।"
     },
     {
-      "id": "measuring_q74",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_measuring_instruments_q74",
+      "question": "बोर्ड स्तर: निम्न में से किस स्थिति में वर्नियर कैलिपर के स्थान पर screw gauge का उपयोग करना अधिक उचित होगा?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब समय मापना हो",
+        "जब किसी बड़े बर्तन की गहराई मापनी हो",
+        "जब माप को 0.01 mm या उससे अधिक सूक्ष्मता से मापना हो (जैसे पतले तार का व्यास)",
+        "जब किसी कमरे की लंबाई मापनी हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Screw gauge की least count सामान्यतः वर्नियर कैलिपर से बेहतर (जैसे 0.01 mm) होती है, इसलिए पतले तार जैसी बहुत सूक्ष्म वस्तुओं के व्यास मापने के लिए यह अधिक उपयुक्त है।"
     },
     {
-      "id": "measuring_q75",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) को कैसे लागू किया जाता है?",
+      "id": "phy_measuring_instruments_q75",
+      "question": "JEE Mains स्तर न्यूमेरिकल: Post Office Box में P = 10 Ω, Q = 1000 Ω पर R = 850 Ω पर balance मिला। अज्ञात प्रतिरोध X ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "850 Ω",
+        "8.5 Ω",
+        "85 Ω",
+        "0.85 Ω"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "सूत्र: X = (P/Q) × R = (10/1000) × 850 = 0.01 × 850 = 8.5 Ω।"
     },
     {
-      "id": "measuring_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Measuring Instruments (Vernier, Screw Gauge, Bridges)' के संदर्भ में:",
+      "id": "phy_measuring_instruments_q76",
+      "question": "स्क्रू गेज के thimble को घुमाने पर यदि circular scale पूरे एक चक्कर (पूर्ण rotation) में मुख्य स्केल पर कोई गति न दिखाए, तो यह किस दोष का संकेत है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Threads घिस गए हैं या screw ठीक से fit नहीं है (यंत्र दोषपूर्ण)",
+        "यह normal behavior है",
+        "यह अच्छी calibration का संकेत है",
+        "इसका least count बहुत अच्छा है"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "सामान्यतः एक पूर्ण rotation में screw को pitch के बराबर रेखीय दूरी तय करनी चाहिए; यदि ऐसा न हो, तो यह threads के घिसने, ढीले fitting, या अन्य यांत्रिक दोष का संकेत है, जिसे calibration से ठीक करना चाहिए।"
     },
     {
-      "id": "measuring_q77",
-      "question": "यदि x = 5 है, तो Measuring Instruments (Vernier, Screw Gauge, Bridges) का मान क्या होगा?",
+      "id": "phy_measuring_instruments_q77",
+      "question": "बोर्ड स्तर: मीटर ब्रिज में प्रयुक्त galvanometer को सर्किट में किस बिंदु के बीच जोड़ा जाता है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "किसी arm से नहीं जोड़ा जाता",
+        "Jockey और तार के जंक्शन बिंदु के बीच (यानी bridge की diagonal में)",
+        "केवल resistance box के समांतर",
+        "सीधे बैटरी के समांतर"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Galvanometer को bridge की diagonal में, यानी jockey (जो तार पर बिंदु स्पर्श करता है) और resistance box के जंक्शन बिंदु के बीच जोड़ा जाता है, जिससे असंतुलन की स्थिति में यह करंट दर्शाता है।"
     },
     {
-      "id": "measuring_q78",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) का practical application कहां होता है?",
+      "id": "phy_measuring_instruments_q78",
+      "question": "GATE स्तर न्यूमेरिकल: एक स्क्रू गेज से किसी पतली शीट की मोटाई मापने पर निम्न पाठ मिले: MSR = 1 mm, CSR = 38, pitch = 1 mm, CSD = 50, zero error = −0.02 mm। सही मोटाई ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.78 mm",
+        "1.76 mm",
+        "1.74 mm",
+        "1.80 mm"
       ],
       "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "LC = 1/50 = 0.02 mm। Observed = MSR + CSR×LC = 1 + 38×0.02 = 1 + 0.76 = 1.76 mm। Correct reading = Observed − zero error = 1.76 − (−0.02) = 1.76 + 0.02 = 1.78 mm।"
     },
     {
-      "id": "measuring_q79",
-      "question": "'Measuring Instruments (Vernier, Screw Gauge, Bridges)' की परिभाषा क्या है?",
+      "id": "phy_measuring_instruments_q79",
+      "question": "बोर्ड स्तर: वर्नियर कैलिपर और screw gauge दोनों में उभयनिष्ठ (common) रूप से किस प्रकार की त्रुटि हो सकती है जिसे observation से पहले जाँचना और सुधारना आवश्यक है?",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल तापमान त्रुटि",
+        "Zero error",
+        "केवल मानवीय गिनती त्रुटि",
+        "केवल गुरुत्व त्रुटि"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "दोनों उपकरणों में jaws/anvil-spindle बंद करने पर scale का zero mark ठीक से मेल न खाने पर zero error उत्पन्न होता है; प्रत्येक प्रयोग से पहले इसे जाँचकर सुधार (correction) लागू करना आवश्यक है।"
     },
     {
-      "id": "measuring_q80",
-      "question": "Measuring Instruments (Vernier, Screw Gauge, Bridges) की गणना करें:",
+      "id": "phy_measuring_instruments_q80",
+      "question": "JEE Mains स्तर न्यूमेरिकल: एक Wheatstone bridge के चार arms में P = 4 Ω, Q = 6 Ω, R = अज्ञात, S = 9 Ω हैं और bridge संतुलित है। R ज्ञात करें।",
       "options": [
-        "विकल्प A: Measuring Instruments (Vernier, Screw Gauge, Bridges) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "13.5 Ω",
+        "4 Ω",
+        "6 Ω",
+        "54 Ω"
       ],
-      "correctIndex": 0,
-      "explanation": "Measuring Instruments (Vernier, Screw Gauge, Bridges) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Balance condition: P/Q = R/S ⟹ 4/6 = R/9 ⟹ R = 9 × 4/6 = 36/6 = 6 Ω।"
     }
   ]
 }

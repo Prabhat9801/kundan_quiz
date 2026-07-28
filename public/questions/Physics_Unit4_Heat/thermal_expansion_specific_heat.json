@@ -5,964 +5,964 @@
   "topicName": "Thermal Expansion & Specific Heat (Cp, Cv)",
   "questions": [
     {
-      "id": "thermal_expansion_specific_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "id": "phy_thermal_expansion_specific_heat_q1",
+      "question": "किसी ठोस rod की length में temperature बढ़ाने पर होने वाले परिवर्तन को कहते हैं",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Linear expansion",
+        "Area expansion",
+        "Volume expansion",
+        "Cubical contraction"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "जब किसी ठोस की केवल length में temperature बढ़ाने से वृद्धि होती है तो उसे linear expansion कहते हैं। इसे coefficient of linear expansion (α) द्वारा व्यक्त किया जाता है: ΔL = L₀αΔT।"
     },
     {
-      "id": "thermal_expansion_specific_q2",
-      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "id": "phy_thermal_expansion_specific_heat_q2",
+      "question": "Linear expansion coefficient (α), area expansion coefficient (β) और volume expansion coefficient (γ) के बीच सम्बन्ध है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "β = 2α, γ = 3α",
+        "β = 3α, γ = 2α",
+        "β = α, γ = α",
+        "β = α/2, γ = α/3"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Isotropic ठोस के लिए α : β : γ = 1 : 2 : 3 होता है, अर्थात β = 2α और γ = 3α। यह relation छोटे temperature परिवर्तन के लिए valid है।"
     },
     {
-      "id": "thermal_expansion_specific_q3",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q3",
+      "question": "एक steel rod की length 20°C पर 1 m है। यदि α = 12 × 10⁻⁶ /°C हो तो 100°C पर उसकी length में वृद्धि होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.096 mm",
+        "9.6 mm",
+        "0.0096 mm",
+        "0.96 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ΔL = L₀αΔT = 1 × 12×10⁻⁶ × (100-20) = 1 × 12×10⁻⁶ × 80 = 960×10⁻⁶ m = 0.96 mm। अतः rod की length में वृद्धि 0.96 mm होगी।"
     },
     {
-      "id": "thermal_expansion_specific_q4",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q4",
+      "question": "किसी gas के लिए Cp, Cv से अधिक क्यों होता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cp हमेशा Cv से कम होता है",
+        "Constant pressure पर गैस को expansion के लिए भी अतिरिक्त ऊष्मा देनी पड़ती है",
+        "दोनों बराबर होते हैं",
+        "Constant volume पर गैस अधिक ऊष्मा अवशोषित करती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Constant pressure पर heating करने पर gas expand होती है और external work (PΔV) भी करती है, जबकि constant volume पर केवल internal energy बढ़ती है। इस extra work के कारण Cp > Cv होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q5",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "id": "phy_thermal_expansion_specific_heat_q5",
+      "question": "Mayer's relation है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cp + Cv = R",
+        "Cp/Cv = R",
+        "Cp × Cv = R",
+        "Cp - Cv = R"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Mayer's relation: Cp - Cv = R, जहाँ R universal gas constant है। यह relation एक mole ideal gas के लिए होता है और molar specific heats के बीच संबंध बताता है।"
     },
     {
-      "id": "thermal_expansion_specific_q6",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q6",
+      "question": "किसी पदार्थ की specific heat capacity की SI unit है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "J kg⁻¹ K⁻¹",
+        "J K⁻¹",
+        "J mol⁻¹ K⁻¹",
+        "J kg⁻¹"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Specific heat capacity (s) की परिभाषा है Q = msΔT, इसलिए s = Q/(mΔT)। इसकी SI unit J kg⁻¹ K⁻¹ होती है (प्रति unit mass प्रति unit temperature परिवर्तन में ऊष्मा)।"
     },
     {
-      "id": "thermal_expansion_specific_q7",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_thermal_expansion_specific_heat_q7",
+      "question": "Latent heat of fusion किसे कहते हैं?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "वह ऊष्मा जिससे temperature बढ़ता है",
+        "वह ऊष्मा जो पदार्थ की अवस्था बदलने में temperature बढ़ाए बिना खर्च होती है (solid से liquid)",
+        "वह ऊष्मा जो chemical reaction में निकलती है",
+        "वह ऊष्मा जो liquid से gas बनने में लगती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Latent heat of fusion वह ऊष्मा है जो unit mass ठोस को उसके melting point पर बिना temperature परिवर्तन के liquid अवस्था में बदलने के लिए आवश्यक होती है। Q = mL_f।"
     },
     {
-      "id": "thermal_expansion_specific_q8",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q8",
+      "question": "बर्फ का latent heat of fusion लगभग कितना होता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "540 cal/g",
+        "1 cal/g",
+        "100 cal/g",
+        "80 cal/g"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "0°C पर बर्फ का latent heat of fusion 80 cal/g (या 336 J/g) होता है। इसका अर्थ है 1 g बर्फ को 0°C पर पिघलाने के लिए 80 cal ऊष्मा चाहिए।"
     },
     {
-      "id": "thermal_expansion_specific_q9",
-      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q9",
+      "question": "जल का latent heat of vaporization 100°C पर लगभग है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "540 cal/g",
+        "1 cal/g",
+        "2260 cal/g",
+        "80 cal/g"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "100°C पर पानी को steam में बदलने के लिए latent heat of vaporization लगभग 540 cal/g (2260 J/g) आवश्यक होती है, जो fusion की latent heat से बहुत अधिक है।"
     },
     {
-      "id": "thermal_expansion_specific_q10",
-      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "id": "phy_thermal_expansion_specific_heat_q10",
+      "question": "Calorimetry का सिद्धांत आधारित है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Heat lost > Heat gained",
+        "Heat gained हमेशा शून्य होता है",
+        "Temperature हमेशा constant रहता है",
+        "Heat lost = Heat gained (जब कोई ऊष्मा हानि न हो)"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Calorimetry में जब दो अलग temperature की वस्तुएँ संपर्क में आती हैं और कोई ऊष्मा हानि नहीं होती (insulated system), तो गर्म वस्तु द्वारा त्यागी गई ऊष्मा = ठंडी वस्तु द्वारा ग्रहण की गई ऊष्मा।"
     },
     {
-      "id": "thermal_expansion_specific_q11",
-      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "id": "phy_thermal_expansion_specific_heat_q11",
+      "question": "50 g पानी (20°C) में 50 g पानी (80°C) मिलाने पर मिश्रण का तापमान होगा (specific heat समान मानते हुए)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "50°C",
+        "60°C",
+        "45°C",
+        "40°C"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Heat balance: m₁s(T-20) = m₂s(80-T) ⇒ 50(T-20) = 50(80-T) ⇒ T-20 = 80-T ⇒ 2T = 100 ⇒ T = 50°C। समान mass और specific heat होने पर mean temperature ही उत्तर होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q12",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q12",
+      "question": "किसी metal ball का volume expansion coefficient γ = 6 × 10⁻⁵ /°C है। इसका linear expansion coefficient α होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6 × 10⁻⁵ /°C",
+        "2 × 10⁻⁵ /°C",
+        "3 × 10⁻⁵ /°C",
+        "18 × 10⁻⁵ /°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "γ = 3α सम्बन्ध से α = γ/3 = 6×10⁻⁵/3 = 2×10⁻⁵ /°C। यह isotropic ठोस के लिए मानक relation है।"
     },
     {
-      "id": "thermal_expansion_specific_q13",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_thermal_expansion_specific_heat_q13",
+      "question": "Water का anomalous expansion किस temperature range में होता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0°C से 4°C",
+        "0°C से 100°C",
+        "-10°C से 0°C",
+        "4°C से 100°C"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "0°C से 4°C के बीच पानी का volume temperature बढ़ने पर घटता है (density बढ़ती है), जो normal पदार्थों के विपरीत है। 4°C पर पानी का density maximum होता है। इसे anomalous expansion कहते हैं।"
     },
     {
-      "id": "thermal_expansion_specific_q14",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_thermal_expansion_specific_heat_q14",
+      "question": "Ideal gas के लिए monatomic gas का Cv (in terms of R) है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5R/2",
+        "R",
+        "3R/2",
+        "7R/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Monatomic gas में केवल translational degrees of freedom (3) होते हैं। Cv = (f/2)R = (3/2)R, जहाँ f = degrees of freedom = 3।"
     },
     {
-      "id": "thermal_expansion_specific_q15",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "id": "phy_thermal_expansion_specific_heat_q15",
+      "question": "Monatomic gas के लिए Cp का मान है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3R/2",
+        "7R/2",
+        "5R/2",
+        "R"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Mayer's relation से Cp = Cv + R = 3R/2 + R = 5R/2। यह monatomic ideal gas (जैसे He, Ar) के लिए मानक molar specific heat है।"
     },
     {
-      "id": "thermal_expansion_specific_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "id": "phy_thermal_expansion_specific_heat_q16",
+      "question": "Diatomic gas (rigid, बिना vibration) के लिए Cv का मान है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3R/2",
+        "5R/2",
+        "R",
+        "7R/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Diatomic gas में 3 translational + 2 rotational degrees of freedom = 5। Cv = (5/2)R। यह N₂, O₂ जैसी गैसों पर room temperature पर लागू होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q17",
-      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "id": "phy_thermal_expansion_specific_heat_q17",
+      "question": "Diatomic gas के लिए adiabatic exponent γ (=Cp/Cv) का मान है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.4",
+        "1.33",
+        "1.5",
+        "1.67"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Diatomic gas के लिए Cv=5R/2, Cp=7R/2, इसलिए γ = Cp/Cv = 7/5 = 1.4। यह value air जैसी diatomic gases के लिए प्रयोग होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q18",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q18",
+      "question": "किसी bimetallic strip का उपयोग किस principle पर आधारित होता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "दो धातुओं का समान specific heat",
+        "दो भिन्न धातुओं के भिन्न linear expansion coefficients",
+        "धातुओं की विद्युत चालकता",
+        "एक धातु का चुम्बकीय गुण"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Bimetallic strip में दो भिन्न धातुएँ (जैसे brass और iron) जोड़ी जाती हैं जिनके linear expansion coefficients भिन्न होते हैं, जिससे temperature बदलने पर strip मुड़ जाती है — यह thermostat में उपयोग होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q19",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q19",
+      "question": "एक brass rod की length 0°C पर L₀ है। यदि α = 19 × 10⁻⁶/°C हो तो 50°C पर fractional increase in length होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.9 × 10⁻⁴",
+        "9.5 × 10⁻⁵",
+        "1.9 × 10⁻⁵",
+        "9.5 × 10⁻⁴"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ΔL/L₀ = αΔT = 19×10⁻⁶ × 50 = 950×10⁻⁶ = 9.5×10⁻⁴। यह fractional increase है।"
     },
     {
-      "id": "thermal_expansion_specific_q20",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "id": "phy_thermal_expansion_specific_heat_q20",
+      "question": "किसी ठोस block का area expansion coefficient β तथा linear expansion coefficient α में सम्बन्ध होता है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "β = 3α",
+        "β = 2α",
+        "β = α/2",
+        "β = α"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "किसी दो-dimensional सतह के लिए, प्रत्येक दिशा में linear expansion होने से क्षेत्रफल में परिवर्तन दुगुना प्रभावी होता है, इसलिए β = 2α।"
     },
     {
-      "id": "thermal_expansion_specific_q21",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q21",
+      "question": "Water equivalent of a calorimeter का क्या अर्थ है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Calorimeter का actual mass",
+        "Calorimeter का volume",
+        "Calorimeter में रखे पानी की मात्रा",
+        "वह mass of water जो calorimeter जितनी ऊष्मा अवशोषित करेगी"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Water equivalent (W) वह जल की मात्रा है जो calorimeter के समान ही temperature परिवर्तन में समान ऊष्मा अवशोषित करती है। W = (mass of calorimeter × specific heat of calorimeter)/specific heat of water।"
     },
     {
-      "id": "thermal_expansion_specific_q22",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_thermal_expansion_specific_heat_q22",
+      "question": "एक calorimeter (water equivalent 10 g) में 90 g पानी 20°C पर है। इसमें 100°C पर 50 g तांबे का टुकड़ा (s=0.1 cal/g°C) डालने पर mixture का final temperature लगभग होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "30°C",
+        "24°C",
+        "40°C",
+        "35°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Heat balance: 50×0.1×(100-T) = (90+10)×1×(T-20) ⇒ 5(100-T) = 100(T-20) ⇒ 500-5T = 100T-2000 ⇒ 2500 = 105T ⇒ T ≈ 23.8°C ≈ 24°C।"
     },
     {
-      "id": "thermal_expansion_specific_q23",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q23",
+      "question": "Newton's law of cooling के अनुसार, किसी वस्तु के cooling की rate किस पर निर्भर करती है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "केवल वस्तु के mass पर",
+        "केवल समय पर",
+        "वस्तु और वातावरण के बीच temperature अंतर पर",
+        "वस्तु के रंग पर नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Newton's law of cooling: -dT/dt = k(T - T₀), जहाँ T₀ surroundings का temperature है। Cooling rate वस्तु और वातावरण के तापांतर के directly proportional होती है (छोटे तापांतर के लिए)।"
     },
     {
-      "id": "thermal_expansion_specific_q24",
-      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q24",
+      "question": "Regelation phenomenon (बर्फ का दबाव से पिघलना और फिर जमना) किस गुण से संबंधित है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Latent heat of vaporization",
+        "Water का anomalous expansion तथा melting point pressure के साथ घटना",
+        "Thermal conductivity",
+        "Specific heat capacity"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Ice पर pressure बढ़ने से melting point घटता है (water के anomalous expansion के कारण), जिससे बर्फ पिघल जाती है; pressure हटने पर वह फिर से जम जाती है — इसे regelation कहते हैं।"
     },
     {
-      "id": "thermal_expansion_specific_q25",
-      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "id": "phy_thermal_expansion_specific_heat_q25",
+      "question": "GATE स्तर: एक steel bar (α = 11×10⁻⁶/°C, Young's modulus Y = 200 GPa) के दोनों सिरे fixed हैं। यदि temperature 40°C बढ़ाया जाए तो उत्पन्न thermal stress होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "44 MPa",
+        "22 MPa",
+        "88 MPa",
+        "176 MPa"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Thermal stress = YαΔT = 200×10⁹ × 11×10⁻⁶ × 40 = 200×10⁹ × 440×10⁻⁶ = 88×10⁶ Pa = 88 MPa। Fixed ends होने पर rod expand नहीं हो सकता, इसलिए compressive stress उत्पन्न होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q26",
-      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "id": "phy_thermal_expansion_specific_heat_q26",
+      "question": "GATE स्तर: एक gas mixture में n₁ moles monatomic gas (Cv₁=3R/2) और n₂ moles diatomic gas (Cv₂=5R/2) है। मिश्रण का प्रभावी Cv होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(3n₁+5n₂)R / (n₁+n₂)",
+        "(n₁+n₂)R/2",
+        "(5n₁+3n₂)R/2(n₁+n₂)",
+        "(3n₁+5n₂)R / [2(n₁+n₂)]"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "मिश्रण का Cv = (n₁Cv₁ + n₂Cv₂)/(n₁+n₂) = [n₁(3R/2) + n₂(5R/2)]/(n₁+n₂) = (3n₁+5n₂)R/[2(n₁+n₂)]। यह mixture rule energy conservation से आता है।"
     },
     {
-      "id": "thermal_expansion_specific_q27",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q27",
+      "question": "GATE स्तर: एक धातु की गोली (specific heat 0.1 cal/g°C, mass 20 g) 150 m/s वेग से किसी दीवार से टकराकर रुक जाती है। यदि 50% kinetic energy ऊष्मा में परिवर्तित हो तो temperature वृद्धि होगी (J=4.2 J/cal)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "26.8°C",
+        "6.7°C",
+        "13.4°C",
+        "53.6°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "KE = ½mv² = ½×0.02×150² = 225 J। 50% ऊष्मा = 112.5 J = 112.5/4.2 cal ≈ 26.8 cal। ΔT = Q/(ms) = 26.8/(20×0.1) = 26.8/2 = 13.4°C।"
     },
     {
-      "id": "thermal_expansion_specific_q28",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_thermal_expansion_specific_heat_q28",
+      "question": "GATE स्तर: दोनों सिरों पर fixed एक aluminium rod (α=23×10⁻⁶/°C, L=2m, A=4cm², Y=70GPa) का temperature 30°C बढ़ाया जाता है। rod पर लगने वाला thermal force होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "9660 N",
+        "38640 N",
+        "19320 N",
+        "4830 N"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Stress = YαΔT = 70×10⁹×23×10⁻⁶×30 = 48.3×10⁶ Pa। Force = Stress×A = 48.3×10⁶ × 4×10⁻⁴ m² = 19320 N। Fixed ends के कारण यह पूरा compressive force rod में उत्पन्न होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q29",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_thermal_expansion_specific_heat_q29",
+      "question": "JEE Mains स्तर: 1 mole ideal diatomic gas को constant pressure पर 0°C से 100°C गर्म किया जाता है। इसे दी गई ऊष्मा होगी (R=8.314 J/mol K)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2077 J",
+        "4155 J",
+        "1155 J",
+        "2910 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Q = nCpΔT = 1×(7R/2)×100 = 1×(7×8.314/2)×100 = 1×29.1×100 ≈ 2910 J। Diatomic gas के लिए Cp=7R/2 प्रयोग किया गया।"
     },
     {
-      "id": "thermal_expansion_specific_q30",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "id": "phy_thermal_expansion_specific_heat_q30",
+      "question": "JEE Mains स्तर: एक copper cube (side=10cm at 0°C, α=17×10⁻⁶/°C) को 100°C तक गर्म किया जाता है। इसके volume में वृद्धि होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1.7 cm³",
+        "10.2 cm³",
+        "3.4 cm³",
+        "5.1 cm³"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "V₀=10³=1000 cm³; γ=3α=51×10⁻⁶/°C; ΔV=V₀γΔT=1000×51×10⁻⁶×100=5100×10⁻³=5.1 cm³।"
     },
     {
-      "id": "thermal_expansion_specific_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "id": "phy_thermal_expansion_specific_heat_q31",
+      "question": "Specific heat at constant volume (Cv) की परिभाषा है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Constant pressure पर आवश्यक ऊष्मा",
+        "किसी भी स्थिति में आवश्यक ऊष्मा",
+        "Adiabatic प्रक्रम में आवश्यक ऊष्मा",
+        "Constant volume पर unit mass/mole का temperature 1 unit बढ़ाने के लिए आवश्यक ऊष्मा"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Cv = (dQ/dT) at constant volume। इस स्थिति में सारी ऊष्मा internal energy बढ़ाने में खर्च होती है, कोई external work नहीं होता क्योंकि dV=0।"
     },
     {
-      "id": "thermal_expansion_specific_q32",
-      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "id": "phy_thermal_expansion_specific_heat_q32",
+      "question": "10°C पर एक rod की length 1m है। यदि α=2×10⁻⁵/°C हो तो किस temperature पर length 1.0004 m होगी?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "20°C",
+        "40°C",
+        "50°C",
+        "30°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ΔL=L₀αΔT ⇒ 0.0004=1×2×10⁻⁵×ΔT ⇒ ΔT=0.0004/(2×10⁻⁵)=20°C। अतः temperature = 10+20 = 30°C।"
     },
     {
-      "id": "thermal_expansion_specific_q33",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q33",
+      "question": "Polyatomic gas (non-linear) के लिए Cv का approximate मान है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5R/2",
+        "3R/2",
+        "3R",
+        "7R/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Non-linear polyatomic gas में 3 translational + 3 rotational degrees of freedom = 6। Cv = (6/2)R = 3R।"
     },
     {
-      "id": "thermal_expansion_specific_q34",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q34",
+      "question": "500 g पानी को 20°C से 100°C तक गर्म करने के लिए आवश्यक ऊष्मा है (specific heat पानी=1 cal/g°C)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4000 cal",
+        "400 cal",
+        "40000 cal",
+        "80000 cal"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Q=msΔT=500×1×(100-20)=500×80=40000 cal।"
     },
     {
-      "id": "thermal_expansion_specific_q35",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "id": "phy_thermal_expansion_specific_heat_q35",
+      "question": "0°C पर 10 g बर्फ को 100°C पर steam में बदलने के लिए कुल ऊष्मा (latent heat fusion=80cal/g, vaporization=540cal/g, specific heat water=1cal/g°C) होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6200 cal",
+        "8200 cal",
+        "7200 cal",
+        "5400 cal"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Q₁(melting)=10×80=800cal; Q₂(heating water 0→100°C)=10×1×100=1000cal; Q₃(vaporization)=10×540=5400cal। कुल Q=800+1000+5400=7200 cal।"
     },
     {
-      "id": "thermal_expansion_specific_q36",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q36",
+      "question": "यदि किसी gas का Cp/Cv=1.67 हो तो वह gas है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Diatomic",
+        "Triatomic",
+        "Polyatomic",
+        "Monatomic"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "γ=Cp/Cv=5/3≈1.67 monatomic gas के लिए विशिष्ट है (जैसे He, Ne, Ar), क्योंकि Cv=3R/2, Cp=5R/2।"
     },
     {
-      "id": "thermal_expansion_specific_q37",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_thermal_expansion_specific_heat_q37",
+      "question": "Thermal expansion का प्रमुख कारण क्या है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Molecules का आकार बदलना",
+        "Chemical bonds टूटना",
+        "Temperature बढ़ने पर अणुओं का average kinetic energy और आपसी दूरी बढ़ना",
+        "Electron की संख्या बदलना"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Temperature बढ़ने पर अणुओं की average kinetic energy बढ़ती है जिससे वे अधिक कंपन करते हैं और उनकी average intermolecular distance बढ़ जाती है, जिससे पदार्थ का आकार बढ़ता है।"
     },
     {
-      "id": "thermal_expansion_specific_q38",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q38",
+      "question": "Invar (nickel-iron alloy) का उपयोग क्यों किया जाता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "यह चुम्बकीय नहीं होता",
+        "यह बहुत सस्ता है",
+        "इसका linear expansion coefficient बहुत कम होता है",
+        "इसका specific heat बहुत अधिक होता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Invar का α लगभग 1.2×10⁻⁶/°C होता है, जो बहुत कम है। इसीलिए इसे precision instruments, pendulum clocks आदि में उपयोग किया जाता है जहाँ temperature से length परिवर्तन नहीं होना चाहिए।"
     },
     {
-      "id": "thermal_expansion_specific_q39",
-      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q39",
+      "question": "रेलवे ट्रैक की पटरियों के बीच gap क्यों छोड़ा जाता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Summer में thermal expansion के कारण buckling रोकने के लिए",
+        "Weight कम करने के लिए",
+        "Rust रोकने के लिए",
+        "Sound कम करने के लिए"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "गर्मी में rails की length बढ़ती है (thermal expansion)। यदि gap न छोड़ा जाए तो rails आपस में दबाव डालकर मुड़ (buckle) सकती हैं। इसलिए जोड़ों पर gap छोड़ा जाता है।"
     },
     {
-      "id": "thermal_expansion_specific_q40",
-      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "id": "phy_thermal_expansion_specific_heat_q40",
+      "question": "Isochoric process (constant volume) में gas द्वारा किया गया कार्य होता है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अधिकतम",
+        "ऋणात्मक",
+        "PΔV के बराबर",
+        "शून्य (W=0)"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Isochoric process में volume constant रहता है (dV=0), इसलिए work done W=∫PdV=0। इस स्थिति में सारी ऊष्मा internal energy बढ़ाने में जाती है, इसीलिए Cv परिभाषित होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q41",
-      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "id": "phy_thermal_expansion_specific_heat_q41",
+      "question": "किसी gas के लिए Cp हमेशा किस स्थिति में मापा जाता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Constant pressure पर",
+        "Constant temperature पर",
+        "Adiabatic प्रक्रम में",
+        "Constant volume पर"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Cp constant pressure specific heat है, जिसमें gas expansion के साथ external work भी करती है, इसलिए Cp > Cv।"
     },
     {
-      "id": "thermal_expansion_specific_q42",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q42",
+      "question": "एक brass और steel की rods समान length की 0°C पर हैं (α_brass=19×10⁻⁶/°C, α_steel=11×10⁻⁶/°C)। 100°C पर उनकी length में अंतर, मूल length L₀ के सापेक्ष होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3×10⁻⁴ L₀",
+        "1.1×10⁻³ L₀",
+        "8×10⁻⁴ L₀",
+        "1.9×10⁻³ L₀"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "ΔL_brass - ΔL_steel = L₀ΔT(α_brass - α_steel) = L₀×100×(19-11)×10⁻⁶ = L₀×100×8×10⁻⁶ = 8×10⁻⁴ L₀।"
     },
     {
-      "id": "thermal_expansion_specific_q43",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_thermal_expansion_specific_heat_q43",
+      "question": "Water का specific heat capacity असामान्य रूप से उच्च (1 cal/g°C) होने का प्रभाव है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पानी जल्दी उबलता है",
+        "समुद्र और झीलें तापमान के प्रति moderating प्रभाव डालती हैं",
+        "पानी में गर्मी नहीं ठहरती",
+        "पानी जल्दी जमता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "उच्च specific heat के कारण पानी बड़ी मात्रा में ऊष्मा को कम temperature परिवर्तन में absorb या release करता है, इसलिए समुद्र तटीय क्षेत्रों का climate moderate रहता है।"
     },
     {
-      "id": "thermal_expansion_specific_q44",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_thermal_expansion_specific_heat_q44",
+      "question": "किसी gas mixture (ideal gas) में degrees of freedom f और Cv का सम्बन्ध है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Cv = fR/2",
+        "Cv = fR",
+        "Cv = R/f",
+        "Cv = 2fR"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Equipartition theorem के अनुसार प्रत्येक degree of freedom में (1/2)RT ऊर्जा होती है, अतः कुल internal energy U=(f/2)RT और Cv=dU/dT=(f/2)R।"
     },
     {
-      "id": "thermal_expansion_specific_q45",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "id": "phy_thermal_expansion_specific_heat_q45",
+      "question": "GATE स्तर: एक ठोस गोले (radius=5cm at 20°C, γ=6×10⁻⁵/°C) को 120°C तक गर्म किया जाता है। इसके volume में percentage वृद्धि होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.3%",
+        "0.6%",
+        "0.06%",
+        "1.2%"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "%increase = γΔT×100 = 6×10⁻⁵×100×100 = 0.6%। यहाँ ΔT=120-20=100°C।"
     },
     {
-      "id": "thermal_expansion_specific_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "id": "phy_thermal_expansion_specific_heat_q46",
+      "question": "GATE स्तर: 2 moles ideal monatomic gas को constant volume पर 300K से 400K गर्म किया जाता है। दी गई ऊष्मा होगी (R=8.314 J/molK)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4155 J",
+        "1247 J",
+        "2494 J",
+        "3325 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Q=nCvΔT=2×(3R/2)×100=2×(3×8.314/2)×100=2×12.47×100≈2494 J।"
     },
     {
-      "id": "thermal_expansion_specific_q47",
-      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "id": "phy_thermal_expansion_specific_heat_q47",
+      "question": "GATE स्तर: एक aluminium sheet (β=46×10⁻⁶/°C) का area 20°C पर 2 m² है। यदि इसे 120°C तक गर्म किया जाए तो area में वृद्धि होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4.6×10⁻³ m²",
+        "9.2×10⁻³ m²",
+        "2.3×10⁻³ m²",
+        "1.84×10⁻² m²"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "ΔA=A₀βΔT=2×46×10⁻⁶×100=9200×10⁻⁶=9.2×10⁻³ m²।"
     },
     {
-      "id": "thermal_expansion_specific_q48",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q48",
+      "question": "JEE Mains स्तर: 200 g बर्फ (0°C) में 500 g पानी (50°C) मिलाया जाता है (Lf=80cal/g, s_water=1cal/g°C)। मिश्रण का final temperature होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10°C",
+        "20°C",
+        "12.9°C",
+        "5°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "बर्फ पिघलाने हेतु ऊष्मा=200×80=16000cal। पानी से available ऊष्मा 50°C से 0°C तक=500×1×50=25000cal, जो बर्फ पिघलाने के लिये पर्याप्त है। शेष ऊष्मा=25000-16000=9000cal, यह अब कुल (200+500)=700g पानी को 0°C से गर्म करेगी: ΔT=9000/700≈12.9°C। अतः final temp ≈ 12.9°C।"
     },
     {
-      "id": "thermal_expansion_specific_q49",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q49",
+      "question": "JEE Mains स्तर: एक धातु की rod (α=1.2×10⁻⁵/°C, L₀=2m) 25°C से 225°C तक गर्म की जाती है। इसकी नई length होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2.048 m",
+        "2.00048 m",
+        "2.48 m",
+        "2.0048 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ΔT=200°C; ΔL=L₀αΔT=2×1.2×10⁻⁵×200=2×2.4×10⁻³=4.8×10⁻³m=0.0048m। नई length=2+0.0048=2.0048m।"
     },
     {
-      "id": "thermal_expansion_specific_q50",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "id": "phy_thermal_expansion_specific_heat_q50",
+      "question": "Specific heat capacity शून्य होने का क्या अर्थ होगा (काल्पनिक स्थिति में)?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "पदार्थ ऊष्मा को अवशोषित नहीं करेगा",
+        "बिना temperature परिवर्तन के अनंत ऊष्मा अवशोषित होगी",
+        "पदार्थ पिघल जाएगा",
+        "Temperature तुरंत बहुत अधिक बढ़ जाएगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "s=Q/(mΔT); यदि s→0 तो किसी भी finite Q के लिए ΔT बहुत अधिक हो जाएगा, अर्थात व्यवहारिक रूप से phase change (जैसे melting) पर प्रभावी specific heat अनंत जैसा व्यवहार दिखता है जहाँ बिना ΔT बदले बड़ी मात्रा में ऊष्मा अवशोषित होती है।"
     },
     {
-      "id": "thermal_expansion_specific_q51",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q51",
+      "question": "एक gas का Cp - Cv = R relation किस gas के लिए मान्य है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Ideal gas (1 mole)",
+        "केवल solid",
+        "केवल liquid",
+        "केवल real gas"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Mayer's relation Cp - Cv = R विशेष रूप से 1 mole ideal gas के लिए derive किया गया है, जो ideal gas equation PV=RT से निकलता है।"
     },
     {
-      "id": "thermal_expansion_specific_q52",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_thermal_expansion_specific_heat_q52",
+      "question": "किसी वस्तु की heat capacity (thermal capacity) की परिभाषा है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "उस वस्तु की कुल ऊर्जा",
+        "उस वस्तु का mass",
+        "उस वस्तु का temperature 1°C बढ़ाने के लिए आवश्यक ऊष्मा (C=ms)",
+        "उस वस्तु का volume"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Heat capacity C = ms, जहाँ m mass और s specific heat है। यह पूरी वस्तु के लिए संपूर्ण मात्रा (extensive quantity) है, जबकि specific heat unit mass के लिए intensive quantity है।"
     },
     {
-      "id": "thermal_expansion_specific_q53",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q53",
+      "question": "Molar specific heat (C) और specific heat (s) में सम्बन्ध है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "C = s/M",
+        "C = s",
+        "C = Ms (M = molar mass)",
+        "C = M/s"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Molar specific heat किसी 1 mole पदार्थ के लिए ऊष्मा क्षमता है, इसलिए C = Ms जहाँ M molar mass (kg/mol या g/mol) है और s specific heat (per unit mass)।"
     },
     {
-      "id": "thermal_expansion_specific_q54",
-      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q54",
+      "question": "Dulong-Petit law के अनुसार, सभी ठोसों का molar specific heat उच्च temperature पर लगभग होता है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "R/2",
+        "3R (≈6 cal/mol K)",
+        "R",
+        "5R/2"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Dulong-Petit law के अनुसार उच्च temperature पर धातुओं का molar specific heat लगभग 3R (≈ 6 cal/mol·K या 25 J/mol·K) होता है, क्योंकि प्रत्येक atom के 3 vibrational degrees of freedom (कुल 6, kinetic+potential) होते हैं।"
     },
     {
-      "id": "thermal_expansion_specific_q55",
-      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "id": "phy_thermal_expansion_specific_heat_q55",
+      "question": "एक gas isothermal process से गुजरता है, तो इसकी molar specific heat होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "शून्य",
+        "Cv के बराबर",
+        "अनंत (infinite)",
+        "Cp के बराबर"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Isothermal process में temperature constant रहता है (ΔT=0), लेकिन ऊष्मा का प्रवाह (Q≠0, work के रूप में) होता है। C=Q/(nΔT), ΔT=0 होने से C अनंत होती है।"
     },
     {
-      "id": "thermal_expansion_specific_q56",
-      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "id": "phy_thermal_expansion_specific_heat_q56",
+      "question": "Adiabatic process में gas की molar specific heat होती है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "अनंत",
+        "Cv",
+        "शून्य",
+        "Cp"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Adiabatic process में Q=0 (कोई ऊष्मा विनिमय नहीं), लेकिन ΔT≠0 (temperature बदलता है)। C=Q/(nΔT)=0/(nΔT)=0।"
     },
     {
-      "id": "thermal_expansion_specific_q57",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q57",
+      "question": "एक rod जिसके दोनों सिरे free हैं, को गर्म करने पर कोई thermal stress उत्पन्न नहीं होता क्योंकि",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Rod का material बहुत soft है",
+        "Rod को freely expand होने की अनुमति है",
+        "Stress हमेशा zero होता है",
+        "Temperature नहीं बदलता"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब rod के सिरे free हों, तो वह बिना किसी बाधा के expand हो सकता है, इसलिए कोई compressive या tensile stress उत्पन्न नहीं होता। Stress केवल तभी उत्पन्न होता है जब expansion को रोका जाए (fixed ends)।"
     },
     {
-      "id": "thermal_expansion_specific_q58",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_thermal_expansion_specific_heat_q58",
+      "question": "किसी clock pendulum की rod गर्मी में expand होने से उसका time period",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "बढ़ जाता है (clock धीमा हो जाता है)",
+        "अपरिवर्तित रहता है",
+        "शून्य हो जाता है",
+        "घट जाता है (clock तेज हो जाता है)"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "T=2π√(L/g), गर्मी में L बढ़ने से T बढ़ता है, अर्थात pendulum की oscillation में अधिक समय लगता है, जिससे clock धीमा चलने लगती है।"
     },
     {
-      "id": "thermal_expansion_specific_q59",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_thermal_expansion_specific_heat_q59",
+      "question": "एक pendulum clock (steel rod, α=12×10⁻⁶/°C) 20°C पर सही समय दिखाता है। यदि temperature 30°C हो जाए तो प्रतिदिन कितने seconds की त्रुटि होगी (लगभग)?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2.6 s (धीमी)",
+        "5.2 s (धीमी)",
+        "1 s (धीमी)",
+        "10.4 s (धीमी)"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Fractional change in period ΔT/T = (1/2)αΔT = (1/2)×12×10⁻⁶×10 = 6×10⁻⁵। प्रतिदिन का समय=86400s, त्रुटि=86400×6×10⁻⁵≈5.18s। clock धीमी हो जाएगी।"
     },
     {
-      "id": "thermal_expansion_specific_q60",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "id": "phy_thermal_expansion_specific_heat_q60",
+      "question": "किसी liquid का apparent expansion coefficient तथा real expansion coefficient में सम्बन्ध है",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "γ_real = γ_apparent - γ_container",
+        "γ_real = γ_apparent + γ_container",
+        "γ_real = γ_apparent / γ_container",
+        "γ_real = γ_apparent × γ_container"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Liquid के container में expansion होने के कारण apparent expansion, real expansion से कम मापा जाता है। इसलिए γ_real (absolute) = γ_apparent + γ_container (vessel का volume expansion coefficient)।"
     },
     {
-      "id": "thermal_expansion_specific_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "id": "phy_thermal_expansion_specific_heat_q61",
+      "question": "GATE स्तर: एक glass vessel (γ_glass=27×10⁻⁶/°C) में mercury (γ_apparent=153×10⁻⁶/°C) भरा है। Mercury का real expansion coefficient होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "126×10⁻⁶/°C",
+        "153×10⁻⁶/°C",
+        "27×10⁻⁶/°C",
+        "180×10⁻⁶/°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "γ_real = γ_apparent + γ_glass = 153×10⁻⁶ + 27×10⁻⁶ = 180×10⁻⁶/°C। यह mercury thermometer के calibration में प्रयुक्त होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q62",
-      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "id": "phy_thermal_expansion_specific_heat_q62",
+      "question": "GATE स्तर: एक gas (n=3 mol, monatomic) constant pressure पर 250K से 350K तक गर्म किया जाता है। किया गया कार्य (W=nRΔT) होगा (R=8.314J/molK)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4155 J",
+        "1247 J",
+        "3325 J",
+        "2494 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Constant pressure पर W=nRΔT=3×8.314×100=2494.2 J≈2494 J। यह PΔV के बराबर कार्य gas expansion में करती है।"
     },
     {
-      "id": "thermal_expansion_specific_q63",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q63",
+      "question": "GATE स्तर: उपरोक्त प्रश्न (q62) में gas को दी गई कुल ऊष्मा Cp का उपयोग करके निकालें",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6234 J",
+        "2494 J",
+        "8310 J",
+        "4155 J"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Monatomic gas: Cp=5R/2। Q=nCpΔT=3×(5×8.314/2)×100=3×20.785×100≈6235.5J≈6234J।"
     },
     {
-      "id": "thermal_expansion_specific_q64",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q64",
+      "question": "JEE Mains स्तर: दो rods A (length L, α₁) और B (length L, α₂) सिरे से सिरे जोड़कर बनी combined rod की effective α होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(α₁+α₂)/2",
+        "α₁×α₂",
+        "α₁-α₂",
+        "α₁+α₂"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Series में जुड़ी समान length की rods के लिए, कुल विस्तार = L·α₁·ΔT + L·α₂·ΔT = 2L·α_eff·ΔT ⇒ α_eff=(α₁+α₂)/2।"
     },
     {
-      "id": "thermal_expansion_specific_q65",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "id": "phy_thermal_expansion_specific_heat_q65",
+      "question": "JEE Mains स्तर: 400 g पानी (30°C) में 100 g बर्फ (0°C) डाला जाता है (Lf=80cal/g)। मिश्रण का final temperature होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "10°C",
+        "8°C",
+        "0°C",
+        "15°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "बर्फ पिघलाने हेतु ऊष्मा=100×80=8000cal। पानी से उपलब्ध ऊष्मा (30°C से 0°C)=400×1×30=12000cal, जो पर्याप्त है। शेष ऊष्मा=12000-8000=4000cal से (400+100)=500g पानी गर्म होगा: ΔT=4000/500=8°C। अतः final temp = 0+8 = 8°C।"
     },
     {
-      "id": "thermal_expansion_specific_q66",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का उपयोग किस क्षेत्र में होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q66",
+      "question": "Ideal gas के लिए internal energy केवल किस पर निर्भर करती है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Absolute temperature पर",
+        "Volume पर",
+        "Density पर",
+        "Pressure पर"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Ideal gas के लिए internal energy केवल temperature का function होती है (U=nCvT), pressure या volume पर प्रत्यक्ष निर्भरता नहीं होती (यह Joule's law है)।"
     },
     {
-      "id": "thermal_expansion_specific_q67",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के मुख्य characteristics क्या हैं?",
+      "id": "phy_thermal_expansion_specific_heat_q67",
+      "question": "किसी पदार्थ का negative linear expansion coefficient किस स्थिति को दर्शाता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Temperature बढ़ने पर length घटती है",
+        "Temperature घटने पर length घटती है",
+        "यह असंभव स्थिति है",
+        "Temperature बढ़ने पर length स्थिर रहती है"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "कुछ विशेष पदार्थ (जैसे कुछ alloys और invar के कुछ variants) में negative thermal expansion coefficient होता है, अर्थात temperature बढ़ने पर उनकी length घट जाती है — यह असामान्य किन्तु वास्तविक गुण है।"
     },
     {
-      "id": "thermal_expansion_specific_q68",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) के लिए सूत्र क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q68",
+      "question": "60 g aluminium (s=0.22 cal/g°C) को 20°C से 80°C तक गर्म करने के लिए आवश्यक ऊष्मा होगी",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1320 cal",
+        "396 cal",
+        "660 cal",
+        "792 cal"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Q=msΔT=60×0.22×(80-20)=60×0.22×60=792 cal।"
     },
     {
-      "id": "thermal_expansion_specific_q69",
-      "question": "वास्तविक जीवन में Thermal Expansion & Specific Heat (Cp, Cv) का उदाहरण क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q69",
+      "question": "यदि दो पदार्थों के equal mass को समान ऊष्मा दी जाए, तो जिसका specific heat कम होगा उसका temperature परिवर्तन",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "कम होगा",
+        "शून्य होगा",
+        "बराबर होगा",
+        "अधिक होगा"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "ΔT=Q/(ms); समान Q और m के लिए ΔT, s के व्युत्क्रमानुपाती है। इसलिए कम specific heat वाले पदार्थ का temperature परिवर्तन अधिक होगा।"
     },
     {
-      "id": "thermal_expansion_specific_q70",
-      "question": "यह किस प्रकार का Thermal Expansion & Specific Heat (Cp, Cv) है?",
+      "id": "phy_thermal_expansion_specific_heat_q70",
+      "question": "Steam की latent heat, पानी की latent heat of fusion से अधिक क्यों होती है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Liquid से gas बनने में molecules के बीच बंधन पूर्णतः तोड़ने पड़ते हैं जबकि solid से liquid में केवल आंशिक",
+        "Steam का temperature अधिक होता है",
+        "यह सदैव बराबर होती है",
+        "Steam का mass अधिक होता है"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Vaporization में अणुओं के बीच के almost सभी intermolecular आकर्षण बल तोड़ने पड़ते हैं ताकि वे free gas अणु बन सकें, जबकि fusion में केवल crystal structure की ordered arrangement टूटती है, इसलिए vaporization की latent heat अधिक होती है।"
     },
     {
-      "id": "thermal_expansion_specific_q71",
-      "question": "यह numerical problem Thermal Expansion & Specific Heat (Cp, Cv) पर आधारित है:",
+      "id": "phy_thermal_expansion_specific_heat_q71",
+      "question": "GATE स्तर: 1 kg बर्फ (-10°C) को 100°C steam में बदलने के लिए आवश्यक कुल ऊष्मा होगी (s_ice=0.5cal/g°C, Lf=80cal/g, s_water=1cal/g°C, Lv=540cal/g)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "650000 cal",
+        "700000 cal",
+        "725000 cal",
+        "625000 cal"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Q₁(ice -10→0°C)=1000×0.5×10=5000cal; Q₂(melting)=1000×80=80000cal; Q₃(water 0→100°C)=1000×1×100=100000cal; Q₄(vaporization)=1000×540=540000cal। कुल=5000+80000+100000+540000=725000cal।"
     },
     {
-      "id": "thermal_expansion_specific_q72",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का औद्योगिक महत्व क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q72",
+      "question": "GATE स्तर: एक ideal diatomic gas का 2 mole 500K से 300K constant volume पर ठंडा किया जाता है। gas द्वारा त्यागी गई ऊष्मा होगी (R=8.314J/molK)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "8314 J",
+        "12471 J",
+        "16628 J",
+        "4157 J"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Diatomic gas: Cv=5R/2। Q=nCvΔT=2×(5×8.314/2)×200=2×20.785×200≈8314J। यह ऊष्मा gas द्वारा त्यागी गई है (ठंडा होने पर)।"
     },
     {
-      "id": "thermal_expansion_specific_q73",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "phy_thermal_expansion_specific_heat_q73",
+      "question": "GATE स्तर: दो धातु की छड़ें (copper: α=17×10⁻⁶/°C, iron: α=12×10⁻⁶/°C) समान length L₀ की हैं। यदि दोनों को समान ΔT से गर्म किया जाए तो उनकी लंबाई में अंतर, L₀ΔT के सापेक्ष कितना होगा?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "29×10⁻⁶ /°C",
+        "5×10⁻⁶ /°C",
+        "17×10⁻⁶ /°C",
+        "12×10⁻⁶ /°C"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "ΔL_diff = L₀ΔT(α_copper - α_iron) = L₀ΔT(17-12)×10⁻⁶ = L₀ΔT×5×10⁻⁶। अतः अनुपात 5×10⁻⁶/°C है।"
     },
     {
-      "id": "thermal_expansion_specific_q74",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "phy_thermal_expansion_specific_heat_q74",
+      "question": "JEE Mains स्तर: 1 mole ideal gas (monatomic) adiabatic रूप से expand होकर temperature 400K से 300K तक गिरता है। gas द्वारा किया गया कार्य होगा (R=8.314J/molK)",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2494 J",
+        "831 J",
+        "623 J",
+        "1247 J"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Adiabatic process में Q=0, इसलिए W=-ΔU=-nCvΔT=-1×(3×8.314/2)×(300-400)=-1×12.47×(-100)=1247J। Gas द्वारा किया गया कार्य=1247J (gas ने expansion में यह ऊर्जा दी, अपनी internal energy घटाकर)।"
     },
     {
-      "id": "thermal_expansion_specific_q75",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) को कैसे लागू किया जाता है?",
+      "id": "phy_thermal_expansion_specific_heat_q75",
+      "question": "JEE Mains स्तर: एक धातु की प्लेट (area A₀=0.5 m² at 25°C, β=54×10⁻⁶/°C) को 225°C तक गर्म किया जाता है। नया area होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.5054 m²",
+        "0.5027 m²",
+        "0.5540 m²",
+        "0.5108 m²"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "ΔT=200°C; ΔA=A₀βΔT=0.5×54×10⁻⁶×200=5400×10⁻⁶=0.0054m²। नया area=0.5+0.0054=0.5054 m²।"
     },
     {
-      "id": "thermal_expansion_specific_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Thermal Expansion & Specific Heat (Cp, Cv)' के संदर्भ में:",
+      "id": "phy_thermal_expansion_specific_heat_q76",
+      "question": "एक gas के लिए, यदि Cp और Cv दोनों को Joule (J/mol K) में मापा जाए तो उनका अंतर (Cp-Cv) होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4.157 J/mol K",
+        "16.628 J/mol K",
+        "0",
+        "8.314 J/mol K (=R)"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Mayer's relation से Cp-Cv=R=8.314 J/mol K, चाहे gas monatomic, diatomic या polyatomic कोई भी हो, यह relation ideal gas के लिए universal है।"
     },
     {
-      "id": "thermal_expansion_specific_q77",
-      "question": "यदि x = 5 है, तो Thermal Expansion & Specific Heat (Cp, Cv) का मान क्या होगा?",
+      "id": "phy_thermal_expansion_specific_heat_q77",
+      "question": "किसी liquid को गर्म करने पर उसका apparent expansion, real expansion से कम मापा जाता है क्योंकि",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Liquid वास्तव में कम expand होता है",
+        "Container (vessel) भी साथ-साथ expand होता है जो liquid के measured expansion को कम कर देता है",
+        "Liquid का mass बदल जाता है",
+        "Vessel expand नहीं होता"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "जब liquid को vessel में गर्म किया जाता है तो vessel भी expand होता है, जिससे liquid का कुछ apparent rise vessel के expansion से compensate हो जाता है, इसलिए measured (apparent) expansion, वास्तविक (real/absolute) expansion से कम होता है।"
     },
     {
-      "id": "thermal_expansion_specific_q78",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) का practical application कहां होता है?",
+      "id": "phy_thermal_expansion_specific_heat_q78",
+      "question": "यदि किसी पदार्थ के 2 kg को 5°C तापमान बढ़ाने के लिए 10 kcal ऊष्मा चाहिए, तो उसका specific heat होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 kcal/kg°C",
+        "2 kcal/kg°C",
+        "5 kcal/kg°C",
+        "0.5 kcal/kg°C"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "s=Q/(mΔT)=10/(2×5)=10/10=1 kcal/kg°C।"
     },
     {
-      "id": "thermal_expansion_specific_q79",
-      "question": "'Thermal Expansion & Specific Heat (Cp, Cv)' की परिभाषा क्या है?",
+      "id": "phy_thermal_expansion_specific_heat_q79",
+      "question": "Triple point of water पर तीनों अवस्थाएँ (ठोस, द्रव, गैस) साथ मौजूद रहती हैं। यह किस temperature-pressure पर होता है?",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0°C तथा 1 atm",
+        "0.01°C तथा 0.006 atm",
+        "4°C तथा 1 atm",
+        "100°C तथा 1 atm"
       ],
-      "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Water का triple point 0.01°C (273.16 K) तथा लगभग 0.006 atm (611.657 Pa) दबाव पर होता है, जहाँ बर्फ, पानी, और वाष्प तीनों अवस्थाएँ equilibrium में साथ रहती हैं। इसे thermodynamic temperature scale के calibration में मानक बिंदु माना जाता है।"
     },
     {
-      "id": "thermal_expansion_specific_q80",
-      "question": "Thermal Expansion & Specific Heat (Cp, Cv) की गणना करें:",
+      "id": "phy_thermal_expansion_specific_heat_q80",
+      "question": "GATE स्तर: एक calorimeter प्रयोग में 150 g धातु (specific heat अज्ञात s) को 100°C से 30 g पानी (25°C) में डाला जाता है, तथा मिश्रण का final temperature 35°C पाया जाता है। धातु का specific heat (cal/g°C में) होगा",
       "options": [
-        "विकल्प A: Thermal Expansion & Specific Heat (Cp, Cv) से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0.031",
+        "0.05",
+        "0.1",
+        "0.15"
       ],
       "correctIndex": 0,
-      "explanation": "Thermal Expansion & Specific Heat (Cp, Cv) के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Heat lost by metal = Heat gained by water। 150×s×(100-35) = 30×1×(35-25) ⇒ 150×s×65 = 30×10 = 300 ⇒ s = 300/9750 ≈ 0.031 cal/g°C।"
     }
   ]
 }

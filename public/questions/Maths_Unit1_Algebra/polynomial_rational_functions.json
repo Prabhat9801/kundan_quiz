@@ -5,964 +5,964 @@
   "topicName": "Polynomial and Rational Functions",
   "questions": [
     {
-      "id": "polynomial_rational_q1",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Polynomial and Rational Functions' के संदर्भ में:",
+      "id": "math_polynomial_rational_functions_q1",
+      "question": "बहुपद f(x) = 3x² - 12x + 9 का degree कितना है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "3",
+        "1",
+        "4"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Degree किसी बहुपद में सबसे बड़े exponent को कहते हैं। f(x) = 3x² - 12x + 9 में सबसे बड़ा exponent 2 है, इसलिए degree = 2।\nविकल्प B (3) polynomial के term count को degree मान लिया है। C (1) केवल linear term को देखा है। D (4) गलत गणना है।"
     },
     {
-      "id": "polynomial_rational_q2",
-      "question": "यदि x = 5 है, तो Polynomial and Rational Functions का मान क्या होगा?",
+      "id": "math_polynomial_rational_functions_q2",
+      "question": "Remainder theorem के अनुसार, जब p(x) = x³ + 3x² - 4x - 1 को (x - 2) से divide किया जाए, तो remainder क्या होगा?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "11",
+        "15",
+        "7",
+        "3"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Remainder theorem: जब p(x) को (x - a) से divide किया जाता है, तो remainder = p(a)।\np(2) = (2)³ + 3(2)² - 4(2) - 1 = 8 + 12 - 8 - 1 = 11\nइसलिए remainder = 11।\nविकल्प B (15) calculation error है। C (7) और D (3) गलत हैं।"
     },
     {
-      "id": "polynomial_rational_q3",
-      "question": "Polynomial and Rational Functions का practical application कहां होता है?",
+      "id": "math_polynomial_rational_functions_q3",
+      "question": "Factor theorem के अनुसार, यदि (x - 3) बहुपद p(x) का factor है, तो p(3) का मान क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "0",
+        "1",
+        "3",
+        "-3"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Factor theorem कहता है: (x - a) बहुपद p(x) का factor है यदि और केवल यदि p(a) = 0।\nइसलिए यदि (x - 3) factor है, तो p(3) = 0।\nविकल्प B, C, D गलत हैं।"
     },
     {
-      "id": "polynomial_rational_q4",
-      "question": "'Polynomial and Rational Functions' की परिभाषा क्या है?",
+      "id": "math_polynomial_rational_functions_q4",
+      "question": "बहुपद f(x) = x³ - 6x² + 11x - 6 के roots ज्ञात करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1, 2, 3",
+        "0, 1, 2",
+        "2, 3, 4",
+        "1, 3, 5"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f(1) = 1 - 6 + 11 - 6 = 0 ✓\nf(2) = 8 - 24 + 22 - 6 = 0 ✓\nf(3) = 27 - 54 + 33 - 6 = 0 ✓\nइसलिए roots = 1, 2, 3।\nविकल्प B, C, D incorrect roots हैं।"
     },
     {
-      "id": "polynomial_rational_q5",
-      "question": "Polynomial and Rational Functions की गणना करें:",
+      "id": "math_polynomial_rational_functions_q5",
+      "question": "बहुपद 2x² - 5x + 2 का factorization क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(2x - 1)(x - 2)",
+        "(2x + 1)(x + 2)",
+        "(x - 1)(2x - 2)",
+        "(x + 1)(2x + 2)"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "2x² - 5x + 2 को factor करने के लिए: 2x² - 4x - x + 2 = 2x(x - 2) - 1(x - 2) = (2x - 1)(x - 2)\nजांच: (2x - 1)(x - 2) = 2x² - 4x - x + 2 = 2x² - 5x + 2 ✓\nविकल्प B sign गलत है। C, D गलत factorization हैं।"
     },
     {
-      "id": "polynomial_rational_q6",
-      "question": "Polynomial and Rational Functions का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_polynomial_rational_functions_q6",
+      "question": "Polynomial division में, जब 3x³ + 2x² - x + 5 को x + 1 से divide किया जाता है, तो quotient क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3x² - x",
+        "3x² + x",
+        "3x² - x + 0",
+        "3x + 2"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Long division:\n3x³ ÷ x = 3x² → 3x²(x + 1) = 3x³ + 3x² → Remainder: -x² - x + 5\n-x² ÷ x = -x → -x(x + 1) = -x² - x → Remainder: 5\nQuotient = 3x² - x\nविकल्प B, C, D गलत quotients हैं।"
     },
     {
-      "id": "polynomial_rational_q7",
-      "question": "'Polynomial and Rational Functions' के मुख्य characteristics क्या हैं?",
+      "id": "math_polynomial_rational_functions_q7",
+      "question": "Rational function f(x) = (x + 2)/(x - 3) का vertical asymptote कहाँ है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = -2",
+        "x = 0",
+        "x = 1"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Vertical asymptote उस बिंदु पर होता है जहाँ denominator = 0 लेकिन numerator ≠ 0।\nx - 3 = 0 → x = 3; Numerator at x = 3: 5 ≠ 0\nइसलिए vertical asymptote x = 3 पर है।"
     },
     {
-      "id": "polynomial_rational_q8",
-      "question": "Polynomial and Rational Functions के लिए सूत्र क्या है?",
+      "id": "math_polynomial_rational_functions_q8",
+      "question": "Rational function f(x) = (2x + 1)/(x + 3) का horizontal asymptote क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 2",
+        "y = 1",
+        "y = 0",
+        "y = 1/3"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Numerator degree = 1, Denominator degree = 1।\nजब degree बराबर हों: horizontal asymptote = (leading coefficient ratio) = 2/1 = 2।\nइसलिए y = 2।"
     },
     {
-      "id": "polynomial_rational_q9",
-      "question": "वास्तविक जीवन में Polynomial and Rational Functions का उदाहरण क्या है?",
+      "id": "math_polynomial_rational_functions_q9",
+      "question": "Rational function f(x) = (3x² - 1)/(x² + 2) का horizontal asymptote क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 3",
+        "y = 1",
+        "y = 0",
+        "y = -1"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Numerator degree = 2, Denominator degree = 2।\nHorizontal asymptote = 3/1 = 3\nइसलिए y = 3।"
     },
     {
-      "id": "polynomial_rational_q10",
-      "question": "यह किस प्रकार का Polynomial and Rational Functions है?",
+      "id": "math_polynomial_rational_functions_q10",
+      "question": "Rational function f(x) = (x + 2)/(x² + 1) का horizontal asymptote क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 0",
+        "y = 1",
+        "y = 2",
+        "y = -2"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Numerator degree = 1, Denominator degree = 2।\nजब numerator degree < denominator degree: horizontal asymptote = 0।\nइसलिए y = 0।"
     },
     {
-      "id": "polynomial_rational_q11",
-      "question": "यह numerical problem Polynomial and Rational Functions पर आधारित है:",
+      "id": "math_polynomial_rational_functions_q11",
+      "question": "Rational function f(x) = (2x² + 3x + 1)/(x² - 1) के oblique asymptote हैं या नहीं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "नहीं, क्योंकि numerator degree = denominator degree",
+        "हाँ, y = 2x है",
+        "हाँ, y = 2 है",
+        "नहीं, क्योंकि numerator degree < denominator degree"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Oblique asymptote तब होता है जब numerator degree = denominator degree + 1।\nयहाँ: numerator degree = 2, denominator degree = 2।\nजब degree बराबर हों, horizontal asymptote होता है, oblique नहीं।"
     },
     {
-      "id": "polynomial_rational_q12",
-      "question": "Polynomial and Rational Functions का औद्योगिक महत्व क्या है?",
+      "id": "math_polynomial_rational_functions_q12",
+      "question": "Rational function f(x) = (2x² + 3x)/(x - 1) का oblique asymptote ज्ञात करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 2x + 5",
+        "y = 2x + 3",
+        "y = 2x",
+        "y = x + 3"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Numerator degree = 2, denominator degree = 1, तो oblique asymptote है।\nDivision: (2x² + 3x) ÷ (x - 1)\n2x² ÷ x = 2x → 2x(x - 1) = 2x² - 2x → Remainder: 5x\n5x ÷ x = 5 → 5(x - 1) = 5x - 5 → Remainder: 5\nQuotient = 2x + 5\nOblique asymptote = y = 2x + 5।"
     },
     {
-      "id": "polynomial_rational_q13",
-      "question": "'Polynomial and Rational Functions' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_polynomial_rational_functions_q13",
+      "question": "Horner's method का उपयोग करके p(x) = x³ + 2x² - 5x + 1 में x = 2 को substitute करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "7",
+        "5",
+        "11",
+        "3"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Horner's method: p(x) = ((x + 2)x - 5)x + 1\nx = 2:\nStep 1: 2 + 2 = 4\nStep 2: 4 × 2 - 5 = 3\nStep 3: 3 × 2 + 1 = 7\np(2) = 7।"
     },
     {
-      "id": "polynomial_rational_q14",
-      "question": "Polynomial and Rational Functions की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_polynomial_rational_functions_q14",
+      "question": "Partial fraction decomposition में, (3x + 1)/(x² - 1) को decompose करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2/(x - 1) + 1/(x + 1)",
+        "1/(x - 1) + 2/(x + 1)",
+        "3/(x - 1) - 1/(x + 1)",
+        "1/(x - 1) - 2/(x + 1)"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "x² - 1 = (x - 1)(x + 1)\n(3x + 1) = A(x + 1) + B(x - 1)\n\nSet x = 1: 4 = 2A → A = 2\nSet x = -1: -2 = -2B → B = 1\n\n(3x + 1)/(x² - 1) = 2/(x - 1) + 1/(x + 1)।"
     },
     {
-      "id": "polynomial_rational_q15",
-      "question": "Polynomial and Rational Functions को कैसे लागू किया जाता है?",
+      "id": "math_polynomial_rational_functions_q15",
+      "question": "बहुपद f(x) = x⁴ - 5x² + 4 के कितने real roots हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4",
+        "3",
+        "2",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "y = x² मानें: y² - 5y + 4 = 0\n(y - 1)(y - 4) = 0 → y = 1 या 4\nx² = 1 → x = ±1\nx² = 4 → x = ±2\nRoots: -2, -1, 1, 2 (कुल 4 real roots)।"
     },
     {
-      "id": "polynomial_rational_q16",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Polynomial and Rational Functions' के संदर्भ में:",
+      "id": "math_polynomial_rational_functions_q16",
+      "question": "यदि बहुपद (x - a)(x - b)(x - c) = x³ - 6x² + 11x - 6 है, तो a + b + c क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "6",
+        "11",
+        "-6",
+        "1"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Vieta's formulas: a + b + c = -(-6) = 6।"
     },
     {
-      "id": "polynomial_rational_q17",
-      "question": "यदि x = 5 है, तो Polynomial and Rational Functions का मान क्या होगा?",
+      "id": "math_polynomial_rational_functions_q17",
+      "question": "Synthetic division का उपयोग करके, x³ + 2x² - 5x + 1 को (x - 2) से divide करने पर remainder क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "7",
+        "5",
+        "11",
+        "3"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Synthetic division में:\nDivisor x - 2 → c = 2\nCoefficients: 1, 2, -5, 1\n  2 |  1   2  -5   1\n    |      2   8   6\n    |  1   4   3   7\nRemainder = 7।"
     },
     {
-      "id": "polynomial_rational_q18",
-      "question": "Polynomial and Rational Functions का practical application कहां होता है?",
+      "id": "math_polynomial_rational_functions_q18",
+      "question": "बहुपद f(x) = x⁴ - 2x³ + x² + 2x - 2 का rational root theorem के अनुसार कौन से rational roots संभव हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "±1, ±2",
+        "±1",
+        "±2",
+        "±1, ±2, ±1/2"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Rational Root Theorem:\nConstant term = -2 → factors = ±1, ±2\nLeading coefficient = 1 → factors = ±1\nPossible rational roots = ±1, ±2।"
     },
     {
-      "id": "polynomial_rational_q19",
-      "question": "'Polynomial and Rational Functions' की परिभाषा क्या है?",
+      "id": "math_polynomial_rational_functions_q19",
+      "question": "बहुपद f(x) = 2x³ - 3x² - 8x + 12 का rational root theorem के अनुसार कौन से rational roots संभव हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "±1, ±2, ±3, ±4, ±6, ±12, ±1/2, ±3/2",
+        "±1, ±2",
+        "±1, ±2, ±3",
+        "±1, ±3, ±1/2, ±3/2"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "Constant term = 12 → factors = ±1, ±2, ±3, ±4, ±6, ±12\nLeading coefficient = 2 → factors = ±1, ±2\nPossible roots = ±1, ±2, ±3, ±4, ±6, ±12, ±1/2, ±3/2।"
     },
     {
-      "id": "polynomial_rational_q20",
-      "question": "Polynomial and Rational Functions की गणना करें:",
+      "id": "math_polynomial_rational_functions_q20",
+      "question": "Rational function f(x) = (x² - 1)/(x - 1) को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + 1, x ≠ 1",
+        "x + 1, x ≠ -1",
+        "x - 1, x ≠ 1",
+        "x² - 1, x ≠ 1"
       ],
       "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "explanation": "f(x) = ((x - 1)(x + 1))/(x - 1) = x + 1 (जब x ≠ 1)।\nयह removable discontinuity का उदाहरण है।"
     },
     {
-      "id": "polynomial_rational_q21",
-      "question": "Polynomial and Rational Functions का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_polynomial_rational_functions_q21",
+      "question": "Polynomial f(x) = x³ - 3x² - 4x + 12 को factors में split करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x - 1)(x + 2)(x - 3)",
+        "(x - 2)(x + 2)(x - 3)",
+        "(x - 2)(x + 1)(x - 3)",
+        "(x - 2)(x + 2)(x - 1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f(2) = 0, तो (x - 2) factor है।\nDivision से: quotient = x² - x - 6 = (x - 3)(x + 2)\nतो f(x) = (x - 2)(x + 2)(x - 3)।"
     },
     {
-      "id": "polynomial_rational_q22",
-      "question": "'Polynomial and Rational Functions' के मुख्य characteristics क्या हैं?",
+      "id": "math_polynomial_rational_functions_q22",
+      "question": "Zero, pole, और removable discontinuity को distinguish करें: f(x) = (x² - 4)/((x - 2)(x + 3))",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Zero at x = 2 and x = -2, Pole at x = -3",
+        "Zero at x = -2, Pole at x = 2 and x = -3, Removable discontinuity at x = 2",
+        "No zeros, Poles at x = 2 and x = -3",
+        "Zero at x = -2, Pole at x = -3, Removable at x = -3"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f(x) = ((x - 2)(x + 2))/((x - 2)(x + 3))\nSimplified: (x + 2)/(x + 3), x ≠ 2\nZero: x = -2\nPole: x = -3\nRemovable discontinuity: x = 2।"
     },
     {
-      "id": "polynomial_rational_q23",
-      "question": "Polynomial and Rational Functions के लिए सूत्र क्या है?",
+      "id": "math_polynomial_rational_functions_q23",
+      "question": "Numerator degree 3 और denominator degree 1 वाले rational function का asymptotic behavior क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Horizontal asymptote exists",
+        "Oblique (slant) asymptote exists",
+        "No asymptote exists",
+        "Vertical asymptote only"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Numerator degree - denominator degree = 2 > 1, तो polynomial (cubic) asymptote है।\nअधिक precisely: जब degree difference = 1, oblique asymptote है।"
     },
     {
-      "id": "polynomial_rational_q24",
-      "question": "वास्तविक जीवन में Polynomial and Rational Functions का उदाहरण क्या है?",
+      "id": "math_polynomial_rational_functions_q24",
+      "question": "यदि polynomial f(x) का degree 5 है और leading coefficient 2 है, तो as x → ∞, f(x) किस direction में जाता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f(x) → -∞",
+        "f(x) → +∞",
+        "f(x) → 0",
+        "f(x) oscillates"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Degree = 5 (odd), Leading coefficient = 2 (positive)\nOdd degree + positive coefficient → x → +∞, f(x) → +∞।"
     },
     {
-      "id": "polynomial_rational_q25",
-      "question": "यह किस प्रकार का Polynomial and Rational Functions है?",
+      "id": "math_polynomial_rational_functions_q25",
+      "question": "Rational function f(x) = (2x + 3)/(x² - 1) का partial fraction decomposition ज्ञात करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1/(x - 1) + 1/(x + 1)",
+        "5/2 · 1/(x - 1) - 1/2 · 1/(x + 1)",
+        "2/(x - 1) + 1/(x + 1)",
+        "1/(x - 1) - 1/(x + 1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x² - 1 = (x - 1)(x + 1)\n2x + 3 = A(x + 1) + B(x - 1)\nSet x = 1: 5 = 2A → A = 5/2\nSet x = -1: 1 = -2B → B = -1/2\nDecomposition = (5/2)/(x - 1) - (1/2)/(x + 1)।"
     },
     {
-      "id": "polynomial_rational_q26",
-      "question": "यह numerical problem Polynomial and Rational Functions पर आधारित है:",
+      "id": "math_polynomial_rational_functions_q26",
+      "question": "यदि (x - 2) और (x + 3) दोनों polynomial f(x) के factors हैं, तो (x - 2)(x + 3) भी factor है, यह statement सत्य है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "असत्य है",
+        "सत्य है",
+        "कुछ cases में सत्य",
+        "और जानकारी चाहिए"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "यदि f(2) = 0 और f(-3) = 0, और ये factors related नहीं हैं, तो (x - 2)(x + 3) भी factor होता है।\nयह statement सत्य है।"
     },
     {
-      "id": "polynomial_rational_q27",
-      "question": "Polynomial and Rational Functions का औद्योगिक महत्व क्या है?",
+      "id": "math_polynomial_rational_functions_q27",
+      "question": "Numerator degree = 2, denominator degree = 3 वाले rational function का behavior x → ∞ पर क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Approaches 1",
+        "Approaches 0",
+        "Approaches ∞",
+        "Oscillates"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Numerator degree < denominator degree → horizontal asymptote y = 0।\nAs x → ±∞, f(x) → 0।"
     },
     {
-      "id": "polynomial_rational_q28",
-      "question": "'Polynomial and Rational Functions' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_polynomial_rational_functions_q28",
+      "question": "बहुपद f(x) = x⁴ + 2x³ + x² को completely factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x²(x² + 2x + 1)",
+        "x²(x + 1)²",
+        "x(x + 1)³",
+        "x²(x + 1)²"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "f(x) = x²(x² + 2x + 1) = x²(x + 1)²।"
     },
     {
-      "id": "polynomial_rational_q29",
-      "question": "Polynomial and Rational Functions की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_polynomial_rational_functions_q29",
+      "question": "बहुपद x³ + ax² + bx + 24 को (x - 1)(x - 2)(x - 3) से identify करने का method क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Direct factorization",
+        "Expand (x-1)(x-2)(x-3) और coefficients से a, b compare करें",
+        "Synthetic division",
+        "Horner's method"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "(x - 1)(x - 2)(x - 3) = x³ - 6x² + 11x - 6\nExpanding से direct comparison से a, b मिल जाते हैं।"
     },
     {
-      "id": "polynomial_rational_q30",
-      "question": "Polynomial and Rational Functions को कैसे लागू किया जाता है?",
+      "id": "math_polynomial_rational_functions_q30",
+      "question": "Vieta's formulas के अनुसार, quadratic ax² + bx + c के roots का product क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-b/a",
+        "c/a",
+        "b²/a",
+        "-c/a"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Quadratic roots r, s के लिए: rs = c/a।\nयह Vieta's formula है।"
     },
     {
-      "id": "polynomial_rational_q31",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Polynomial and Rational Functions' के संदर्भ में:",
+      "id": "math_polynomial_rational_functions_q31",
+      "question": "Quadratic x² - 5x + 6 के roots क्या हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1 और 6",
+        "2 और 3",
+        "2 और 4",
+        "-2 और -3"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x² - 5x + 6 = (x - 2)(x - 3) = 0\nRoots: 2, 3।"
     },
     {
-      "id": "polynomial_rational_q32",
-      "question": "यदि x = 5 है, तो Polynomial and Rational Functions का मान क्या होगा?",
+      "id": "math_polynomial_rational_functions_q32",
+      "question": "Polynomial division में, dividend = divisor × quotient + remainder। यदि p(x) = 3x² + 5x - 2 और d(x) = x + 1, तो q(x) क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3x - 2",
+        "3x + 2",
+        "3x + 5",
+        "3x - 1"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Division: (3x² + 5x - 2) ÷ (x + 1)\n3x² ÷ x = 3x → Remainder: 2x - 2\n2x ÷ x = 2 → Remainder: -4\nQuotient = 3x + 2।"
     },
     {
-      "id": "polynomial_rational_q33",
-      "question": "Polynomial and Rational Functions का practical application कहां होता है?",
+      "id": "math_polynomial_rational_functions_q33",
+      "question": "Rational function f(x) = (x - 2)/(x + 3) का oblique asymptote है या नहीं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "हाँ, y = 1 है",
+        "नहीं, क्योंकि numerator degree = denominator degree",
+        "नहीं, क्योंकि numerator degree < denominator degree",
+        "हाँ, y = x है"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Numerator degree = denominator degree = 1।\nОblique asymptote तब होता है जब degree difference = 1।\nयहाँ horizontal asymptote y = 1 है।"
     },
     {
-      "id": "polynomial_rational_q34",
-      "question": "'Polynomial and Rational Functions' की परिभाषा क्या है?",
+      "id": "math_polynomial_rational_functions_q34",
+      "question": "बहुपद f(x) = x³ - 2x² - x + 2 को group करके factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x - 1)(x + 1)(x - 2)",
+        "(x - 1)(x - 2)(x + 1)",
+        "(x - 2)(x + 1)²",
+        "(x - 1)²(x - 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Group: (x³ - 2x²) + (-x + 2) = x²(x - 2) - 1(x - 2) = (x - 2)(x² - 1) = (x - 2)(x - 1)(x + 1)।"
     },
     {
-      "id": "polynomial_rational_q35",
-      "question": "Polynomial and Rational Functions की गणना करें:",
+      "id": "math_polynomial_rational_functions_q35",
+      "question": "Rational function f(x) = (x + 1)/(x² + 2x + 1) को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x + 1)/(x + 1)²",
+        "1/(x + 1), x ≠ -1",
+        "1, x ≠ -1",
+        "(x + 1)/(x + 1), x ≠ -1"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "x² + 2x + 1 = (x + 1)²\nf(x) = (x + 1)/(x + 1)² = 1/(x + 1), x ≠ -1।"
     },
     {
-      "id": "polynomial_rational_q36",
-      "question": "Polynomial and Rational Functions का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_polynomial_rational_functions_q36",
+      "question": "यदि (x + 2) polynomial f(x) का एक factor है, तो निम्न में से कौन सा सत्य है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "f(2) = 0",
+        "f(-2) = 0",
+        "f(-2) < 0",
+        "f(2) > 0"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Factor theorem: (x + 2) = (x - (-2)) factor है, तो f(-2) = 0।"
     },
     {
-      "id": "polynomial_rational_q37",
-      "question": "'Polynomial and Rational Functions' के मुख्य characteristics क्या हैं?",
+      "id": "math_polynomial_rational_functions_q37",
+      "question": "Rational function f(x) = (x - 1)(x - 2)/((x - 1)(x + 3)) को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x - 1)/(x + 3)",
+        "(x - 2)/(x + 3), x ≠ 1",
+        "x - 2, x ≠ 1",
+        "(x - 2)/(x + 3)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "(x - 1) cancel होता है: (x - 2)/(x + 3), x ≠ 1।\nx = 1 पर removable discontinuity है।"
     },
     {
-      "id": "polynomial_rational_q38",
-      "question": "Polynomial and Rational Functions के लिए सूत्र क्या है?",
+      "id": "math_polynomial_rational_functions_q38",
+      "question": "बहुपद f(x) = x³ + 3x² - 4x - 12 के एक zero को rational root theorem से find करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3",
+        "x = 2",
+        "x = 4",
+        "x = 5"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Test x = 2: f(2) = 8 + 12 - 8 - 12 = 0 ✓\nइसलिए x = 2 एक zero है।"
     },
     {
-      "id": "polynomial_rational_q39",
-      "question": "वास्तविक जीवन में Polynomial and Rational Functions का उदाहरण क्या है?",
+      "id": "math_polynomial_rational_functions_q39",
+      "question": "Complete the factorization: x³ + 3x² - 4x - 12 = (x - 2)(___)",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x - 2)(x + 3)",
+        "(x + 2)(x + 3)",
+        "(x + 3)(x + 2)",
+        "(x + 3)²"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Division से quotient = x² + 5x + 6 = (x + 2)(x + 3)।"
     },
     {
-      "id": "polynomial_rational_q40",
-      "question": "यह किस प्रकार का Polynomial and Rational Functions है?",
+      "id": "math_polynomial_rational_functions_q40",
+      "question": "यदि rational function numerator में एक simple zero रखता है और denominator में same multiplicity का pole, तो होता है क्या?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Vertical asymptote",
+        "Removable discontinuity",
+        "Horizontal asymptote",
+        "No discontinuity"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 1,
+      "explanation": "Same multiplicity के zero और pole cancel करते हैं, जिससे removable discontinuity (hole) बनती है।"
     },
     {
-      "id": "polynomial_rational_q41",
-      "question": "यह numerical problem Polynomial and Rational Functions पर आधारित है:",
+      "id": "math_polynomial_rational_functions_q41",
+      "question": "बहुपद f(x) = 2x⁴ - 3x³ - 5x² + 4x + 6 का degree क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "3",
+        "2",
+        "4",
+        "6"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Degree = सबसे बड़ा exponent = 4।"
     },
     {
-      "id": "polynomial_rational_q42",
-      "question": "Polynomial and Rational Functions का औद्योगिक महत्व क्या है?",
+      "id": "math_polynomial_rational_functions_q42",
+      "question": "Polynomial f(x) = (x - 3)²(x + 1) का roots और उनकी multiplicity क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 3 (multiplicity 1), x = -1 (multiplicity 1)",
+        "x = 3 (multiplicity 1), x = -1 (multiplicity 2)",
+        "x = 3 (multiplicity 2), x = -1 (multiplicity 1)",
+        "x = 3 (multiplicity 3)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f(x) = (x - 3)²(x + 1) से directly:\nRoots: x = 3 (multiplicity 2), x = -1 (multiplicity 1)।"
     },
     {
-      "id": "polynomial_rational_q43",
-      "question": "'Polynomial and Rational Functions' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_polynomial_rational_functions_q43",
+      "question": "Sum of roots, product of roots formula को quadratic 3x² + 6x - 9 के लिए लागू करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Sum = 2, Product = 3",
+        "Sum = -2, Product = 3",
+        "Sum = -2, Product = -3",
+        "Sum = 2, Product = -3"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Sum = -6/3 = -2\nProduct = -9/3 = -3।"
     },
     {
-      "id": "polynomial_rational_q44",
-      "question": "Polynomial and Rational Functions की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_polynomial_rational_functions_q44",
+      "question": "यदि polynomial f(x) = x⁴ - 1 है, तो सभी 4 roots (real + complex) लिस्ट करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1, -1",
+        "1, -1, 1, -1",
+        "1, -1, i, -i",
+        "i, -i"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x⁴ - 1 = (x - 1)(x + 1)(x² + 1) = 0\nRoots: 1, -1, i, -i।"
     },
     {
-      "id": "polynomial_rational_q45",
-      "question": "Polynomial and Rational Functions को कैसे लागू किया जाता है?",
+      "id": "math_polynomial_rational_functions_q45",
+      "question": "Rational function में, removable discontinuity किस situation में होता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "जब केवल denominator zero हो",
+        "जब केवल numerator zero हो",
+        "जब numerator और denominator में same factor हो",
+        "जब polynomial degree बराबर हो"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Removable discontinuity तब होता है जब common factors cancel हो सकते हों।"
     },
     {
-      "id": "polynomial_rational_q46",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Polynomial and Rational Functions' के संदर्भ में:",
+      "id": "math_polynomial_rational_functions_q46",
+      "question": "बहुपद f(x) = x⁵ + x⁴ - x - 1 को factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x + 1)²(x - 1)(x - i)(x + i)",
+        "(x + 1)(x - 1)(x³ + 1)",
+        "(x + 1)²(x - 1)(x² + x + 1)",
+        "(x + 1)²(x - 1)(x + 1)(x - 1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Group: x⁴(x + 1) - 1(x + 1) = (x + 1)(x⁴ - 1) = (x + 1)(x - 1)(x + 1)(x² + 1) = (x + 1)²(x - 1)(x² + 1)।"
     },
     {
-      "id": "polynomial_rational_q47",
-      "question": "यदि x = 5 है, तो Polynomial and Rational Functions का मान क्या होगा?",
+      "id": "math_polynomial_rational_functions_q47",
+      "question": "Rational function f(x) = (2x + 3)/(x² - 4) को analyze करें: vertical asymptotes कहाँ हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 2",
+        "x = -2",
+        "x = 2, x = -2",
+        "कोई नहीं"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x² - 4 = 0 → x = ±2\nNumerator at x = 2: 7 ≠ 0; at x = -2: -1 ≠ 0\nVertical asymptotes: x = 2, x = -2।"
     },
     {
-      "id": "polynomial_rational_q48",
-      "question": "Polynomial and Rational Functions का practical application कहां होता है?",
+      "id": "math_polynomial_rational_functions_q48",
+      "question": "बहुपद f(x) = x³ - 3x² + 2x को factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x(x² - 3x + 2)",
+        "x(x - 1)²",
+        "x(x - 1)(x - 2)",
+        "x(x - 2)²"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f(x) = x(x² - 3x + 2) = x(x - 1)(x - 2)।"
     },
     {
-      "id": "polynomial_rational_q49",
-      "question": "'Polynomial and Rational Functions' की परिभाषा क्या है?",
+      "id": "math_polynomial_rational_functions_q49",
+      "question": "Rational function f(x) = 1/(x - 1)² का graph किस shape का होता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "V-shaped with vertex at x=1",
+        "दोनों sides में -∞",
+        "U-shaped दोनों sides में +∞",
+        "Oscillating"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Double pole: दोनों sides से +∞ को approach करता है।"
     },
     {
-      "id": "polynomial_rational_q50",
-      "question": "Polynomial and Rational Functions की गणना करें:",
+      "id": "math_polynomial_rational_functions_q50",
+      "question": "Polynomial long division में, क्या relationship है dividend, divisor, quotient के बीच?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Divisor = Dividend × Quotient + Remainder",
+        "Quotient = Dividend × Divisor + Remainder",
+        "Dividend = Divisor × Quotient + Remainder",
+        "Remainder = Dividend + Divisor × Quotient"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह fundamental theorem है।"
     },
     {
-      "id": "polynomial_rational_q51",
-      "question": "Polynomial and Rational Functions का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_polynomial_rational_functions_q51",
+      "question": "बहुपद f(x) = x⁴ - 16 को completely factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x² - 4)(x² + 4)",
+        "(x - 2)(x - 2)(x + 2)(x + 2)",
+        "(x - 2)(x + 2)(x² + 4)",
+        "(x - 2)²(x + 2)²"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x⁴ - 16 = (x² - 4)(x² + 4) = (x - 2)(x + 2)(x² + 4)।"
     },
     {
-      "id": "polynomial_rational_q52",
-      "question": "'Polynomial and Rational Functions' के मुख्य characteristics क्या हैं?",
+      "id": "math_polynomial_rational_functions_q52",
+      "question": "Rational function f(x) = (x³ - 8)/(x - 2) को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x² + 2x + 4",
+        "x - 2",
+        "x² + 2x + 4, x ≠ 2",
+        "(x - 2)(x² + 2x + 4)/(x - 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x³ - 8 = (x - 2)(x² + 2x + 4)\nf(x) = x² + 2x + 4, x ≠ 2।"
     },
     {
-      "id": "polynomial_rational_q53",
-      "question": "Polynomial and Rational Functions के लिए सूत्र क्या है?",
+      "id": "math_polynomial_rational_functions_q53",
+      "question": "किसी rational function की horizontal asymptote को determine करने के लिए कौन सी comparison जरूरी है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Numerator value vs Denominator value",
+        "Leading coefficient values",
+        "Numerator degree vs Denominator degree",
+        "Constant terms"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Degree comparison से ही asymptote determine होता है।"
     },
     {
-      "id": "polynomial_rational_q54",
-      "question": "वास्तविक जीवन में Polynomial and Rational Functions का उदाहरण क्या है?",
+      "id": "math_polynomial_rational_functions_q54",
+      "question": "बहुपद f(x) = 2x³ + x² - 7x - 6 को rational root theorem से एक root निकालें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2",
+        "3/2",
+        "-1",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Test x = -1: f(-1) = -2 + 1 + 7 - 6 = 0 ✓"
     },
     {
-      "id": "polynomial_rational_q55",
-      "question": "यह किस प्रकार का Polynomial and Rational Functions है?",
+      "id": "math_polynomial_rational_functions_q55",
+      "question": "अगर polynomial की degree 5 है, तो maximum turning points क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Maximum 5",
+        "Exactly 4",
+        "Maximum 4",
+        "Exactly 5"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Maximum turning points = degree - 1 = 4।"
     },
     {
-      "id": "polynomial_rational_q56",
-      "question": "यह numerical problem Polynomial and Rational Functions पर आधारित है:",
+      "id": "math_polynomial_rational_functions_q56",
+      "question": "Partial fractions में repeated factor (x - 2)² के लिए decomposition कैसा होता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "A/(x - 2)",
+        "1/(x - 2)",
+        "A/(x - 2) + B/(x - 2)²",
+        "A/(x - 2)² + B/(x - 2)³"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Repeated factors के लिए सभी powers को include करना पड़ता है।"
     },
     {
-      "id": "polynomial_rational_q57",
-      "question": "Polynomial and Rational Functions का औद्योगिक महत्व क्या है?",
+      "id": "math_polynomial_rational_functions_q57",
+      "question": "बहुपद f(x) = x² - 9 को कितनी तरीकों से factor किया जा सकता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2 तरीकें",
+        "केवल (x - 3)(x - 3)",
+        "1 तरीका (difference of squares)",
+        "multiple ways"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "x² - 9 = (x - 3)(x + 3) essentially एक ही factorization है।"
     },
     {
-      "id": "polynomial_rational_q58",
-      "question": "'Polynomial and Rational Functions' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_polynomial_rational_functions_q58",
+      "question": "Vieta's formulas के अनुसार cubic ax³ + bx² + cx + d के roots के लिए क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "r + s + t = b/a",
+        "r + s + t = -b",
+        "r + s + t = -b/a",
+        "r + s + t = a"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "Sum of roots = -b/a यह Vieta's formula है।"
     },
     {
-      "id": "polynomial_rational_q59",
-      "question": "Polynomial and Rational Functions की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_polynomial_rational_functions_q59",
+      "question": "बहुपद f(x) = 2x⁴ + 8x³ + 8x² को factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "2x(x + 2)²",
+        "2x²(x + 2)",
+        "2x²(x + 2)²",
+        "2x(x + 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "f(x) = 2x²(x² + 4x + 4) = 2x²(x + 2)²।"
     },
     {
-      "id": "polynomial_rational_q60",
-      "question": "Polynomial and Rational Functions को कैसे लागू किया जाता है?",
+      "id": "math_polynomial_rational_functions_q60",
+      "question": "यदि rational function की numerator degree < denominator degree, तो horizontal asymptote क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "y = 1",
+        "y = 2",
+        "y = 0",
+        "y = -1"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 2,
+      "explanation": "यह rule है कि numerator degree < denominator degree → y = 0।"
     },
     {
-      "id": "polynomial_rational_q61",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Polynomial and Rational Functions' के संदर्भ में:",
+      "id": "math_polynomial_rational_functions_q61",
+      "question": "बहुपद f(x) = x³ + x² - 2x को factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x(x + 2)(x - 1)",
+        "x(x - 2)(x + 1)",
+        "x(x + 1)²",
+        "x(x - 1)(x + 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f(x) = x(x² + x - 2) = x(x - 1)(x + 2)।"
     },
     {
-      "id": "polynomial_rational_q62",
-      "question": "यदि x = 5 है, तो Polynomial and Rational Functions का मान क्या होगा?",
+      "id": "math_polynomial_rational_functions_q62",
+      "question": "Rational function f(x) = (x - 2)/(x - 2)² को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "x - 2",
+        "undefined",
+        "1/(x - 2), x ≠ 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f(x) = 1/(x - 2), x ≠ 2।"
     },
     {
-      "id": "polynomial_rational_q63",
-      "question": "Polynomial and Rational Functions का practical application कहां होता है?",
+      "id": "math_polynomial_rational_functions_q63",
+      "question": "बहुपद f(x) = 4x³ - 12x² + 8x को completely factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "4x(x² - 3x + 2)",
+        "x(x - 1)(x - 2)",
+        "4(x - 1)(x - 2)",
+        "4x(x - 1)(x - 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f(x) = 4x(x - 1)(x - 2)।"
     },
     {
-      "id": "polynomial_rational_q64",
-      "question": "'Polynomial and Rational Functions' की परिभाषा क्या है?",
+      "id": "math_polynomial_rational_functions_q64",
+      "question": "बहुपद f(x) = x² - 25 के roots क्या हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "5",
+        "-5",
+        "25",
+        "5, -5"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x² - 25 = (x - 5)(x + 5) = 0 → x = 5, -5।"
     },
     {
-      "id": "polynomial_rational_q65",
-      "question": "Polynomial and Rational Functions की गणना करें:",
+      "id": "math_polynomial_rational_functions_q65",
+      "question": "Rational function f(x) = x/(x² + 1) का end behavior क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Approaches 1",
+        "Approaches -1",
+        "Approaches ∞",
+        "Approaches 0 as x → ±∞"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Numerator degree < denominator degree → y = 0।"
     },
     {
-      "id": "polynomial_rational_q66",
-      "question": "Polynomial and Rational Functions का उपयोग किस क्षेत्र में होता है?",
+      "id": "math_polynomial_rational_functions_q66",
+      "question": "Synthetic division में, first coefficient को down bring करना जरूरी है, यह statement सत्य है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "असत्य है",
+        "कुछ cases में",
+        "not applicable",
+        "सत्य है"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "हाँ, यह starting point है।"
     },
     {
-      "id": "polynomial_rational_q67",
-      "question": "'Polynomial and Rational Functions' के मुख्य characteristics क्या हैं?",
+      "id": "math_polynomial_rational_functions_q67",
+      "question": "बहुपद x⁶ - 1 को completely factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x² - 1)(x⁴ + x² + 1)",
+        "(x - 1)(x + 1)(x² + x + 1)",
+        "(x³ - 1)(x³ + 1)",
+        "(x - 1)(x + 1)(x² + x + 1)(x² - x + 1)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x⁶ - 1 = (x - 1)(x + 1)(x² + x + 1)(x² - x + 1)।"
     },
     {
-      "id": "polynomial_rational_q68",
-      "question": "Polynomial and Rational Functions के लिए सूत्र क्या है?",
+      "id": "math_polynomial_rational_functions_q68",
+      "question": "यदि polynomial में (x - a)ᵏ multiplicity के साथ appear करता है, तो graph का behavior क्या होता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "k odd → touch करता है; k even → cross करता है",
+        "हमेशा cross करता है",
+        "हमेशा touch करता है",
+        "k odd → cross करता है; k even → touch करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Multiplicity के अनुसार behavior अलग होता है।"
     },
     {
-      "id": "polynomial_rational_q69",
-      "question": "वास्तविक जीवन में Polynomial and Rational Functions का उदाहरण क्या है?",
+      "id": "math_polynomial_rational_functions_q69",
+      "question": "Rational function f(x) = (3x - 1)/(x² - 5x + 6) को analyze करें: कितने vertical asymptotes हैं?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1",
+        "0",
+        "3",
+        "2"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x² - 5x + 6 = (x - 2)(x - 3) = 0 → x = 2, 3\nNumerator दोनों पर non-zero है।\nVertical asymptotes: 2।"
     },
     {
-      "id": "polynomial_rational_q70",
-      "question": "यह किस प्रकार का Polynomial and Rational Functions है?",
+      "id": "math_polynomial_rational_functions_q70",
+      "question": "बहुपद f(x) = x⁴ - 2x² + 1 को factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x² - 1)²",
+        "(x - 1)(x + 1)(x² + 1)",
+        "(x² + 1)²",
+        "(x - 1)²(x + 1)²"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f(x) = (x² - 1)² = ((x - 1)(x + 1))² = (x - 1)²(x + 1)²।"
     },
     {
-      "id": "polynomial_rational_q71",
-      "question": "यह numerical problem Polynomial and Rational Functions पर आधारित है:",
+      "id": "math_polynomial_rational_functions_q71",
+      "question": "Partial fraction decomposition की key condition क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Numerator degree > Denominator degree",
+        "Numerator degree = Denominator degree",
+        "कोई condition नहीं",
+        "Numerator degree < Denominator degree"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "यह essential condition है decomposition के लिए।"
     },
     {
-      "id": "polynomial_rational_q72",
-      "question": "Polynomial and Rational Functions का औद्योगिक महत्व क्या है?",
+      "id": "math_polynomial_rational_functions_q72",
+      "question": "बहुपद f(x) = x⁵ - 32 को factor करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x - 2)(x + 2)(x² + 1)",
+        "(x - 2)⁵",
+        "(x⁵ - 32) cannot be factored",
+        "(x - 2)(x⁴ + 2x³ + 4x² + 8x + 16)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x⁵ - 32 = x⁵ - 2⁵ = (x - 2)(x⁴ + 2x³ + 4x² + 8x + 16) [difference of fifth powers]।"
     },
     {
-      "id": "polynomial_rational_q73",
-      "question": "'Polynomial and Rational Functions' के लिए कौन सी शर्त आवश्यक है?",
+      "id": "math_polynomial_rational_functions_q73",
+      "question": "Numerator degree = 3 और denominator degree = 2 वाले rational function का vertical asymptote क्या हो सकता है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "नहीं",
+        "केवल horizontal",
+        "केवल oblique",
+        "हाँ, denominator के roots से"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Vertical asymptotes denominator के roots से आते हैं।"
     },
     {
-      "id": "polynomial_rational_q74",
-      "question": "Polynomial and Rational Functions की calculation में कौन सी विधि उपयोग होती है?",
+      "id": "math_polynomial_rational_functions_q74",
+      "question": "बहुपद f(x) = (x - 2)³(x + 1)² का roots और multiplicity क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x = 2 (multiplicity 2), x = -1 (multiplicity 1)",
+        "x = 2 (multiplicity 1), x = -1 (multiplicity 3)",
+        "x = 2 (multiplicity 5)",
+        "x = 2 (multiplicity 3), x = -1 (multiplicity 2)"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Directly polynomial form से: x = 2 (multiplicity 3), x = -1 (multiplicity 2)।"
     },
     {
-      "id": "polynomial_rational_q75",
-      "question": "Polynomial and Rational Functions को कैसे लागू किया जाता है?",
+      "id": "math_polynomial_rational_functions_q75",
+      "question": "Zero at x = a और pole at x = a (same location, different orders) होने का meaning क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "Always a hole",
+        "Always a vertical asymptote",
+        "No discontinuity",
+        "Removable discontinuity or pole depending on order difference"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Order difference से determine होता है: same order → hole, अलग order → pole।"
     },
     {
-      "id": "polynomial_rational_q76",
-      "question": "निम्नलिखित में से कौन सा कथन सही है? 'Polynomial and Rational Functions' के संदर्भ में:",
+      "id": "math_polynomial_rational_functions_q76",
+      "question": "Rational function f(x) = (x² - 4)/(x - 2) को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "x + 2",
+        "x - 2",
+        "(x - 2)(x + 2)/(x - 2)",
+        "x + 2, x ≠ 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "f(x) = ((x - 2)(x + 2))/(x - 2) = x + 2, x ≠ 2।"
     },
     {
-      "id": "polynomial_rational_q77",
-      "question": "यदि x = 5 है, तो Polynomial and Rational Functions का मान क्या होगा?",
+      "id": "math_polynomial_rational_functions_q77",
+      "question": "बहुपद f(x) = x⁴ + x³ - 7x² - x + 6 को rational root theorem से एक root find करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-1",
+        "2",
+        "3",
+        "1"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Test x = 1: f(1) = 1 + 1 - 7 - 1 + 6 = 0 ✓\nतो x = 1 एक root है।"
     },
     {
-      "id": "polynomial_rational_q78",
-      "question": "Polynomial and Rational Functions का practical application कहां होता है?",
+      "id": "math_polynomial_rational_functions_q78",
+      "question": "यदि बहुपद (x - 1)(x - 2)² = x³ + ax² + bx - 4 है, तो a का मान क्या है?",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "-4",
+        "-3",
+        "-2",
+        "-5"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "(x - 1)(x - 2)² = (x - 1)(x² - 4x + 4) = x³ - 4x² + 4x - x² + 4x - 4 = x³ - 5x² + 8x - 4\nइसलिए a = -5।"
     },
     {
-      "id": "polynomial_rational_q79",
-      "question": "'Polynomial and Rational Functions' की परिभाषा क्या है?",
+      "id": "math_polynomial_rational_functions_q79",
+      "question": "Rational function f(x) = (x² + 3x - 4)/(x² - 1) को simplify करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "(x - 1)/(x + 1)",
+        "(x + 4)",
+        "(x - 1)",
+        "(x + 4)/(x + 1), x ≠ 1, -1"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "x² + 3x - 4 = (x + 4)(x - 1)\nx² - 1 = (x - 1)(x + 1)\nf(x) = ((x + 4)(x - 1))/((x - 1)(x + 1)) = (x + 4)/(x + 1), x ≠ 1।"
     },
     {
-      "id": "polynomial_rational_q80",
-      "question": "Polynomial and Rational Functions की गणना करें:",
+      "id": "math_polynomial_rational_functions_q80",
+      "question": "बहुपद f(x) = x³ - 7x + 6 के roots को rational root theorem से find करें।",
       "options": [
-        "विकल्प A: Polynomial and Rational Functions से संबंधित सही उत्तर",
-        "विकल्प B: गलत - यह अलग concept है",
-        "विकल्प C: गलत - यह common misconception है",
-        "विकल्प D: गलत - definition में त्रुटि है"
+        "1, 2, 3",
+        "-1, 2, -3",
+        "1, -2, 3",
+        "1, 2, -3"
       ],
-      "correctIndex": 0,
-      "explanation": "Polynomial and Rational Functions के बारे में यह प्रश्न है। सही उत्तर विकल्प A है क्योंकि यह definition और principle से सीधे match करता है। विकल्प B, C, D सामान्य गलतियां दर्शाते हैं जो छात्र करते हैं। GATE/JEE मुख्यतः concepts और उनके applications पर फोकस करते हैं।"
+      "correctIndex": 3,
+      "explanation": "Test x = 1: f(1) = 1 - 7 + 6 = 0 ✓\nTest x = 2: f(2) = 8 - 14 + 6 = 0 ✓\nTest x = -3: f(-3) = -27 + 21 + 6 = 0 ✓\nRoots: 1, 2, -3।"
     }
   ]
 }
