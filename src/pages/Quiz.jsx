@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import { loadQuestionsForTopics, prepareQuizQuestions, reshufflePracticeSetQuestionsForRetry } from '../data/questionBank'
+import { loadQuestionsForTopics, shuffleQuestionOptions, reshufflePracticeSetQuestionsForRetry } from '../data/questionBank'
 import { buildPracticeSetQuestions } from '../data/practiceSets'
+import { sampleSeenAware, markSeen } from '../db/seenTracker'
 import { saveAttempt, getAttemptById } from '../db/historyService'
 import Timer from '../components/Timer.jsx'
 import BackButton from '../components/BackButton.jsx'
@@ -17,6 +18,7 @@ export default function Quiz() {
   const [timeUp, setTimeUp] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const startTimeRef = useRef(Date.now())
+  const scopeKeyRef = useRef(null)
 
   useEffect(() => {
     if (!state) return
@@ -35,10 +37,13 @@ export default function Quiz() {
         prepared = await buildPracticeSetQuestions(state.setNumber)
         if (cancelled) return
       } else {
-        // For new quizzes: load pool and prepare fresh questions
+        // For new quizzes: load pool, avoid repeating already-seen questions for this exact scope
         const pool = await loadQuestionsForTopics(state.topicRefs)
         if (cancelled) return
-        prepared = prepareQuizQuestions(pool, state.questionCount)
+        const { questions: sampled, scopeKey } = await sampleSeenAware(pool, state.mode, state.topicRefs, state.questionCount)
+        if (cancelled) return
+        scopeKeyRef.current = scopeKey
+        prepared = sampled.map(shuffleQuestionOptions)
       }
 
       setQuestions(prepared)
@@ -161,6 +166,9 @@ export default function Quiz() {
       retryConfig,
       setNumber: state.mode === 'practiceset' ? state.setNumber : null,
     })
+    if (scopeKeyRef.current) {
+      await markSeen(scopeKeyRef.current, questions.map((q) => q.id))
+    }
     navigate(`/review/${id}`, { replace: true })
   }
 
