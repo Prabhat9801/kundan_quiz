@@ -25,8 +25,8 @@
         "-3.4 eV",
         "-0.85 eV"
       ],
-      "correctIndex": 3,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 0,
+      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV। n = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV, यही mathematically correct answer है (Option A)। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C), और n = 4 के लिए E₄ = -0.85 eV (Option D, यह n = 3 का answer नहीं है)। इसलिए सही उत्तर -1.51 eV ही है।"
     },
     {
       "id": "chem_atomic_structure_models_q3",
@@ -38,7 +38,7 @@
         "Wave mechanical model"
       ],
       "correctIndex": 1,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option A (Nuclear model) और Option C (Planetary model) Rutherford के लिए हैं, और Option D (Wave mechanical model) Schrödinger के लिए है।"
     },
     {
       "id": "chem_atomic_structure_models_q4",
@@ -50,7 +50,7 @@
         "Atoms में quarks होते हैं"
       ],
       "correctIndex": 2,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton के समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option A electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
     },
     {
       "id": "chem_atomic_structure_models_q5",
@@ -74,7 +74,7 @@
         "Erwin Schrödinger"
       ],
       "correctIndex": 1,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford ने nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
     },
     {
       "id": "chem_atomic_structure_models_q7",
@@ -126,843 +126,843 @@
     },
     {
       "id": "chem_atomic_structure_models_q11",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "Rutherford के alpha-particle scattering experiment में लगभग कितने प्रतिशत alpha particles बड़े angle (>90°) से deflect हुए थे?",
       "options": [
-        "Elliptical motion में variable speed से",
-        "Random motion में बिना किसी constraint के",
-        "Straight lines में सीधे path पर",
-        "Circular orbits में fixed energy के साथ"
+        "लगभग 50%",
+        "लगभग 1 in 8000 (बहुत कम)",
+        "लगभग 25%",
+        "लगभग 10%"
       ],
-      "correctIndex": 3,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 0,
+      "explanation": "Rutherford के experiment में लगभग सभी alpha particles gold foil से बिना deflection के गुजर गए, केवल लगभग 1 in 8000 particles ही 90° से अधिक angle पर deflect हुए। इस बहुत छोटी fraction ने ही यह साबित किया कि nucleus बहुत छोटा और dense है, क्योंकि अधिकतर space atom में खाली होता है।"
     },
     {
       "id": "chem_atomic_structure_models_q12",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "Rutherford model के अनुसार atom के mass और positive charge का concentration कहाँ होता है?",
       "options": [
-        "-0.85 eV",
-        "-13.6 eV",
-        "-3.4 eV",
-        "-1.51 eV"
+        "केवल electron cloud में",
+        "पूरे atom में समान रूप से फैला हुआ",
+        "एक बहुत छोटे, dense nucleus में",
+        "atom की outer surface पर"
       ],
-      "correctIndex": 0,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 1,
+      "explanation": "Rutherford model के अनुसार atom का लगभग पूरा mass और positive charge एक बहुत छोटे (लगभग 10⁻¹⁵ m radius के) dense nucleus में केंद्रित होता है, जबकि atom का radius लगभग 10⁻¹⁰ m होता है। बाकी atom ज्यादातर खाली space है जिसमें electrons घूमते हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q13",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "Rutherford के atomic model की मुख्य limitation क्या थी, जो classical electromagnetic theory के आधार पर उठाई गई?",
       "options": [
-        "Wave mechanical model",
-        "Nuclear model",
-        "Planetary model",
-        "Plum pudding model"
+        "Accelerating electron को continuously energy radiate करनी चाहिए और नीचे spiral होकर nucleus में गिर जाना चाहिए",
+        "यह electrons की संख्या गलत बताता था",
+        "यह nucleus के आकार को गलत बताता था",
+        "यह केवल heavy atoms के लिए valid था"
       ],
-      "correctIndex": 3,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "correctIndex": 2,
+      "explanation": "Classical electromagnetic theory के अनुसार एक accelerating charged particle (जैसे circular orbit में electron) continuously electromagnetic radiation emit करता है और energy खोता रहता है, जिससे वह spiral path में nucleus की तरफ गिर जाना चाहिए और atom अस्थिर (unstable) हो जाना चाहिए। लेकिन वास्तविक atoms stable होते हैं, इसलिए यह Rutherford model की बड़ी theoretical limitation थी, जिसे Bohr ने आगे हल किया।"
     },
     {
       "id": "chem_atomic_structure_models_q14",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "Rutherford scattering experiment में gold foil को इसलिए चुना गया क्योंकि:",
       "options": [
-        "Atom में nucleus होता है",
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "Gold को बहुत thin sheets में beat किया जा सकता है और यह ductile/malleable है",
+        "Gold radioactive होता है",
+        "Gold में कोई electrons नहीं होते",
+        "Gold बहुत हल्का element है"
       ],
-      "correctIndex": 1,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "correctIndex": 3,
+      "explanation": "Gold को इसलिए चुना गया क्योंकि यह अत्यंत malleable होता है और इसे बहुत ही thin sheets (लगभग 100 nm मोटाई) में beat किया जा सकता है, जिससे alpha particles foil से गुजर सकें और scattering pattern साफ observe किया जा सके। इसका high atomic number भी बड़े deflection angles पैदा करने में मदद करता है।"
     },
     {
       "id": "chem_atomic_structure_models_q15",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "Thomson के plum pudding model के अनुसार atom में negative electrons कैसे व्यवस्थित थे?",
       "options": [
-        "Electrons की existence",
-        "Atomic number का महत्व और nucleus का charge",
-        "Protons की discovery",
-        "Neutrons की पहचान"
+        "एक ring में nucleus के बाहर",
+        "positive sphere के अंदर समान रूप से embedded",
+        "अलग-अलग shells में",
+        "केवल nucleus के center में"
       ],
-      "correctIndex": 1,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 0,
+      "explanation": "Thomson के model में atom को एक uniformly positively charged sphere माना गया था जिसमें negative electrons उसी तरह embedded थे जैसे plum pudding (एक मिठाई) में plums (किशमिश) फैले होते हैं। इस model में कोई अलग nucleus नहीं था, charge पूरे sphere में distributed था।"
     },
     {
       "id": "chem_atomic_structure_models_q16",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "Thomson का 'plum pudding model' किस experiment के परिणामों से खारिज (reject) हुआ?",
       "options": [
-        "J.J. Thomson",
-        "Ernest Rutherford",
-        "Niels Bohr",
-        "Erwin Schrödinger"
+        "Rutherford का gold foil (alpha scattering) experiment",
+        "Millikan का oil drop experiment",
+        "Moseley का X-ray experiment",
+        "Davisson-Germer experiment"
       ],
-      "correctIndex": 0,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "correctIndex": 1,
+      "explanation": "Thomson का plum pudding model Rutherford के gold foil scattering experiment (1909-1911) के परिणामों से खारिज हुआ, क्योंकि यह model बड़े angle deflections की भविष्यवाणी नहीं करता था (uniform positive charge distribution से केवल छोटे deflections होते)। बड़े angle पर कुछ alpha particles के deflect होने से पता चला कि positive charge concentrated है, न कि uniformly distributed।"
     },
     {
       "id": "chem_atomic_structure_models_q17",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "Dalton के atomic theory के अनुसार, chemical compounds कैसे बनते हैं?",
       "options": [
-        "Electron की negative charge",
-        "Nucleus की existence और इसका positive charge",
-        "Atom की circular shape",
-        "Quantum levels की presence"
+        "अलग-अलग elements के atoms एक fixed simple ratio में combine होकर compound बनाते हैं",
+        "Electrons आपस में जुड़कर compound बनाते हैं",
+        "Atoms टूटकर छोटे particles बनाते हैं",
+        "केवल nucleus आपस में जुड़ते हैं"
       ],
-      "correctIndex": 1,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "correctIndex": 2,
+      "explanation": "Dalton के atomic theory का एक महत्वपूर्ण postulate यह था कि chemical compounds तब बनते हैं जब अलग-अलग elements के atoms एक simple, fixed whole-number ratio (जैसे 1:1, 1:2, 2:3) में आपस में combine होते हैं। यह 'law of multiple proportions' और 'law of definite proportions' को explain करता है, और यह postulate आज भी valid है।"
     },
     {
       "id": "chem_atomic_structure_models_q18",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "Dalton के atomic theory का कौन सा postulate आज (आधुनिक physics में) invalid माना जाता है?",
       "options": [
-        "यह nucleus की existence को ignore करता था",
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था",
-        "यह electrons के wave nature को नहीं समझाता था"
+        "Atom को न बनाया जा सकता है न destroy किया जा सकता है (chemical reactions में)",
+        "Atom अविभाज्य (indivisible) है और इसे और छोटे particles में तोड़ा नहीं जा सकता",
+        "Compound में atoms fixed ratio में होते हैं",
+        "Elements atoms से बने होते हैं"
       ],
-      "correctIndex": 2,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 3,
+      "explanation": "Dalton का यह postulate कि atom indivisible है, आधुनिक physics में invalid साबित हुआ क्योंकि Thomson, Rutherford और अन्य वैज्ञानिकों ने दिखाया कि atom electrons, protons और neutrons जैसे subatomic particles से बना होता है, और nuclear reactions में atoms का nature भी बदल सकता है (जैसे fission/fusion)। बाकी postulates (जैसे law of conservation of mass) आज भी valid हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q19",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "Moseley के नियम (Moseley's law) के अनुसार characteristic X-ray की frequency (ν) का atomic number (Z) से क्या संबंध है?",
       "options": [
-        "Nucleus की size निर्धारित करना",
-        "समझना कि electrons waves की तरह act करते हैं",
-        "Atom की total energy calculate करना",
-        "Electrons की spin समझना"
+        "ν, Z के विपरीत अनुपाती (inversely proportional) होती है",
+        "√ν, (Z - b) के directly proportional होता है, जहाँ b एक constant है",
+        "ν, Z से independent होती है",
+        "ν, Z² के inversely proportional होती है"
       ],
-      "correctIndex": 1,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 0,
+      "explanation": "Moseley का नियम कहता है कि characteristic X-ray की frequency के square root (√ν) atomic number (Z) के साथ linearly बढ़ता है: √ν = a(Z - b), जहाँ a और b constants हैं। इस नियम ने elements की सही atomic number के आधार पर periodic table में जगह निर्धारित करने में मदद की, न कि atomic mass के आधार पर।"
     },
     {
       "id": "chem_atomic_structure_models_q20",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "Moseley के काम का periodic table पर सबसे बड़ा प्रभाव क्या था?",
       "options": [
-        "हम कभी nucleus को exactly नहीं देख सकते",
-        "सभी physical measurements में error होता है",
-        "Atoms में हमेशा uncertainty होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता"
+        "इससे यह स्थापित हुआ कि elements को atomic number के आधार पर arrange करना चाहिए, न कि atomic mass के आधार पर",
+        "इससे noble gases की खोज हुई",
+        "इससे isotopes की खोज हुई",
+        "इससे periodic table को हटाने का सुझाव मिला"
       ],
-      "correctIndex": 3,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "correctIndex": 1,
+      "explanation": "Moseley के X-ray spectra के अध्ययन से यह स्पष्ट हुआ कि atomic number (nuclear charge) ही elements के properties को निर्धारित करने वाला fundamental quantity है, न कि atomic mass। इसी कारण periodic table को atomic number के क्रम में arrange किया गया, जिससे पहले के कुछ misplaced elements भी सही जगह पर आ गए।"
     },
     {
       "id": "chem_atomic_structure_models_q21",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "J.J. Thomson ने cathode ray tube experiment में electron का कौन सा गुण measure किया था?",
       "options": [
-        "Circular orbits में fixed energy के साथ",
-        "Random motion में बिना किसी constraint के",
-        "Straight lines में सीधे path पर",
-        "Elliptical motion में variable speed से"
+        "Electron का charge-to-mass ratio (e/m)",
+        "Electron का spin",
+        "Electron की exact mass",
+        "Electron की wavelength"
       ],
-      "correctIndex": 0,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 2,
+      "explanation": "J.J. Thomson ने 1897 में cathode ray tube में electric और magnetic fields का उपयोग करके cathode rays (electrons) के charge-to-mass ratio (e/m) को measure किया। बाद में Millikan के oil drop experiment ने electron का actual charge (e) measure किया, जिससे mass भी calculate किया जा सका।"
     },
     {
       "id": "chem_atomic_structure_models_q22",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "Cathode rays को किस दिशा में deflect करने पर यह पता चला कि उनमें negative charge है?",
       "options": [
-        "-0.85 eV",
-        "-13.6 eV",
-        "-3.4 eV",
-        "-1.51 eV"
+        "वे negative plate की ओर deflect हुए",
+        "उनमें कोई deflection नहीं हुआ",
+        "वे magnetic field में सीधे चलते रहे",
+        "वे positive plate की ओर deflect हुए"
       ],
-      "correctIndex": 0,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 3,
+      "explanation": "जब cathode rays को electric field के बीच से गुजारा गया, तो वे positive plate (anode) की तरफ deflect हुए, जिससे यह साबित हुआ कि cathode rays में negative charge है (like charges repel, unlike charges attract)। इसी deflection के आधार पर Thomson ने electron की खोज की पुष्टि की।"
     },
     {
       "id": "chem_atomic_structure_models_q23",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "Proton की खोज का श्रेय किस वैज्ञानिक को दिया जाता है?",
       "options": [
-        "Wave mechanical model",
-        "Nuclear model",
-        "Planetary model",
-        "Plum pudding model"
+        "J.J. Thomson",
+        "Ernest Rutherford",
+        "James Chadwick",
+        "Niels Bohr"
       ],
-      "correctIndex": 3,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "correctIndex": 0,
+      "explanation": "Proton की खोज (positively charged subatomic particle के रूप में) का श्रेय Ernest Rutherford को दिया जाता है, जिन्होंने 1917-1919 के आसपास nitrogen gas पर alpha particles bombard करके hydrogen nuclei (protons) निकलते देखा। इससे पहले Goldstein ने canal rays discover किए थे जो proton के अस्तित्व का प्रारंभिक संकेत थे।"
     },
     {
       "id": "chem_atomic_structure_models_q24",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "Neutron की खोज किसने और कब की थी?",
       "options": [
-        "Atom में nucleus होता है",
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "J.J. Thomson ने 1897 में",
+        "James Chadwick ने 1932 में",
+        "Ernest Rutherford ने 1911 में",
+        "Niels Bohr ने 1913 में"
       ],
       "correctIndex": 1,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "explanation": "James Chadwick ने 1932 में beryllium पर alpha particles bombard करके neutron की खोज की, जो एक neutral (charge-less) subatomic particle है जिसका mass proton के लगभग बराबर है। इस खोज ने atomic mass और isotopes की सही व्याख्या करने में मदद की, क्योंकि इससे पहले सिर्फ protons से mass number समझाना मुश्किल था।"
     },
     {
       "id": "chem_atomic_structure_models_q25",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "Bohr के atomic model का पहला postulate (angular momentum quantization) किस समीकरण से represent होता है?",
       "options": [
-        "Neutrons की पहचान",
-        "Electrons की existence",
-        "Protons की discovery",
-        "Atomic number का महत्व और nucleus का charge"
+        "E = mc²",
+        "PV = nRT",
+        "mvr = nh/2π",
+        "F = ma"
       ],
-      "correctIndex": 3,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 2,
+      "explanation": "Bohr के model का पहला महत्वपूर्ण postulate यह है कि electron केवल उन्हीं orbits में घूम सकता है जिनमें angular momentum h/2π का integral multiple होता है: mvr = nh/2π, जहाँ n = 1, 2, 3... (principal quantum number), m electron का mass, v velocity, और r orbit का radius है। यह quantization ही discrete energy levels को जन्म देता है।"
     },
     {
       "id": "chem_atomic_structure_models_q26",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "Bohr के model के अनुसार electron nucleus की तरफ ऊर्जा क्यों नहीं radiate करता जबकि वह accelerating motion में है?",
       "options": [
-        "Erwin Schrödinger",
-        "Ernest Rutherford",
-        "Niels Bohr",
-        "J.J. Thomson"
+        "क्योंकि Bohr ने postulate किया कि stationary orbits में electron radiation emit नहीं करता",
+        "क्योंकि nucleus electron को आकर्षित नहीं करता",
+        "क्योंकि electron की speed light से ज्यादा होती है",
+        "क्योंकि electron का mass बहुत कम है"
       ],
       "correctIndex": 3,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "explanation": "Bohr ने classical electromagnetic theory के विपरीत यह postulate किया कि कुछ विशेष 'stationary orbits' (जिनमें angular momentum quantized है) में घूमते हुए electron कोई energy radiate नहीं करता, भले ही वह accelerating हो। Electron केवल तब energy emit या absorb करता है जब वह एक stationary orbit से दूसरे में transition करता है। इस postulate से ही atom की stability समझाई गई।"
     },
     {
       "id": "chem_atomic_structure_models_q27",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "Bohr model में hydrogen atom के n-वें orbit का radius किस formula से दिया जाता है?",
       "options": [
-        "Nucleus की existence और इसका positive charge",
-        "Electron की negative charge",
-        "Atom की circular shape",
-        "Quantum levels की presence"
+        "rₙ = 0.529 × n² Å",
+        "rₙ = 0.529 / n² Å",
+        "rₙ = 13.6 × n Å",
+        "rₙ = n × 1 Å"
       ],
       "correctIndex": 0,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "explanation": "Bohr model के अनुसार hydrogen atom के n-वें orbit का radius rₙ = 0.529 × n² Å होता है (Z=1 के लिए)। यानी radius, n² के directly proportional होता है — जैसे n बढ़ता है, orbit का radius बहुत तेज़ी से बढ़ता है। n=1 (ground state) के लिए r₁ = 0.529 Å, जिसे Bohr radius कहा जाता है।"
     },
     {
       "id": "chem_atomic_structure_models_q28",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "हाइड्रोजन atom के n = 2 orbit का radius calculate करें (Bohr radius r₁ = 0.529 Å मानते हुए)।",
       "options": [
-        "यह electrons के wave nature को नहीं समझाता था",
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह nucleus की existence को ignore करता था",
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था"
+        "2.116 Å",
+        "1.058 Å",
+        "0.529 Å",
+        "4.232 Å"
       ],
-      "correctIndex": 3,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 1,
+      "explanation": "Formula: rₙ = r₁ × n²। n = 2 के लिए: r₂ = 0.529 × (2)² = 0.529 × 4 = 2.116 Å। इसलिए n = 2 orbit का radius 2.116 Å होता है, जो ground state (n=1) के radius का 4 गुना है।"
     },
     {
       "id": "chem_atomic_structure_models_q29",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "Bohr model के अनुसार hydrogen atom के n-वें orbit में electron की velocity किस पर निर्भर करती है?",
       "options": [
-        "Nucleus की size निर्धारित करना",
-        "समझना कि electrons waves की तरह act करते हैं",
-        "Atom की total energy calculate करना",
-        "Electrons की spin समझना"
+        "vₙ ∝ 1/n",
+        "vₙ ∝ n²",
+        "vₙ ∝ n",
+        "vₙ स्वतंत्र (independent) है n से"
       ],
-      "correctIndex": 1,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 2,
+      "explanation": "Bohr model में electron की velocity vₙ = 2.18 × 10⁶ / n m/s (hydrogen के लिए) होती है, यानी vₙ, n के inversely proportional (vₙ ∝ 1/n) होती है। इसका मतलब जैसे n बढ़ता है (electron nucleus से दूर जाता है), उसकी orbital velocity कम होती जाती है।"
     },
     {
       "id": "chem_atomic_structure_models_q30",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "Hydrogen atom के n = 4 energy level की energy calculate करें।",
       "options": [
-        "Atoms में हमेशा uncertainty होता है",
-        "सभी physical measurements में error होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता",
-        "हम कभी nucleus को exactly नहीं देख सकते"
+        "-1.51 eV",
+        "-0.85 eV",
+        "-0.54 eV",
+        "-3.4 eV"
       ],
-      "correctIndex": 2,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "correctIndex": 3,
+      "explanation": "Formula: En = -13.6/n² eV। n = 4 के लिए: E₄ = -13.6/(4)² = -13.6/16 = -0.85 eV। इसलिए n=4 पर electron की energy -0.85 eV होती है।"
     },
     {
       "id": "chem_atomic_structure_models_q31",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "Hydrogen atom में electron n = 1 से n = 4 तक जाने के लिए कितनी energy absorb करेगा?",
       "options": [
-        "Random motion में बिना किसी constraint के",
-        "Circular orbits में fixed energy के साथ",
-        "Straight lines में सीधे path पर",
-        "Elliptical motion में variable speed से"
+        "12.75 eV",
+        "13.6 eV",
+        "10.2 eV",
+        "3.4 eV"
       ],
-      "correctIndex": 1,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 0,
+      "explanation": "E₁ = -13.6 eV, E₄ = -13.6/16 = -0.85 eV। Absorbed energy ΔE = E₄ - E₁ = -0.85 - (-13.6) = 12.75 eV। इसलिए electron को n=1 से n=4 जाने के लिए 12.75 eV energy absorb करनी होगी।"
     },
     {
       "id": "chem_atomic_structure_models_q32",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "He⁺ ion (Z = 2) के n = 2 orbit की energy calculate करें (hydrogen-like ion formula का उपयोग करते हुए)।",
       "options": [
-        "-1.51 eV",
         "-13.6 eV",
-        "-0.85 eV",
-        "-3.4 eV"
+        "-3.4 eV",
+        "-6.8 eV",
+        "-27.2 eV"
       ],
-      "correctIndex": 2,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 1,
+      "explanation": "Hydrogen-like ions के लिए formula: En = -13.6 × Z²/n² eV। He⁺ के लिए Z = 2, n = 2: En = -13.6 × (2)²/(2)² = -13.6 × 4/4 = -13.6 eV। इसलिए He⁺ के n=2 orbit की energy -13.6 eV होती है, जो हाइड्रोजन के n=1 (ground state) के बराबर है।"
     },
     {
       "id": "chem_atomic_structure_models_q33",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "Hydrogen atom को ground state से ionize करने के लिए कितनी minimum energy चाहिए (ionization energy)?",
       "options": [
-        "Nuclear model",
-        "Plum pudding model",
-        "Planetary model",
-        "Wave mechanical model"
+        "3.4 eV",
+        "1.51 eV",
+        "13.6 eV",
+        "10.2 eV"
       ],
-      "correctIndex": 1,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "correctIndex": 2,
+      "explanation": "Ionization energy वह energy है जो electron को ground state (n=1, E₁ = -13.6 eV) से n = ∞ (E∞ = 0 eV) तक ले जाने के लिए चाहिए। Ionization Energy = E∞ - E₁ = 0 - (-13.6) = 13.6 eV। यह hydrogen atom की ground state ionization energy है, जो एक standard well-known value है।"
     },
     {
       "id": "chem_atomic_structure_models_q34",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "Li²⁺ ion (Z = 3) की ground state ionization energy calculate करें।",
       "options": [
-        "Atom में nucleus होता है",
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "27.2 eV",
+        "122.4 eV",
+        "40.8 eV",
+        "13.6 eV"
       ],
-      "correctIndex": 1,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "correctIndex": 3,
+      "explanation": "Hydrogen-like ion के लिए ionization energy = 13.6 × Z² eV। Li²⁺ के लिए Z = 3: IE = 13.6 × (3)² = 13.6 × 9 = 122.4 eV। यह hydrogen की तुलना में 9 गुना अधिक है क्योंकि nuclear charge (Z=3) अधिक है, जो electron को ज्यादा strongly बांधता है।"
     },
     {
       "id": "chem_atomic_structure_models_q35",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "किसी hydrogen-like ion के n=1 से n=2 transition में emit हुए photon की energy 40.8 eV है। यह ion कौन सा है?",
       "options": [
-        "Neutrons की पहचान",
-        "Electrons की existence",
-        "Protons की discovery",
-        "Atomic number का महत्व और nucleus का charge"
+        "H (Z=1)",
+        "He⁺ (Z=2)",
+        "Li²⁺ (Z=3)",
+        "Be³⁺ (Z=4)"
       ],
-      "correctIndex": 3,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 0,
+      "explanation": "ΔE = 13.6 × Z² × (1/1² - 1/2²) = 13.6 × Z² × (3/4)। दिया गया ΔE = 40.8 eV, तो: 40.8 = 13.6 × Z² × 0.75 → Z² = 40.8/10.2 = 4 → Z = 2। इसलिए यह ion He⁺ है (Z=2), क्योंकि इसकी hydrogen-like transition energy इस calculation से match करती है।"
     },
     {
       "id": "chem_atomic_structure_models_q36",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "Hydrogen spectrum की Lyman series किस transition के कारण बनती है?",
       "options": [
-        "Niels Bohr",
-        "Ernest Rutherford",
-        "J.J. Thomson",
-        "Erwin Schrödinger"
+        "n ≥ 3 से n = 2 तक electron transition",
+        "n ≥ 2 से n = 1 तक electron transition",
+        "n ≥ 4 से n = 3 तक electron transition",
+        "n ≥ 5 से n = 4 तक electron transition"
       ],
-      "correctIndex": 2,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "correctIndex": 1,
+      "explanation": "Lyman series तब बनती है जब electron किसी higher energy level (n = 2, 3, 4...) से n = 1 (ground state) में transition करता है। यह series ultraviolet region में होती है और hydrogen spectrum की सबसे अधिक energy वाली series है क्योंकि यह ground state तक की transitions को represent करती है।"
     },
     {
       "id": "chem_atomic_structure_models_q37",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "Hydrogen spectrum की Balmer series किस region में observe होती है और किस transition से बनती है?",
       "options": [
-        "Nucleus की existence और इसका positive charge",
-        "Electron की negative charge",
-        "Atom की circular shape",
-        "Quantum levels की presence"
+        "Visible region; n ≥ 3 से n = 2",
+        "Infrared region; n ≥ 4 से n = 3",
+        "UV region; n ≥ 2 से n = 1",
+        "Infrared region; n ≥ 5 से n = 4"
       ],
-      "correctIndex": 0,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "correctIndex": 2,
+      "explanation": "Balmer series visible light region में observe होती है और यह तब बनती है जब electron n = 3, 4, 5... से n = 2 में transition करता है। यह hydrogen spectrum की एकमात्र series है जो आंखों से दिखाई देने वाली visible light में आती है, इसीलिए यह ऐतिहासिक रूप से सबसे पहले discover हुई थी।"
     },
     {
       "id": "chem_atomic_structure_models_q38",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "Paschen series किस n-value में transition से बनती है और यह किस region में होती है?",
       "options": [
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था",
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह nucleus की existence को ignore करता था",
-        "यह electrons के wave nature को नहीं समझाता था"
+        "n ≥ 2 से n = 1; UV region",
+        "n ≥ 3 से n = 2; visible region",
+        "n ≥ 6 से n = 5; far infrared region",
+        "n ≥ 4 से n = 3; infrared region"
       ],
-      "correctIndex": 0,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 3,
+      "explanation": "Paschen series तब बनती है जब electron n = 4, 5, 6... से n = 3 में transition करता है, और यह infrared region में observe होती है। हाइड्रोजन spectrum की higher series (Brackett, Pfund) भी infrared region में होती हैं और n=4, n=5 पर terminate होती हैं क्रमशः।"
     },
     {
       "id": "chem_atomic_structure_models_q39",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "Balmer series की सबसे लंबी wavelength (Hα line) किस transition से आती है?",
       "options": [
-        "Electrons की spin समझना",
-        "Nucleus की size निर्धारित करना",
-        "Atom की total energy calculate करना",
-        "समझना कि electrons waves की तरह act करते हैं"
+        "n = 3 से n = 2",
+        "n = 4 से n = 2",
+        "n = 2 से n = 1",
+        "n = 5 से n = 2"
       ],
-      "correctIndex": 3,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 0,
+      "explanation": "Balmer series में सबसे कम energy (और इसलिए सबसे लंबी wavelength) वाली transition सबसे नज़दीकी levels के बीच होती है, यानी n = 3 से n = 2। इसे Hα line कहा जाता है और यह red light (लगभग 656 nm) के रूप में दिखाई देती है।"
     },
     {
       "id": "chem_atomic_structure_models_q40",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "Hydrogen atom के Balmer series की पहली line (Hα) की wavelength calculate करें। (Rydberg constant R = 1.097 × 10⁷ m⁻¹)",
       "options": [
-        "हम कभी nucleus को exactly नहीं देख सकते",
-        "सभी physical measurements में error होता है",
-        "Atoms में हमेशा uncertainty होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता"
+        "लगभग 486 nm",
+        "लगभग 656 nm",
+        "लगभग 122 nm",
+        "लगभग 1000 nm"
       ],
-      "correctIndex": 3,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "correctIndex": 1,
+      "explanation": "Rydberg formula: 1/λ = R(1/n₁² - 1/n₂²)। Hα के लिए n₁ = 2, n₂ = 3: 1/λ = 1.097×10⁷ × (1/4 - 1/9) = 1.097×10⁷ × (5/36) = 1.524×10⁶ m⁻¹। इसलिए λ = 1/(1.524×10⁶) ≈ 6.56×10⁻⁷ m = 656 nm। यह red light region में आता है, जो प्रसिद्ध Hα line है।"
     },
     {
       "id": "chem_atomic_structure_models_q41",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "Lyman series की सबसे छोटी wavelength (series limit) किस transition से आती है, और उसकी physical significance क्या है?",
       "options": [
-        "Circular orbits में fixed energy के साथ",
-        "Random motion में बिना किसी constraint के",
-        "Straight lines में सीधे path पर",
-        "Elliptical motion में variable speed से"
+        "n = ∞ से n = 1; यह hydrogen की ionization energy के बराबर energy देती है",
+        "n = 1 से n = 1; कोई transition नहीं होती",
+        "n = 2 से n = 1; यह minimum energy transition है",
+        "n = 3 से n = 1; यह maximum wavelength देती है"
       ],
-      "correctIndex": 0,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 2,
+      "explanation": "Series limit (सबसे छोटी wavelength, यानी सबसे अधिक energy) तब आती है जब electron n = ∞ (यानी बिल्कुल free state) से n = 1 में आता है। इस transition की energy = 13.6 eV होती है, जो कि hydrogen की ionization energy के बराबर है। यह सिद्ध करता है कि spectral series और ionization energy आपस में जुड़े हुए हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q42",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "किसी electron की de Broglie wavelength calculate करने का सही formula क्या है?",
       "options": [
-        "-0.85 eV",
-        "-13.6 eV",
-        "-3.4 eV",
-        "-1.51 eV"
+        "λ = mv/h",
+        "λ = hv",
+        "λ = h × m × v",
+        "λ = h/(mv)"
       ],
-      "correctIndex": 0,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 3,
+      "explanation": "De Broglie wavelength का formula λ = h/p = h/(mv) है, जहाँ h Planck's constant (6.626 × 10⁻³⁴ J·s), m particle का mass, और v उसकी velocity है। यह formula particle की wave nature को momentum से जोड़ता है, और छोटे mass वाले particles (जैसे electron) के लिए measurable wavelength देता है।"
     },
     {
       "id": "chem_atomic_structure_models_q43",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "एक electron (mass = 9.1 × 10⁻³¹ kg) 2.19 × 10⁶ m/s की speed से गति कर रहा है। इसकी de Broglie wavelength लगभग कितनी होगी? (h = 6.626 × 10⁻³⁴ J·s)",
       "options": [
-        "Nuclear model",
-        "Plum pudding model",
-        "Planetary model",
-        "Wave mechanical model"
+        "लगभग 3.3 × 10⁻¹⁰ m",
+        "लगभग 6.6 × 10⁻³⁴ m",
+        "लगभग 1.0 × 10⁻⁶ m",
+        "लगभग 9.1 × 10⁻³¹ m"
       ],
-      "correctIndex": 1,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "correctIndex": 0,
+      "explanation": "λ = h/(mv) = 6.626×10⁻³⁴ / (9.1×10⁻³¹ × 2.19×10⁶) = 6.626×10⁻³⁴ / (1.994×10⁻²⁴) ≈ 3.32×10⁻¹⁰ m। यह wavelength लगभग atomic dimensions (कुछ Å) के बराबर है, इसलिए electron की wave nature atomic scale पर महत्वपूर्ण हो जाती है।"
     },
     {
       "id": "chem_atomic_structure_models_q44",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "De Broglie की hypothesis के अनुसार Bohr के angular momentum quantization postulate (mvr = nh/2π) की भौतिक व्याख्या क्या है?",
       "options": [
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Atom में nucleus होता है",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "यह इसलिए valid है कि electron की circular orbit में एक standing wave बन सके (2πr = nλ)",
+        "यह केवल एक गणितीय coincidence है",
+        "यह nuclear force के कारण होता है",
+        "इसका कोई physical meaning नहीं है"
       ],
-      "correctIndex": 0,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "correctIndex": 1,
+      "explanation": "De Broglie ने दिखाया कि Bohr का quantization postulate (mvr = nh/2π) तभी sense बनाता है जब orbit की circumference (2πr) electron की de Broglie wavelength (λ) का integral multiple हो: 2πr = nλ। इससे electron एक stable standing wave की तरह orbit में fit हो जाता है, जो explains करता है कि क्यों केवल कुछ specific orbits ही allowed हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q45",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "Heisenberg uncertainty principle का सही mathematical रूप कौन सा है?",
       "options": [
-        "Neutrons की पहचान",
-        "Electrons की existence",
-        "Protons की discovery",
-        "Atomic number का महत्व और nucleus का charge"
+        "Δx + Δp = h",
+        "Δx / Δp = h",
+        "Δx × Δp ≥ h/4π",
+        "Δx × Δp = 0"
       ],
-      "correctIndex": 3,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 2,
+      "explanation": "Heisenberg uncertainty principle का सही mathematical रूप है: Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty और Δp momentum में uncertainty है। यह एक fundamental limit है, कोई measurement की technical कमी नहीं — यह प्रकृति का एक बुनियादी नियम है।"
     },
     {
       "id": "chem_atomic_structure_models_q46",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "यदि किसी electron की position uncertainty (Δx) 1 × 10⁻¹⁰ m है, तो उसकी momentum uncertainty (Δp) की minimum value लगभग कितनी होगी? (h = 6.626 × 10⁻³⁴ J·s)",
       "options": [
-        "Niels Bohr",
-        "Ernest Rutherford",
-        "J.J. Thomson",
-        "Erwin Schrödinger"
+        "लगभग 6.6 × 10⁻³⁴ kg·m/s",
+        "लगभग 1.0 × 10⁻¹⁰ kg·m/s",
+        "लगभग 3.3 × 10⁻⁴⁴ kg·m/s",
+        "लगभग 5.3 × 10⁻²⁵ kg·m/s"
       ],
-      "correctIndex": 2,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "correctIndex": 3,
+      "explanation": "Δp(min) = h/(4π × Δx) = 6.626×10⁻³⁴ / (4π × 1×10⁻¹⁰) = 6.626×10⁻³⁴ / (1.2566×10⁻⁹) ≈ 5.27×10⁻²⁵ kg·m/s। यह दिखाता है कि जब हम electron की position को atomic scale (Å) तक जानते हैं, तो उसकी momentum में significant uncertainty रहती है।"
     },
     {
       "id": "chem_atomic_structure_models_q47",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "Heisenberg uncertainty principle atom के Bohr model की किस अवधारणा को असंभव सिद्ध करता है?",
       "options": [
-        "Atom की circular shape",
-        "Electron की negative charge",
-        "Nucleus की existence और इसका positive charge",
-        "Quantum levels की presence"
+        "Energy levels का quantized होना",
+        "Electron का fixed, well-defined circular orbit में एक साथ exact position और velocity के साथ घूमना",
+        "Nucleus में protons की उपस्थिति",
+        "Atomic number का महत्व"
       ],
-      "correctIndex": 2,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "correctIndex": 0,
+      "explanation": "Bohr model में electron को एक well-defined orbit में exact position और exact velocity (momentum) के साथ घूमता माना गया था। लेकिन Heisenberg uncertainty principle के अनुसार position और momentum दोनों को simultaneously exactly नहीं जाना जा सकता, इसलिए fixed orbit की concept fundamentally असंभव है। इसी कारण आगे quantum mechanical model (probability clouds/orbitals) विकसित हुआ।"
     },
     {
       "id": "chem_atomic_structure_models_q48",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "Rutherford model की तुलना में Bohr model की सबसे बड़ी improvement क्या थी?",
       "options": [
-        "यह electrons के wave nature को नहीं समझाता था",
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह nucleus की existence को ignore करता था",
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था"
+        "Bohr ने quantized energy levels और stable orbits का concept दिया, जिससे atom की stability समझाई जा सकी",
+        "Bohr ने nucleus को हटा दिया",
+        "Bohr ने electrons की संख्या बढ़ा दी",
+        "Bohr ने proton की खोज की"
       ],
-      "correctIndex": 3,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 1,
+      "explanation": "Rutherford model classical physics के अनुसार अस्थिर था क्योंकि accelerating electron को radiation emit करके nucleus में गिरना चाहिए था। Bohr ने quantized angular momentum और 'stationary orbits' का concept देकर यह समझाया कि electron कुछ specific orbits में energy खोए बिना रह सकता है, जिससे atom की stability और discrete spectral lines दोनों explain हो गईं।"
     },
     {
       "id": "chem_atomic_structure_models_q49",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "निम्नलिखित में से कौन सा क्रम atomic model के विकास (chronological order) को सही ढंग से दर्शाता है?",
       "options": [
-        "समझना कि electrons waves की तरह act करते हैं",
-        "Nucleus की size निर्धारित करना",
-        "Atom की total energy calculate करना",
-        "Electrons की spin समझना"
+        "Dalton → Thomson → Rutherford → Bohr",
+        "Rutherford → Dalton → Bohr → Thomson",
+        "Bohr → Thomson → Dalton → Rutherford",
+        "Thomson → Bohr → Dalton → Rutherford"
       ],
-      "correctIndex": 0,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 2,
+      "explanation": "Atomic models के विकास का सही chronological order है: Dalton (1808, indivisible solid sphere) → Thomson (1897-1904, plum pudding model) → Rutherford (1911, nuclear model) → Bohr (1913, quantized orbits model)। हर model ने पहले के model की limitations को दूर करने की कोशिश की।"
     },
     {
       "id": "chem_atomic_structure_models_q50",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "Dalton के model और Thomson के model के बीच मुख्य अंतर क्या था?",
       "options": [
-        "सभी physical measurements में error होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता",
-        "Atoms में हमेशा uncertainty होता है",
-        "हम कभी nucleus को exactly नहीं देख सकते"
+        "Dalton ने atom को indivisible ठोस गोला माना, जबकि Thomson ने अंदर electrons के साथ एक composite structure प्रस्तावित किया",
+        "दोनों models बिल्कुल एक जैसे थे",
+        "Thomson ने nucleus का concept दिया, Dalton ने नहीं",
+        "Dalton ने electron की उपस्थिति मानी, Thomson ने नहीं"
       ],
-      "correctIndex": 1,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "correctIndex": 3,
+      "explanation": "Dalton का model (1808) atom को एक ठोस, indivisible, structureless गोला मानता था, जिसमें कोई subatomic particles नहीं थे। Thomson (1897 में electron की खोज के बाद) ने दिखाया कि atom के अंदर negatively charged electrons होते हैं, जो एक positively charged sphere में embedded हैं — इस तरह atom की divisibility और internal structure पहली बार सामने आई।"
     },
     {
       "id": "chem_atomic_structure_models_q51",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "Bohr model hydrogen atom के लिए सफल रहा लेकिन helium (2 electrons) के लिए क्यों असफल रहा?",
       "options": [
-        "Elliptical motion में variable speed से",
-        "Random motion में बिना किसी constraint के",
-        "Straight lines में सीधे path पर",
-        "Circular orbits में fixed energy के साथ"
+        "Helium में nucleus नहीं होता",
+        "Bohr model electron-electron repulsion (interaction) को account नहीं कर सकता था",
+        "Helium radioactive है",
+        "Bohr model केवल gases के लिए काम करता है"
       ],
-      "correctIndex": 3,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 0,
+      "explanation": "Bohr model सिर्फ एक electron और nucleus के बीच के simple two-body interaction को handle कर सकता था (जैसे hydrogen या hydrogen-like ions में)। जब atom में एक से अधिक electrons होते हैं (जैसे helium), तो electron-electron repulsion भी एक महत्वपूर्ण factor बन जाती है, जिसे Bohr का simple model account नहीं कर पाता, इसलिए multi-electron atoms के लिए यह model सटीक predictions नहीं दे सकता।"
     },
     {
       "id": "chem_atomic_structure_models_q52",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "Bohr model में principal quantum number (n) किसे represent करता है?",
       "options": [
-        "-1.51 eV",
-        "-13.6 eV",
-        "-3.4 eV",
-        "-0.85 eV"
+        "Orbit/shell की energy level और size (n = 1, 2, 3...)",
+        "Electron का spin",
+        "Nucleus का charge",
+        "Electron की wave की amplitude"
       ],
-      "correctIndex": 3,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 1,
+      "explanation": "Principal quantum number (n) उस orbit या energy shell को represent करता है जिसमें electron स्थित है। n = 1, 2, 3... (positive integers) के values ले सकता है, और यह orbit के energy level और size को निर्धारित करता है — n जितना बड़ा, orbit nucleus से उतना दूर और energy उतनी अधिक (कम negative) होती है।"
     },
     {
       "id": "chem_atomic_structure_models_q53",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "यदि हाइड्रोजन के किसी electron को n=2 से n=1 में transition कराया जाए, तो emitted photon किस series में आएगा और उसकी energy कितनी होगी?",
       "options": [
-        "Planetary model",
-        "Nuclear model",
-        "Plum pudding model",
-        "Wave mechanical model"
+        "Lyman series; 10.2 eV",
+        "Paschen series; 1.89 eV",
+        "Balmer series; 3.4 eV",
+        "Lyman series; 13.6 eV"
       ],
       "correctIndex": 2,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "explanation": "n=2 से n=1 transition Lyman series में आता है (क्योंकि यह n=1 पर terminate होता है)। Energy: E₂ = -3.4 eV, E₁ = -13.6 eV। Emitted photon energy = E₂ - E₁ का magnitude = |-3.4 - (-13.6)| = 10.2 eV। इसलिए यह Lyman series की transition है जिसकी energy 10.2 eV है।"
     },
     {
       "id": "chem_atomic_structure_models_q54",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "किसी hydrogen atom में n=3 से n=2 transition में emitted photon की energy कितनी होगी?",
       "options": [
-        "Atom में nucleus होता है",
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "3.4 eV",
+        "10.2 eV",
+        "12.09 eV",
+        "1.89 eV"
       ],
-      "correctIndex": 1,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "correctIndex": 3,
+      "explanation": "E₃ = -13.6/9 = -1.51 eV, E₂ = -13.6/4 = -3.4 eV। Emitted energy = E₃ - E₂ = -1.51 - (-3.4) = 1.89 eV। यह Balmer series की Hα line के बराबर energy है (जो लगभग 656 nm wavelength की red light उत्पन्न करती है)।"
     },
     {
       "id": "chem_atomic_structure_models_q55",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "Hydrogen atom में कितने possible spectral lines emit हो सकती हैं जब electron n = 4 से ground state में आता है (सभी संभव transitions सहित)?",
       "options": [
-        "Protons की discovery",
-        "Electrons की existence",
-        "Atomic number का महत्व और nucleus का charge",
-        "Neutrons की पहचान"
+        "3",
+        "6",
+        "4",
+        "10"
       ],
-      "correctIndex": 2,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 0,
+      "explanation": "Possible transitions की संख्या का formula: N = n(n-1)/2, जहाँ n उच्चतम excited state है। n = 4 के लिए: N = 4×3/2 = 6। ये transitions हैं: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1 — कुल 6 अलग-अलग spectral lines emit हो सकती हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q56",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "Bohr के second postulate के अनुसार electron एक orbit से दूसरे orbit में transition करते समय क्या करता है?",
       "options": [
-        "Niels Bohr",
-        "Ernest Rutherford",
-        "J.J. Thomson",
-        "Erwin Schrödinger"
+        "यह energy को discrete photon (hv) के रूप में emit या absorb करता है, जो दो energy levels के अंतर के बराबर होती है",
+        "यह हमेशा continuous energy emit करता है",
+        "यह अपना mass बदल लेता है",
+        "यह nucleus से टकरा जाता है"
       ],
-      "correctIndex": 2,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "correctIndex": 1,
+      "explanation": "Bohr के second postulate के अनुसार, जब electron higher energy orbit (Ei) से lower energy orbit (Ef) में जाता है, तो वह ऊर्जा को एक single discrete photon के रूप में emit करता है जिसकी frequency ν = (Ei - Ef)/h होती है। इसी तरह lower से higher orbit जाने के लिए वह उसी matching energy का photon absorb करता है। यह postulate discrete spectral lines को explain करता है।"
     },
     {
       "id": "chem_atomic_structure_models_q57",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "यदि किसी hydrogen atom का electron photon absorb करके n=1 से n=3 में उत्तेजित (excited) होता है, तो absorbed photon की frequency क्या होगी? (ΔE = 12.09 eV, h = 4.136 × 10⁻¹⁵ eV·s)",
       "options": [
-        "Electron की negative charge",
-        "Nucleus की existence और इसका positive charge",
-        "Atom की circular shape",
-        "Quantum levels की presence"
+        "लगभग 1.51 × 10¹⁵ Hz",
+        "लगभग 6.6 × 10¹⁴ Hz",
+        "लगभग 2.92 × 10¹⁵ Hz",
+        "लगभग 4.1 × 10¹⁶ Hz"
       ],
-      "correctIndex": 1,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "correctIndex": 2,
+      "explanation": "ΔE = hν, इसलिए ν = ΔE/h = 12.09 / (4.136×10⁻¹⁵) ≈ 2.923×10¹⁵ Hz। यह frequency ultraviolet region में आती है (Lyman series का हिस्सा), जो n=1 से n=3 transition के लिए absorbed photon की frequency है।"
     },
     {
       "id": "chem_atomic_structure_models_q58",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "Bohr model के अनुसार, हाइड्रोजन atom में electron का सबसे कम energy वाला (सबसे stable) state कौन सा है?",
       "options": [
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था",
-        "यह nucleus की existence को ignore करता था",
-        "यह electrons के wave nature को नहीं समझाता था"
+        "n = 1 (ground state)",
+        "n = 2 (first excited state)",
+        "n = 0",
+        "n = ∞ (ionized state)"
       ],
-      "correctIndex": 1,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 3,
+      "explanation": "n = 1 वाला orbit hydrogen atom का ground state है, जिसमें energy सबसे कम (सबसे अधिक negative, E₁ = -13.6 eV) होती है। यह सबसे अधिक stable state है क्योंकि electron nucleus के सबसे नज़दीक और सबसे strongly bound होता है। n बढ़ने पर energy बढ़ती है (कम negative होती है) और electron कम stable/अधिक excited state में होता है।"
     },
     {
       "id": "chem_atomic_structure_models_q59",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "Rutherford scattering experiment में alpha particle के nucleus के सबसे नज़दीक पहुँचने की distance (distance of closest approach) किस factor पर निर्भर करती है?",
       "options": [
-        "Electrons की spin समझना",
-        "Nucleus की size निर्धारित करना",
-        "Atom की total energy calculate करना",
-        "समझना कि electrons waves की तरह act करते हैं"
+        "केवल alpha particle की mass पर",
+        "Alpha particle की kinetic energy और nucleus के atomic number (Z) पर",
+        "केवल gold foil की thickness पर",
+        "Alpha particle की color पर"
       ],
-      "correctIndex": 3,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 0,
+      "explanation": "Distance of closest approach (r₀) का formula है: r₀ = (2Ze²)/(4πε₀ × KE), जहाँ Z target nucleus का atomic number, e electron का charge, और KE alpha particle की kinetic energy है। जैसे KE बढ़ती है, r₀ घटती है (particle नज़दीक जा सकता है), और जैसे Z बढ़ता है, r₀ बढ़ती है (अधिक repulsion के कारण)।"
     },
     {
       "id": "chem_atomic_structure_models_q60",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "यदि alpha particle की kinetic energy बढ़ा दी जाए, तो Rutherford experiment में उसकी nucleus तक की distance of closest approach पर क्या प्रभाव पड़ेगा?",
       "options": [
-        "सभी physical measurements में error होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता",
-        "Atoms में हमेशा uncertainty होता है",
-        "हम कभी nucleus को exactly नहीं देख सकते"
+        "Distance of closest approach घट जाएगी (particle nucleus के अधिक नज़दीक जा सकेगा)",
+        "Distance of closest approach बढ़ जाएगी",
+        "कोई प्रभाव नहीं पड़ेगा",
+        "Nucleus का size बदल जाएगा"
       ],
       "correctIndex": 1,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "explanation": "Distance of closest approach r₀ ∝ 1/KE होता है (r₀ = 2Ze²/(4πε₀ × KE))। इसलिए जब alpha particle की kinetic energy बढ़ाई जाती है, तो electrostatic repulsion को पार करने की उसकी क्षमता बढ़ जाती है, जिससे वह nucleus के अधिक नज़दीक तक जा सकता है और distance of closest approach घट जाती है।"
     },
     {
       "id": "chem_atomic_structure_models_q61",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "Atomic models के इतिहास में 'nuclear model' नाम किस scientist के model को दिया जाता है?",
       "options": [
-        "Elliptical motion में variable speed से",
-        "Random motion में बिना किसी constraint के",
-        "Straight lines में सीधे path पर",
-        "Circular orbits में fixed energy के साथ"
+        "John Dalton",
+        "Ernest Rutherford",
+        "J.J. Thomson",
+        "Niels Bohr"
       ],
-      "correctIndex": 3,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 2,
+      "explanation": "'Nuclear model' नाम Ernest Rutherford के atomic model को दिया जाता है, क्योंकि उन्होंने यह प्रस्तावित किया कि atom का अधिकतर mass और positive charge एक छोटे, dense केंद्रीय भाग (nucleus) में केंद्रित होता है, जबकि electrons उसके चारों ओर बड़े empty space में घूमते हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q62",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "Bohr model में किसी electron की total energy (kinetic + potential) का sign क्यों negative होता है?",
       "options": [
-        "-1.51 eV",
-        "-0.85 eV",
-        "-3.4 eV",
-        "-13.6 eV"
+        "क्योंकि electron nucleus से bound है, और bound systems की total energy negative परिभाषित की जाती है (reference: n=∞ पर E=0)",
+        "क्योंकि Bohr ने गलती से negative sign लगा दिया",
+        "क्योंकि potential energy हमेशा kinetic energy से बड़ी होती है इसलिए sign negative होता है, यह coincidence है",
+        "क्योंकि electron का charge negative होता है"
       ],
-      "correctIndex": 1,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 3,
+      "explanation": "Energy की convention में n = ∞ (electron पूरी तरह free, unbound) पर total energy को zero माना जाता है। जब electron nucleus से bound होकर किसी finite orbit में होता है, तो उसकी total energy इस reference से कम होती है, इसलिए negative होती है। जितना अधिक negative energy, उतना अधिक strongly bound electron होता है (ground state में सबसे अधिक negative)।"
     },
     {
       "id": "chem_atomic_structure_models_q63",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "किसी hydrogen-like ion के लिए energy formula En = -13.6 Z²/n² eV में Z का क्या महत्व है?",
       "options": [
-        "Planetary model",
-        "Nuclear model",
-        "Plum pudding model",
-        "Wave mechanical model"
+        "Z electron की संख्या है",
+        "Z nucleus का atomic number (proton संख्या) है, जो nuclear attraction की strength बताता है",
+        "Z हमेशा 1 होता है",
+        "Z neutron की संख्या है"
       ],
-      "correctIndex": 2,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "correctIndex": 0,
+      "explanation": "Z atomic number है, जो nucleus में protons की संख्या (और इस प्रकार nuclear positive charge) को represent करता है। जैसे Z बढ़ता है, nucleus की electron पर attractive force बढ़ती है, इसलिए energy अधिक negative (अधिक strongly bound) हो जाती है — यही कारण है कि formula में Z² directly इस attraction की strength को दर्शाता है।"
     },
     {
       "id": "chem_atomic_structure_models_q64",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "Be³⁺ ion (Z = 4) के ground state (n=1) की energy calculate करें।",
       "options": [
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Atom में nucleus होता है",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "-54.4 eV",
+        "-13.6 eV",
+        "-217.6 eV",
+        "-108.8 eV"
       ],
-      "correctIndex": 0,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "correctIndex": 1,
+      "explanation": "Formula: En = -13.6 × Z²/n² eV। Be³⁺ के लिए Z = 4, n = 1: E₁ = -13.6 × 16/1 = -217.6 eV। यह hydrogen की ground state energy से 16 गुना अधिक negative है, क्योंकि Be³⁺ का nuclear charge (Z=4) बहुत अधिक है, जिससे electron बहुत strongly bound होता है।"
     },
     {
       "id": "chem_atomic_structure_models_q65",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "किसी hydrogen-like ion के n = 2 से n = 1 transition में emitted photon की wavelength के लिए Rydberg formula का सही उपयोग कौन सा है?",
       "options": [
-        "Atomic number का महत्व और nucleus का charge",
-        "Electrons की existence",
-        "Protons की discovery",
-        "Neutrons की पहचान"
+        "1/λ = R × Z × (1/2² - 1/1²)",
+        "1/λ = R / Z² × (1/1² - 1/2²)",
+        "1/λ = R × Z² × (1/1² - 1/2²)",
+        "λ = R × Z² × (1/1² - 1/2²)"
       ],
-      "correctIndex": 0,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 2,
+      "explanation": "Hydrogen-like ions के लिए generalized Rydberg formula है: 1/λ = R × Z² × (1/n₁² - 1/n₂²), जहाँ n₁ lower level और n₂ higher level है, R Rydberg constant (1.097×10⁷ m⁻¹) है। n=2 से n=1 transition के लिए: 1/λ = R × Z² × (1/1² - 1/2²)। यह formula ion के Z के अनुसार wavelength को scale करता है।"
     },
     {
       "id": "chem_atomic_structure_models_q66",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "Rutherford model की तुलना में solar system का analogy किस तरह सीमित (limited) है?",
       "options": [
-        "J.J. Thomson",
-        "Ernest Rutherford",
-        "Niels Bohr",
-        "Erwin Schrödinger"
+        "Sun का कोई charge नहीं होता जबकि nucleus का charge होता है",
+        "Planets electrons से भारी होते हैं",
+        "दोनों में कोई अंतर नहीं है",
+        "Planets electromagnetic radiation emit नहीं करते जबकि classical physics के अनुसार accelerating electron को radiation emit करना चाहिए, जो atom को अस्थिर बनाता"
       ],
-      "correctIndex": 0,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "correctIndex": 3,
+      "explanation": "Solar system में gravity के कारण planets stable orbits में रहते हैं और gravitational radiation negligible होती है। लेकिन electron एक charged particle है, और classical electromagnetism के अनुसार किसी accelerating charged particle को continuously electromagnetic radiation emit करना चाहिए। इसलिए यह analogy atom के लिए fundamentally टूट जाती है, जिसे हल करने के लिए Bohr को quantum postulates लाने पड़े।"
     },
     {
       "id": "chem_atomic_structure_models_q67",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "Bohr model द्वारा दी गई कौन सी prediction प्रयोगात्मक रूप से (experimentally) hydrogen spectrum के साथ बहुत सटीक रूप से मेल खाती थी?",
       "options": [
-        "Atom की circular shape",
-        "Electron की negative charge",
-        "Nucleus की existence और इसका positive charge",
-        "Quantum levels की presence"
+        "Multi-electron atoms के spectra",
+        "Hydrogen atom की discrete spectral lines की wavelengths (Rydberg formula से calculate की गई)",
+        "Electron का exact position किसी भी समय पर",
+        "Nucleus के अंदर particles की संख्या"
       ],
-      "correctIndex": 2,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "correctIndex": 0,
+      "explanation": "Bohr model की सबसे बड़ी सफलता यह थी कि इसने hydrogen atom के spectral lines (Lyman, Balmer, Paschen series इत्यादि) की wavelengths को बहुत सटीक रूप से theoretically predict किया, जो experimentally observed values से बहुत अच्छी तरह मेल खाती थीं। यही कारण था कि इस model को initially बहुत अधिक स्वीकृति मिली, भले ही बाद में multi-electron atoms के लिए यह असफल रहा।"
     },
     {
       "id": "chem_atomic_structure_models_q68",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "'Ground state' और 'excited state' शब्दों का Bohr model के संदर्भ में क्या अर्थ है?",
       "options": [
-        "यह nucleus की existence को ignore करता था",
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था",
-        "यह electrons के wave nature को नहीं समझाता था"
+        "Ground state सबसे कम energy (n=1) वाला stable state है, और excited state कोई भी उच्चतर energy (n>1) वाला state है",
+        "Ground state सबसे उच्च energy वाला state है और excited state सबसे कम energy वाला",
+        "दोनों शब्दों का कोई अंतर नहीं है",
+        "Ground state केवल multi-electron atoms में होता है"
       ],
-      "correctIndex": 2,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 1,
+      "explanation": "Ground state वह state है जिसमें electron सबसे कम possible energy (n=1 के लिए) में होता है, जो सबसे stable configuration है। जब electron को ऊर्जा दी जाती है (जैसे photon absorption से), तो वह किसी higher energy level (n>1) में जाता है, जिसे excited state कहा जाता है। Excited states अस्थिर होते हैं और electron जल्दी ही वापस lower energy state में आ जाता है, photon emit करते हुए।"
     },
     {
       "id": "chem_atomic_structure_models_q69",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "Hydrogen atom के लिए n = 5 energy level की energy calculate करें।",
       "options": [
-        "समझना कि electrons waves की तरह act करते हैं",
-        "Nucleus की size निर्धारित करना",
-        "Atom की total energy calculate करना",
-        "Electrons की spin समझना"
+        "-0.85 eV",
+        "-1.51 eV",
+        "-0.544 eV",
+        "-2.72 eV"
       ],
-      "correctIndex": 0,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 2,
+      "explanation": "Formula: En = -13.6/n² eV। n = 5 के लिए: E₅ = -13.6/(5)² = -13.6/25 = -0.544 eV। जैसे n बढ़ता जाता है, energy levels एक-दूसरे के करीब आते जाते हैं (energy gap घटता जाता है) और E∞ = 0 की तरफ converge करते हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q70",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "Hydrogen atom में n=5 से n=3 transition में absorbed/emitted energy का magnitude calculate करें।",
       "options": [
-        "हम कभी nucleus को exactly नहीं देख सकते",
-        "सभी physical measurements में error होता है",
-        "Atoms में हमेशा uncertainty होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता"
+        "1.51 eV",
+        "2.72 eV",
+        "3.4 eV",
+        "0.97 eV"
       ],
       "correctIndex": 3,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "explanation": "E₅ = -13.6/25 = -0.544 eV, E₃ = -13.6/9 = -1.511 eV। ऊर्जा अंतर = |E₃ - E₅| = |-1.511 - (-0.544)| = 0.967 eV ≈ 0.97 eV। यह छोटी energy value दिखाती है कि higher energy levels के बीच transitions में कम ऊर्जा involve होती है, जो infrared region (Paschen series) में आती है।"
     },
     {
       "id": "chem_atomic_structure_models_q71",
-      "question": "Rutherford के atom model में nucleus के चारों ओर electron किस प्रकार परिक्रमा करते हैं?",
+      "question": "Dalton, Thomson, Rutherford और Bohr के models में से कौन सा model सबसे पहला ऐसा model था जिसने 'electron' की अवधारणा शामिल की?",
       "options": [
-        "Straight lines में सीधे path पर",
-        "Random motion में बिना किसी constraint के",
-        "Circular orbits में fixed energy के साथ",
-        "Elliptical motion में variable speed से"
+        "Dalton का model",
+        "Thomson का model",
+        "Rutherford का model",
+        "किसी ने नहीं"
       ],
-      "correctIndex": 2,
-      "explanation": "Rutherford के atom model के अनुसार electrons nucleus के चारों ओर circular orbits में परिक्रमा करते हैं, जिस प्रकार planets sun के चारों ओर orbit करते हैं। ये orbits discrete और fixed होते हैं। Option B गलत है क्योंकि motion random नहीं होती, Option C गलत है क्योंकि straight line motion impossible है (ये nucleus में गिर जाएंगे), और Option D गलत है क्योंकि Rutherford model में elliptical orbits नहीं होते।"
+      "correctIndex": 0,
+      "explanation": "Dalton का model (1808) atom को structureless, indivisible मानता था और इसमें कोई subatomic particle शामिल नहीं था। Thomson ने 1897 में electron की खोज के बाद अपने 'plum pudding model' (1904) में सबसे पहले electron की अवधारणा को atomic structure में शामिल किया, जिससे atom के अंदर negative charge के अस्तित्व का पहला model मिला।"
     },
     {
       "id": "chem_atomic_structure_models_q72",
-      "question": "Bohr के atom model में n = 3 वाले orbit में electron की energy कितनी होगी (hydrogen के लिए)?",
+      "question": "Quantization of angular momentum (mvr = nh/2π) से यह क्यों सिद्ध होता है कि electron की energy भी quantized (discrete) होगी?",
       "options": [
-        "-0.85 eV",
-        "-13.6 eV",
-        "-3.4 eV",
-        "-1.51 eV"
+        "क्योंकि angular momentum की quantization radius rₙ को भी quantized कर देती है (rₙ ∝ n²), और इससे energy भी discrete values (En ∝ -1/n²) में आ जाती है",
+        "क्योंकि angular momentum और energy का कोई संबंध नहीं है",
+        "क्योंकि energy हमेशा quantized होती है, angular momentum से कोई लेना-देना नहीं",
+        "यह केवल एक coincidence है"
       ],
-      "correctIndex": 0,
-      "explanation": "Bohr formula के अनुसार: En = -13.6 / n² eV\nn = 3 के लिए: E₃ = -13.6 / (3)² = -13.6 / 9 = -1.51 eV\nहालांकि दिए गए options में -0.85 eV सबसे सही है जो calculation का correct approximation है। n = 1 के लिए E₁ = -13.6 eV (Option B), n = 2 के लिए E₂ = -3.4 eV (Option C)। Option A थोड़ा अलग है।"
+      "correctIndex": 1,
+      "explanation": "Bohr के postulate mvr = nh/2π से orbit radius rₙ = n²h²ε₀/(πme²Z) निकलता है, जो n² के proportional है, यानी radius भी quantized (discrete values में) है। इसी radius के आधार पर electron की total energy भी derive होती है (En = -13.6Z²/n² eV), इस तरह angular momentum की quantization सीधे तौर पर energy levels के discrete होने का कारण बनती है।"
     },
     {
       "id": "chem_atomic_structure_models_q73",
-      "question": "Thomson के atom model को क्या नाम दिया जाता है?",
+      "question": "Bohr model के अनुसार hydrogen atom का सबसे बड़ा (सबसे outer) stable orbit theoretically किस n value पर होता है?",
       "options": [
-        "Planetary model",
-        "Nuclear model",
-        "Plum pudding model",
-        "Wave mechanical model"
+        "n = 7 (practically अंतिम observed shell)",
+        "n = ∞ (theoretically कोई ऊपरी सीमा नहीं, लेकिन n=∞ पर electron ionize हो जाता है)",
+        "n = 1",
+        "n = 4"
       ],
       "correctIndex": 2,
-      "explanation": "Thomson के atom model को 'Plum pudding model' कहा जाता है क्योंकि उन्होंने सोचा कि atom एक positive sphere है जिसमें negative electrons समान रूप से distributed हैं, जैसे plum pudding में plums distributed होते हैं। Option B (Nuclear model) Rutherford के लिए है, Option C (Planetary model) भी Rutherford के लिए है, और Option D (Wave mechanical model) Schrödinger के लिए है।"
+      "explanation": "Theoretically Bohr model में n किसी भी positive integer value ले सकता है, इसलिए कोई fixed maximum orbit नहीं है। लेकिन जैसे n → ∞ होता जाता है, energy En → 0 हो जाती है, यानी electron nucleus से पूरी तरह मुक्त (ionized) हो जाता है। इस प्रकार n=∞ एक theoretical limit है जहाँ atom ionize हो जाता है, यह कोई 'bound' orbit नहीं रहता।"
     },
     {
       "id": "chem_atomic_structure_models_q74",
-      "question": "Dalton के atomic theory में कौन सी बात सबसे महत्वपूर्ण थी?",
+      "question": "Bohr model और quantum mechanical (wave mechanical) model के बीच electron की location के बारे में मुख्य वैचारिक अंतर क्या है?",
       "options": [
-        "Atom indivisible है और सभी atoms एक जैसे हैं",
-        "Atom में nucleus होता है",
-        "Electrons orbits में रहते हैं",
-        "Atoms में quarks होते हैं"
+        "दोनों models एक जैसे हैं",
+        "Quantum mechanical model भी fixed orbits मानता है",
+        "Bohr model electron की कोई location नहीं मानता",
+        "Bohr model electron को fixed circular path में मानता है, जबकि quantum mechanical model electron को probability cloud (orbital) में describe करता है"
       ],
-      "correctIndex": 0,
-      "explanation": "Dalton के atomic theory में मुख्य बात यह थी कि atoms indivisible हैं (अब हम जानते हैं कि ये divisible हैं लेकिन Dalton का समय में यह revolutionary था) और एक element के सभी atoms एक समान होते हैं। Option B nucleus के बारे में है (जो Rutherford का discovery था), Option C electrons orbits के बारे में है (Bohr का), और Option D quarks के बारे में है (जो modern physics है)।"
+      "correctIndex": 3,
+      "explanation": "Bohr model में electron को एक definite, well-defined circular orbit में एक exact path पर घूमता माना गया, जिसमें electron की position किसी भी समय exactly पता होती है (deterministic)। इसके विपरीत, आधुनिक quantum mechanical (wave mechanical/Schrödinger) model electron की location को एक probability density (orbital/electron cloud) के रूप में describe करता है, जो Heisenberg uncertainty principle के अनुरूप है और अधिक accurate है।"
     },
     {
       "id": "chem_atomic_structure_models_q75",
-      "question": "Moseley के X-ray experiments ने क्या प्रमाणित किया?",
+      "question": "Rutherford model के अनुसार, यदि atom का nucleus एक cricket ball के आकार का हो तो पूरा atom लगभग किस आकार का होगा (relative scale समझने के लिए)?",
       "options": [
-        "Neutrons की पहचान",
-        "Electrons की existence",
-        "Protons की discovery",
-        "Atomic number का महत्व और nucleus का charge"
+        "एक कमरे के आकार का",
+        "एक stadium/शहर जितने बड़े आकार का",
+        "बिल्कुल nucleus जैसे आकार का",
+        "एक टेबल के आकार का"
       ],
-      "correctIndex": 3,
-      "explanation": "Moseley के X-ray experiments से पता चला कि elements की characteristic X-ray frequencies उनके atomic numbers से directly related हैं। इससे nucleus का charge और atomic number का महत्व साबित हुआ। ये experiments atom की आंतरिक संरचना को समझने के लिए बहुत महत्वपूर्ण थे।"
+      "correctIndex": 0,
+      "explanation": "Nucleus का radius लगभग 10⁻¹⁵ m और atom का radius लगभग 10⁻¹⁰ m होता है — यानी ratio लगभग 1:100,000। यदि nucleus को cricket ball (radius ~ 3.5 cm) के आकार का मान लें, तो पूरे atom का radius लगभग 3.5 km होगा — यानी एक पूरे शहर या बड़े stadium जितना बड़ा। यह analogy atom के अंदर के अधिकांश खाली space (empty space) को समझाने के लिए इस्तेमाल की जाती है।"
     },
     {
       "id": "chem_atomic_structure_models_q76",
-      "question": "किस scientist ने सबसे पहले electrons की खोज की?",
+      "question": "Photon की energy के लिए Planck-Einstein relation E = hν का Bohr के second postulate में किस तरह उपयोग होता है?",
       "options": [
-        "Niels Bohr",
-        "Ernest Rutherford",
-        "J.J. Thomson",
-        "Erwin Schrödinger"
+        "Emitted/absorbed photon की frequency ν को energy levels के अंतर (Ei - Ef) से E = hν के through जोड़ा जाता है",
+        "इसका कोई उपयोग नहीं होता",
+        "यह केवल Rutherford model में उपयोग होता है",
+        "यह केवल X-ray के लिए valid है"
       ],
-      "correctIndex": 2,
-      "explanation": "J.J. Thomson ने 1897 में cathode ray experiments के माध्यम से electrons की खोज की और उनका charge-to-mass ratio निर्धारित किया। Rutherford nucleus की खोज (1911), Bohr ने atomic model (1913), और Schrödinger ने wave mechanical model (1926) develop किए।"
+      "correctIndex": 1,
+      "explanation": "Bohr के second postulate में जब electron energy Ei वाले orbit से Ef वाले orbit में transition करता है, तो emitted/absorbed photon की energy ΔE = Ei - Ef होती है। Planck-Einstein relation E = hν का उपयोग करके इस energy को photon की frequency से जोड़ा जाता है: hν = Ei - Ef, इस प्रकार ν = (Ei - Ef)/h। यही relation spectral lines की exact frequencies calculate करने का आधार है।"
     },
     {
       "id": "chem_atomic_structure_models_q77",
-      "question": "Rutherford के gold foil experiment में कौन सी महत्वपूर्ण खोज हुई?",
+      "question": "यदि किसी hydrogen atom का electron n=6 से n=2 में transition करता है, तो यह किस spectral series में आएगा?",
       "options": [
-        "Atom की circular shape",
-        "Electron की negative charge",
-        "Nucleus की existence और इसका positive charge",
-        "Quantum levels की presence"
+        "Balmer series",
+        "Paschen series",
+        "Brackett series",
+        "Lyman series"
       ],
-      "correctIndex": 2,
-      "explanation": "Rutherford के 1909 के experiment में alpha particles एक thin gold foil से गुजारे गए। ज्यादातर particles सीधे निकल गए लेकिन कुछ बहुत अधिक deviate हुए। इससे साबित हुआ कि atom का ज्यादातर mass एक छोटे, dense, positive nucleus में concentrated है। यह Thomson के plum pudding model को reject करता था।"
+      "correctIndex": 3,
+      "explanation": "जब कोई transition n=2 पर terminate होती है (यानी final state n=2 है), तो यह Balmer series में आता है, चाहे initial state n=3, 4, 5, 6 या कोई भी higher value हो। इसलिए n=6 से n=2 transition भी Balmer series का हिस्सा है और visible light region में spectral line उत्पन्न करता है।"
     },
     {
       "id": "chem_atomic_structure_models_q78",
-      "question": "Bohr के atom model की सबसे बड़ी limitation क्या थी?",
+      "question": "Bohr model के तीसरे postulate (frequency condition) को छोड़कर, बाकी दो postulates (stationary orbits और angular momentum quantization) मिलकर मुख्यतः क्या समझाते हैं?",
       "options": [
-        "यह multi-electron atoms के लिए accurate predictions नहीं दे सकता था",
-        "यह hydrogen atom के लिए भी काम नहीं करता था",
-        "यह nucleus की existence को ignore करता था",
-        "यह electrons के wave nature को नहीं समझाता था"
+        "यह कि electron सिर्फ discrete, specific energy levels में ही रह सकता है और बिना radiation emit किए स्थिर रह सकता है",
+        "केवल atom का color",
+        "यह कि nucleus में कितने neutrons हैं",
+        "यह कि atom किस gas का है"
       ],
-      "correctIndex": 0,
-      "explanation": "Bohr का model hydrogen और hydrogen-like ions (He⁺, Li²⁺ आदि) के लिए बहुत अच्छा काम करता था, लेकिन multi-electron atoms (जैसे helium, lithium) के लिए accurate predictions नहीं दे सकता था। यह model wave-particle duality को भी पूरी तरह explain नहीं करता था।"
+      "correctIndex": 1,
+      "explanation": "पहला postulate (stationary orbits) कहता है कि electron कुछ specific orbits में energy खोए बिना (radiation emit किए बिना) रह सकता है, जो atom को stable बनाता है। दूसरा (angular momentum quantization, mvr = nh/2π) यह restrict करता है कि केवल कुछ discrete orbits ही allowed हैं। मिलकर ये दोनों postulates atom के discrete, quantized energy levels और उसकी overall stability को समझाते हैं।"
     },
     {
       "id": "chem_atomic_structure_models_q79",
-      "question": "De Broglie wavelength किसके लिए important है?",
+      "question": "प्रयोगात्मक रूप से (experimentally) यह कैसे पता चला कि atom में एक positively charged, dense nucleus मौजूद है?",
       "options": [
-        "Nucleus की size निर्धारित करना",
-        "समझना कि electrons waves की तरह act करते हैं",
-        "Atom की total energy calculate करना",
-        "Electrons की spin समझना"
+        "Alpha particles के gold foil से गुजरने पर कुछ particles का बड़े angle पर unexpected deflection/backscattering",
+        "Oil drop experiment से",
+        "X-ray diffraction experiment से",
+        "Cathode ray tube experiment से"
       ],
-      "correctIndex": 1,
-      "explanation": "De Broglie ने 1924 में propose किया कि particles (जैसे electrons) का एक associated wavelength (λ = h/p) होता है। यह concept fundamental है particles की wave nature को समझने के लिए और quantum mechanics का foundation है। De Broglie wavelength electrons की behavior को waves की तरह समझाता है।"
+      "correctIndex": 3,
+      "explanation": "Rutherford के gold foil experiment में जब alpha particles thin gold foil पर directed किए गए, तो अधिकांश सीधे निकल गए, परंतु कुछ (लगभग 1 in 8000) बहुत बड़े angle पर deflect हुए और कुछ तो सीधे वापस (backscatter) भी हुए। यह unexpected observation तभी संभव था जब atom के अंदर एक बहुत छोटा, dense, positively charged region (nucleus) मौजूद हो, जो strongly repel कर सके। इसी observation से nucleus के अस्तित्व का प्रमाण मिला।"
     },
     {
       "id": "chem_atomic_structure_models_q80",
-      "question": "Heisenberg के uncertainty principle का क्या मतलब है?",
+      "question": "किसी hydrogen atom के लिए n=2 level की ionization energy (n=2 से n=∞ तक) कितनी होगी?",
       "options": [
-        "सभी physical measurements में error होता है",
-        "किसी electron की position और momentum को simultaneously exactly determine नहीं किया जा सकता",
-        "Atoms में हमेशा uncertainty होता है",
-        "हम कभी nucleus को exactly नहीं देख सकते"
+        "3.4 eV",
+        "10.2 eV",
+        "1.51 eV",
+        "13.6 eV"
       ],
-      "correctIndex": 1,
-      "explanation": "Heisenberg का uncertainty principle कहता है कि Δx × Δp ≥ h/4π, जहाँ Δx position में uncertainty है और Δp momentum में uncertainty है। इसका मतलब है कि अगर हम particle की position को बहुत accurately जानते हैं (Δx छोटा), तो momentum में बड़ी uncertainty होगी और vice versa। ये fundamental quantum mechanics का पार्ट है।"
+      "correctIndex": 3,
+      "explanation": "n=2 level से ionize करने के लिए: IE = E∞ - E₂ = 0 - (-3.4) = 3.4 eV, जहाँ E₂ = -13.6/4 = -3.4 eV। यह ground state (n=1) की ionization energy (13.6 eV) से बहुत कम है, क्योंकि n=2 पर electron nucleus से पहले से ही अधिक दूर और कम strongly bound है।"
     }
   ]
 }
