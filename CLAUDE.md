@@ -11,8 +11,9 @@ A quiz/practice-test system for **Lab Assistant (Science)** exam syllabus (Chemi
 - **React 19 + Vite** — UI and build tooling
 - **react-router-dom** — client-side routing between screens
 - **sql.js** (SQLite compiled to WebAssembly) — stores quiz history/attempts. The `.wasm` file lives at `public/sql-wasm.wasm`.
-- **idb-keyval** — persists the serialized SQLite database into the browser's IndexedDB so history survives page reloads.
+- **idb-keyval** — persists the serialized SQLite database into the browser's IndexedDB so history survives page reloads. Also used directly (separate from sql.js) for the seen-question tracker (see below).
 - **Tailwind CSS v4** (`@tailwindcss/vite` plugin) — styling.
+- **jspdf** — client-side PDF export for Practice Sets (worksheet, answer key) and attempt review. See "PDF export" section below.
 
 No server, no database service, no user accounts. Everything (question bank + history) lives in the browser/static files.
 
@@ -56,18 +57,35 @@ All questions were calibrated by web-searching authentic **GATE / JEE Mains prev
 
 **Timer:** user sets it (or "No Timer") in every mode, including Practice Sets. When it hits zero: **show a warning only** — do NOT auto-submit. User must submit manually.
 
-**Practice Sets (1–50):** these are **not** pre-baked fixed content — each is just a labeled entry point. Every time one is played (first time or retry), it draws **100 fresh random questions from the full 8,000-question pool with fixed subject composition: 60 Chemistry + 20 Physics + 20 Mathematics**. All 50 sets are functionally identical; only the label differs (for history/tracking purposes).
+**Practice Sets (1–50) — FIXED content (changed from the original "always random" design):** each of the 50 sets has a **permanent, pre-generated list of exactly 100 question IDs** (60 Chemistry + 20 Physics + 20 Mathematics), stored in `public/questions/practice-sets.json`, generated **once** by `scripts/generate-practice-sets.mjs` (seeded/deterministic, so re-running it reproduces the same 50 sets). No two sets share any question — 50×100=5,000 unique IDs drawn without replacement from the 8,000-question pool. Every time "Set N" is opened (first play or retry), the same 100 questions are loaded, but **question order and each question's option order are freshly shuffled per play** (`src/data/practiceSets.js: buildPracticeSetQuestions`) so it doesn't feel stale. A separate stable (unshuffled) loader (`loadPracticeSetForExport`) is used for PDF export, so every download of "Set N" produces an identical worksheet regardless of shuffle.
+
+- **"Completed" tracking:** the `attempts` table has a `set_number` column (nullable — null for non-practiceset modes). `PracticeSets.jsx` shows a green ✓ badge on any set with at least one submitted attempt (`getCompletedPracticeSetNumbers()` in `historyService.js`). Submitting counts as complete regardless of score; retrying doesn't un-complete it — each retry just adds another history row.
 
 **Question count logic:** every topic has exactly 80 questions, so max-available for any selection = `80 × number of selected topics`. No need to fetch files just to compute a max.
 
-**History:** every attempt (any mode) is saved to the sql.js database with a full snapshot (each question + user's answer + correct answer + explanation) plus a `retry_config_json` describing how to regenerate the same scope with fresh random questions. History is **read-only for review**; the **Retry** button behavior differs by mode:
+**No-repeat tracking for Topic/Unit/Multi-Unit/Custom modes:** unlike Practice Sets, these 4 modes still draw randomly from their scope's pool — but each mode+exact-selection now avoids repeating a question the user has already seen in that same scope, until every question in the scope has appeared once, then the cycle resets. Implemented in `src/db/seenTracker.js`:
+- Tracking is **siloed per mode** (Topic-wise tracking for a topic is independent of Custom-mode tracking for the same topic, even though the pool overlaps) and **per exact selection**, keyed by a deterministic, order-independent `scopeKey` (`buildScopeKey(mode, topicRefs)` — e.g. `topic::ionic_bonding`, `multiunit::chem_u1,chem_u2`).
+- Seen question IDs are stored in a single idb-keyval key (`quizAppSeenTracker`), NOT in the sql.js `attempts` table — this is a disposable/resettable cursor, not permanent history.
+- `sampleSeenAware(pool, mode, topicRefs, count)` excludes already-seen IDs from the draw; if that would leave fewer than `count` available (or the scope is fully exhausted), it resets that scope's tracking and draws from the full pool again.
+- Practice Sets are completely unaffected by this (different, separate fixed-set system).
 
-- **For Topic/Unit/Multi-Unit/Custom:** re-runs the same mode/scope/question-count/timer but with a **brand-new random draw** (never replays the literal same questions) and creates a new history entry.
-- **For Practice Sets:** loads the **same 100 questions from the previous attempt** (preserving the exact set), but **reshuffles their order** (questions appear in different sequence) and **re-shuffles each question's options** (with correctIndex remapped). Creates a new history entry; old attempt is preserved.
+**History:** every attempt (any mode) is saved to the sql.js database with a full snapshot (each question + user's answer + correct answer + explanation) plus a `retry_config_json` describing how to regenerate the same scope. History is **read-only for review**; the **Retry** button behavior differs by mode:
+
+- **For Topic/Unit/Multi-Unit/Custom:** re-runs the same mode/scope/question-count/timer but with a **brand-new random draw** (seen-aware per the tracking above — never replays literal-same questions from that scope until it cycles) and creates a new history entry.
+- **For Practice Sets:** loads the **same 100 questions from the fixed set** (via `previousAttemptId` → reshuffles the previous attempt's saved snapshot), with order and options reshuffled. Creates a new history entry; old attempt is preserved. Both `History.jsx`'s and `Review.jsx`'s Retry buttons correctly set `previousAttemptId` for practiceset attempts (there was a bug where History's retry skipped this and wrongly did a fresh random draw — fixed).
 
 Old history entries are never deleted by Retry.
 
 **Question randomization at render time:** each question's **option order is shuffled per-play** (with `correctIndex` remapped accordingly) so the same question doesn't always show its answer in the same position. For Practice Set retries specifically, this reshuffling happens **in addition to** the sequence reordering, so even familiar questions feel fresh.
+
+**Back navigation:** every page except Home has a `BackButton` (`src/components/BackButton.jsx`, uses `navigate(-1)` with a Home fallback) — keep this on any new page added later.
+
+**PDF export (Practice Sets + Review):** `src/pdf/practiceSetPdf.js` exports three async functions, all of which trigger a browser download directly (`.save(filename)`):
+- `downloadPracticeSetWorksheetPdf(setNumber, questions)` — questions + options only, no answers.
+- `downloadPracticeSetAnswersPdf(setNumber, questions)` — questions + options + correct answer (✓) + explanation.
+- `downloadAttemptReviewPdf(scopeLabel, questions)` — a completed attempt's review (question, user's answer ✗, correct answer ✓, Correct/Wrong/Not-attempted status, explanation) — works for any mode's history, not just Practice Sets. Called from `Review.jsx`.
+
+**Why canvas-rendered, not native PDF text:** jsPDF's built-in text rendering can't correctly shape Devanagari (conjunct consonants, matra reordering). Each PDF page is instead drawn to an offscreen `<canvas>` (using the browser's own text-shaping engine, via the self-hosted `Noto Sans Devanagari` font registered in `index.css`/`public/fonts/NotoSansDevanagari.ttf`), then embedded into the PDF as a JPEG image. **Trade-off: the resulting PDF text is a raster image — not selectable, searchable, or copyable.** This is a deliberate, accepted trade-off for correct Devanagari rendering while staying fully client-side (no server-side font-shaping service). Don't try to "fix" this by switching to native jsPDF text without re-confirming Devanagari renders correctly — it likely won't.
 
 ## Folder structure
 
@@ -79,27 +97,34 @@ quiz-app/
     PROJECT_HISTORY.md         # full narrative of the project's design conversation — keep updated
   public/
     sql-wasm.wasm
+    fonts/
+      NotoSansDevanagari.ttf  # self-hosted, used on-screen (.quiz-text) and by the PDF canvas renderer
     questions/
       manifest.json
       all-questions.json       # generated — see scripts/merge-questions.mjs
+      practice-sets.json       # generated — see scripts/generate-practice-sets.mjs; 50 fixed sets, 100 question IDs each
       Chemistry_Unit1_*/*.json ... Chemistry_Unit12_*/*.json
       Physics_Unit1_*/*.json ... Physics_Unit7_*/*.json
       Maths_Unit1_*/*.json ... Maths_Unit8_*/*.json
   scripts/
     merge-questions.mjs        # rebuilds all-questions.json from manifest + topic files
+    generate-practice-sets.mjs # one-time (re-)generation of the 50 fixed practice sets; re-run only if you deliberately want a different draw
     copy-sqljs-wasm.mjs        # copies sql.js wasm variants for cross-platform builds
   src/
-    db/          # sql.js init + persistence, history CRUD
-    data/        # question bank loading/sampling helpers
+    db/          # sql.js init + persistence, history CRUD, seenTracker.js (no-repeat tracking, separate idb-keyval key)
+    data/        # question bank + practice-set loading/sampling helpers
+    pdf/         # practiceSetPdf.js — client-side PDF generation (canvas-rendered for Devanagari)
     pages/       # Home, Setup, Quiz, Review, History, PracticeSets
-    components/  # Timer, shared UI bits
+    components/  # Timer, BackButton, shared UI bits
 ```
 
 ## Current Known Issues
 
 **Resolved 2026-07-28:** All 100/100 topic files now contain real, authentic questions (previously 73/100 were placeholder/template content). Every topic verified for: valid JSON, exactly 80 questions, no placeholder/template patterns, and exact 20/20/20/20 `correctIndex` distribution. `all-questions.json` regenerated via `node scripts/merge-questions.mjs` (8,000 questions across 100 topics) and `npm run build` confirmed successful.
 
-No known content issues remain. If new topics are added or existing ones edited by hand or by an agent, re-run `node scripts/merge-questions.mjs` and re-verify the 20/20/20/20 `correctIndex` distribution before deploying.
+**Resolved 2026-08-02:** A subtler content bug was found in 5 topic files: they had 80 *slots* but only 10 genuinely distinct questions each — the other 70 were exact duplicates (same question/options/explanation, just re-ordered options and different IDs) from an early generation batch. Fixed: `atomic_structure_models`, `wave_mechanical_model`, `quantum_numbers_orbitals`, `solutions_concentration`, `vapour_pressure_raoults_law` — all 100 topics now re-verified to have 80 **genuinely unique** question texts each, in addition to the existing checks above. If auditing content again in the future, check for **exact-duplicate question text**, not just question count and JSON validity — count and validity checks alone missed this bug for a while.
+
+No known content issues remain. If new topics are added or existing ones edited by hand or by an agent, re-run `node scripts/merge-questions.mjs`, re-verify the 20/20/20/20 `correctIndex` distribution, AND check for duplicate question text before deploying.
 
 ## Maintenance expectation
 

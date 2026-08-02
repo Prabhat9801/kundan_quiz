@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getCompletedPracticeSetNumbers } from '../db/historyService'
+import { loadPracticeSetForExport } from '../data/practiceSets'
+import { downloadPracticeSetWorksheetPdf, downloadPracticeSetAnswersPdf } from '../pdf/practiceSetPdf'
 import BackButton from '../components/BackButton.jsx'
 
 const TOTAL_SETS = 50
@@ -12,10 +14,26 @@ export default function PracticeSets() {
   const [timerEnabled, setTimerEnabled] = useState(true)
   const [timerMinutes, setTimerMinutes] = useState('90')
   const [completedSets, setCompletedSets] = useState(new Set())
+  const [pdfBusy, setPdfBusy] = useState(null)
 
   useEffect(() => {
     getCompletedPracticeSetNumbers().then(setCompletedSets)
   }, [])
+
+  async function handleDownload(setNumber, variant) {
+    const key = `${setNumber}-${variant}`
+    setPdfBusy(key)
+    try {
+      const questions = await loadPracticeSetForExport(setNumber)
+      if (variant === 'worksheet') {
+        await downloadPracticeSetWorksheetPdf(setNumber, questions)
+      } else {
+        await downloadPracticeSetAnswersPdf(setNumber, questions)
+      }
+    } finally {
+      setPdfBusy(null)
+    }
+  }
 
   function handleStart(setNumber) {
     const minutes = Math.max(1, Number(timerMinutes) || 1)
@@ -99,6 +117,26 @@ export default function PracticeSets() {
           >
             Set {openSet} Shuru Karo
           </button>
+
+          <div className="border-t border-slate-200 pt-3 space-y-2">
+            <p className="text-xs font-medium text-slate-500">PDF Download</p>
+            <button
+              type="button"
+              onClick={() => handleDownload(openSet, 'worksheet')}
+              disabled={pdfBusy === `${openSet}-worksheet`}
+              className="w-full rounded-lg border border-slate-300 py-2 text-sm font-medium text-slate-700 transition hover:border-indigo-300 disabled:opacity-50"
+            >
+              {pdfBusy === `${openSet}-worksheet` ? 'PDF ban raha hai…' : '📄 Worksheet PDF (sirf questions)'}
+            </button>
+            <button
+              type="button"
+              onClick={() => handleDownload(openSet, 'answers')}
+              disabled={pdfBusy === `${openSet}-answers`}
+              className="w-full rounded-lg border border-slate-300 py-2 text-sm font-medium text-slate-700 transition hover:border-indigo-300 disabled:opacity-50"
+            >
+              {pdfBusy === `${openSet}-answers` ? 'PDF ban raha hai…' : '📄 Answer Key PDF (jawab + explanation)'}
+            </button>
+          </div>
         </div>
       )}
     </div>
