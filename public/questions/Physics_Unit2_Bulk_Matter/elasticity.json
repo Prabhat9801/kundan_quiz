@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u2",
+  "unitName": "General Properties of Bulk Matter",
+  "topic": "elasticity",
+  "topicName": "Elasticity",
+  "questions": [
+    {
+      "id": "phy_elasticity_q1",
+      "question": "किसी wire पर longitudinal stress लगाने से उसकी length में परिवर्तन होता है। Longitudinal strain को किस प्रकार परिभाषित किया जाता है?",
+      "options": [
+        "Change in volume / Original volume",
+        "Tangential displacement / Original length",
+        "Change in area / Original area",
+        "Change in length / Original length"
+      ],
+      "correctIndex": 3,
+      "explanation": "Longitudinal strain = ΔL/L, अर्थात change in length को original length से divide करने पर मिलता है, इसलिए option D सही है। Option A volumetric strain को दर्शाता है, option B shearing strain को, और option C area में change से संबंधित कोई standard strain definition नहीं है, इसलिए ये तीनों गलत हैं।"
+    },
+    {
+      "id": "phy_elasticity_q2",
+      "question": "Hooke's law के अनुसार, elastic limit के अंदर stress और strain के बीच क्या संबंध होता है?",
+      "options": [
+        "Stress, strain के square के proportional होता है",
+        "Stress, strain के inversely proportional होता है",
+        "Stress, strain के directly proportional होता है",
+        "Stress और strain में कोई संबंध नहीं होता"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hooke's law कहता है कि elastic limit के अंदर stress ∝ strain, यानी directly proportional, इसलिए option C सही है। Option A और B गलत mathematical relations हैं जो Hooke's law का पालन नहीं करते, और option D गलत है क्योंकि elastic limit के अंदर एक definite linear संबंध होता है (stress = E × strain)।"
+    },
+    {
+      "id": "phy_elasticity_q3",
+      "question": "एक steel wire की length L और cross-sectional area A है। यदि wire पर force F लगाकर उसकी length में ΔL का परिवर्तन होता है, तो Young's modulus (Y) के लिए सही expression क्या है?",
+      "options": [
+        "Y = F × A / L × ΔL",
+        "Y = FL / (A × ΔL)",
+        "Y = F × ΔL / (A × L)",
+        "Y = A × ΔL / (F × L)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Young's modulus Y = Longitudinal stress / Longitudinal strain = (F/A) / (ΔL/L) = FL/(A×ΔL), इसलिए option B सही है। Option A में units गलत तरीके से arrange हैं, option C में stress और strain का ratio उल्टा लिया गया है (यह वास्तव में 1/Y के अनुरूप है), और option D भी गलत गणितीय form है।"
+    },
+    {
+      "id": "phy_elasticity_q4",
+      "question": "एक wire की length को double कर दिया जाए (cross-section area same रखते हुए), तो उसके material के Young's modulus पर क्या प्रभाव पड़ेगा?",
+      "options": [
+        "Young's modulus double हो जाएगा",
+        "Young's modulus आधा हो जाएगा",
+        "Young's modulus में कोई परिवर्तन नहीं होगा",
+        "Young's modulus चार गुना हो जाएगा"
+      ],
+      "correctIndex": 2,
+      "explanation": "Young's modulus material की एक intrinsic property है, यह wire के dimensions (length या area) पर निर्भर नहीं करता, केवल material की nature पर निर्भर करता है, इसलिए option C सही है। Options A, B, D गलत हैं क्योंकि ये सुझाते हैं कि Y ज्यामितीय dimensions पर depend करता है, जबकि वास्तव में stress-strain ratio हमेशा material-specific constant रहता है।"
+    },
+    {
+      "id": "phy_elasticity_q5",
+      "question": "एक copper wire (length = 2 m, area = 1 × 10⁻⁶ m², Young's modulus = 1.1 × 10¹¹ N/m²) पर 220 N का force लगाया जाता है। Wire की length में कितना extension होगा?",
+      "options": [
+        "2 mm",
+        "4 mm",
+        "1 mm",
+        "8 mm"
+      ],
+      "correctIndex": 1,
+      "explanation": "ΔL = FL/(AY) = (220 × 2)/(1×10⁻⁶ × 1.1×10¹¹) = 440/(1.1×10⁵) = 4×10⁻³ m = 4 mm, इसलिए option B सही है। Option A (2 mm) तब आता जब force half लिया जाए, option C (1 mm) तब आता जब length half ली जाए, और option D (8 mm) double calculation error से आता है — ये सभी गलत substitution के परिणाम हैं।"
+    },
+    {
+      "id": "phy_elasticity_q6",
+      "question": "Bulk modulus (K) की परिभाषा में किस प्रकार का stress और strain शामिल होता है?",
+      "options": [
+        "Shearing stress और shearing strain",
+        "Longitudinal stress और longitudinal strain",
+        "Tangential stress और shearing strain",
+        "Volume stress (uniform pressure) और volumetric strain"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bulk modulus K = -ΔP/(ΔV/V), जिसमें uniform pressure change (volume stress) और volumetric strain शामिल होता है, इसलिए option D सही है। Option A और C shearing/rigidity modulus को describe करते हैं, और option B Young's modulus को describe करता है, ये elasticity के अलग-अलग moduli हैं।"
+    },
+    {
+      "id": "phy_elasticity_q7",
+      "question": "एक ठोस गोले (solid sphere) का volume 1000 cm³ है। इसे तरल में डुबोने पर, pressure में 100 atm की वृद्धि होने से volume में 0.01 cm³ की कमी होती है (1 atm = 1.0 × 10⁵ Pa)। इस material का bulk modulus क्या होगा?",
+      "options": [
+        "1.0 × 10⁷ Pa",
+        "1.0 × 10¹² Pa",
+        "1.0 × 10⁹ Pa",
+        "1.0 × 10¹⁰ Pa"
+      ],
+      "correctIndex": 1,
+      "explanation": "K = ΔP/(ΔV/V), जहाँ ΔP = 100 × 1×10⁵ Pa = 1×10⁷ Pa, और ΔV/V = 0.01/1000 = 1×10⁻⁵। इसलिए K = (1×10⁷)/(1×10⁻⁵) = 1×10¹² Pa, इसलिए option B सही है। Option A तब आता जब गलती से ΔP को atm में ही (unit conversion के बिना) उपयोग कर लिया जाए, option C और D गलत power-of-ten arithmetic से आते हैं।"
+    },
+    {
+      "id": "phy_elasticity_q8",
+      "question": "Modulus of rigidity (shear modulus) को किस प्रकार परिभाषित किया जाता है?",
+      "options": [
+        "Volume stress / Volumetric strain",
+        "Shearing stress / Shearing strain",
+        "Longitudinal stress / Longitudinal strain",
+        "Normal stress / Lateral strain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modulus of rigidity (η या G) = Shearing stress / Shearing strain, इसलिए option B सही है। Option A bulk modulus की परिभाषा है, option C Young's modulus की, और option D कोई standard defined modulus नहीं है (यह Poisson's ratio के concept से confuse कराने वाला distractor है)।"
+    },
+    {
+      "id": "phy_elasticity_q9",
+      "question": "Poisson's ratio (σ) किन दो quantities का ratio होता है?",
+      "options": [
+        "Lateral strain और longitudinal strain का ratio",
+        "Stress और strain का ratio",
+        "Volume strain और longitudinal strain का ratio",
+        "Shearing strain और longitudinal strain का ratio"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poisson's ratio σ = Lateral strain / Longitudinal strain (negative sign के साथ, क्योंकि दोनों strain विपरीत दिशा में होते हैं), इसलिए option A सही है। Option B modulus of elasticity की general definition है, option C और D गलत combinations हैं जो actual Poisson's ratio definition से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_elasticity_q10",
+      "question": "किसी isotropic material के लिए theoretical रूप से Poisson's ratio (σ) का range क्या माना जाता है?",
+      "options": [
+        "-1 से +0.5 के बीच",
+        "0 से 5 के बीच",
+        "-5 से +5 के बीच",
+        "1 से 10 के बीच"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isotropic elastic materials के लिए theoretical रूप से Poisson's ratio -1 ≤ σ ≤ 0.5 के बीच होता है, और अधिकतर सामान्य materials के लिए यह 0.2 से 0.5 के बीच पाया जाता है, इसलिए option A सही है। Options B, C, D भौतिक रूप से अवास्तविक ranges हैं जो actual elastic theory से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_elasticity_q11",
+      "question": "Young's modulus (Y), Bulk modulus (K) और modulus of rigidity (η) के बीच Poisson's ratio (σ) से संबंधित एक सही relation कौन सी है?",
+      "options": [
+        "Y = 9Kη / (3K + η)",
+        "Y = 3K + η",
+        "Y = 9K + η",
+        "Y = 3Kη / (9K + η)"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों elastic moduli के बीच standard relation है: Y = 9Kη/(3K+η), इसलिए option A सही है। यह relation E, K, और G को जोड़ता है बिना directly σ का उपयोग किये (σ = (3K-2η)/(6K+2η) भी valid relation है)। Options B, C, D गलत algebraic forms हैं जो dimensional रूप से भी सही relation नहीं देते।"
+    },
+    {
+      "id": "phy_elasticity_q12",
+      "question": "किसी stretched wire में संचित elastic potential energy per unit volume (energy density) के लिए सही expression क्या है (जहाँ stress = σ, strain = e, Young's modulus = Y)?",
+      "options": [
+        "(1/2) × σ × e",
+        "σ × e",
+        "σ² / e",
+        "2 × σ × e"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elastic potential energy per unit volume = (1/2) × stress × strain = (1/2)σe = σ²/(2Y) = (1/2)Ye², इसलिए option A सही है क्योंकि stress-strain curve के अंतर्गत area एक triangle होता है जिसका area (1/2)×base×height के अनुसार गणना होती है। Options B, D factor of 1/2 को गलत तरीके से हटाते या बदलते हैं, और option C dimensional रूप से भी असंगत है।"
+    },
+    {
+      "id": "phy_elasticity_q13",
+      "question": "एक wire (Young's modulus Y = 2 × 10¹¹ N/m², area = 2 × 10⁻⁶ m²) में strain 0.001 उत्पन्न किया जाता है। Wire में संचित elastic potential energy per unit volume क्या होगी?",
+      "options": [
+        "1 × 10⁵ J/m³",
+        "2 × 10⁵ J/m³",
+        "1 × 10⁴ J/m³",
+        "4 × 10⁵ J/m³"
+      ],
+      "correctIndex": 0,
+      "explanation": "Energy density = (1/2)Ye² = (1/2) × 2×10¹¹ × (0.001)² = (1/2) × 2×10¹¹ × 1×10⁻⁶ = (1/2) × 2×10⁵ = 1×10⁵ J/m³, इसलिए option A सही है। Option B factor of 1/2 भूल जाने से आता है, option C strain के square में गलती से आता है, और option D दोनों गलतियाँ करने पर आता है।"
+    },
+    {
+      "id": "phy_elasticity_q14",
+      "question": "Anisotropic materials (जैसे crystals) के संदर्भ में निम्नलिखित में से कौन सा कथन सही है?",
+      "options": [
+        "इनके elastic properties सभी directions में समान होते हैं",
+        "इनके elastic properties direction पर निर्भर करते हैं, अर्थात यह directionally variable होते हैं",
+        "इनमें Young's modulus हमेशा zero होता है",
+        "इनमें stress-strain relationship हमेशा non-linear होता है, भले ही elastic limit के अंदर हो"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anisotropic materials (जैसे crystals) में elastic properties (Young's modulus, rigidity modulus आदि) direction के साथ बदलते हैं, यानी crystallographic axis के अनुसार अलग-अलग values मिलती हैं, इसलिए option B सही है। Option A isotropic materials का गुण है, option C भौतिक रूप से असंभव है, और option D गलत है क्योंकि elastic limit के अंदर linear Hooke's law behaviour ही होता है, दिशा भिन्न होने से केवल magnitude बदलती है, linearity नहीं।"
+    },
+    {
+      "id": "phy_elasticity_q15",
+      "question": "Stress-strain curve पर वह बिंदु जहाँ material स्थायी (permanent) deformation लेना शुरू करता है, अर्थात load हटाने पर भी original shape में वापस नहीं आता, उसे क्या कहते हैं?",
+      "options": [
+        "Ultimate tensile point",
+        "Fracture point",
+        "Elastic limit (yield point)",
+        "Proportional limit की शुरुआत"
+      ],
+      "correctIndex": 2,
+      "explanation": "Elastic limit (यानी yield point के आसपास) वह बिंदु है जिसके आगे material permanent (plastic) deformation लेता है और load हटाने पर original length में वापस नहीं आता, इसलिए option C सही है। Option A वह बिंदु है जहाँ material maximum stress सहन करता है (breaking से पहले), option B वह बिंदु है जहाँ material टूट जाता है, और option D linear region की शुरुआत को describe करता है, permanent deformation से संबंधित नहीं।"
+    },
+    {
+      "id": "phy_elasticity_q16",
+      "question": "Stress-strain curve के 'proportional limit' तक के भाग में curve की प्रकृति क्या होती है?",
+      "options": [
+        "यह एक exponential curve होती है",
+        "यह एक parabolic curve होती है",
+        "यह एक सीधी रेखा (straight line) होती है, जो Hooke's law का पालन करती है",
+        "यह एक अनियमित (random) curve होती है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Proportional limit तक stress और strain के बीच linear (straight line) संबंध होता है क्योंकि इस region में Hooke's law valid रहता है, इसलिए option C सही है। Options A, B, D गलत हैं क्योंकि ये non-linear behaviours describe करते हैं जो केवल proportional limit के बाद (plastic region में) देखने को मिलते हैं।"
+    },
+    {
+      "id": "phy_elasticity_q17",
+      "question": "Elastic hysteresis का क्या अर्थ है?",
+      "options": [
+        "Loading और unloading के दौरान stress-strain curve अलग-अलग path follow करता है, जिससे एक loop बनता है",
+        "Material हमेशा तुरंत अपनी original shape में वापस आ जाता है",
+        "Material में कोई internal friction नहीं होता",
+        "Stress और strain हमेशा एक ही रैखिक (linear) path पर रहते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elastic hysteresis में, किसी material को load करने और फिर unload करने पर stress-strain curve एक ही path पर वापस नहीं आता, बल्कि एक अलग path लेता है जिससे एक closed loop (hysteresis loop) बनता है, जो internal energy loss को दर्शाता है, इसलिए option A सही है। Options B, C, D सभी hysteresis की मूल अवधारणा के विरुद्ध हैं, जो actually energy dissipation और lagging behaviour को दर्शाती है।"
+    },
+    {
+      "id": "phy_elasticity_q18",
+      "question": "Elastic hysteresis loop का area भौतिक रूप से क्या प्रदर्शित करता है?",
+      "options": [
+        "Material द्वारा प्राप्त की गई kinetic energy",
+        "Loading-unloading cycle में material के अंदर heat के रूप में dissipate हुई energy",
+        "Material का Young's modulus",
+        "Material का breaking stress"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hysteresis loop का area, प्रत्येक loading-unloading cycle में material के अंदर internal friction के कारण heat के रूप में dissipate हुई energy को represent करता है (यह rubber जैसे materials में shock-absorbing applications में महत्वपूर्ण है), इसलिए option B सही है। Option A अप्रासंगिक है क्योंकि यह static deformation process है, option C एक अलग concept (slope) से जुड़ा है, और option D fracture से संबंधित है, hysteresis loop से नहीं।"
+    },
+    {
+      "id": "phy_elasticity_q19",
+      "question": "एक rubber cord में Young's modulus बहुत कम होता है जबकि elastic limit उच्च elongation तक बना रहता है। यह गुण rubber को किस प्रकार का बनाता है?",
+      "options": [
+        "Highly rigid और brittle",
+        "Highly elastic (large elastic strain सहन करने वाला) परंतु कम stiffness वाला",
+        "Perfectly plastic material",
+        "Perfectly rigid body"
+      ],
+      "correctIndex": 1,
+      "explanation": "कम Young's modulus का अर्थ है कि rubber थोड़े stress पर भी बहुत strain देता है (कम stiffness), और उच्च elastic limit का अर्थ है कि वह बड़ी strain तक भी elastic behaviour (reversible deformation) दिखाता है, इसलिए option B सही है। Option A और D directly विरोधाभासी हैं (rigid materials में उच्च Y होता है), और option C गलत है क्योंकि elastic limit के अंदर material प्लास्टिक नहीं, elastic रहता है।"
+    },
+    {
+      "id": "phy_elasticity_q20",
+      "question": "एक aluminium wire की length 3 m और radius 1 mm है। इसका Young's modulus 7 × 10¹⁰ N/m² है। इस पर 220 N का force लगाने पर कितना extension होगा? (π = 22/7 लें, area = πr²)",
+      "options": [
+        "लगभग 3 mm",
+        "लगभग 6 mm",
+        "लगभग 1.5 mm",
+        "लगभग 9 mm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area A = πr² = (22/7) × (1×10⁻³)² = 3.14×10⁻⁶ m² लगभग। ΔL = FL/(AY) = (220 × 3)/(3.14×10⁻⁶ × 7×10¹⁰) = 660/(2.2×10⁵) ≈ 3×10⁻³ m = 3 mm, इसलिए option A सही है। Option B double area substitution से आता है, option C half length की गलती से, और option D तीन गुना गणना error से आता है।"
+    },
+    {
+      "id": "phy_elasticity_q21",
+      "question": "यदि किसी material पर hydrostatic pressure (uniform pressure सभी दिशाओं में) लगाया जाए, तो shape में कोई परिवर्तन नहीं होता परंतु volume में कमी आती है। इस स्थिति में कौन सा elastic modulus लागू होता है?",
+      "options": [
+        "Bulk modulus (K)",
+        "Modulus of rigidity (η)",
+        "Young's modulus (Y)",
+        "Poisson's ratio (σ)"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब uniform pressure सभी दिशाओं से लगती है और केवल volume बदलता है (shape नहीं), तो यह situation bulk modulus K = -ΔP/(ΔV/V) द्वारा describe होती है, इसलिए option A सही है। Option B shape के change (shear) से संबंधित है, option C केवल एक दिशा में length change से, और option D कोई modulus नहीं बल्कि एक dimensionless ratio है।"
+    },
+    {
+      "id": "phy_elasticity_q22",
+      "question": "एक ठोस block पर tangential force लगाने से उसकी shape बदल जाती है परंतु volume same रहता है (जैसे किसी book के पन्नों को तिरछा धकेलना)। इस प्रकार के deformation को क्या कहते हैं?",
+      "options": [
+        "Volumetric strain",
+        "Longitudinal strain",
+        "Shearing strain",
+        "Poisson strain"
+      ],
+      "correctIndex": 2,
+      "explanation": "जब tangential (shear) force के कारण shape बदलता है परंतु volume constant रहता है, तो इसे shearing strain कहा जाता है, इसलिए option C सही है। Option A volume में change को describe करता है (यहाँ नहीं होता), option B length में one-dimensional change को, और option D कोई standard defined term नहीं है।"
+    },
+    {
+      "id": "phy_elasticity_q23",
+      "question": "Compressibility (β) को elastic moduli के संदर्भ में किस प्रकार परिभाषित किया जाता है?",
+      "options": [
+        "β = K (bulk modulus के बराबर)",
+        "β = 1/K (bulk modulus का reciprocal)",
+        "β = Y × K",
+        "β = K / Y"
+      ],
+      "correctIndex": 1,
+      "explanation": "Compressibility को bulk modulus के reciprocal के रूप में परिभाषित किया जाता है, अर्थात β = 1/K, इसलिए option B सही है। इसका physical अर्थ है कि जितना अधिक K, उतना कम material compress होगा (कम compressibility)। Option A गलत है क्योंकि दोनों directly equal नहीं होते, और options C, D गलत algebraic combinations हैं जो standard definition से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_elasticity_q24",
+      "question": "दो wires A और B एक ही material से बने हैं। Wire A की length wire B से दोगुनी है, परंतु दोनों का cross-sectional area समान है। समान force लगाने पर wire A और B के extension का ratio (ΔL_A : ΔL_B) क्या होगा?",
+      "options": [
+        "1 : 1",
+        "1 : 2",
+        "2 : 1",
+        "4 : 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "ΔL = FL/(AY), और F, A, Y दोनों wires के लिए समान हैं (same material और force), इसलिए ΔL directly length के proportional होता है। यदि L_A = 2L_B, तो ΔL_A/ΔL_B = L_A/L_B = 2/1, अर्थात ratio 2:1 है, इसलिए option C सही है। Option A गलत है क्योंकि यह length के प्रभाव को नज़रअंदाज़ करता है, option B ratio को उल्टा लेने से आता है, और option D गलत squared relation मानने से आता है (जबकि ΔL, L के directly proportional है, square में नहीं)।"
+    },
+    {
+      "id": "phy_elasticity_q25",
+      "question": "यदि किसी wire पर काम करने वाला stress, material के elastic limit को पार कर जाए, तो load हटाने के बाद क्या होगा?",
+      "options": [
+        "Wire अपनी original length में पूरी तरह वापस आ जाएगा",
+        "Wire में कुछ permanent (residual) strain रह जाएगा, यह पूरी तरह original length में वापस नहीं आएगा",
+        "Wire तुरंत टूट जाएगा चाहे stress elastic limit से कितना भी अधिक हो",
+        "Wire की length load हटाने पर original से भी छोटी हो जाएगी"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elastic limit पार करने पर material plastic deformation region में प्रवेश करता है, जिससे load हटाने के बाद भी कुछ permanent strain (residual deformation) रह जाता है और wire अपनी मूल length में पूरी तरह वापस नहीं आता, इसलिए option B सही है। Option A केवल elastic limit के अंदर सही होता, option C तभी होता जब stress ultimate/breaking stress को भी पार कर जाए, और option D भौतिक रूप से असंभव है क्योंकि tensile deformation के बाद length कम नहीं बल्कि अधिक रहती है।"
+    }
+  ]
+}

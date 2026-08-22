@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u9",
+  "unitName": "Modern Physics",
+  "topic": "nuclear_physics_radioactivity",
+  "topicName": "Nuclear Physics and Radioactivity",
+  "questions": [
+    {
+      "id": "phy_nuclear_physics_radioactivity_q1",
+      "question": "Cyclotron में आवेशित कण को त्वरित करने के लिए किस प्रकार के क्षेत्रों का उपयोग होता है?",
+      "options": [
+        "केवल विद्युत क्षेत्र",
+        "केवल चुंबकीय क्षेत्र",
+        "परस्पर लंबवत (perpendicular) विद्युत और चुंबकीय क्षेत्र दोनों का संयुक्त उपयोग",
+        "केवल गुरुत्वाकर्षण क्षेत्र"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cyclotron में दो D-आकार के dees के बीच एक दोलायमान (oscillating) विद्युत क्षेत्र कण को त्वरित करता है, जबकि dees के लंबवत एक स्थिर चुंबकीय क्षेत्र कण को वृत्तीय पथ में मोड़ता है — दोनों के संयुक्त प्रभाव से कण spiral पथ में बार-बार त्वरित होता है। केवल विद्युत क्षेत्र से रेखीय त्वरण होता (linear accelerator), और केवल चुंबकीय क्षेत्र से कण मुड़ता तो है पर त्वरित नहीं होता (ऊर्जा में वृद्धि नहीं)।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q2",
+      "question": "Cyclotron में किसी आवेशित कण की परिक्रमा आवृत्ति (cyclotron frequency) f = qB/2πm होती है। यह सूत्र दर्शाता है कि f किस पर निर्भर नहीं करता?",
+      "options": [
+        "आवेश q पर",
+        "चुंबकीय क्षेत्र B पर",
+        "कण के वेग या कक्षा की त्रिज्या पर",
+        "द्रव्यमान m पर"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cyclotron frequency f = qB/2πm में वेग v या त्रिज्या r प्रत्यक्ष रूप से प्रकट नहीं होता (non-relativistic सीमा में) — यह cyclotron के डिज़ाइन का मूल आधार है, जिससे एक स्थिर आवृत्ति के दोलायमान विद्युत क्षेत्र से कण को हर आधे-चक्र पर त्वरित किया जा सकता है, चाहे उसकी त्रिज्या बढ़ती रहे। बाकी तीन राशियाँ (q, B, m) सूत्र में स्पष्ट रूप से मौजूद हैं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q3",
+      "question": "e/m measurement (Thomson प्रयोग) में इलेक्ट्रॉन बीम को विद्युत और चुंबकीय क्षेत्र दोनों द्वारा संतुलित (balanced) करने का मुख्य उद्देश्य क्या था?",
+      "options": [
+        "इलेक्ट्रॉन का वेग v ज्ञात करना (E और B संतुलन से v=E/B)",
+        "इलेक्ट्रॉन का आवेश ज्ञात करना प्रत्यक्ष रूप से",
+        "इलेक्ट्रॉन का द्रव्यमान प्रत्यक्ष रूप से मापना",
+        "प्रकाश की गति मापना"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thomson के e/m प्रयोग में पहले electric और magnetic force को संतुलित करके (qE = qvB) कण का वेग v = E/B ज्ञात किया जाता है, फिर केवल चुंबकीय (या विद्युत) क्षेत्र से विक्षेपण (deflection) मापकर e/m का अनुपात निकाला जाता है। यह प्रयोग प्रत्यक्ष रूप से आवेश या द्रव्यमान अलग-अलग नहीं मापता, बल्कि केवल e/m अनुपात देता है, और प्रकाश की गति से इसका कोई संबंध नहीं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q4",
+      "question": "परमाणु नाभिक (nucleus) के N-Z curve (stability curve) से क्या पता चलता है?",
+      "options": [
+        "सभी नाभिक स्थिर होते हैं चाहे N/Z अनुपात कुछ भी हो",
+        "हल्के स्थिर नाभिकों में N≈Z होता है, परन्तु भारी स्थिर नाभिकों में N>Z (अधिक neutrons) होना आवश्यक है",
+        "स्थिर नाभिकों में हमेशा N<Z होता है",
+        "N और Z का स्थिरता से कोई संबंध नहीं"
+      ],
+      "correctIndex": 1,
+      "explanation": "N-Z curve (या Segre chart) दर्शाता है कि हल्के नाभिकों (कम Z) के लिए स्थिरता रेखा लगभग N=Z के निकट होती है, परन्तु जैसे-जैसे Z बढ़ता है, coulomb repulsion (protons के बीच) को संतुलित करने के लिए अधिक neutrons (N>Z) आवश्यक हो जाते हैं ताकि nuclear force का आकर्षण पर्याप्त रहे — इसलिए भारी स्थिर नाभिकों में N/Z अनुपात 1 से अधिक होता जाता है (जैसे उच्च Z पर लगभग 1.5)। स्थिरता रेखा से दूर नाभिक रेडियोधर्मी (β-decay प्रवण) होते हैं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q5",
+      "question": "Binding energy per nucleon curve किस द्रव्यमान संख्या (mass number A) के आसपास अधिकतम होती है, जिससे वह क्षेत्र सबसे अधिक स्थिर माना जाता है?",
+      "options": [
+        "A ≈ 2-4 (हल्के तत्व जैसे Helium)",
+        "A ≈ 56 (Iron, Fe क्षेत्र)",
+        "A ≈ 238 (Uranium क्षेत्र)",
+        "यह A से स्वतंत्र, हमेशा स्थिर रहती है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Binding energy per nucleon (B/A) curve A ≈ 56 (Iron-56 के निकट) पर अधिकतम (लगभग 8.8 MeV/nucleon) होती है, यही सबसे स्थिर क्षेत्र है। इसी कारण हल्के नाभिकों का fusion (जिससे A बढ़कर Fe की ओर जाता है) और भारी नाभिकों का fission (जिससे A घटकर Fe की ओर जाता है) दोनों ऊर्जा-मुक्त करने वाली (exothermic) प्रक्रियाएँ हैं। हल्के तत्व (A≈2-4) और बहुत भारी तत्व (A≈238) दोनों की B/A तुलनात्मक रूप से कम होती है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q6",
+      "question": "Radioactive decay में यदि किसी पदार्थ का half-life T½ = 20 दिन है, तो 60 दिन बाद प्रारंभिक मात्रा का कितना अंश (fraction) शेष रहेगा?",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16"
+      ],
+      "correctIndex": 2,
+      "explanation": "60 दिन = 3 half-lives (60/20=3)। प्रत्येक half-life में मात्रा आधी होती है, अतः शेष अंश = (1/2)³ = 1/8। '1/2' केवल एक half-life के बाद सही होता, '1/4' दो half-lives के बाद, '1/16' चार half-lives (80 दिन) के बाद सही होता — ये गलत गणना अवधि दर्शाते हैं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q7",
+      "question": "Mean life (τ) और half-life (T½) के बीच सही संबंध है:",
+      "options": [
+        "τ = T½",
+        "τ = T½/ln2 ≈ 1.44 × T½",
+        "τ = T½ × ln2",
+        "τ = 2 × T½"
+      ],
+      "correctIndex": 1,
+      "explanation": "Decay constant λ से, T½ = ln2/λ और τ = 1/λ, अतः τ = T½/ln2 = T½/0.693 ≈ 1.44 × T½। यानी mean life half-life से थोड़ी बड़ी होती है (लगभग 44% अधिक)। 'τ=T½' गलत बराबरी है; 'τ=T½×ln2' और 'τ=2×T½' गलत बीजगणितीय व्युत्पत्ति से आते हैं (ln2 को उल्टा गुणा करना, या 1.44 को 2 से अनुमानित करने की भूल)।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q8",
+      "question": "Alpha decay में उत्सर्जित α-कण वास्तव में क्या है?",
+      "options": [
+        "एक इलेक्ट्रॉन",
+        "एक हीलियम नाभिक (2 protons + 2 neutrons)",
+        "एक फोटॉन",
+        "एक न्यूट्रॉन"
+      ],
+      "correctIndex": 1,
+      "explanation": "α-कण एक हीलियम-4 नाभिक (₂He⁴) है जिसमें 2 प्रोटॉन और 2 न्यूट्रॉन होते हैं (आवेश +2e, द्रव्यमान संख्या 4)। यह Rutherford के प्रयोगों में इस्तेमाल किया गया कण भी है। α-decay में parent nucleus का Z, 2 कम होता है और A, 4 कम होता है (₍Z₎X^A → ₍Z-2₎Y^(A-4) + α)। इलेक्ट्रॉन β-decay में, फोटॉन γ-decay में, और मुक्त न्यूट्रॉन इनमें से किसी सामान्य decay mode में सीधे उत्सर्जित नहीं होता।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q9",
+      "question": "β⁻ decay में नाभिक के भीतर मूल रूप से क्या होता है?",
+      "options": [
+        "एक प्रोटॉन एक न्यूट्रॉन में बदलता है, positron और neutrino उत्सर्जित करते हुए",
+        "एक न्यूट्रॉन एक प्रोटॉन में बदलता है, इलेक्ट्रॉन और antineutrino उत्सर्जित करते हुए (n → p + e⁻ + ν̄)",
+        "दो न्यूट्रॉन आपस में मिलकर एक प्रोटॉन बनाते हैं",
+        "नाभिक से सीधे एक इलेक्ट्रॉन बाहर निकलता है परमाणु के कक्षक से"
+      ],
+      "correctIndex": 1,
+      "explanation": "β⁻ decay में नाभिक के भीतर एक न्यूट्रॉन, प्रोटॉन में बदलता है, साथ ही एक इलेक्ट्रॉन (β⁻ कण) और एक antineutrino उत्सर्जित होता है: n → p + e⁻ + ν̄। इससे Z एक बढ़ता है, A अपरिवर्तित रहता है। विकल्प (a) β⁺ decay का वर्णन है (positron उत्सर्जन)। इलेक्ट्रॉन कक्षक से नहीं बल्कि नाभिक से उत्पन्न होता है, इसलिए (d) गलत है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q10",
+      "question": "γ-decay (gamma decay) में नाभिक के द्रव्यमान संख्या (A) और परमाणु क्रमांक (Z) पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "दोनों A और Z में परिवर्तन होता है",
+        "केवल Z बदलता है, A अपरिवर्तित रहता है",
+        "न तो A और न ही Z बदलता है — केवल नाभिक उत्तेजित अवस्था से निम्न ऊर्जा अवस्था में जाता है, फोटॉन उत्सर्जित करते हुए",
+        "केवल A बदलता है, Z अपरिवर्तित रहता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "γ-decay में नाभिक अपनी संरचना (proton-neutron संख्या) नहीं बदलता — यह केवल एक उत्तेजित (excited) ऊर्जा अवस्था से निम्न (ground या lower) अवस्था में संक्रमण करता है, और अतिरिक्त ऊर्जा को उच्च-आवृत्ति electromagnetic फोटॉन (γ-ray) के रूप में उत्सर्जित करता है। इसलिए A और Z दोनों अपरिवर्तित रहते हैं — यह α या β decay से मौलिक रूप से भिन्न है, जो नाभिकीय संरचना बदल देते हैं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q11",
+      "question": "किसी X-ray tube में उत्पन्न X-ray spectrum में 'characteristic X-rays' किस प्रक्रिया से उत्पन्न होते हैं?",
+      "options": [
+        "इलेक्ट्रॉन के nucleus के पास deceleration (bremsstrahlung) से",
+        "target धातु के inner-shell (जैसे K-shell) से इलेक्ट्रॉन के निकल जाने के बाद, बाहरी शेल से इलेक्ट्रॉन के अंदर आने से (characteristic transition)",
+        "केवल thermal radiation से",
+        "केवल Compton scattering से"
+      ],
+      "correctIndex": 1,
+      "explanation": "Characteristic X-rays तब उत्पन्न होते हैं जब आपतित उच्च-ऊर्जा इलेक्ट्रॉन target धातु के परमाणु के inner shell (जैसे K-shell) से एक इलेक्ट्रॉन को बाहर निकाल देता है, और बाहरी शेल (L, M...) से कोई इलेक्ट्रॉन उस रिक्त स्थान (vacancy) को भरने के लिए कूदता है, जिससे एक विशिष्ट (characteristic) ऊर्जा वाला फोटॉन (Kα, Kβ आदि रेखाएँ) उत्सर्जित होता है — यह target धातु पर निर्भर होता है (discrete lines)। विकल्प (a) 'continuous X-ray spectrum' (bremsstrahlung) का वर्णन है, characteristic X-rays का नहीं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q12",
+      "question": "Nuclear fission में सामान्यतः क्या होता है?",
+      "options": [
+        "एक भारी नाभिक (जैसे U-235) neutron अवशोषित करके दो छोटे नाभिकों में विभाजित होता है, ऊर्जा और अतिरिक्त neutrons मुक्त करते हुए",
+        "दो हल्के नाभिक मिलकर एक भारी नाभिक बनाते हैं",
+        "नाभिक बिना किसी बाह्य कारण के स्वतः दो बराबर भागों में टूट जाता है सदैव",
+        "यह केवल α-decay का दूसरा नाम है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nuclear fission में एक भारी नाभिक (जैसे U-235 या Pu-239) धीमे (thermal) neutron को अवशोषित करके अस्थिर हो जाता है और दो मध्यम-द्रव्यमान नाभिकों (fission products) में विभाजित हो जाता है, साथ ही अतिरिक्त 2-3 neutrons और भारी मात्रा में ऊर्जा (लगभग 200 MeV प्रति fission) मुक्त करता है — यही chain reaction और nuclear reactor का आधार है। दो हल्के नाभिकों का मिलना fusion है, α-decay एक भिन्न, स्वतः होने वाली प्रक्रिया है जिसमें केवल एक छोटा α-कण निकलता है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q13",
+      "question": "Nuclear reactor में moderator (जैसे heavy water या graphite) का मुख्य कार्य क्या है?",
+      "options": [
+        "fission प्रक्रिया को पूरी तरह रोकना",
+        "तेज़ (fast) neutrons को धीमा (thermal) करना, ताकि वे U-235 द्वारा प्रभावी रूप से अवशोषित हो सकें और chain reaction बना रहे",
+        "reactor को ठंडा रखना केवल",
+        "radioactive waste को नष्ट करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fission से उत्पन्न neutrons उच्च ऊर्जा (fast) वाले होते हैं, जो U-235 द्वारा प्रभावी रूप से अवशोषित होने के लिए अनुपयुक्त हैं (U-235, thermal/धीमे neutrons को बेहतर अवशोषित करता है)। Moderator (जैसे heavy water, graphite) elastic collisions द्वारा neutrons की गति कम करके उन्हें thermal ऊर्जा तक लाता है, जिससे sustained chain reaction संभव हो पाती है। यह fission रोकता नहीं, बल्कि नियंत्रित करता है — reactor को ठंडा रखने का कार्य coolant का है (जो अलग हो सकता है), waste नष्ट करने से इसका संबंध नहीं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q14",
+      "question": "Laser में 'population inversion' का क्या अर्थ है?",
+      "options": [
+        "सभी परमाणु ground state में होना",
+        "किसी उच्च ऊर्जा स्तर में परमाणुओं की संख्या, निम्न ऊर्जा स्तर की तुलना में अधिक होना (thermal equilibrium के विपरीत स्थिति)",
+        "परमाणुओं की कुल संख्या का व्युत्क्रमण",
+        "केवल spontaneous emission की दर बढ़ना"
+      ],
+      "correctIndex": 1,
+      "explanation": "सामान्य thermal equilibrium में निम्न ऊर्जा स्तर में अधिक परमाणु होते हैं (Boltzmann distribution के अनुसार)। Population inversion वह स्थिति है जहाँ किसी उच्च (excited) ऊर्जा स्तर में परमाणुओं/molecules की संख्या निम्न स्तर से अधिक हो जाती है — यह असामान्य (non-equilibrium) स्थिति है जो pumping (optical/electrical) द्वारा कृत्रिम रूप से बनाई जाती है, और stimulated emission (laser action) के लिए अनिवार्य शर्त है। बिना population inversion के net optical gain (amplification) संभव नहीं, केवल absorption प्रभावी रहेगा।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q15",
+      "question": "Stimulated emission और spontaneous emission में मुख्य अंतर क्या है?",
+      "options": [
+        "Stimulated emission में उत्सर्जित फोटॉन, आपतित फोटॉन के समान आवृत्ति, दिशा व कला (phase) में होता है (coherent); spontaneous emission यादृच्छिक दिशा और कला में होता है",
+        "दोनों में कोई अंतर नहीं है",
+        "spontaneous emission केवल lasers में होता है",
+        "stimulated emission बिना किसी बाह्य फोटॉन के स्वतः होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stimulated emission तब होता है जब एक आपतित फोटॉन किसी उत्तेजित परमाणु को निम्न स्तर पर संक्रमण के लिए प्रेरित करता है, और उत्सर्जित नया फोटॉन आपतित फोटॉन के समान आवृत्ति, दिशा, कला (phase) और polarization में होता है — इससे coherent प्रकाश (laser का आधार) बनता है। Spontaneous emission यादृच्छिक समय, दिशा व कला में स्वतः होता है, बिना किसी बाह्य उद्दीपन के — यह incoherent प्रकाश (सामान्य bulb की तरह) उत्पन्न करता है। यही मूलभूत अंतर laser के कार्य सिद्धांत का आधार है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q16",
+      "question": "यदि किसी radioactive sample की activity प्रारंभ में A0 है और decay constant λ है, तो समय t पर activity A का सूत्र है:",
+      "options": [
+        "A = A0 × e^(λt)",
+        "A = A0 × e^(-λt)",
+        "A = A0 / (λt)",
+        "A = A0 × λt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Radioactive decay का मूल नियम dN/dt = -λN से N = N0e^(-λt), और activity A = λN, अतः A = A0e^(-λt) (जहाँ A0 = λN0)। ऋणात्मक चिह्न समय के साथ activity में कमी दर्शाता है। 'e^(+λt)' गलत दिशा (वृद्धि) दिखाता, बाकी दो विकल्प घातांकीय क्षय के मूल स्वरूप को ही नहीं दर्शाते (रेखीय संबंध गलत है, यह घातांकीय प्रक्रिया है)।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q17",
+      "question": "UGC-NET स्तर: यदि किसी नाभिकीय प्रतिक्रिया में द्रव्यमान क्षति (mass defect) Δm = 0.02 u है, तो मुक्त ऊर्जा (E) लगभग कितनी होगी? (1 u = 931.5 MeV)",
+      "options": [
+        "लगभग 9.315 MeV",
+        "लगभग 18.63 MeV",
+        "लगभग 46.6 MeV",
+        "लगभग 93.15 MeV"
+      ],
+      "correctIndex": 1,
+      "explanation": "E = Δm × c² = Δm (in u) × 931.5 MeV = 0.02 × 931.5 = 18.63 MeV। यह Einstein की mass-energy equivalence (E=mc²) का प्रत्यक्ष अनुप्रयोग है, जो नाभिकीय binding energy की गणना में मौलिक है। '9.315 MeV' आधे mass defect (0.01u) के लिए सही होता, '46.6 MeV' और '93.15 MeV' दशमलव त्रुटियों से आते हैं (क्रमशः 0.05u और 0.1u के लिए)।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q18",
+      "question": "Nuclear force (नाभिकीय बल) की एक विशिष्ट प्रकृति क्या है, जो इसे Coulomb या gravitational force से अलग करती है?",
+      "options": [
+        "यह केवल आकर्षक (attractive) होता है, कभी प्रतिकर्षी नहीं",
+        "यह एक बहुत ही अल्प-परासी (short-range) बल है (लगभग 1-2 fermi तक प्रभावी), और चार्ज-स्वतंत्र (charge-independent) है",
+        "यह दूरी के वर्ग के व्युत्क्रमानुपाती (inverse square law) होता है जैसे Coulomb force",
+        "यह केवल protons के बीच कार्य करता है, neutrons पर नहीं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nuclear (strong) force की मुख्य विशेषताएँ हैं: यह अत्यंत अल्प-परासी है (लगभग 1-2 fermi की दूरी पर ही प्रभावी, इससे अधिक दूरी पर लगभग शून्य हो जाता है), और यह charge-independent है (proton-proton, neutron-neutron, proton-neutron के बीच लगभग समान रूप से कार्य करता है)। यह बहुत कम दूरी पर प्रतिकर्षी (repulsive core) भी हो सकता है, यह inverse-square law का पालन नहीं करता (Coulomb/gravity के विपरीत), और यह protons व neutrons दोनों के बीच कार्य करता है — इसलिए विकल्प (a), (c), (d) गलत हैं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q19",
+      "question": "किसी radioactive series में यदि parent nucleus लगातार कई α और β decays से गुजरता है, तो अंतिम स्थिर (stable) नाभिक तक पहुँचना कब रुकता है?",
+      "options": [
+        "जब N-Z curve की स्थिरता क्षेत्र (stability belt) में कोई स्थिर isotope मिल जाए",
+        "यह प्रक्रिया कभी नहीं रुकती",
+        "जब सभी protons neutrons में बदल जाएँ",
+        "एक निश्चित समय (जैसे 100 वर्ष) पूरा होने पर स्वतः रुक जाती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Radioactive decay series (जैसे Uranium series, Thorium series) में क्रमिक α और β decays तब तक जारी रहते हैं जब तक नाभिक N-Z curve के स्थिरता क्षेत्र (belt of stability) में कोई ऐसा isotope नहीं पहुँच जाता जिसकी binding energy पर्याप्त हो और आगे decay की प्रवृत्ति (ऊर्जावान रूप से अनुकूल पथ) समाप्त हो जाए (जैसे Pb-206 या Pb-208 जैसे स्थिर अंतिम उत्पाद)। यह समय-सीमा से नहीं बल्कि नाभिकीय स्थिरता की भौतिक स्थिति से निर्धारित होता है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q20",
+      "question": "एक cyclotron में यदि magnetic field B बढ़ाया जाए (अन्य सभी parameters स्थिर रखते हुए), तो कण की अधिकतम प्राप्त ऊर्जा पर क्या प्रभाव पड़ेगा (dees की त्रिज्या R स्थिर मानते हुए)?",
+      "options": [
+        "ऊर्जा घटेगी",
+        "ऊर्जा में कोई परिवर्तन नहीं होगा",
+        "अधिकतम kinetic energy Kmax = q²B²R²/2m के अनुसार बढ़ेगी (B² के अनुपात में)",
+        "कण रुक जाएगा"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cyclotron में अधिकतम kinetic energy Kmax = q²B²R²/2m (जहाँ R = dees की अधिकतम त्रिज्या) से दी जाती है। यदि R और अन्य parameters (q, m) स्थिर रहें और B बढ़ाया जाए, तो Kmax, B² के अनुपात में बढ़ेगी — यही कारण है कि उच्च-ऊर्जा cyclotrons में शक्तिशाली चुंबकीय क्षेत्र का उपयोग होता है। यह सूत्र cyclotron के design optimization के लिए महत्वपूर्ण है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q21",
+      "question": "Laser की तीन आवश्यक शर्तों (population inversion, optical resonant cavity, और pumping mechanism) में से 'optical resonant cavity' का मुख्य कार्य क्या है?",
+      "options": [
+        "केवल उष्मा उत्पन्न करना",
+        "दो समांतर दर्पणों के बीच फोटॉनों को बार-बार परावर्तित कराकर stimulated emission को बढ़ावा देना (feedback के लिए)",
+        "population inversion को रोकना",
+        "केवल प्रकाश को अवशोषित करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Optical resonant cavity (सामान्यतः दो समांतर दर्पणों, एक पूर्णतः परावर्तक और एक अंशतः पारदर्शी, से निर्मित) फोटॉनों को active medium के भीतर बार-बार आगे-पीछे परावर्तित कराती है, जिससे वे बार-बार उत्तेजित परमाणुओं से गुजरकर अधिक stimulated emission उत्पन्न करते हैं (positive feedback), और अंततः एक सुसंगत (coherent), तीव्र laser beam आंशिक-पारदर्शी दर्पण से बाहर निकलता है। यह population inversion को बढ़ावा देती है, रोकती नहीं।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q22",
+      "question": "किसी β⁺ (positron) decay में क्या होता है?",
+      "options": [
+        "एक प्रोटॉन, एक न्यूट्रॉन में बदलता है, positron और neutrino उत्सर्जित करते हुए (p → n + e⁺ + ν)",
+        "एक न्यूट्रॉन, प्रोटॉन में बदलता है",
+        "केवल एक फोटॉन उत्सर्जित होता है",
+        "नाभिक से दो प्रोटॉन एक साथ निकल जाते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "β⁺ decay में नाभिक के भीतर एक प्रोटॉन, न्यूट्रॉन में बदलता है, और एक positron (e⁺, इलेक्ट्रॉन का antiparticle) तथा एक neutrino (ν) उत्सर्जित होता है: p → n + e⁺ + ν। इससे Z एक घटता है, A अपरिवर्तित रहता है — यह β⁻ decay (न्यूट्रॉन का प्रोटॉन में बदलना) से विपरीत प्रक्रिया है। यह मुक्त प्रोटॉन में स्वतः नहीं होता (ऊर्जा कारणों से) परन्तु नाभिक के भीतर बंधन ऊर्जा की उपलब्धता से संभव होता है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q23",
+      "question": "STET स्तर: एक शिक्षक कक्षा में समझाना चाहता है कि radioactive decay एक 'random' (यादृच्छिक) प्रक्रिया है परन्तु सांख्यिकीय रूप से एक निश्चित नियम (exponential law) का पालन करती है। इसका सबसे उपयुक्त उदाहरण क्या होगा?",
+      "options": [
+        "यह बताना कि प्रत्येक व्यक्तिगत नाभिक का decay समय पूर्वानुमानित (predictable) है",
+        "यह बताना कि किसी एक विशेष नाभिक के decay का समय अनिश्चित है, परन्तु बड़ी संख्या में नाभिकों के समूह के लिए half-life जैसा सांख्यिकीय पैटर्न स्थिर व पूर्वानुमानित है",
+        "यह बताना कि सभी नाभिक एक साथ एक ही क्षण में decay करते हैं",
+        "यह बताना कि radioactive decay बाह्य तापमान पर पूर्णतः निर्भर करता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Radioactive decay एक quantum-mechanical यादृच्छिक (probabilistic) प्रक्रिया है — किसी एक विशेष नाभिक के लिए यह भविष्यवाणी करना असंभव है कि वह किस क्षण decay करेगा (केवल एक probability rate λ होती है)। परन्तु जब अत्यधिक बड़ी संख्या में नाभिक (जैसे 10²³ की कोटि में) मौजूद हों, तो सांख्यिकीय नियमों (statistics of large numbers) के अनुसार समूह का decay pattern अत्यंत सटीक रूप से exponential law N=N0e^(-λt) का पालन करता है, और half-life एक स्थिर, प्रयोगात्मक रूप से मापने योग्य राशि बन जाती है। यह क्वांटम अनिश्चितता और सांख्यिकीय नियमितता के सह-अस्तित्व का उत्कृष्ट उदाहरण है, शिक्षण के लिए उपयुक्त।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q24",
+      "question": "Nuclear fusion (जैसे Sun में होने वाली प्रक्रिया) के लिए इतना उच्च तापमान (करोड़ों kelvin) आवश्यक क्यों है?",
+      "options": [
+        "ताकि नाभिक द्रवित (melt) हो जाएँ",
+        "ताकि नाभिकों के बीच Coulomb repulsion (प्रतिकर्षण) को पार करने के लिए पर्याप्त kinetic energy मिल सके, जिससे वे nuclear force की सीमा (लगभग 1-2 fermi) तक पास आ सकें",
+        "ताकि electrons पूरी तरह नष्ट हो जाएँ",
+        "तापमान का fusion से कोई सीधा संबंध नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fusion के लिए दो धनात्मक आवेशित नाभिकों को इतना पास लाना आवश्यक है कि nuclear (strong) force, उनके बीच के विद्युत Coulomb repulsion पर हावी हो सके (लगभग 1-2 fermi की दूरी)। इसके लिए नाभिकों की kinetic energy बहुत अधिक होनी चाहिए (उच्च तापमान = उच्च thermal kinetic energy, या quantum tunneling की सहायता से) ताकि वे repulsive Coulomb barrier को पार कर पाएं। यही कारण है कि Sun के core में करोड़ों kelvin तापमान आवश्यक है — यह fusion की मूलभूत भौतिक शर्त है।"
+    },
+    {
+      "id": "phy_nuclear_physics_radioactivity_q25",
+      "question": "यदि किसी radioactive isotope का decay constant λ = 0.0231 प्रति वर्ष है, तो उसका half-life लगभग कितने वर्ष होगा?",
+      "options": [
+        "लगभग 15 वर्ष",
+        "लगभग 30 वर्ष",
+        "लगभग 60 वर्ष",
+        "लगभग 90 वर्ष"
+      ],
+      "correctIndex": 1,
+      "explanation": "T½ = ln2/λ = 0.693/0.0231 ≈ 30 वर्ष। यह decay constant और half-life के मौलिक व्युत्क्रम संबंध का सीधा अनुप्रयोग है। '15 वर्ष' आधे मान की त्रुटि (0.693 को 2λ से भाग देने जैसी भूल), '60 वर्ष' दोगुने मान की त्रुटि (λ को आधा मानकर), '90 वर्ष' गलत गुणांक (ln2 के स्थान पर लगभग 2 का उपयोग करने) से आते हैं।"
+    }
+  ]
+}

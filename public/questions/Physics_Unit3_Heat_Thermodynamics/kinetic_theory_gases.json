@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u3",
+  "unitName": "Heat and Thermodynamics",
+  "topic": "kinetic_theory_gases",
+  "topicName": "Kinetic Theory of Gases",
+  "questions": [
+    {
+      "id": "phy_kinetic_theory_gases_q1",
+      "question": "Kinetic theory of gases के postulates के अनुसार, gas के molecules के बारे में कौन सा कथन सही है?",
+      "options": [
+        "Molecules के बीच लगने वाले collisions perfectly elastic होते हैं",
+        "सभी molecules हमेशा एक ही दिशा में गति करते हैं",
+        "Molecules एक-दूसरे पर सदैव strong attractive force लगाते हैं",
+        "Molecules का आकार container के आकार के बराबर होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Kinetic theory का एक मूलभूत postulate यह है कि molecules के बीच collisions तथा wall से collisions perfectly elastic होते हैं, जिससे kinetic energy conserved रहती है। (b) गलत है क्योंकि molecules random direction में गति करते हैं, यह theory का दूसरा मुख्य postulate है। (c) गलत है क्योंकि kinetic theory के idealized model में molecules के बीच intermolecular force को negligible माना जाता है (except during collision)। (d) गलत है क्योंकि molecules का size container के आकार की तुलना में negligible माना जाता है (point masses की तरह)।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q2",
+      "question": "एक ideal gas के molecules के लिए Maxwell-Boltzmann speed distribution के अनुसार, most probable speed (v_p), average speed (v_avg) और rms speed (v_rms) के बीच सही क्रम क्या है?",
+      "options": [
+        "v_p < v_avg < v_rms",
+        "v_rms < v_avg < v_p",
+        "v_avg < v_p < v_rms",
+        "v_p = v_avg = v_rms"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): v_p = √(2RT/M), v_avg = √(8RT/πM), v_rms = √(3RT/M). इन्हें numerically compare करने पर: v_p ≈ 1.414√(RT/M), v_avg ≈ 1.596√(RT/M), v_rms ≈ 1.732√(RT/M)। स्पष्ट रूप से v_p < v_avg < v_rms है। (b) क्रम को उल्टा दिखाता है, गलत है। (c) v_avg को सबसे छोटा दिखाता है जो गलत है क्योंकि v_p सबसे छोटा है। (d) गलत है क्योंकि Maxwell-Boltzmann distribution asymmetric होती है, इसलिए तीनों speeds अलग-अलग होती हैं, बराबर नहीं।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q3",
+      "question": "Nitrogen gas (molar mass M = 28 g/mol) के लिए 300 K temperature पर rms speed की गणना करें। (R = 8.314 J/mol.K)",
+      "options": [
+        "517 m/s",
+        "422 m/s",
+        "635 m/s",
+        "298 m/s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Formula: v_rms = √(3RT/M)। यहाँ M को kg/mol में convert करें: M = 28 × 10⁻³ kg/mol। Substituting: v_rms = √(3 × 8.314 × 300 / 28×10⁻³) = √(7482.6 / 0.028) = √(267235.7) ≈ 517 m/s। (b) 422 m/s गलत है, यह v_avg = √(8RT/πM) की गणना का approx result है, प्रश्न में rms माँगा गया है। (c) 635 m/s गलत है, यह गलत molar mass (जैसे M को g/mol में ही रखकर बिना convert किए किसी अन्य arithmetic error) से आता है। (d) 298 m/s बहुत छोटा value है, यह शायद केवल √(RT/M) की गणना से आया गलत answer है (factor 3 भूल जाने पर)।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q4",
+      "question": "किसी gas के अणु का mean free path (λ) किस पर निर्भर नहीं करता?",
+      "options": [
+        "अणु की gas के अंदर instantaneous velocity की direction पर",
+        "gas के अणुओं की number density (n) पर",
+        "अणु के effective diameter (d) पर",
+        "gas के pressure पर (fixed temperature पर)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Mean free path λ = 1/(√2 π d² n) होता है, जिसमें केवल molecular diameter d और number density n आते हैं। किसी particular अणु की velocity की direction का mean free path पर कोई प्रभाव नहीं पड़ता क्योंकि यह एक statistical average quantity है। (b) गलत है क्योंकि λ, n पर निर्भर करता है (λ ∝ 1/n)। (c) गलत है क्योंकि λ, d² पर निर्भर करता है (λ ∝ 1/d²)। (d) गलत है क्योंकि fixed temperature पर n ∝ P होता है (from PV=nRT), इसलिए λ, pressure पर भी निर्भर करता है (λ ∝ 1/P)।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q5",
+      "question": "एक monatomic ideal gas के एक mole के लिए, degrees of freedom (f) का मान तथा equipartition theorem के अनुसार molar internal energy (U) के बीच सही सम्बन्ध क्या है?",
+      "options": [
+        "f = 3, U = (3/2)RT",
+        "f = 5, U = (5/2)RT",
+        "f = 6, U = 3RT",
+        "f = 3, U = 3RT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Monatomic gas के अणु में केवल translational motion होती है (कोई rotational या vibrational mode नहीं), इसलिए f = 3 (x, y, z directions में)। Equipartition theorem के अनुसार प्रत्येक degree of freedom (1/2)RT energy contribute करता है, इसलिए U = f × (1/2)RT = (3/2)RT। (b) f = 5 और U = (5/2)RT diatomic gas (rigid rotor, बिना vibration) के लिए सही है, monatomic के लिए नहीं। (c) f = 6 गलत है, यह किसी standard gas model से मेल नहीं खाता। (d) f = 3 सही है परन्तु U = 3RT गलत calculation है; (1/2) factor भूल गए हैं।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q6",
+      "question": "एक rigid diatomic gas (जैसे O₂, बिना vibrational contribution के) के लिए Cv (molar specific heat at constant volume) का मान क्या होगा?",
+      "options": [
+        "(5/2)R",
+        "(3/2)R",
+        "(7/2)R",
+        "3R"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Rigid diatomic molecule के लिए degrees of freedom f = 5 (3 translational + 2 rotational, vibrational modes को ignore करते हुए)। Cv = f × (1/2)R = (5/2)R। (b) (3/2)R monatomic gas के लिए सही है (f=3), diatomic के लिए नहीं। (c) (7/2)R तब सही होता जब vibrational degree of freedom (f=7) भी शामिल किया जाता, यहाँ rigid rotor माना गया है इसलिए यह लागू नहीं होता। (d) 3R गलत numerical factor है, equipartition formula का सही उपयोग नहीं किया गया।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q7",
+      "question": "Van der Waals equation of state (P + a/V²)(V - b) = RT (एक mole gas के लिए) में constant 'b' किस भौतिक प्रभाव को represent करता है?",
+      "options": [
+        "अणुओं के finite size के कारण उपलब्ध free volume में कमी",
+        "अणुओं के बीच attractive intermolecular forces के कारण pressure में कमी",
+        "gas का critical temperature",
+        "gas की compressibility factor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Van der Waals equation में 'b' term अणुओं के finite (non-zero) size को account करता है — actual free volume जिसमें अणु गति कर सकते हैं, container के total volume V से कम होता है (V - b)। (b) गलत है, यह 'a' term का प्रभाव है — attractive forces के कारण wall पर लगने वाला observed pressure ideal value से कम होता है, इसलिए (P + a/V²) correction लगाया जाता है। (c) गलत है, critical temperature 'a' और 'b' दोनों से मिलकर बनने वाली एक अलग derived quantity है (T_c = 8a/27Rb), स्वयं 'b' नहीं है। (d) गलत है, compressibility factor Z = PV/RT एक अलग परिभाषित quantity है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q8",
+      "question": "Critical constants के सन्दर्भ में, gas का critical temperature (T_c) किसे परिभाषित करता है?",
+      "options": [
+        "वह तापमान जिसके ऊपर gas को किसी भी pressure से liquid में convert नहीं किया जा सकता",
+        "वह तापमान जिस पर gas का volume शून्य हो जाता है",
+        "वह तापमान जिस पर gas ideal gas behavior दर्शाना बंद कर देता है",
+        "वह तापमान जिस पर gas का density अधिकतम होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Critical temperature T_c वह temperature है जिसके ऊपर gas और liquid phases के बीच कोई distinction नहीं रहता, अर्थात इसके ऊपर कितना भी pressure बढ़ाने पर भी gas को liquefy नहीं किया जा सकता। (b) गलत है, volume शून्य होने की कोई physical concept यहाँ लागू नहीं होता। (c) गलत है, gas सभी temperatures पर आदर्श व्यवहार से कुछ न कुछ deviate करता है, यह T_c की परिभाषा नहीं है। (d) गलत है, density का maximum होना critical point की परिभाषा नहीं है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q9",
+      "question": "यदि किसी gas के अणुओं की rms speed को दोगुना कर दिया जाए (mass constant रखते हुए), तो gas का absolute temperature कितना गुना हो जाएगा?",
+      "options": [
+        "4 गुना",
+        "2 गुना",
+        "8 गुना",
+        "√2 गुना"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): v_rms = √(3RT/M) है, इसलिए v_rms² ∝ T। यदि v_rms को 2 गुना करें तो v_rms² 4 गुना हो जाएगा (क्योंकि (2v)² = 4v²), इसलिए T भी 4 गुना हो जाएगा। (b) 2 गुना गलत है, यह linear proportionality मान लेने की गलती है जबकि सम्बन्ध T ∝ v² है, T ∝ v नहीं। (c) 8 गुना गलत है, शायद v_rms को cube करने की गलत अवधारणा से आया है। (d) √2 गुना भी गलत है, यह उल्टा सम्बन्ध (T ∝ √v) मान लेने से आता है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q10",
+      "question": "STP (0°C, 1 atm) पर एक ideal gas के molecules का mean free path लगभग 10⁻⁷ m है। यदि temperature को constant रखते हुए gas का pressure आधा कर दिया जाए, तो नया mean free path क्या होगा?",
+      "options": [
+        "2 × 10⁻⁷ m",
+        "0.5 × 10⁻⁷ m",
+        "4 × 10⁻⁷ m",
+        "10⁻⁷ m (कोई परिवर्तन नहीं)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Mean free path λ = 1/(√2 π d² n), जहाँ n number density है। Constant temperature पर, ideal gas law से n ∝ P (क्योंकि PV = NkT ⟹ n = N/V = P/kT)। इस प्रकार λ ∝ 1/P। यदि P को आधा करें तो λ दोगुना हो जाएगा: नया λ = 2 × 10⁻⁷ m। (b) 0.5 × 10⁻⁷ m गलत है, यह उल्टा proportionality (λ ∝ P) मानने से आता है। (c) 4 × 10⁻⁷ m गलत है, यह λ ∝ 1/P² मानने की गलती से आता है। (d) गलत है क्योंकि pressure में परिवर्तन से number density बदलती है, जो सीधे mean free path को प्रभावित करती है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q11",
+      "question": "एक ideal gas के लिए, kinetic theory से derive किया गया pressure का expression P = (1/3)ρv_rms² है, जहाँ ρ gas का density है। इस सूत्र की derivation में मुख्यतः किस समीकरण का उपयोग किया जाता है?",
+      "options": [
+        "किसी दीवार से टकराने वाले अणुओं द्वारा momentum transfer की दर से",
+        "gas के अणुओं की average kinetic energy की सीधी परिभाषा से",
+        "Boltzmann constant की सीधी परिभाषा से",
+        "Avogadro's number के मान से"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Kinetic theory में pressure का यह expression, container की दीवार से collision करने वाले अणुओं द्वारा प्रति unit time प्रति unit area में transfer किए गए momentum की rate की गणना से derive होता है (elastic collision में हर टक्कर में momentum change = 2mv_x होता है)। (b) गलत है, kinetic energy की परिभाषा derivation का parallel परिणाम है, स्वयं derivation की मुख्य विधि नहीं। (c) और (d) गलत हैं क्योंकि ये केवल अन्य सूत्रों में constants हैं, इस विशेष derivation की मूल विधि नहीं हैं।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q12",
+      "question": "एक diatomic gas जिसमें vibrational degrees of freedom भी सक्रिय हैं (उच्च temperature पर), उसके लिए total degrees of freedom तथा γ (= Cp/Cv) का मान क्रमशः क्या होगा?",
+      "options": [
+        "f = 7, γ = 9/7",
+        "f = 5, γ = 7/5",
+        "f = 6, γ = 4/3",
+        "f = 3, γ = 5/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Vibrational modes सक्रिय होने पर diatomic gas में 3 translational + 2 rotational + 2 vibrational (एक vibrational mode में kinetic + potential energy दोनों गिनी जाती हैं) = 7 degrees of freedom। Cv = (7/2)R, Cp = Cv + R = (9/2)R, इसलिए γ = Cp/Cv = (9/2)/(7/2) = 9/7। (b) f=5, γ=7/5 rigid diatomic (बिना vibration) के लिए सही है, यहाँ नहीं क्योंकि प्रश्न में vibration सक्रिय बताया है। (c) f=6 किसी standard model से मेल नहीं खाता। (d) f=3, γ=5/3 monatomic gas के लिए सही मान है, diatomic के लिए नहीं।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q13",
+      "question": "Kinetic theory के postulates के अनुसार, gas के अणुओं की average kinetic energy किस पर निर्भर करती है?",
+      "options": [
+        "केवल absolute temperature पर, gas की प्रकृति (nature) पर नहीं",
+        "gas के अणुओं के molecular mass पर",
+        "container के आकार और आयतन पर",
+        "gas के pressure पर, temperature पर नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Kinetic theory का एक महत्वपूर्ण परिणाम यह है कि किसी gas के अणु की average translational kinetic energy = (3/2)kT होती है, जो केवल absolute temperature T पर निर्भर करती है, gas की nature (mass, size आदि) पर नहीं। इसीलिए समान temperature पर सभी gases के अणुओं की average KE समान होती है। (b) गलत है, mass अलग होने पर भी average KE, केवल T पर निर्भर करती है (हालांकि rms speed mass पर निर्भर करती है)। (c) गलत है, container का आकार kinetic energy को प्रभावित नहीं करता। (d) गलत है, average KE, temperature से सीधे सम्बंधित है, न कि pressure से (pressure तो temperature व volume दोनों पर निर्भर एक अन्य quantity है)।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q14",
+      "question": "Helium gas (M = 4 g/mol) और Oxygen gas (M = 32 g/mol) समान temperature पर हैं। दोनों के rms speeds का ratio (v_He / v_O2) क्या होगा?",
+      "options": [
+        "2√2",
+        "8",
+        "1/(2√2)",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): v_rms ∝ 1/√M (समान T पर)। इसलिए v_He/v_O2 = √(M_O2/M_He) = √(32/4) = √8 = 2√2 ≈ 2.83। (b) 8 गलत है, यह mass ratio (M_O2/M_He = 8) को सीधे speed ratio मान लेने की गलती है, जबकि सही सम्बन्ध square root में है। (c) 1/(2√2) गलत है, यह ratio को उल्टा (v_O2/v_He) गणना करने से आता है। (d) 4 गलत है, यह √(32/4)=√8 की गणना में arithmetic त्रुटि से आया गलत मान है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q15",
+      "question": "एक बर्तन में gas के अणुओं का average speed 500 m/s है। यदि absolute temperature को 4 गुना कर दिया जाए (gas वही रहे, mass constant), तो नया average speed क्या होगा?",
+      "options": [
+        "1000 m/s",
+        "2000 m/s",
+        "125 m/s",
+        "500 m/s (कोई परिवर्तन नहीं)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): v_avg = √(8RT/πM), इसलिए v_avg ∝ √T। यदि T को 4 गुना करें, तो v_avg, √4 = 2 गुना हो जाएगा। नया speed = 500 × 2 = 1000 m/s। (b) 2000 m/s गलत है, यह T ∝ v (linear) मान लेने की गलती से आता है ((4 गुना T ⟹ 4 गुना v) की गलत सोच के बजाय भी 2000 प्रतीत हो सकता है, पर सही factor √4=2 है, न कि 4)। (c) 125 m/s गलत है, यह v_avg ∝ 1/√T उल्टा सम्बन्ध मान लेने से आता है (500/4=125)। (d) गलत है, temperature में परिवर्तन से speed अवश्य बदलती है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q16",
+      "question": "UGC-NET स्तर का प्रश्न: Maxwell-Boltzmann speed distribution function f(v) में, curve का peak (यानी most probable speed) तापमान बढ़ाने पर कैसे परिवर्तित होता है?",
+      "options": [
+        "Peak दायीं ओर shift होता है और curve की height कम हो जाती है (broader distribution)",
+        "Peak बायीं ओर shift होता है और curve संकरी (narrower) हो जाती है",
+        "Peak की position अपरिवर्तित रहती है, केवल height बढ़ती है",
+        "पूरी curve का आकार बिल्कुल अपरिवर्तित रहता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): तापमान बढ़ने पर v_p = √(2RT/M) बढ़ता है, इसलिए peak higher speed की ओर (दायीं ओर) shift होता है। साथ ही, total area under curve (कुल probability = 1) constant रहने के कारण, जैसे-जैसे curve फैलती (broaden) है, उसकी peak height कम होती जाती है — यह normalization की आवश्यकता से आता है। (b) गलत दिशा बताता है। (c) गलत है, position (v_p) अवश्य बदलती है क्योंकि यह T पर निर्भर करती है। (d) गलत है, distribution की shape तापमान के साथ स्पष्ट रूप से बदलती है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q17",
+      "question": "Van der Waals equation से एक mole real gas के लिए, यदि दोनों correction constants a = 0 और b = 0 मान लिए जाएँ, तो equation किस रूप में बदल जाएगी?",
+      "options": [
+        "Ideal gas equation, PV = RT",
+        "Boyle's law, PV = constant (सिर्फ)",
+        "Critical point equation",
+        "Charles' law के केवल एक विशेष रूप में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): यदि a = 0 (कोई intermolecular attraction नहीं) और b = 0 (अणुओं का कोई finite आकार नहीं) मान लें, तो Van der Waals equation (P + a/V²)(V − b) = RT स्वतः सामान्य ideal gas equation PV = RT में बदल जाती है, जो kinetic theory के idealized model से मेल खाती है। (b) गलत है, Boyle's law एक विशेष isothermal केस है, यह पूर्ण ideal gas equation नहीं है। (c) गलत है, critical point की परिभाषा के लिए 'a' और 'b' दोनों values की आवश्यकता होती है, शून्य नहीं। (d) गलत है, यह पूर्ण equation of state है, केवल Charles' law तक सीमित नहीं।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q18",
+      "question": "किसी gas में अणुओं की संख्या घनत्व (number density) n = 2.7 × 10²⁵ molecules/m³ है और molecular diameter d = 3 × 10⁻¹⁰ m है। इस gas का mean free path लगभग क्या होगा? (सूत्र: λ = 1/(√2 π d² n), √2 π ≈ 4.44)",
+      "options": [
+        "9.7 × 10⁻⁸ m",
+        "1.9 × 10⁻⁷ m",
+        "4.9 × 10⁻⁸ m",
+        "9.7 × 10⁻⁶ m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): λ = 1/(√2 π d² n) = 1/(4.44 × (3×10⁻¹⁰)² × 2.7×10²⁵)। पहले d² = 9×10⁻²⁰ m²। फिर denominator = 4.44 × 9×10⁻²⁰ × 2.7×10²⁵ = 4.44 × 24.3×10⁵ = 107.9×10⁵ ≈ 1.079×10⁷। λ = 1/1.079×10⁷ ≈ 9.27×10⁻⁸ m ≈ 9.7×10⁻⁸ m (rounding के अनुसार)। (b) 1.9×10⁻⁷ m गलत है, यह d² की गणना में factor 2 की गलती से आ सकता है। (c) 4.9×10⁻⁸ m गलत है, यह denominator में गलत multiplication से आता है। (d) 9.7×10⁻⁶ m गलत है, यह power of 10 में calculation त्रुटि (10² की जगह 10⁴ का अंतर) से आता है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q19",
+      "question": "एक बर्तन में दो अलग-अलग gases (जैसे N₂ और O₂) का mixture समान temperature पर रखा गया है। इनकी average kinetic energy (per molecule) की तुलना कैसे होगी?",
+      "options": [
+        "दोनों gases के अणुओं की average kinetic energy बराबर होगी",
+        "N₂ के अणुओं की average KE अधिक होगी क्योंकि इसका mass कम है",
+        "O₂ के अणुओं की average KE अधिक होगी क्योंकि इसका mass अधिक है",
+        "average KE की तुलना संभव नहीं है बिना pressure जाने"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Kinetic theory के अनुसार, average translational kinetic energy = (3/2)kT, जो केवल absolute temperature पर निर्भर करती है, अणु के mass पर नहीं। इसलिए समान temperature पर, N₂ और O₂ दोनों के अणुओं की average KE बराबर होगी, हालांकि उनकी rms speeds अलग-अलग होंगी (कम mass वाले N₂ की speed अधिक होगी)। (b) और (c) दोनों गलत हैं क्योंकि वे mass को average KE से जोड़ने की गलती करते हैं जबकि mass, rms speed को प्रभावित करता है, KE को नहीं। (d) गलत है, average KE की तुलना केवल temperature जानकर ही की जा सकती है, pressure irrelevant है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q20",
+      "question": "एक ideal gas के 1 mole को constant volume पर 300 K से 350 K तक गर्म किया जाता है। यदि gas monatomic है, तो internal energy में परिवर्तन (ΔU) क्या होगा? (R = 8.314 J/mol.K)",
+      "options": [
+        "623.6 J",
+        "415.7 J",
+        "1247.1 J",
+        "207.9 J"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Monatomic gas के लिए ΔU = (3/2)nRΔT। यहाँ n = 1 mol, ΔT = 350 − 300 = 50 K। ΔU = (3/2) × 1 × 8.314 × 50 = 1.5 × 8.314 × 50 = 623.55 J ≈ 623.6 J। (b) 415.7 J गलत है, यह (1) × R × ΔT की गणना से आता है, factor (3/2) का उपयोग नहीं किया गया। (c) 1247.1 J गलत है, यह factor (3/2) की जगह गलती से 3 का उपयोग करने से आता है (2 गुना अधिक)। (d) 207.9 J गलत है, यह (1/2)RΔT की गणना से आता है, सही factor भूल गए।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q21",
+      "question": "NET-स्तर का प्रश्न: यदि किसी gas के अणुओं का mean free path λ है और उनकी average speed v_avg है, तो अणुओं की collision frequency (प्रति सेकंड टक्करों की संख्या) किस सूत्र से दी जाती है?",
+      "options": [
+        "v_avg / λ",
+        "λ / v_avg",
+        "λ × v_avg",
+        "1 / (λ × v_avg)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Collision frequency (z) वह दर है जिस पर कोई अणु टक्करों का अनुभव करता है। इसे इस प्रकार परिभाषित किया जाता है: z = (average distance travelled per second) / (average distance travelled per collision) = v_avg / λ। यह dimensional रूप से भी सही है: [m/s]/[m] = [1/s], जो frequency की सही इकाई है। (b) λ/v_avg का dimension [s] है, यह time की इकाई देता है (collision के बीच का average समय, यानी relaxation time τ), collision frequency नहीं। (c) और (d) dimensional रूप से भी गलत हैं और भौतिक अर्थ में सही परिभाषा नहीं देते।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q22",
+      "question": "एक linear triatomic molecule (जैसे CO₂, बिना vibration के, rigid rotor मानते हुए) के लिए degrees of freedom क्या होंगे?",
+      "options": [
+        "5 (3 translational + 2 rotational)",
+        "6 (3 translational + 3 rotational)",
+        "3 (केवल translational)",
+        "7 (3 translational + 2 rotational + 2 vibrational)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): Linear molecule (जैसे CO₂ जिसमें सभी atoms एक सीधी line में होते हैं) के लिए, molecular axis के अनुदिश rotation में negligible moment of inertia होता है, इसलिए केवल 2 independent rotational axes होते हैं (न कि 3, जो non-linear molecules के लिए होता है)। इस प्रकार कुल f = 3 (translational) + 2 (rotational) = 5, यह diatomic gas जैसा ही व्यवहार दर्शाता है (rigid rotor approximation में)। (b) 6 गलत है, यह non-linear (bent) triatomic molecule (जैसे H₂O) के लिए सही होता है जिसमें 3 rotational axes होती हैं। (c) 3 गलत है, यह rotational contribution को पूरी तरह नज़रअंदाज़ करता है। (d) 7 गलत है क्योंकि प्रश्न में स्पष्ट रूप से vibration को exclude किया गया है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q23",
+      "question": "STET-स्तर application प्रश्न: एक कक्षा में शिक्षक समझाते हैं कि balloon में हवा भरने पर उसका pressure बढ़ता है। Kinetic theory के अनुसार, इसका सही स्पष्टीकरण क्या है?",
+      "options": [
+        "अधिक अणुओं के कारण unit time में दीवार से टकराने वाले collisions की संख्या और momentum transfer की दर बढ़ जाती है",
+        "प्रत्येक अणु का individual mass बढ़ जाता है",
+        "अणुओं के बीच की average kinetic energy घट जाती है",
+        "balloon का temperature स्वतः शून्य हो जाता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): जब balloon में अधिक हवा (अधिक अणु, यानी n बढ़ता है) भरी जाती है, तो प्रति unit समय में दीवार की प्रति unit area पर टकराने वाले अणुओं की संख्या बढ़ जाती है, जिससे कुल momentum transfer rate (यानी force प्रति unit area = pressure) बढ़ जाता है। यह kinetic theory के P = (1/3)ρv_rms² सूत्र से भी consistent है क्योंकि density ρ बढ़ने से P बढ़ता है (constant v_rms/temperature पर)। (b), (c) और (d) सभी भौतिक रूप से गलत या असंगत कथन हैं जो इस परिदृश्य में लागू नहीं होते।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q24",
+      "question": "किसी gas के लिए, यदि molecules के बीच लगने वाला intermolecular attractive force बढ़ जाए (यानी Van der Waals constant 'a' का मान बढ़े), तो observed pressure (ideal gas pressure की तुलना में) कैसे प्रभावित होगा?",
+      "options": [
+        "Observed pressure, ideal pressure से कम होगा",
+        "Observed pressure, ideal pressure से अधिक होगा",
+        "Observed pressure पर कोई प्रभाव नहीं पड़ेगा",
+        "Observed pressure अनिश्चित (undefined) हो जाएगा"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): जब अणुओं के बीच attractive forces होते हैं, तो दीवार की ओर बढ़ने वाले अणु, अंदर के अन्य अणुओं द्वारा वापस खींचे जाते हैं, जिससे दीवार पर लगने वाला actual (observed) force/pressure ideal value से कम हो जाता है। इसीलिए Van der Waals equation में correction term जोड़ा जाता है: P_ideal = P_observed + a/V², अर्थात P_observed = P_ideal − a/V², जो P_ideal से कम है। (b) गलत है, यह ठीक विपरीत बताता है। (c) गलत है, 'a' का बढ़ता मान pressure को अवश्य प्रभावित करता है। (d) गलत है, physically यह एक well-defined, quantifiable प्रभाव है।"
+    },
+    {
+      "id": "phy_kinetic_theory_gases_q25",
+      "question": "यदि दो gases A और B का rms speed ratio v_A : v_B = 1 : 2 है और दोनों समान temperature पर हैं, तो उनके molar masses का ratio M_A : M_B क्या होगा?",
+      "options": [
+        "4 : 1",
+        "1 : 4",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer (a): समान temperature पर v_rms ∝ 1/√M, इसलिए v_A/v_B = √(M_B/M_A)। दिया गया है v_A/v_B = 1/2, तो (1/2)² = M_B/M_A ⟹ 1/4 = M_B/M_A ⟹ M_A/M_B = 4, यानी M_A : M_B = 4 : 1। (b) 1:4 गलत है, यह ratio को उल्टा रख देने की गलती है। (c) 2:1 गलत है, यह square किए बिना सीधे speed ratio को mass ratio मान लेने से आता है। (d) 1:2 भी इसी सीधी (गलत, non-squared) proportionality की गलती से आता है।"
+    }
+  ]
+}

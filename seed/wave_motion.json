@@ -1,0 +1,183 @@
+{
+  "unit": "physics_u4",
+  "unitName": "Oscillations and Waves",
+  "topic": "wave_motion",
+  "topicName": "Wave Motion",
+  "questions": [
+    {
+      "id": "phy_wave_motion_q1",
+      "question": "Transverse wave mein particle ki vibration wave ki propagation direction ke sath kis angle par hoti hai?",
+      "options": ["0° (parallel)", "90° (perpendicular)", "45°", "180°"],
+      "correctIndex": 1,
+      "explanation": "Transverse wave mein medium ke particles wave propagation direction ke perpendicular (90°) direction mein vibrate karte hain — jaise string ki wave ya light wave. Option (a) 0° longitudinal wave ki property hai jahan particle wave direction ke parallel move karta hai. Option (c) 45° kisi standard wave type ki property nahi hai. Option (d) 180° galat hai kyunki yeh koi valid vibration angle description nahi hai."
+    },
+    {
+      "id": "phy_wave_motion_q2",
+      "question": "Sound wave hawa mein kis type ki wave hai?",
+      "options": ["Transverse wave", "Longitudinal wave", "Electromagnetic wave", "Standing wave hamesha"],
+      "correctIndex": 1,
+      "explanation": "Sound wave gas/liquid medium (jaise hawa) mein longitudinal wave hoti hai, jahan particles wave ki propagation direction ke parallel (compression aur rarefaction ke roop mein) vibrate karte hain. Option (a) galat hai kyunki gas mein shear stress support nahi hoti, isliye transverse wave nahi ban sakti. Option (c) galat hai kyunki sound wave mechanical wave hai jisse medium ki zaroorat hoti hai, EM wave vacuum mein bhi travel karti hai. Option (d) galat hai kyunki sound wave travelling wave hoti hai, standing wave sirf specific boundary conditions (jaise closed tube) mein banti hai."
+    },
+    {
+      "id": "phy_wave_motion_q3",
+      "question": "Ek plane progressive wave ki equation y = A sin(kx - ωt) hai. Iski wave speed kya hogi?",
+      "options": ["ω/k", "ωk", "k/ω", "Aω"],
+      "correctIndex": 0,
+      "explanation": "Standard wave equation y = A sin(kx - ωt) mein phase velocity v = ω/k hoti hai, jahan ω angular frequency aur k wave number (2π/λ) hai. Yeh isliye kyunki wave ka phase (kx-ωt) constant rakhne ke liye dx/dt = ω/k hona chahiye. Option (b) ωk galat hai kyunki yeh dimensionally bhi wave speed nahi de sakta. Option (c) k/ω inverted relation hai jo galat hai. Option (d) Aω sirf maximum particle velocity ho sakti hai (amplitude × angular frequency), wave (phase) speed nahi."
+    },
+    {
+      "id": "phy_wave_motion_q4",
+      "question": "Group velocity aur phase velocity mein kya relation hota hai jab medium dispersive nahi hota (non-dispersive medium)?",
+      "options": ["Group velocity phase velocity se zyada hoti hai", "Group velocity aur phase velocity barabar hoti hain", "Group velocity zero hoti hai", "Group velocity phase velocity se kam hoti hai hamesha"],
+      "correctIndex": 1,
+      "explanation": "Non-dispersive medium mein wave speed frequency par depend nahi karti (dv/dω = 0), isliye group velocity v_g = v_p (phase velocity) ke barabar hoti hai — sabhi frequency components same speed se travel karte hain, jaise vacuum mein light. Option (a) aur (d) dispersive media mein possible hote hain (normal ya anomalous dispersion ke case mein) lekin non-dispersive medium ke liye nahi. Option (c) galat hai kyunki group velocity energy/information transfer ki speed hoti hai, jo non-zero hoti hai for propagating waves."
+    },
+    {
+      "id": "phy_wave_motion_q5",
+      "question": "Ek spherical wave ki amplitude source se distance r badhne par kaise change hoti hai (intensity conservation ke basis par)?",
+      "options": ["Amplitude constant rehti hai", "Amplitude 1/r ke proportional decrease hoti hai", "Amplitude 1/r² ke proportional decrease hoti hai", "Amplitude r ke proportional increase hoti hai"],
+      "correctIndex": 1,
+      "explanation": "Spherical wave mein total power conserve rehti hai, aur intensity I = P/(4πr²) hoti hai (surface area of sphere). Kyunki intensity I ∝ A² hoti hai, isliye A² ∝ 1/r², jisse A ∝ 1/r milta hai — amplitude distance ke inverse proportional decrease hoti hai. Option (a) plane wave ke liye approximately sahi hota hai, spherical wave ke liye nahi. Option (c) yeh intensity ka relation hai (I ∝ 1/r²), amplitude ka nahi. Option (d) galat hai kyunki energy conservation ke karan amplitude distance ke saath decrease hoti hai, increase nahi hoti."
+    },
+    {
+      "id": "phy_wave_motion_q6",
+      "question": "Ek wave ki frequency 500 Hz hai aur wavelength 0.68 m hai. Wave ki speed kitni hogi?",
+      "options": ["340 m/s", "500 m/s", "0.68 m/s", "735 m/s"],
+      "correctIndex": 0,
+      "explanation": "Wave speed v = f × λ. Values daalne par: v = 500 × 0.68 = 340 m/s (jo hawa mein sound ki approximate speed hai). Option (b) 500 m/s galat hai kyunki sirf frequency le li gayi, wavelength multiply nahi kiya. Option (c) 0.68 m/s galat hai kyunki sirf wavelength le li gayi. Option (d) 735 m/s galat hai, yeh calculation error se aaya (division kar diya multiplication ki jagah)."
+    },
+    {
+      "id": "phy_wave_motion_q7",
+      "question": "Longitudinal wave mein rarefaction ka matlab kya hota hai?",
+      "options": ["Medium particles jahan pack ho jaate hain (high density)", "Medium particles jahan spread out ho jaate hain (low density)", "Medium ka temperature high hona", "Wave ki frequency high hona"],
+      "correctIndex": 1,
+      "explanation": "Longitudinal wave (jaise sound) mein rarefaction woh region hoti hai jahan medium ke particles apart move hote hain, jisse local density aur pressure minimum ho jaati hai. Iske opposite compression hota hai jahan particles pack ho jaate hain (high density/pressure). Option (a) yeh compression ki definition hai, rarefaction nahi. Option (c) temperature se directly related nahi hai — yeh density/pressure ka mechanical phenomenon hai. Option (d) frequency ek alag wave property hai, rarefaction se directly connected nahi hai."
+    },
+    {
+      "id": "phy_wave_motion_q8",
+      "question": "Kaunsi property wave motion mein energy transfer ko describe karti hai bina matter ke net transfer ke?",
+      "options": ["Particle displacement permanent hota hai", "Wave energy ko transfer karti hai jabki medium particles apni mean position ke around oscillate karte hain", "Matter wave ke saath permanently move karta hai", "Energy transfer nahi hoti wave mein"],
+      "correctIndex": 1,
+      "explanation": "Wave motion ka fundamental principle yeh hai ki energy ek jagah se doosri jagah transfer hoti hai jabki medium ke individual particles apni mean equilibrium position ke around oscillate karte hain aur net displacement zero hota hai (matter transfer nahi hota). Option (a) aur (c) galat hain kyunki particles permanently displace ya travel nahi karte, sirf oscillate karte hain. Option (d) galat hai kyunki wave motion ka primary purpose hi energy transfer karna hai (jaise sound energy, light energy)."
+    },
+    {
+      "id": "phy_wave_motion_q9",
+      "question": "UGC-NET level: Ek dispersive medium mein v(ω) diya hai. Group velocity v_g ka formula phase velocity v_p ke terms mein kya hota hai?",
+      "options": ["v_g = v_p", "v_g = v_p + k(dv_p/dk)", "v_g = v_p - λ(dv_p/dλ)", "v_g = v_p²"],
+      "correctIndex": 2,
+      "explanation": "Group velocity v_g = dω/dk hoti hai. Kyunki v_p = ω/k, toh ω = v_p·k, isse dω/dk = v_p + k(dv_p/dk) milta hai. Lekin λ ke terms mein likhne par (k=2π/λ, dk = -2π/λ² dλ) yeh standard result v_g = v_p - λ(dv_p/dλ) mein simplify hota hai — yeh Rayleigh's formula hai. Option (a) sirf non-dispersive medium ke liye sahi hai. Option (b) k ke terms mein derivation ka intermediate step hai lekin standalone formula ke roop mein directly quote nahi hota jaisa option (c) hai (jo standard textbook form hai). Option (d) v_p² dimensionally aur physically galat relation hai."
+    },
+    {
+      "id": "phy_wave_motion_q10",
+      "question": "Ek transverse wave string par y(x,t) = 0.02 sin(5x - 100t) meters mein di gayi hai (x meters, t seconds). Iski wave number k aur angular frequency ω kya hain?",
+      "options": ["k = 100, ω = 5", "k = 5 rad/m, ω = 100 rad/s", "k = 0.02, ω = 100", "k = 5, ω = 0.02"],
+      "correctIndex": 1,
+      "explanation": "Standard form y = A sin(kx - ωt) se compare karne par, coefficient of x (k) = 5 rad/m aur coefficient of t (ω) = 100 rad/s directly identify ho jaate hain. Option (a) values ko swap kar diya gaya hai. Option (c) aur (d) mein amplitude (0.02) ko galti se k ya ω samjha gaya hai."
+    },
+    {
+      "id": "phy_wave_motion_q11",
+      "question": "Wave ki intensity uski amplitude ke kis power ke proportional hoti hai?",
+      "options": ["Amplitude ke first power (A)", "Amplitude ke square (A²)", "Amplitude ke cube (A³)", "Amplitude se independent hoti hai"],
+      "correctIndex": 1,
+      "explanation": "Wave ki intensity uske energy density aur speed ke proportional hoti hai, aur energy SHM jaisi oscillation mein amplitude ke square ke proportional hoti hai (E ∝ A²). Isliye intensity I ∝ A² hoti hai. Option (a) galat hai kyunki yeh sirf displacement ka relation hai, energy/intensity ka nahi. Option (c) A³ ka koi standard physical basis wave intensity ke liye nahi hai. Option (d) galat hai kyunki intensity directly amplitude par depend karti hai."
+    },
+    {
+      "id": "phy_wave_motion_q12",
+      "question": "Standing wave (stationary wave) kaise banti hai?",
+      "options": ["Ek single travelling wave se", "Do identical waves ke same direction mein travel karne se", "Do identical amplitude aur frequency ki waves ke opposite directions mein superposition se", "Sirf longitudinal waves mein hoti hai"],
+      "correctIndex": 2,
+      "explanation": "Standing wave tab banti hai jab do waves jinki amplitude aur frequency same ho, opposite directions mein travel karte hue superpose hoti hain (jaise incident aur reflected wave). Isse fixed nodes (zero displacement) aur antinodes (maximum displacement) ban jaate hain jo time ke saath position mein nahi badalte. Option (a) ek single wave travelling wave hoti hai, standing nahi. Option (b) same direction mein travel karne wali identical waves simple superposition dengi lekin standing pattern nahi banayengi. Option (d) galat hai kyunki standing waves transverse (jaise string) aur longitudinal (jaise resonance tube) dono types mein ban sakti hain."
+    },
+    {
+      "id": "phy_wave_motion_q13",
+      "question": "Ek wave medium 1 se medium 2 mein jaati hai jahan wave speed decrease hoti hai. Frequency aur wavelength ka kya hoga?",
+      "options": ["Frequency change hogi, wavelength same rahegi", "Frequency same rahegi, wavelength decrease hogi", "Dono change hongi equally", "Dono same rahengi"],
+      "correctIndex": 1,
+      "explanation": "Jab wave ek medium se doosre mein jaati hai, frequency source ke characteristic hai aur boundary crossing karne par change nahi hoti (energy conservation aur continuity ke karan). Kyunki v = fλ aur v decrease ho rahi hai jabki f constant hai, isliye λ = v/f bhi decrease hogi. Option (a) galat hai kyunki frequency actually constant rehti hai. Option (c) galat hai kyunki frequency change hi nahi hoti. Option (d) galat hai kyunki wavelength definitely change hoti hai jab speed change hoti hai (frequency fixed hone ki wajah se)."
+    },
+    {
+      "id": "phy_wave_motion_q14",
+      "question": "Ek wave equation ∂²y/∂t² = v²(∂²y/∂x²) hai. Yeh kis physical quantity ko represent karti hai?",
+      "options": ["Sirf transverse wave ko", "General 1D wave equation, jo kisi bhi wave (transverse ya longitudinal) par apply hoti hai jo v speed se travel karti hai", "Sirf electromagnetic wave ko", "Sirf sound wave ko"],
+      "correctIndex": 1,
+      "explanation": "Yeh classical wave equation hai jo general form mein kisi bhi disturbance y(x,t) ko describe karti hai jo constant speed v se ek dimension mein travel karti hai — yeh string wave, sound wave, EM wave sabhi par (unke respective y variable ke saath, jaise displacement, pressure, ya E-field) apply hoti hai. Options (a), (c), aur (d) sabhi incomplete hain kyunki yeh equation kisi specific wave type tak restricted nahi hai — yeh universal mathematical form hai jo har wave phenomenon ka base hai."
+    },
+    {
+      "id": "phy_wave_motion_q15",
+      "question": "Ek wave pulse string ke free end se reflect hoti hai. Reflection ke baad pulse ka phase kya hoga?",
+      "options": ["Phase 180° change ho jayega (inverted)", "Phase same rahega (no inversion)", "Amplitude zero ho jayegi", "Wave reflect hi nahi hogi"],
+      "correctIndex": 1,
+      "explanation": "Jab wave string ke free (unattached) end se reflect hoti hai, toh reflection bina phase inversion ke hota hai — pulse same orientation mein wapas aata hai. Yeh fixed end reflection se different hai jahan phase 180° invert ho jaata hai (rigid boundary ke karan). Option (a) fixed end reflection ki property hai, free end ki nahi. Option (c) galat hai kyunki amplitude (ideal, lossless case mein) conserve rehti hai, sirf direction reverse hoti hai. Option (d) galat hai kyunki koi bhi boundary discontinuity par kuch reflection zaroor hota hai."
+    },
+    {
+      "id": "phy_wave_motion_q16",
+      "question": "Ek string ki linear mass density μ = 0.05 kg/m hai aur tension T = 20 N hai. Wave speed kitni hogi is string par?",
+      "options": ["4 m/s", "20 m/s", "0.4 m/s", "400 m/s"],
+      "correctIndex": 1,
+      "explanation": "String par transverse wave ki speed v = √(T/μ). Values daalne par: v = √(20/0.05) = √400 = 20 m/s. Option (a) 4 m/s galat hai, calculation mein square root theek se nahi liya gaya. Option (c) 0.4 m/s bahut chota hai, decimal placement error hai. Option (d) 400 m/s galat hai kyunki square root nahi liya gaya, sirf T/μ ki value le li gayi."
+    },
+    {
+      "id": "phy_wave_motion_q17",
+      "question": "Kaun sa factor wave ki phase velocity ko affect karta hai jab wave elastic medium mein travel kar rahi hai?",
+      "options": ["Sirf medium ki density", "Medium ki elasticity aur density dono", "Sirf wave ki amplitude", "Sirf wave ki frequency"],
+      "correctIndex": 1,
+      "explanation": "Elastic medium mein wave speed generally v = √(elastic property/density) ke roop mein hoti hai (jaise string ke liye tension/linear density, gas ke liye bulk modulus/density) — dono elasticity (restoring force ki capability) aur density (inertia) important hain. Option (a) aur (d) individually incomplete hain kyunki yeh sirf ek factor consider karte hain. Option (c) galat hai kyunki phase velocity (non-dispersive medium mein) amplitude se independent hoti hai — SHM jaisi, yeh medium ki property hai, wave ki nahi."
+    },
+    {
+      "id": "phy_wave_motion_q18",
+      "question": "STET application: Ek teacher class mein rope wave demonstrate karta hai — rope ka ek end fixed hai aur doosra haath se hilaya jaata hai. Agar hand ki oscillation frequency double kar di jaaye (tension aur rope same rakhte hue), toh wavelength par kya effect hoga?",
+      "options": ["Wavelength double ho jayegi", "Wavelength half ho jayegi", "Wavelength same rahegi", "Wavelength char guna ho jayegi"],
+      "correctIndex": 1,
+      "explanation": "Rope par wave speed v = √(T/μ) sirf tension T aur linear density μ par depend karti hai — frequency change karne se speed change nahi hoti (same rope, same tension). Kyunki v = fλ constant hai aur f double ho gaya, isliye λ = v/f half ho jayegi. Option (a) galat hai kyunki wavelength frequency ke inverse proportional hoti hai (fixed speed par), na ki direct. Option (c) galat hai kyunki frequency change hone se, fixed speed ke sath wavelength zaroor change hogi. Option (d) galat hai kyunki relation linear inverse hai, square nahi."
+    },
+    {
+      "id": "phy_wave_motion_q19",
+      "question": "Ek wave ki angular frequency ω = 200 rad/s hai aur wave number k = 4 rad/m hai. Wave ki phase velocity kya hogi?",
+      "options": ["50 m/s", "800 m/s", "0.02 m/s", "196 m/s"],
+      "correctIndex": 0,
+      "explanation": "Phase velocity v = ω/k. Values daalne par: v = 200/4 = 50 m/s. Option (b) 800 m/s galat hai kyunki ω aur k multiply kar diye gaye, divide karna tha. Option (c) 0.02 m/s galat hai kyunki k/ω le liya gaya (inverted). Option (d) 196 m/s ka koi mathematical basis nahi hai — yeh arbitrary galat subtraction se aaya lagta hai."
+    },
+    {
+      "id": "phy_wave_motion_q20",
+      "question": "Superposition principle wave motion mein kya batata hai?",
+      "options": ["Waves ek doosre ko destroy kar deti hain jab milte hain", "Jab do ya zyada waves same region mein overlap karti hain, toh resultant displacement individual displacements ka algebraic sum hota hai", "Sirf same frequency ki waves superpose ho sakti hain", "Superposition sirf light waves ke liye applicable hai"],
+      "correctIndex": 1,
+      "explanation": "Superposition principle kehta hai ki jab multiple waves same medium mein same point/time par overlap karti hain, toh resultant displacement individual waves ke displacements ka vector (ya algebraic, 1D case mein) sum hota hai — yeh linear wave equation ki property hai. Option (a) galat hai kyunki waves permanently destroy nahi hoti, unka effect sirf temporarily cancel ho sakta hai (destructive interference) us specific point/time par. Option (c) galat hai kyunki superposition kisi bhi frequency ki waves ke liye apply hoti hai, same frequency zaroori nahi hai. Option (d) galat hai kyunki yeh principle sabhi types ki waves (sound, water, mechanical, EM) par applicable hai."
+    },
+    {
+      "id": "phy_wave_motion_q21",
+      "question": "Ek pulse ki shape wave travel karte time kaisi rehti hai agar medium non-dispersive ho?",
+      "options": ["Shape distort ho jaati hai", "Shape same rehti hai (bina distortion ke travel karti hai)", "Amplitude infinite ho jaati hai", "Pulse disappear ho jaata hai"],
+      "correctIndex": 1,
+      "explanation": "Non-dispersive medium mein sabhi frequency components same speed se travel karte hain (v independent of ω), isliye pulse ki original shape maintained rehti hai jab woh travel karta hai — sirf position change hoti hai. Option (a) dispersive medium ki property hai jahan alag-alag frequencies alag speed se travel karke pulse ko spread/distort kar deti hain. Option (c) galat hai kyunki ideal lossless medium mein amplitude conserve rehti hai, infinite nahi hoti. Option (d) galat hai kyunki bina energy loss ke medium mein pulse travel karta rehta hai, disappear nahi hota."
+    },
+    {
+      "id": "phy_wave_motion_q22",
+      "question": "Kis wave property ko change kiye bina, ek wave apna medium change kar sakti hai (ek medium se doosre mein cross karte waqt)?",
+      "options": ["Wavelength", "Wave speed", "Frequency", "Amplitude"],
+      "correctIndex": 2,
+      "explanation": "Jab wave ek medium se doosre medium mein cross karti hai, sirf frequency woh property hai jo constant rehti hai — yeh source ki oscillation rate se determine hoti hai aur boundary conditions ki continuity requirement ke karan preserve rehti hai. Speed aur wavelength dono medium ki properties (density, elasticity) ke saath change ho jaate hain. Option (a) wavelength change hoti hai jab speed change hoti hai (λ = v/f). Option (b) speed medium-dependent hai, isliye change hoti hai. Option (d) amplitude bhi generally change ho sakti hai (partial reflection/transmission ki wajah se energy split hone ke karan)."
+    },
+    {
+      "id": "phy_wave_motion_q23",
+      "question": "Ek wave y(x,t) = A sin(kx - ωt) mein particle velocity (∂y/∂t) aur wave velocity (ω/k) mein basic difference kya hai?",
+      "options": ["Dono ek hi quantity hain", "Particle velocity medium ke particle ki oscillation speed hai jo time-varying hai; wave velocity wave pattern ki propagation speed hai jo constant hai", "Particle velocity hamesha wave velocity se zyada hoti hai", "Particle velocity ka koi physical meaning nahi hota"],
+      "correctIndex": 1,
+      "explanation": "Particle velocity v_p = ∂y/∂t = -Aω cos(kx-ωt) hai jo medium ke individual particle ki up-down (ya back-forth) oscillation ki speed batati hai, jo position aur time ke saath sinusoidally badalti hai. Wave velocity v = ω/k constant hai aur wave pattern (phase) ki propagation speed batati hai — yeh completely alag concepts hain. Option (a) galat hai kyunki yeh dono different physical quantities hain jinke different units aur meanings hain (dimensionally similar but conceptually different). Option (c) galat hai kyunki particle velocity ka maximum value (Aω) wave velocity se kam, zyada, ya barabar ho sakta hai depending on amplitude aur other parameters. Option (d) galat hai kyunki particle velocity real, measurable physical quantity hai (jaise string ka particle kitni fast up-down move kar raha hai)."
+    },
+    {
+      "id": "phy_wave_motion_q24",
+      "question": "Ek wave ka wavelength 2 m hai. Iska wave number k (rad/m mein) kya hoga?",
+      "options": ["2 rad/m", "π rad/m", "2π rad/m", "1 rad/m"],
+      "correctIndex": 1,
+      "explanation": "Wave number k = 2π/λ. Values daalne par: k = 2π/2 = π rad/m. Option (a) 2 rad/m galat hai kyunki yeh sirf λ ki value hai. Option (c) 2π rad/m galat hai kyunki division nahi kiya gaya. Option (d) 1 rad/m galat hai kyunki 2π factor include nahi kiya gaya."
+    },
+    {
+      "id": "phy_wave_motion_q25",
+      "question": "UGC-NET level: Dispersion relation ω(k) linear hai (ω = ck, jahan c constant hai) kis type ke medium ke liye?",
+      "options": ["Highly dispersive medium ke liye", "Non-dispersive medium ke liye, jahan phase velocity aur group velocity dono c ke barabar hote hain", "Sirf quantum mechanical waves ke liye", "Sirf standing waves ke liye"],
+      "correctIndex": 1,
+      "explanation": "Jab dispersion relation linear ho (ω = ck), toh phase velocity v_p = ω/k = c aur group velocity v_g = dω/dk = c — dono equal aur constant hote hain, frequency-independent. Yeh non-dispersive medium ki defining property hai, jaise vacuum mein electromagnetic waves. Option (a) exactly opposite hai — dispersive medium mein ω, k ka non-linear function hota hai (jaise ω = ck² ya complex relations), jisse v_p aur v_g different hote hain. Option (c) galat hai kyunki linear dispersion relation classical waves (jaise light in vacuum, sound in non-dispersive gas) ke liye bhi hoti hai, sirf quantum waves tak restricted nahi hai. Option (d) galat hai kyunki dispersion relation travelling waves ki property hai, standing waves specific hi nahi hai."
+    }
+  ]
+}

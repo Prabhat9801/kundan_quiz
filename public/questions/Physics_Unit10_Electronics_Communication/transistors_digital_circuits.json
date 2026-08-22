@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u10",
+  "unitName": "Electronics and Communication",
+  "topic": "transistors_digital_circuits",
+  "topicName": "Transistors and Digital Circuits",
+  "questions": [
+    {
+      "id": "phy_transistors_digital_circuits_q1",
+      "question": "एक BJT (Bipolar Junction Transistor) की तीन terminals क्या कहलाती हैं?",
+      "options": [
+        "Anode, Cathode, Gate",
+        "Emitter, Base, Collector",
+        "Source, Drain, Gate",
+        "Input, Output, Ground"
+      ],
+      "correctIndex": 1,
+      "explanation": "BJT की तीन terminals Emitter (E), Base (B), और Collector (C) कहलाती हैं। Emitter majority carriers की उच्च मात्रा में supply करता है (heavily doped), Base बहुत पतला व lightly doped होता है (control करता है), और Collector इन carriers को collect करता है। 'Anode-Cathode-Gate' और 'Source-Drain-Gate' अन्य devices (जैसे SCR, FET) की terminology है, BJT की नहीं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q2",
+      "question": "एक NPN transistor में normal (active mode) operation के लिए base-emitter junction और base-collector junction को किस प्रकार biased किया जाता है?",
+      "options": [
+        "दोनों junctions forward biased",
+        "base-emitter junction forward biased, base-collector junction reverse biased",
+        "दोनों junctions reverse biased",
+        "base-emitter junction reverse biased, base-collector junction forward biased"
+      ],
+      "correctIndex": 1,
+      "explanation": "Active mode (amplifier operation) में, base-emitter (BE) junction forward biased होता है (जिससे emitter से majority carriers base में प्रवेश करते हैं), और base-collector (BC) junction reverse biased होता है (जिससे collector इन carriers को 'collect' करता है, बिना base में recombine हुए अधिकांश carriers collector की ओर आकर्षित होते हैं)। यह विशिष्ट biasing arrangement ही transistor को current amplification में सक्षम बनाता है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q3",
+      "question": "Transistor का current gain β (common-emitter configuration में) किस अनुपात से परिभाषित होता है?",
+      "options": [
+        "β = IC/IB (collector current / base current)",
+        "β = IE/IC",
+        "β = IB/IE",
+        "β = IC × IB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Common-emitter configuration में current gain β = IC/IB होता है, जो दर्शाता है कि एक छोटा base current (IB) कितने बड़े collector current (IC) को नियंत्रित कर सकता है — व्यावहारिक transistors में β का मान सामान्यतः 20 से 500 तक होता है। यह transistor की amplification क्षमता का मुख्य पैमाना है। शेष विकल्प मानक परिभाषा से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q4",
+      "question": "Common-emitter configuration में current gain α (common-base gain) और β के बीच सही संबंध है:",
+      "options": [
+        "β = α/(1-α)",
+        "β = α × (1-α)",
+        "β = 1-α",
+        "β = α² "
+      ],
+      "correctIndex": 0,
+      "explanation": "Kirchhoff's current law से IE = IB + IC, और α = IC/IE (common-base gain), β = IC/IB (common-emitter gain)। इन्हें संयोजित करने पर β = α/(1-α) प्राप्त होता है। यह दिखाता है कि α (जो सामान्यतः 1 के बहुत निकट, जैसे 0.98-0.99 होता है) में छोटा परिवर्तन भी β में बहुत बड़ा परिवर्तन ला सकता है (उच्च sensitivity), क्योंकि (1-α) एक छोटी संख्या है और भाजक (denominator) में है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q5",
+      "question": "यदि किसी transistor का α = 0.98 है, तो β का मान क्या होगा?",
+      "options": [
+        "लगभग 49",
+        "लगभग 0.98",
+        "लगभग 1.02",
+        "लगभग 98"
+      ],
+      "correctIndex": 0,
+      "explanation": "β = α/(1-α) = 0.98/(1-0.98) = 0.98/0.02 = 49। यह गणना दर्शाती है कि α में छोटा सा परिवर्तन (1 के निकट) β में एक बड़ा (यहाँ 49 जैसा) मान उत्पन्न कर सकता है। '0.98' सीधे α का मान है, गणना नहीं। '98' दशमलव त्रुटि (0.01 के स्थान पर 0.02 का उल्टा उपयोग) से आ सकता है, '1.02' गलत सूत्र (1+α जैसा) से आता है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q6",
+      "question": "Transistor को amplifier की तरह उपयोग करने के लिए इसे किस mode में संचालित किया जाता है?",
+      "options": [
+        "Saturation mode",
+        "Cut-off mode",
+        "Active mode (linear region)",
+        "Breakdown mode"
+      ],
+      "correctIndex": 2,
+      "explanation": "Amplifier operation के लिए transistor को active (linear) mode में संचालित किया जाता है, जहाँ base-emitter junction forward biased और base-collector junction reverse biased होता है, और output current (IC), input current (IB) के सीधे समानुपाती (proportional, β गुणा) रहता है — यह रेखीय (linear) amplification के लिए आवश्यक है। Saturation और cut-off mode digital switching circuits में उपयोग होते हैं (ON/OFF states), जहाँ transistor 'switch' की तरह कार्य करता है, amplifier की तरह नहीं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q7",
+      "question": "Barkhausen's Criterion (एक sustained oscillator बनाने के लिए) की दो मुख्य शर्तें क्या हैं?",
+      "options": [
+        "loop gain (Aβ) = 0 और phase shift = 90°",
+        "loop gain (|Aβ|) = 1 और कुल phase shift = 0° (या 360° का पूर्णांक गुणज)",
+        "loop gain (Aβ) > 100 और कोई phase shift नहीं चाहिए",
+        "केवल amplitude की शर्त, phase से कोई संबंध नहीं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Barkhausen's Criterion एक sustained (self-maintained) oscillation के लिए दो शर्तें देती है: (1) magnitude of loop gain |Aβ| = 1 (जहाँ A amplifier gain और β feedback fraction है, ताकि signal बिना क्षय या अनियंत्रित वृद्धि के बना रहे), और (2) कुल phase shift (amplifier + feedback network से मिलकर) 0° या 360° का पूर्णांक गुणज हो (ताकि positive feedback सही समय पर हो, signal को reinforce करते हुए)। दोनों शर्तें (magnitude और phase) आवश्यक हैं, एक-दूसरे के बिना sustained oscillation संभव नहीं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q8",
+      "question": "एक basic oscillator circuit में 'positive feedback' का क्या महत्व है?",
+      "options": [
+        "Positive feedback output signal का एक भाग input में इस phase में वापस भेजता है कि वह मूल signal को reinforce (सुदृढ़) करे, जिससे continuous oscillation बना रहे",
+        "Negative feedback ही oscillator बनाने के लिए आवश्यक है",
+        "Feedback का oscillator से कोई संबंध नहीं",
+        "Positive feedback सिग्नल को हमेशा कमजोर करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "किसी oscillator में output signal का एक भाग feedback network द्वारा वापस input में इस प्रकार भेजा जाता है कि वह सही phase (positive feedback) में हो, जिससे मूल signal को क्षय होने से बचाकर सुदृढ़ (reinforce) किया जाए — यह Barkhausen criterion की शर्तों (unity gain, 0°/360° phase) के अनुपालन से sustained oscillations उत्पन्न करता है। Negative feedback amplifier की stability और bandwidth बढ़ाने में उपयोग होता है (oscillator बनाने के लिए नहीं), यह दोनों भिन्न उद्देश्यों के लिए हैं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q9",
+      "question": "एक Decimal संख्या 25 को Binary में बदलने पर परिणाम क्या होगा?",
+      "options": [
+        "11001",
+        "10101",
+        "11010",
+        "10010"
+      ],
+      "correctIndex": 0,
+      "explanation": "25 को बार-बार 2 से भाग देकर शेष निकालने की विधि: 25÷2=12 शेष 1; 12÷2=6 शेष 0; 6÷2=3 शेष 0; 3÷2=1 शेष 1; 1÷2=0 शेष 1। शेषों को नीचे से ऊपर (last to first) पढ़ने पर बाइनरी संख्या 11001 प्राप्त होती है। सत्यापन: 11001₂ = 16+8+0+0+1 = 25, जो सही है। '10101' (=16+4+1=21), '11010' (=16+8+2=26), और '10010' (=16+2=18) — ये सभी गलत जोड़ या बिट-क्रम की त्रुटियों से बने गलत विकल्प हैं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q10",
+      "question": "Binary संख्या 1101 का Decimal मान क्या है?",
+      "options": [
+        "11",
+        "13",
+        "14",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "1101₂ = 1×2³ + 1×2² + 0×2¹ + 1×2⁰ = 8+4+0+1 = 13। यह binary-to-decimal conversion का मानक तरीका है, जिसमें प्रत्येक बिट को उसके स्थानीय मान (place value, 2 की घात) से गुणा करके जोड़ा जाता है। '11' गलत जोड़ (शायद 8+4-1) से, '14' या '15' गलत बिट गणना (जैसे अंतिम बिट को 0 मानकर या अतिरिक्त बिट जोड़कर) से आ सकते हैं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q11",
+      "question": "Universal Logic Gates कौन से हैं, और उन्हें 'universal' क्यों कहा जाता है?",
+      "options": [
+        "AND और OR gates, क्योंकि वे सबसे सरल हैं",
+        "NAND और NOR gates, क्योंकि किसी भी अन्य logic gate (AND, OR, NOT आदि) को केवल NAND या केवल NOR gates के संयोजन से बनाया जा सकता है",
+        "केवल NOT gate, क्योंकि यह सबसे मौलिक है",
+        "XOR और XNOR gates"
+      ],
+      "correctIndex": 1,
+      "explanation": "NAND और NOR gates को 'universal gates' कहा जाता है क्योंकि इनमें से किसी एक प्रकार के gates का उपयोग करके अन्य सभी मौलिक logic gates (AND, OR, NOT, तथा उनके संयोजन से XOR आदि) को बनाया जा सकता है — यह digital circuit design में एक महत्वपूर्ण व्यावहारिक लाभ देता है क्योंकि IC fabrication में केवल एक प्रकार का gate बड़ी मात्रा में बनाना अधिक cost-effective होता है। AND, OR मौलिक gates हैं परन्तु universal नहीं (इनसे सभी gates नहीं बन सकते सामान्यतः सीधे)।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q12",
+      "question": "De Morgan's पहला theorem किस समीकरण से व्यक्त होता है?",
+      "options": [
+        "(A+B)' = A'.B'",
+        "(A.B)' = A'+B'",
+        "(A+B)' = A'+B'",
+        "A.B = A+B"
+      ],
+      "correctIndex": 0,
+      "explanation": "De Morgan's पहला theorem: (A+B)' = A'.B' (यानी OR का complement, individual complements के AND के बराबर है)। De Morgan's दूसरा theorem: (A.B)' = A'+B' (AND का complement, individual complements के OR के बराबर है)। ये theorems Boolean algebra को सरल बनाने और logic circuits को NAND/NOR gates में परिवर्तित करने में अत्यंत उपयोगी हैं। विकल्प (b) दूसरा theorem है, यहाँ पहले के लिए नहीं पूछा गया।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q13",
+      "question": "Boolean algebra के अनुसार, A + A.B का सरलीकृत (simplified) रूप क्या है (absorption law)?",
+      "options": [
+        "A + B",
+        "A",
+        "A.B",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Absorption law: A + A.B = A(1+B) = A×1 = A (क्योंकि Boolean algebra में 1+B = 1 सदैव सत्य है, चाहे B कुछ भी हो)। यह प्रमाणित करता है कि 'A + A.B' अभिव्यक्ति केवल A के बराबर सरलीकृत हो जाती है, अतिरिक्त पद (A.B) 'absorbed' (समाहित) हो जाता है। यह एक मानक Boolean algebra सरलीकरण नियम है जो digital circuit minimization में उपयोगी है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q14",
+      "question": "XOR (Exclusive-OR) gate का output कब HIGH (1) होता है?",
+      "options": [
+        "जब दोनों input समान (दोनों 0 या दोनों 1) हों",
+        "जब दोनों input भिन्न (एक 0 और दूसरा 1) हों",
+        "जब दोनों input 0 हों",
+        "जब दोनों input 1 हों"
+      ],
+      "correctIndex": 1,
+      "explanation": "XOR gate का output HIGH (1) तभी होता है जब दो inputs भिन्न (different) हों — यानी (0,1) या (1,0) के लिए output=1, परन्तु (0,0) या (1,1) के लिए output=0। यह गुण इसे binary addition (half adder circuits), parity checking, और comparison circuits में विशेष रूप से उपयोगी बनाता है। सामान्य OR gate के विपरीत, XOR दोनों input के 1 होने पर 0 output देता है — यही 'exclusive' शब्द का अर्थ है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q15",
+      "question": "एक Half Adder circuit दो single-bit binary संख्याओं (A, B) को जोड़ता है। इसका Sum (S) और Carry (C) output किन logic gates से प्राप्त होता है?",
+      "options": [
+        "Sum = A XOR B; Carry = A AND B",
+        "Sum = A AND B; Carry = A XOR B",
+        "Sum = A OR B; Carry = A AND B",
+        "Sum = A XOR B; Carry = A OR B"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half Adder में, Sum output = A XOR B (क्योंकि 0+0=0, 0+1=1, 1+0=1, 1+1=10 यानी sum bit=0, जो XOR की truth table से मेल खाता है), और Carry output = A AND B (क्योंकि carry केवल तब उत्पन्न होता है जब दोनों inputs 1 हों, यानी 1+1 की स्थिति में)। यह मौलिक digital arithmetic circuit है जो binary addition का आधार बनाता है, और Full Adder (जिसमें carry-in भी शामिल होता है) का निर्माण खंड (building block) है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q16",
+      "question": "Analog circuit और Digital circuit के बीच मौलिक अंतर क्या है?",
+      "options": [
+        "Analog circuit केवल discrete (0 और 1) signals पर कार्य करता है; Digital circuit continuous signals पर",
+        "Analog circuit continuous (सतत) signal values (कोई भी मान range में) पर कार्य करता है; Digital circuit केवल discrete levels (सामान्यतः 0 और 1, या HIGH-LOW) पर कार्य करता है",
+        "दोनों में कोई अंतर नहीं है",
+        "Analog circuit केवल AC signals के लिए है, Digital केवल DC के लिए"
+      ],
+      "correctIndex": 1,
+      "explanation": "Analog circuits किसी सतत (continuous) range में कोई भी मान ले सकने वाले signals (जैसे वास्तविक audio signal, तापमान sensor output) को process करते हैं। Digital circuits केवल असतत (discrete) स्तरों (सामान्यतः दो: HIGH यानी लगभग एक निश्चित voltage जैसे 5V, और LOW यानी लगभग 0V, जो binary 1 और 0 दर्शाते हैं) पर कार्य करते हैं। यह मौलिक अंतर noise immunity, processing सटीकता, और storage क्षमता में बड़ा अंतर लाता है — डिजिटल circuits noise के प्रति अधिक प्रतिरोधी होते हैं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q17",
+      "question": "UGC-NET स्तर: NOR gate से केवल एक input को दोनों terminals पर जोड़कर (short करके) कौन सा gate प्राप्त किया जा सकता है?",
+      "options": [
+        "AND gate",
+        "OR gate",
+        "NOT gate (inverter)",
+        "XOR gate"
+      ],
+      "correctIndex": 2,
+      "explanation": "यदि NOR gate के दोनों inputs को एक साथ जोड़ दिया जाए (यानी A=B), तो output = (A+A)' = A' (NOT gate का व्यवहार) — क्योंकि NOR gate का सूत्र (A+B)' है, और A+A=A (Boolean idempotent law), अतः (A+A)'=A'। इस प्रकार, NOR gate का यह विशेष कनेक्शन एक NOT gate (inverter) की तरह कार्य करता है। यह दर्शाता है कि सार्वभौमिक (universal) gates से अन्य सभी मौलिक gates बनाए जा सकते हैं, केवल NOR का उपयोग करके।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q18",
+      "question": "Boolean expression A.(B+C) को distributive law से विस्तारित करने पर क्या प्राप्त होता है?",
+      "options": [
+        "A.B + A.C",
+        "A + B.C",
+        "A.B.C",
+        "(A+B).(A+C)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boolean algebra में distributive law (सामान्य algebra जैसा) कहता है: A.(B+C) = A.B + A.C। यह Boolean algebra सरलीकरण और logic circuit design (जैसे Sum-of-Products form में expression लिखना) में एक मौलिक व अत्यंत उपयोगी नियम है। विकल्प (d) दूसरा distributive law (A+B.C = (A+B).(A+C)) है, जो इस प्रश्न के लिए सही उत्तर नहीं है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q19",
+      "question": "एक transistor amplifier का voltage gain (Av), input resistance (Ri), और current gain (Ai) के बीच किस प्रकार का संबंध होता है (Common-Emitter configuration में, RL load resistance के साथ)?",
+      "options": [
+        "Av = Ai × (RL/Ri) — voltage gain, current gain और resistance ratio का गुणनफल है",
+        "Av = Ai + RL/Ri",
+        "Av स्वतंत्र है Ai से",
+        "Av = Ri/RL केवल"
+      ],
+      "correctIndex": 0,
+      "explanation": "किसी amplifier में, output voltage Vout = IC×RL (जहाँ IC output/collector current है), और input voltage Vin = IB×Ri। Voltage gain Av = Vout/Vin = (IC×RL)/(IB×Ri) = (IC/IB)×(RL/Ri) = Ai×(RL/Ri) (जहाँ Ai=IC/IB current gain है, जो CE configuration में β के समान है)। यह सूत्र दर्शाता है कि voltage gain, current gain और resistance-ratio दोनों पर निर्भर करता है, केवल एक पर नहीं।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q20",
+      "question": "किसी digital circuit में 'Truth Table' का क्या उद्देश्य है?",
+      "options": [
+        "circuit की physical size बताना",
+        "सभी संभावित input combinations और उनके संगत output values की सूची देना, जो logic gate/circuit के व्यवहार को पूर्णतः परिभाषित करती है",
+        "केवल voltage levels मापना",
+        "केवल power consumption दिखाना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Truth Table किसी logic gate या digital circuit के सभी संभावित binary input combinations (जैसे 2-input gate के लिए 4 combinations: 00,01,10,11) और प्रत्येक के लिए संगत output value को सूचीबद्ध (tabulate) करती है। यह digital logic के व्यवहार को पूर्णतः और स्पष्ट रूप से परिभाषित करने का मानक तरीका है, जिससे Boolean expression भी derive की जा सकती है — यह circuit के आकार, voltage, या power से संबंधित जानकारी नहीं देती।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q21",
+      "question": "Common-base configuration में transistor का current gain α का व्यावहारिक मान सामान्यतः किस सीमा में होता है?",
+      "options": [
+        "0 से 0.5 के बीच",
+        "0.5 से 0.9 के बीच",
+        "0.95 से 0.999 के बीच (1 के बहुत निकट)",
+        "1 से अधिक (2 या 3 तक)"
+      ],
+      "correctIndex": 2,
+      "explanation": "α = IC/IE, और IE = IB+IC (जहाँ IB बहुत छोटा होता है क्योंकि base पतला व lightly doped होता है)। इसलिए IC, IE के बहुत निकट होता है, और α का मान सामान्यतः 0.95 से 0.999 के बीच (1 के बहुत निकट परन्तु सदैव 1 से कम) होता है — यह दर्शाता है कि अधिकांश emitter current collector तक पहुँच जाता है, बहुत छोटा अंश ही base current के रूप में 'खोता' है। α कभी 1 से अधिक नहीं हो सकता क्योंकि IC, IE से अधिक नहीं हो सकता (energy/charge conservation)।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q22",
+      "question": "STET स्तर: एक teacher classroom में समझाना चाहता है कि transistor 'current-controlled device' क्यों कहलाता है, MOSFET (voltage-controlled) से अंतर बताते हुए। सही व्याख्या क्या होगी?",
+      "options": [
+        "BJT में output current (IC), input current (IB) द्वारा नियंत्रित होता है (IC=βIB); जबकि MOSFET में output current, input voltage (gate voltage) द्वारा नियंत्रित होता है — यही मौलिक अंतर है",
+        "दोनों devices में कोई अंतर नहीं है",
+        "BJT में भी voltage ही मुख्य नियंत्रक राशि है, current नहीं",
+        "MOSFET current-controlled है, BJT voltage-controlled है"
+      ],
+      "correctIndex": 0,
+      "explanation": "BJT (Bipolar Junction Transistor) में base current (IB) की एक छोटी मात्रा, collector current (IC=βIB) को नियंत्रित करती है — इसलिए इसे current-controlled device कहा जाता है (यद्यपि base current, base-emitter voltage से भी संबंधित होता है, परन्तु control parameter परंपरागत रूप से current माना जाता है)। इसके विपरीत, MOSFET (Metal-Oxide-Semiconductor FET) में gate पर लगाया गया voltage (VGS), drain current (ID) को नियंत्रित करता है, और gate की insulated संरचना के कारण gate current लगभग शून्य होता है — इसे voltage-controlled device कहा जाता है। यह अंतर दोनों devices की input impedance (BJT कम, MOSFET बहुत अधिक) और application choice में महत्वपूर्ण भूमिका निभाता है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q23",
+      "question": "किसी BJT को Cut-off mode में संचालित करने के लिए किस प्रकार की biasing आवश्यक होती है?",
+      "options": [
+        "दोनों junctions (BE और BC) forward biased",
+        "दोनों junctions (BE और BC) reverse biased, जिससे कोई significant current प्रवाहित नहीं होता (transistor 'OFF' अवस्था में)",
+        "केवल BE junction forward biased, BC reverse biased",
+        "यह mode बिना किसी biasing के होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cut-off mode में दोनों junctions (base-emitter और base-collector) reverse biased होते हैं, जिससे majority carriers का प्रवाह अवरुद्ध हो जाता है और केवल नगण्य leakage current प्रवाहित होता है — transistor प्रभावी रूप से 'OFF' अवस्था (open switch) की तरह व्यवहार करता है। यह digital logic circuits में transistor को switch की तरह उपयोग करने के दो extreme states में से एक है (दूसरा saturation mode, जो 'ON'/closed switch दर्शाता है)।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q24",
+      "question": "Boolean algebra के De Morgan's theorem का उपयोग करके, expression (A.B)' को केवल OR और NOT operations में किस प्रकार लिखा जा सकता है?",
+      "options": [
+        "A' . B'",
+        "A' + B'",
+        "A + B",
+        "A . B"
+      ],
+      "correctIndex": 1,
+      "explanation": "De Morgan's दूसरा theorem: (A.B)' = A' + B'। यह दर्शाता है कि किसी AND expression का complement (NOT), individual variables के complements के OR के बराबर होता है। यह theorem NAND gate को OR और NOT gates के combination में बदलने के लिए (या इसका उल्टा) अत्यंत उपयोगी है digital circuit design में, और यह किसी भी Boolean expression को standard forms (जैसे केवल NAND या केवल NOR) में बदलने का आधार है।"
+    },
+    {
+      "id": "phy_transistors_digital_circuits_q25",
+      "question": "एक RC phase-shift oscillator में, Barkhausen criterion को संतुष्ट करने के लिए feedback network द्वारा कितना phase shift प्रदान किया जाना चाहिए (यदि amplifier स्वयं 180° phase shift देता है, जैसा एक common-emitter amplifier करता है)?",
+      "options": [
+        "0°",
+        "90°",
+        "180° (ताकि कुल phase shift 360° या 0° के तुल्य हो जाए)",
+        "270°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Barkhausen criterion के लिए total phase shift (amplifier + feedback network) 0° या 360° के बराबर होना चाहिए। यदि common-emitter amplifier स्वयं 180° का phase shift देता है (जो सामान्यतः एक ही-transistor CE amplifier की विशेषता है), तो feedback network को अतिरिक्त 180° का phase shift प्रदान करना चाहिए ताकि कुल योग 180°+180°=360° (जो 0° के तुल्य है, यानी पूर्ण चक्र) हो जाए — यही कारण है कि RC phase-shift oscillator में सामान्यतः तीन RC sections (प्रत्येक लगभग 60°, कुल 180°) का उपयोग किया जाता है।"
+    }
+  ]
+}

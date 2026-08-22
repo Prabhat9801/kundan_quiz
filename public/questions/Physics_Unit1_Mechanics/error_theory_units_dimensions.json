@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u1",
+  "unitName": "Mechanics",
+  "topic": "error_theory_units_dimensions",
+  "topicName": "Error Theory, Units and Dimensions",
+  "questions": [
+    {
+      "id": "phy_error_theory_units_dimensions_q1",
+      "question": "किसी measurement में वह error जो experiment करने वाले व्यक्ति की गलत reading लेने की आदत, careless observation, या instrument के गलत उपयोग के कारण होता है, उसे क्या कहते हैं?",
+      "options": [
+        "Random error",
+        "Personal error",
+        "Systematic error (instrumental)",
+        "Least count error"
+      ],
+      "correctIndex": 1,
+      "explanation": "Personal error observer की अपनी carelessness, bias या गलत technique से उत्पन्न होता है, जैसे parallax को ignore करना। Random error unpredictable fluctuations से आता है (गलत, यह specific personal habit नहीं है)। Systematic/instrumental error उपकरण की design/calibration की खराबी से आता है, व्यक्ति की आदत से नहीं (गलत)। Least count error उपकरण की resolution की सीमा है, व्यक्ति की गलती नहीं (गलत)।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q2",
+      "question": "यदि किसी quantity Z = A × B है, तो Z में होने वाले maximum fractional error का सही expression क्या है (जहाँ ΔA और ΔB क्रमशः A और B के absolute errors हैं)?",
+      "options": [
+        "ΔZ/Z = ΔA/A − ΔB/B",
+        "ΔZ/Z = (ΔA/A)×(ΔB/B)",
+        "ΔZ/Z = ΔA/A + ΔB/B",
+        "ΔZ/Z = ΔA + ΔB"
+      ],
+      "correctIndex": 2,
+      "explanation": "Product की rule में fractional errors add होते हैं (worst case के लिए): ΔZ/Z = ΔA/A + ΔB/B। Subtraction वाला option (गलत) division के गलत sign combination का भ्रम है, errors हमेशा add होते हैं चाहे multiplication हो या division। Product of fractional errors (गलत) गणितीय रूप से गलत rule है। सिर्फ absolute errors का sum (गलत) तभी valid है जब Z = A + B (addition) हो, product के लिए नहीं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q3",
+      "question": "यदि Z = A^n है, तो Z में fractional error ΔZ/Z, ΔA/A से किस relation में होगा?",
+      "options": [
+        "ΔZ/Z = ΔA/A",
+        "ΔZ/Z = n × (ΔA/A)",
+        "ΔZ/Z = (ΔA/A)^n",
+        "ΔZ/Z = ΔA/(nA)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Power rule के अनुसार यदि Z = A^n, तो ΔZ/Z = n(ΔA/A), यानी power n से fractional error भी n गुना amplify हो जाता है। बिना n के (गलत) यह भूल जाता है कि power error को magnify करती है। Power में raise करना (गलत) गणितीय रूप से invalid rule है। n से divide करना (गलत) भी गलत direction है, error बढ़ना चाहिए घटना नहीं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q4",
+      "question": "Significant figures के नियम अनुसार, संख्या 0.00420 में significant figures की संख्या कितनी है?",
+      "options": [
+        "6",
+        "3",
+        "5",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leading zeros (decimal से पहले वाले zeros) significant नहीं होते, इसलिए 4, 2, 0 यानी केवल 3 significant figures हैं (trailing zero after decimal significant होता है)। 6 गिनना (गलत) सभी अंकों को गिनने की भूल है जिसमें leading zeros भी शामिल कर लिए। 5 (गलत) आंशिक रूप से सही दिशा में पर एक extra zero गिन लेता है। 2 (गलत) trailing zero को significant नहीं मानने की भूल करता है जबकि decimal के बाद trailing zero significant होता है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q5",
+      "question": "किसी rod की length को metre scale से 5 बार measure किया गया: 25.3 cm, 25.5 cm, 25.4 cm, 25.6 cm, 25.2 cm। इस set का mean absolute error क्या होगा?",
+      "options": [
+        "0.30 cm",
+        "0.20 cm",
+        "0.12 cm",
+        "0.05 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean = (25.3+25.5+25.4+25.6+25.2)/5 = 126.0/5 = 25.2 cm। प्रत्येक reading से absolute deviation: |25.3-25.2|=0.1, |25.5-25.2|=0.3, |25.4-25.2|=0.2, |25.6-25.2|=0.4, |25.2-25.2|=0.0, इनका sum = 1.0 cm, अतः mean absolute error = 1.0/5 = 0.20 cm। 0.30 cm (गलत) केवल सबसे बड़ी deviation को mean मान लेने की भूल है। 0.12 cm (गलत) गलत division (जैसे 5 के बदले गलत divisor) से आता है। 0.05 cm (गलत) sum को गलती से 10 से divide करने का परिणाम है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q6",
+      "question": "SI system में base quantities कुल कितनी हैं?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "SI में 7 base quantities होती हैं: length, mass, time, electric current, temperature, amount of substance, luminous intensity — जिनकी respective SI units metre, kilogram, second, ampere, kelvin, mole, candela हैं। 5 (गलत) कुछ quantities को छोड़ देता है जैसे luminous intensity और amount of substance। 6 (गलत) भी एक base quantity कम गिनता है। 9 (गलत) supplementary/derived quantities को भी base में शामिल कर लेने की भूल है (radian, steradian supplementary हैं, base नहीं)।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q7",
+      "question": "Planck's constant h का dimensional formula क्या होगा (h की units J·s हैं, यानी energy × time)?",
+      "options": [
+        "[M L² T⁻¹]",
+        "[M L T⁻²]",
+        "[M L² T⁻²]",
+        "[M⁰ L² T⁻¹]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Energy का dimension [M L² T⁻²] है, और h = energy × time, तो [h] = [M L² T⁻²]×[T] = [M L² T⁻¹]। Force का dimension [M L T⁻²] (गलत) है, energy नहीं। Energy का dimension [M L² T⁻²] अकेले (गलत) है क्योंकि h में extra time factor missing है। Mass को zero power देना (गलत) है क्योंकि h में mass अवश्य involved है (M¹ होना चाहिए, M⁰ नहीं)।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q8",
+      "question": "निम्न में से कौन सा pair dimensionally equivalent (समान dimension वाला) है?",
+      "options": [
+        "Torque और Energy",
+        "Force और Pressure",
+        "Power और Momentum",
+        "Impulse और Energy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Torque = force × distance = [M L² T⁻²], और Energy भी [M L² T⁻²] है, अतः ये dimensionally समान हैं (हालांकि physically अलग concepts हैं)। Force [M L T⁻²] और Pressure [M L⁻¹ T⁻²] (गलत) अलग dimensions रखते हैं। Power [M L² T⁻³] और Momentum [M L T⁻¹] (गलत) भी असमान हैं। Impulse [M L T⁻¹] और Energy [M L² T⁻²] (गलत) भी dimensionally अलग हैं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q9",
+      "question": "Dimensional analysis की एक प्रमुख limitation क्या है?",
+      "options": [
+        "यह सभी physical constants का मान बता देता है",
+        "यह किसी equation में dimensionless constant का मान determine नहीं कर सकता",
+        "यह केवल electrical quantities पर लागू होता है",
+        "यह हमेशा equation की सम्पूर्ण validity प्रमाणित करता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dimensional analysis सिर्फ dimensions को balance करता है, pure numbers (dimensionless constants जैसे 1/2, π) का मान नहीं बता सकता — यही इसकी main limitation है। यह constants का मान बताता है (गलत) क्योंकि यह numerical constants के लिए blind होता है। यह सिर्फ electrical quantities पर लागू है (गलत), यह mechanical quantities पर भी equally लागू होता है। यह पूरी validity प्रमाणित करता है (गलत) क्योंकि dimensionally correct equation physically गलत भी हो सकती है (जैसे terms का गलत combination जो coincidentally dimension match कर जाए)।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q10",
+      "question": "एक student ने किसी sphere का radius r = 2.5 cm मापा और volume की गणना V = (4/3)πr³ से की। यदि radius में error 2% है, तो volume में fractional error कितने % होगा?",
+      "options": [
+        "2%",
+        "4%",
+        "6%",
+        "8%"
+      ],
+      "correctIndex": 2,
+      "explanation": "V ∝ r³ है, इसलिए ΔV/V = 3×(Δr/r) = 3×2% = 6%। 2% (गलत) यह भूल जाता है कि power 3 error को multiply करती है। 4% (गलत) गलत multiplication factor (2 के बजाय गलत गुणा) का परिणाम है। 8% (गलत) power को 4 मानने की भूल से आता है (शायद surface area 4πr² के साथ confusion)।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q11",
+      "question": "निम्न में से कौन सा measurement सबसे अधिक precision (सबसे कम relative error) दर्शाता है?",
+      "options": [
+        "4.0 ± 0.1 m",
+        "40.0 ± 0.5 m",
+        "400 ± 2 m",
+        "4000 ± 50 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relative error की गणना करें: (1) 0.1/4.0 = 2.5%, (2) 0.5/40.0 = 1.25%, (3) 2/400 = 0.5%, (4) 50/4000 = 1.25%। सबसे कम relative error 0.5% है जो option (3) 400 ± 2 m का है, अतः यह सबसे precise measurement है। बाकी तीन options में relative error क्रमशः 2.5%, 1.25%, 1.25% है जो अधिक हैं इसलिए कम precise हैं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q12",
+      "question": "गणितीय रूप से सिद्ध करें: दो quantities को केवल तभी add या subtract किया जा सकता है जब वे किस property में समान हों?",
+      "options": [
+        "समान numerical value",
+        "समान dimensions",
+        "समान unit के नाम में spelling",
+        "समान number of significant figures"
+      ],
+      "correctIndex": 1,
+      "explanation": "Principle of homogeneity के अनुसार केवल समान dimensions वाली quantities ही add/subtract की जा सकती हैं (जैसे length को length से, energy को energy से) — यह dimensional consistency का मूल नियम है। समान numerical value (गलत) कोई physical आवश्यकता नहीं है। Spelling of unit names (गलत) irrelevant है, बल्कि dimension match करना जरूरी है (m और cm अलग unit names पर same dimension हैं, फिर भी convert कर add हो सकते हैं)। Significant figures की संख्या (गलत) addition की legality तय नहीं करती, बस result की precision प्रभावित करती है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q13",
+      "question": "यदि x = a + b है और a, b में absolute errors क्रमशः Δa व Δb हैं, तो x में maximum possible absolute error Δx क्या होगा?",
+      "options": [
+        "Δx = Δa − Δb",
+        "Δx = Δa × Δb",
+        "Δx = Δa + Δb",
+        "Δx = √(Δa² + Δb²) केवल"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sum/difference दोनों स्थितियों में worst-case absolute error हमेशा add होता है: Δx = Δa + Δb, चाहे x = a+b हो या x = a−b। Subtraction (गलत) errors को cancel मानने की गलत धारणा है, जबकि errors independent होकर worst case में जुड़ते हैं। Multiplication of errors (गलत) sum की rule नहीं बल्कि product की गलत समझ है। Quadrature sum (गलत, 'केवल' यह method) statistical/random error combination की एक अलग advanced technique है, standard board-level rule नहीं जो यहाँ अपेक्षित है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q14",
+      "question": "Parallax error को कम करने के लिए एक experiment में क्या सावधानी बरतनी चाहिए?",
+      "options": [
+        "Reading लेते समय आँख को scale के ठीक सामने (perpendicular line of sight में) रखना",
+        "Scale को हमेशा तेज रोशनी में रखना",
+        "Measurement को केवल एक बार लेना",
+        "Instrument की least count बढ़ा देना"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parallax error observer की आँख pointer/scale line के angle से न देखने पर होता है; आँख को perpendicular रखने से यह error minimize होता है। तेज रोशनी (गलत) parallax से असंबंधित है, यह सिर्फ visibility सुधारती है। एक ही बार reading लेना (गलत) बल्कि error बढ़ा सकता है क्योंकि repeated readings का average random error कम करता है, parallax को नहीं। Least count बढ़ाना (गलत) resolution को घटाता है, जो error को बढ़ाएगा, parallax को ठीक नहीं करेगा।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q15",
+      "question": "Gravitational constant G का SI unit और dimensional formula क्रमशः क्या हैं?",
+      "options": [
+        "N·m²/kg², [M⁻¹ L³ T⁻²]",
+        "N/m, [M L⁻¹ T⁻²]",
+        "N·m, [M L² T⁻²]",
+        "kg·m/s², [M L T⁻²]"
+      ],
+      "correctIndex": 0,
+      "explanation": "F = Gm₁m₂/r² से G = Fr²/(m₁m₂), unit = N·m²/kg², dimension = [M L T⁻²][L²]/[M²] = [M⁻¹ L³ T⁻²]। N/m और [M L⁻¹ T⁻²] (गलत) spring constant जैसी quantity का dimension है। N·m और [M L² T⁻²] (गलत) यह torque/energy का dimension है। kg·m/s² और [M L T⁻²] (गलत) यह सीधा force का ही unit और dimension है, G का नहीं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q16",
+      "question": "UGC-NET स्तर का प्रश्न: यदि किसी quantity का measurement Z = (A²B)/C³ से दिया गया है, तो ΔZ/Z का सही expression क्या है?",
+      "options": [
+        "2(ΔA/A) + (ΔB/B) − 3(ΔC/C)",
+        "2(ΔA/A) + (ΔB/B) + 3(ΔC/C)",
+        "(ΔA/A) + (ΔB/B) + (ΔC/C)",
+        "2(ΔA/A) − (ΔB/B) + 3(ΔC/C)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Combined error rule में division को भी addition की तरह treat किया जाता है (worst case में), power भी multiply होता है: ΔZ/Z = 2(ΔA/A) + 1(ΔB/B) + 3(ΔC/C) — division का negative sign यहाँ ignore होता है क्योंकि errors का worst-case सदैव add होता है। Subtraction वाले sign (गलत, दो options में) की धारणा गलत है कि division से error घट जाता है, जबकि errors के magnitude हमेशा जुड़ते हैं। बिना powers के simple addition (गलत) यह भूल जाता है कि A² और C³ की powers error को amplify करती हैं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q17",
+      "question": "एक pendulum के period की गणना T = 2π√(L/g) से की जाती है। यदि L में 1% और समय measurement में 1% independent errors हैं, और n oscillations में कुल समय माप कर T निकाला जाता है, तो g में percentage error का सही expression क्या है (T² के माध्यम से)?",
+      "options": [
+        "Δg/g = ΔL/L + 2(ΔT/T)",
+        "Δg/g = ΔL/L − 2(ΔT/T)",
+        "Δg/g = 2(ΔL/L) + (ΔT/T)",
+        "Δg/g = (ΔL/L) + (ΔT/T)"
+      ],
+      "correctIndex": 0,
+      "explanation": "g = 4π²L/T² से Δg/g = ΔL/L + 2(ΔT/T) (division negative sign ignore करते हुए, worst case addition)। Subtraction (गलत) गलत sign convention है। 2(ΔL/L) + (ΔT/T) (गलत) L और T की powers को आपस में बदल देता है (L की power 1 है, T की power 2 है, यहाँ उल्टा कर दिया)। बिना power factor 2 के (गलत) T² में time की squared dependency को नज़रअंदाज़ करता है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q18",
+      "question": "STET-स्तर application: एक vernier caliper का least count 0.01 cm है। यदि main scale reading 2.3 cm है और vernier scale की 5वीं division main scale की किसी division से मिलती (coincide करती) है, तो measured length क्या होगी?",
+      "options": [
+        "2.30 cm",
+        "2.35 cm",
+        "2.305 cm",
+        "2.50 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Measured length = Main scale reading + (vernier coincidence number × least count) = 2.3 + (5 × 0.01) = 2.3 + 0.05 = 2.35 cm। केवल main scale reading (गलत) vernier correction को ignore करता है। 2.305 cm (गलत) least count को गलत तरीके से 0.001 मान लेने की भूल है। 2.50 cm (गलत) vernier division संख्या 5 को coincidence स्थिति के बदले direct decimal जोड़ देने की भूल है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q19",
+      "question": "यदि किसी equation में LHS और RHS के dimensions मेल नहीं खाते, तो उस equation को क्या कहा जाता है?",
+      "options": [
+        "Dimensionally homogeneous equation",
+        "Dimensionally inconsistent (incorrect) equation",
+        "Empirical equation",
+        "Transcendental equation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Principle of homogeneity के violation पर equation dimensionally inconsistent/incorrect कहलाती है, जिसका physically सही होना असंभव है। Homogeneous equation (गलत) उस स्थिति का नाम है जब dimensions match करते हैं, यहाँ विपरीत स्थिति बताई गई है। Empirical equation (गलत) वह equation है जो experimental data-fitting से बनी हो, dimension mismatch से असंबंधित term है। Transcendental equation (गलत) एक pure mathematics term है जिसमें variable, exponential/trigonometric रूप में हो, dimensions से कोई संबंध नहीं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q20",
+      "question": "Dimensional analysis का उपयोग करके यह जांचें कि क्या सूत्र v = u + at dimensionally सही है (जहाँ v, u velocity; a acceleration; t time है)।",
+      "options": [
+        "गलत है, क्योंकि at का dimension velocity के बराबर नहीं है",
+        "सही है, क्योंकि दोनों तरफ [M⁰ L T⁻¹] है",
+        "गलत है, क्योंकि u और at जोड़े नहीं जा सकते",
+        "सही है, परंतु केवल संख्यात्मक रूप से"
+      ],
+      "correctIndex": 1,
+      "explanation": "[v]=[L T⁻¹], [u]=[L T⁻¹], [at]=[L T⁻²][T]=[L T⁻¹] — सभी terms का dimension समान [M⁰ L T⁻¹] है, अतः equation dimensionally homogeneous और सही है। at का dimension velocity जैसा नहीं (गलत) यह calculation त्रुटि है, वास्तव में match करता है। u और at नहीं जोड़े जा सकते (गलत) क्योंकि दोनों का dimension समान है इसलिए जोड़ना valid है। 'केवल संख्यात्मक रूप से सही' (गलत) भ्रामक है क्योंकि dimensional match physical validity भी दर्शाता है, केवल numerical coincidence नहीं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q21",
+      "question": "किसी measurement की accuracy और precision में मुख्य अंतर क्या है?",
+      "options": [
+        "Accuracy true value से निकटता दर्शाती है, precision repeated readings की consistency दर्शाती है",
+        "Accuracy और precision पूर्णतः समान अवधारणा हैं",
+        "Precision केवल systematic error से संबंधित है, accuracy से कोई संबंध नहीं",
+        "Accuracy हमेशा precision से अधिक होती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Accuracy बताती है कि measurement true/actual value के कितना करीब है, जबकि precision बताती है कि repeated measurements कितने consistent (एक-दूसरे के करीब) हैं — दोनों अलग गुण हैं, high precision के साथ low accuracy संभव है (systematic error के कारण)। दोनों को समान मानना (गलत) एक बुनियादी concept confusion है। Precision को systematic error से जोड़ना (गलत) उल्टा है — systematic error accuracy को प्रभावित करता है, precision को random error प्रभावित करता है। एक का दूसरे से हमेशा अधिक होना (गलत) कोई सामान्य नियम नहीं है, ये comparable scale की quantities नहीं हैं।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q22",
+      "question": "एक cube के एक edge की length l = 4.00 cm मापी गई जिसमें error ±0.02 cm है। इस cube के volume में percentage error कितना होगा?",
+      "options": [
+        "0.5%",
+        "1.5%",
+        "2%",
+        "3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = l³ है, अतः ΔV/V (%) = 3 × (Δl/l) × 100 = 3 × (0.02/4.00) × 100 = 3 × 0.5% = 1.5%। 0.5% (गलत) power 3 के multiplication factor को भूल जाता है। 2% (गलत) गलत fraction calculation (0.02/4.00 को 2/3 जैसे गलत तरीके से लेना) से आता है। 3% (गलत) power 3 को सही से apply किए बिना directly (0.02/4.00)×100 के गलत गुणन से आता है (यह मानते हुए कि 0.02/4=0.5% को 6 से गुणा कर दिया, यानी double count की भूल)।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q23",
+      "question": "निम्न में से कौन सा quantity dimensionless (dimension-less, यानी [M⁰L⁰T⁰]) है?",
+      "options": [
+        "Strain",
+        "Force",
+        "Velocity",
+        "Angular momentum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strain = change in dimension/original dimension, यानी दोनों समान dimension की ratio है, इसलिए यह dimensionless [M⁰L⁰T⁰] है (जैसे refractive index, coefficient of friction भी dimensionless होते हैं)। Force [M L T⁻²] (गलत) एक dimensional quantity है। Velocity [M⁰ L T⁻¹] (गलत) भी dimension रखती है (mass की power zero होने पर भी length और time की power non-zero है)। Angular momentum [M L² T⁻¹] (गलत) स्पष्ट रूप से dimensional quantity है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q24",
+      "question": "यदि किसी experiment में n independent observations x₁, x₂, ..., xₙ ली जाती हैं, तो standard result के अनुसार 'mean value में error' (standard error of mean) individual observation के standard deviation की तुलना में कैसे बदलता है?",
+      "options": [
+        "यह n गुना बढ़ जाता है",
+        "यह √n गुना कम हो जाता है",
+        "यह अपरिवर्तित रहता है",
+        "यह n गुना कम हो जाता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard error of mean (SEM) = σ/√n होता है, जहाँ σ individual observations का standard deviation है — अतः अधिक observations लेने पर mean का error √n के factor से घटता है, यह UGC-NET स्तर का statistical error theory concept है। n गुना बढ़ना (गलत) दिशा में उल्टी बात है। अपरिवर्तित रहना (गलत) repeated measurements के averaging के लाभ को नकारता है। n गुना कम होना (गलत) सही factor √n के बदले n का गलत उपयोग है।"
+    },
+    {
+      "id": "phy_error_theory_units_dimensions_q25",
+      "question": "STET application: दो प्रतिरोधों (resistances) R₁ = (10 ± 0.5) Ω और R₂ = (20 ± 1.0) Ω को series में जोड़ा जाता है। कुल resistance और उसमें absolute error क्या होगा?",
+      "options": [
+        "(30 ± 0.5) Ω",
+        "(30 ± 1.5) Ω",
+        "(30 ± 1.0) Ω",
+        "(30 ± 2.0) Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "Series में R = R₁ + R₂ = 10+20 = 30 Ω, और absolute errors सदैव add होते हैं (addition/series की स्थिति में): ΔR = ΔR₁ + ΔR₂ = 0.5+1.0 = 1.5 Ω, अतः उत्तर (30 ± 1.5) Ω है। ±0.5 Ω (गलत) केवल R₁ का error लेकर R₂ का error भूल जाता है। ±1.0 Ω (गलत) केवल R₂ का error लेकर R₁ का contribution भूल जाता है। ±2.0 Ω (गलत) गलत rounding या गलत गुणा (जैसे 0.5+1.0 को 2 गुना कर देना) से आता है।"
+    }
+  ]
+}

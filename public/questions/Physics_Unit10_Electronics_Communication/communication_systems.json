@@ -1,0 +1,183 @@
+{
+  "unit": "physics_u10",
+  "unitName": "Electronics and Communication",
+  "topic": "communication_systems",
+  "topicName": "Communication Systems",
+  "questions": [
+    {
+      "id": "phy_communication_systems_q1",
+      "question": "एक standard communication system के block diagram में, information source के तुरंत बाद कौन सा block आता है जो message signal को transmission-योग्य रूप में बदलता है?",
+      "options": ["Channel", "Transducer", "Repeater", "Demodulator"],
+      "correctIndex": 1,
+      "explanation": "Transducer वह block है जो non-electrical information (जैसे ध्वनि, प्रकाश) को electrical signal में बदलता है, ताकि उसे transmit किया जा सके। Channel (गलत) वह माध्यम है जिससे signal transmitter से receiver तक जाता है, यह source के बाद नहीं बल्कि transmitter के बाद आता है। Repeater (गलत) long-distance transmission में signal को amplify करने वाला intermediate उपकरण है। Demodulator (गलत) receiver end पर modulated signal से मूल message निकालने का कार्य करता है, source के बाद नहीं।"
+    },
+    {
+      "id": "phy_communication_systems_q2",
+      "question": "एक communication channel की bandwidth 6 MHz है और वह प्रत्येक Hz bandwidth में 2 bits/second information carry कर सकता है। इस channel की maximum information rate (bit rate) क्या होगी?",
+      "options": ["3 Mbps", "6 Mbps", "12 Mbps", "24 Mbps"],
+      "correctIndex": 2,
+      "explanation": "Bit rate = Bandwidth × bits per Hz = 6 × 10⁶ Hz × 2 bits/s/Hz = 12 × 10⁶ bits/s = 12 Mbps। विकल्प A (3 Mbps) bandwidth को 2 से divide करने की गलती से आता है। विकल्प B (6 Mbps) केवल bandwidth के बराबर लेने की गलती है, multiplication factor भूल जाना। विकल्प D (24 Mbps) गलती से 4 बार multiply करने से आता है।"
+      },
+    {
+      "id": "phy_communication_systems_q3",
+      "question": "किसी signal का bandwidth उस signal की किस विशेषता को दर्शाता है?",
+      "options": ["Signal का अधिकतम amplitude", "वह frequency range जिसमें signal की अधिकांश ऊर्जा (energy) निहित होती है", "Signal के transmission की गति (speed of light)", "Signal में उपस्थित noise की मात्रा"],
+      "correctIndex": 1,
+      "explanation": "Bandwidth वह frequency range (highest frequency − lowest frequency) है जिसमें किसी signal की significant ऊर्जा केंद्रित होती है, और यह signal को बिना विरूपण (distortion) के transmit करने के लिए आवश्यक चैनल-क्षमता को निर्धारित करता है। Amplitude (गलत) signal की strength बताता है, frequency-range नहीं। Speed of light (गलत) EM wave के propagation से संबंधित है, bandwidth की परिभाषा नहीं। Noise (गलत) एक अवांछित disturbance है, bandwidth इससे स्वतंत्र एक अलग concept है।"
+    },
+    {
+      "id": "phy_communication_systems_q4",
+      "question": "पृथ्वी की सतह से 2-30 MHz range की radio waves लंबी दूरी तक communication के लिए किस propagation mechanism का उपयोग करती हैं?",
+      "options": ["Ground wave propagation", "Sky wave propagation (ionosphere से reflection)", "Space wave propagation (line of sight)", "Satellite propagation केवल"],
+      "correctIndex": 1,
+      "explanation": "2-30 MHz range (HF band) की waves ionosphere की विभिन्न परतों (जैसे F-layer) से reflect होकर पृथ्वी पर बहुत दूर तक पहुँच जाती हैं, इसे sky wave propagation कहते हैं। Ground wave (गलत) कम frequency (LF/MF) की waves के लिए होती है जो सतह के साथ-साथ चलती हैं। Space wave/line-of-sight (गलत) उच्च frequency (VHF, ऊपर 30 MHz) के लिए उपयोग होती है, जहाँ ionosphere reflection नहीं करता। Satellite propagation (गलत) एक अलग तकनीक है जो microwave frequencies पर काम करती है।"
+    },
+    {
+      "id": "phy_communication_systems_q5",
+      "question": "Modulation प्रक्रिया की आवश्यकता क्यों होती है?",
+      "options": ["Message signal को बिना किसी परिवर्तन के सीधे transmit करने के लिए", "कम frequency वाले message signal को उच्च frequency के carrier wave पर आरोपित (superimpose) कर कुशल transmission संभव बनाने के लिए", "केवल signal की noise को समाप्त करने के लिए", "केवल transmitter की power consumption घटाने के लिए"],
+      "correctIndex": 1,
+      "explanation": "Audio जैसे low-frequency signals को उनकी बड़ी wavelength के कारण सीधे बड़ी दूरी तक transmit करना practical नहीं (antenna का आकार अत्यधिक बड़ा होना चाहिए); modulation द्वारा इन्हें high-frequency carrier पर आरोपित करने से efficient radiation, multiplexing और noise-resistance संभव होती है। विकल्प A सीधे विरोधाभासी है क्योंकि बिना modulation के ऐसा transmission अव्यावहारिक है। विकल्प C गलत है क्योंकि noise-elimination modulation का primary उद्देश्य नहीं। विकल्प D गलत है क्योंकि power-consumption घटाना modulation का मुख्य कारण नहीं है।"
+    },
+    {
+      "id": "phy_communication_systems_q6",
+      "question": "Amplitude Modulation (AM) में, यदि carrier signal का equation c(t) = Ac sin(ωct) हो और modulating signal m(t) = Am sin(ωmt) हो, तो modulated signal का सामान्य रूप क्या होगा?",
+      "options": ["s(t) = Ac sin(ωct) + Am sin(ωmt)", "s(t) = [Ac + Am sin(ωmt)] sin(ωct)", "s(t) = Ac sin(ωct) × sin(ωmt)", "s(t) = Ac sin(ωct + ωmt)"],
+      "correctIndex": 1,
+      "explanation": "AM में carrier की amplitude को modulating signal के अनुसार बदला (vary) जाता है, इसलिए modulated signal s(t) = [Ac + Am sin(ωmt)] sin(ωct) होता है, जहाँ carrier की amplitude समय के साथ message signal के अनुरूप बदलती है। विकल्प A (गलत) केवल दोनों signals का साधारण जोड़ है, यह modulation नहीं है। विकल्प C त्रुटिपूर्ण रूप से carrier amplitude को स्थिर मानकर सीधे product ले लेता है, जो modulation index की सही अवधारणा नहीं दर्शाता। विकल्प D (गलत) frequencies को जोड़ना FM/PM जैसी अवधारणा है, AM नहीं।"
+    },
+    {
+      "id": "phy_communication_systems_q7",
+      "question": "AM modulation index (μ) की परिभाषा क्या है, जहाँ Am modulating signal की amplitude और Ac carrier की amplitude है?",
+      "options": ["μ = Ac / Am", "μ = Am / Ac", "μ = Am × Ac", "μ = Am + Ac"],
+      "correctIndex": 1,
+      "explanation": "Modulation index μ = Am / Ac (modulating amplitude को carrier amplitude से divide करना) बताता है कि carrier की amplitude कितने अनुपात में modulate हो रही है। μ का मान 0 से 1 के बीच (या 100% से कम) होना चाहिए, over-modulation (μ > 1) से distortion होता है। विकल्प A उल्टा अनुपात है (गलत)। विकल्प C और D गणितीय रूप से गलत परिभाषाएँ हैं जो modulation index की मानक परिभाषा से मेल नहीं खातीं।"
+    },
+    {
+      "id": "phy_communication_systems_q8",
+      "question": "किसी AM signal का modulation index μ = 0.6 है। यदि carrier की amplitude Ac = 10 V हो, तो modulating signal Am की amplitude क्या होगी?",
+      "options": ["4 V", "6 V", "10 V", "16 V"],
+      "correctIndex": 1,
+      "explanation": "μ = Am / Ac से, Am = μ × Ac = 0.6 × 10 V = 6 V। विकल्प A (4 V) गलत घटाव से आता है (10 − 6 की गलत सोच)। विकल्प C (10 V) carrier amplitude को ही answer मान लेने की गलती है। विकल्प D (16 V) गलती से जोड़ने (10 + 6) से आता है, जबकि सही सूत्र गुणा है।"
+    },
+    {
+      "id": "phy_communication_systems_q9",
+      "question": "AM signal में upper sideband और lower sideband की frequencies क्रमशः क्या होती हैं, यदि carrier frequency fc और modulating frequency fm हो?",
+      "options": ["fc तथा 2fm", "fc + fm तथा fc − fm", "2fc तथा fm", "fc/2 तथा fc × 2"],
+      "correctIndex": 1,
+      "explanation": "AM signal में दो sidebands उत्पन्न होते हैं: upper sideband की frequency (fc + fm) और lower sideband की frequency (fc − fm), जो carrier और modulating frequencies के trigonometric गुणन से sum-and-difference frequencies के रूप में प्राप्त होते हैं। विकल्प A, C और D सभी गणितीय रूप से गलत संयोजन हैं जो वास्तविक sideband-निर्माण प्रक्रिया (product-to-sum trigonometric identity) से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_communication_systems_q10",
+      "question": "AM transmission में एक AM signal का bandwidth किस पर निर्भर करता है?",
+      "options": ["केवल carrier frequency fc पर", "modulating signal की उच्चतम frequency fm के दोगुने (2fm) पर", "केवल transmitter की power पर", "केवल receiver की sensitivity पर"],
+      "correctIndex": 1,
+      "explanation": "AM signal का bandwidth = 2fm होता है क्योंकि signal में upper sideband (fc+fm) और lower sideband (fc−fm) दोनों शामिल होते हैं, जिनके बीच का कुल frequency-spread 2fm है। Carrier frequency (विकल्प A, गलत) केवल center frequency निर्धारित करती है, bandwidth नहीं। Power (विकल्प C, गलत) और receiver sensitivity (विकल्प D, गलत) दोनों signal की bandwidth से असंबंधित पैरामीटर हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q11",
+      "question": "Ground wave propagation मुख्यतः किस frequency range के लिए प्रभावी होती है और इसका कारण क्या है?",
+      "options": ["Low एवं Medium Frequency (LF/MF), क्योंकि ये waves पृथ्वी की सतह के साथ diffract होकर चल सकती हैं", "केवल Ultra High Frequency (UHF), क्योंकि इनकी wavelength बहुत छोटी होती है", "केवल Extremely High Frequency (EHF)", "यह frequency से पूर्णतः स्वतंत्र होती है"],
+      "correctIndex": 0,
+      "explanation": "Ground wave propagation में LF/MF (कम frequency, लंबी wavelength) waves पृथ्वी की curved सतह के साथ diffraction के कारण उसकी वक्रता का अनुसरण कर पाती हैं, इस कारण ये सैकड़ों किलोमीटर तक ground के सहारे यात्रा कर सकती हैं। UHF (विकल्प B, गलत) की छोटी wavelength diffraction को कठिन बना देती है, इसलिए वह line-of-sight/space wave से propagate होती है। EHF (विकल्प C, गलत) की wavelength और भी छोटी है, यह भी ground wave के लिए अनुपयुक्त है। Frequency-स्वतंत्रता (विकल्प D) पूर्णतः गलत कथन है क्योंकि propagation mode frequency पर अत्यधिक निर्भर करता है।"
+    },
+    {
+      "id": "phy_communication_systems_q12",
+      "question": "पृथ्वी की सतह से लगभग कितनी ऊँचाई पर ionosphere की F2 layer स्थित होती है, जो HF signals के sky-wave propagation में सबसे महत्वपूर्ण भूमिका निभाती है?",
+      "options": ["लगभग 10 किमी", "लगभग 65-75 किमी", "लगभग 250-400 किमी", "लगभग 1000 किमी से अधिक"],
+      "correctIndex": 2,
+      "explanation": "F2 layer ionosphere की सबसे ऊँची और सबसे अधिक ionized परत है, जो सामान्यतः 250-400 किमी की ऊँचाई पर स्थित होती है और यह दिन-रात दोनों समय HF waves को reflect करने में सक्षम होती है, इसलिए long-distance sky wave communication में इसकी भूमिका सबसे महत्वपूर्ण है। 10 किमी (विकल्प A, गलत) troposphere की ऊँचाई है, ionosphere नहीं। 65-75 किमी (विकल्प B, गलत) D-layer की approximate ऊँचाई है, जो signals को reflect करने से अधिक absorb करती है। 1000 किमी से अधिक (विकल्प D, गलत) ionosphere की सामान्य ऊँचाई-सीमा से परे है।"
+    },
+    {
+      "id": "phy_communication_systems_q13",
+      "question": "Space wave (line-of-sight) propagation में transmitting और receiving antennas के बीच की maximum दूरी मुख्यतः किस कारक पर निर्भर करती है?",
+      "options": ["केवल transmitter की frequency पर", "दोनों antennas की ऊँचाइयों तथा पृथ्वी की curvature पर (line of sight range)", "केवल signal के modulation index पर", "केवल receiver की बैटरी क्षमता पर"],
+      "correctIndex": 1,
+      "explanation": "Space wave, VHF/UHF जैसी उच्च frequencies में, सीधी रेखा (line of sight) में यात्रा करती है और पृथ्वी की वक्रता के कारण एक निश्चित दूरी के बाद रुक (blocked) जाती है; इसलिए range = √(2Rh_T) + √(2Rh_R) (जहाँ R पृथ्वी की radius और h_T, h_R antenna की ऊँचाइयाँ हैं) से निर्धारित होती है, अर्थात ऊँचाई बढ़ाने से range बढ़ती है। Frequency (विकल्प A, गलत) प्रत्यक्ष रूप से range को इस सूत्र में निर्धारित नहीं करती। Modulation index (विकल्प C, गलत) signal की quality से संबंधित है, propagation range से नहीं। बैटरी क्षमता (विकल्प D, गलत) receiver की operational अवधि से संबंधित है, propagation range से नहीं।"
+    },
+    {
+      "id": "phy_communication_systems_q14",
+      "question": "यदि किसी transmitting antenna की ऊँचाई 100 मीटर है और पृथ्वी की radius R = 6400 किमी मानें, तो केवल transmitting antenna के कारण अनुमानित line-of-sight range (d = √(2Rh)) क्या होगी? (लगभग गणना करें)",
+      "options": ["लगभग 3.6 किमी", "लगभग 35.8 किमी", "लगभग 100 किमी", "लगभग 358 किमी"],
+      "correctIndex": 1,
+      "explanation": "d = √(2Rh) = √(2 × 6400×10³ m × 100 m) = √(1.28 × 10⁹ m²) ≈ 35777 m ≈ 35.8 किमी। विकल्प A (3.6 किमी) गलती से 2Rh के बजाय केवल h से related कोई गलत computation है। विकल्प C (100 किमी) antenna की ऊँचाई को ही range मान लेने की भूल है, इकाई का दुरुपयोग। विकल्प D (358 किमी) गलती से एक दशमलव स्थान (factor of 10) की गणना-त्रुटि से आता है।"
+    },
+    {
+      "id": "phy_communication_systems_q15",
+      "question": "निम्नलिखित में से कौन सा एक 'noise' का उदाहरण नहीं है, जो communication system में signal की गुणवत्ता को प्रभावित करता है?",
+      "options": ["Thermal noise (resistor में random electron motion से)", "Atmospheric/sferic noise (lightning जैसी प्राकृतिक घटनाओं से)", "Original message signal जो transmitter द्वारा जानबूझकर भेजा गया है", "Man-made noise (electrical equipment से interference)"],
+      "correctIndex": 2,
+      "explanation": "Original message signal वह उपयोगी सूचना है जिसे transmitter जानबूझकर भेजता है, यह noise की श्रेणी में नहीं आता — noise वह अवांछित (unwanted) random disturbance है जो signal में जोड़ी जाती है और information को विकृत करती है। Thermal noise (विकल्प A), atmospheric noise (विकल्प B), और man-made noise (विकल्प D) — ये तीनों वास्तविक, मान्य noise के उदाहरण हैं जो सभी communication systems में उपस्थित रहते हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q16",
+      "question": "AM broadcasting में एक carrier की frequency 1000 kHz है और modulating frequency 5 kHz है। Upper aur lower sideband frequencies क्रमशः क्या होंगी?",
+      "options": ["995 kHz तथा 1005 kHz", "1005 kHz तथा 995 kHz", "1000 kHz तथा 1000 kHz", "5000 kHz तथा 995 kHz"],
+      "correctIndex": 1,
+      "explanation": "Upper sideband = fc + fm = 1000 + 5 = 1005 kHz, Lower sideband = fc − fm = 1000 − 5 = 995 kHz। इसलिए सही उत्तर 1005 kHz (upper) तथा 995 kHz (lower) है — क्रम महत्वपूर्ण है, विकल्प B में यह सही क्रम में है जबकि विकल्प A में क्रम उलटा (lower पहले, upper बाद में लिखा) है इसलिए वह भ्रामक रूप से गलत है यदि प्रश्न specifically 'upper तथा lower' क्रम में पूछे। विकल्प C (1000, 1000) गलत है क्योंकि sidebands carrier से भिन्न होती हैं। विकल्प D में 5000 kHz गणितीय रूप से असंबद्ध मान है।"
+    },
+    {
+      "id": "phy_communication_systems_q17",
+      "question": "एक ideal communication channel में 'attenuation' किसे कहा जाता है?",
+      "options": ["Signal की frequency में वृद्धि", "Transmission के दौरान signal की शक्ति (power) या amplitude में क्रमिक कमी", "Signal में नई information जोड़ना", "Signal के modulation index का बढ़ना"],
+      "correctIndex": 1,
+      "explanation": "Attenuation वह घटना है जिसमें signal channel से गुजरते समय दूरी के साथ अपनी शक्ति/amplitude खो देता है, मुख्यतः channel के resistance/scattering/absorption के कारण; इसे दूर करने के लिए repeaters/amplifiers का उपयोग किया जाता है। Frequency में वृद्धि (विकल्प A, गलत) attenuation से असंबंधित है। नई information जोड़ना (विकल्प C, गलत) modulation/multiplexing से संबंधित है, attenuation नहीं। Modulation index बढ़ना (विकल्प D, गलत) transmitter-side की एक सेटिंग है, channel में होने वाली शक्ति-क्षति नहीं।"
+    },
+    {
+      "id": "phy_communication_systems_q18",
+      "question": "Digital communication की तुलना में analog communication की एक प्रमुख सीमा (limitation) क्या है?",
+      "options": ["Analog signal noise के प्रति अधिक संवेदनशील (susceptible) होता है और accumulated noise को आसानी से हटाना कठिन होता है", "Analog signal हमेशा digital से तेज़ transmit होता है", "Analog communication में कोई bandwidth आवश्यकता नहीं होती", "Analog signal कभी attenuate नहीं होता"],
+      "correctIndex": 0,
+      "explanation": "Analog signals में noise को signal से अलग करना कठिन होता है क्योंकि दोनों continuous रूप में मिश्रित हो जाते हैं, जिससे repeated amplification पर noise भी बढ़ता जाता है (जबकि digital signals में regeneration द्वारा noise को प्रभावी ढंग से हटाया जा सकता है) — यही digital communication की popularity का एक प्रमुख कारण है। विकल्प B, C और D सभी तथ्यात्मक रूप से गलत सामान्यीकरण हैं जो actual physics के विरुद्ध हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q19",
+      "question": "एक communication system में 'repeater' का मुख्य कार्य क्या है?",
+      "options": ["Message signal को स्थायी रूप से delete करना", "Attenuated signal को receive कर, उसे amplify तथा retransmit करना ताकि लंबी दूरी तक transmission संभव हो", "केवल carrier frequency को बदलना", "Noise को signal में जोड़ना"],
+      "correctIndex": 1,
+      "explanation": "Repeater लंबी दूरी के communication links (जैसे microwave या optical fibre links) में एक निश्चित अंतराल पर लगाया जाता है, जो कमजोर हो चुके (attenuated) signal को receive करके उसे amplify करता है और आगे retransmit करता है, जिससे overall transmission की range बढ़ जाती है। Delete करना (विकल्प A, गलत) repeater का कार्य नहीं। केवल frequency बदलना (विकल्प C, गलत) एक frequency-translator/mixer का कार्य हो सकता है, repeater का मुख्य कार्य नहीं। Noise जोड़ना (विकल्प D, गलत) एक अवांछित side-effect हो सकता है, यह repeater का उद्देश्य कदापि नहीं है।"
+    },
+    {
+      "id": "phy_communication_systems_q20",
+      "question": "यदि एक television broadcast signal का video bandwidth लगभग 4.2 MHz हो और साथ ही audio व sync signals के लिए अतिरिक्त बैंड चाहिए, तो television channel इतनी अधिक bandwidth (जैसे लगभग 6-8 MHz) क्यों माँगता है?",
+      "options": ["क्योंकि video signal के अलावा audio signal, colour information तथा synchronization signals को भी साथ में accommodate करना होता है", "क्योंकि television सिग्नल्स कभी attenuate नहीं होते", "क्योंकि television receivers को अधिक बैटरी चाहिए", "क्योंकि television transmission में कोई carrier wave उपयोग नहीं होता"],
+      "correctIndex": 0,
+      "explanation": "TV channel bandwidth में केवल video ही नहीं बल्कि audio signal, colour (chrominance) information और synchronization pulses भी शामिल करने होते हैं, तथा AM/VSB (vestigial sideband) जैसी modulation techniques के कारण अतिरिक्त guard bands भी चाहिए होते हैं, इसलिए कुल आवंटित bandwidth video bandwidth से अधिक (जैसे 6-8 MHz) होती है। विकल्प B, C और D सभी भौतिक रूप से गलत/असंबद्ध कथन हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q21",
+      "question": "'Multiplexing' communication systems में किस उद्देश्य के लिए उपयोग की जाती है?",
+      "options": ["एक ही channel/माध्यम पर एक साथ कई signals को एक-दूसरे में हस्तक्षेप (interference) किए बिना transmit करने के लिए", "केवल signal की noise बढ़ाने के लिए", "केवल एक signal को कई बार समान रूप से दोहराने के लिए (repetition)", "केवल signal की frequency को शून्य करने के लिए"],
+      "correctIndex": 0,
+      "explanation": "Multiplexing (जैसे Frequency Division Multiplexing या Time Division Multiplexing) एक तकनीक है जिसके द्वारा एक ही transmission माध्यम/channel पर कई अलग-अलग signals को बिना परस्पर हस्तक्षेप के एक साथ भेजा जाता है, जिससे channel का कुशल उपयोग (efficient utilization) होता है। Noise बढ़ाना (विकल्प B, गलत), केवल repetition (विकल्प C, गलत), और frequency शून्य करना (विकल्प D, गलत) — ये सभी multiplexing के वास्तविक उद्देश्य से असंबद्ध और गलत कथन हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q22",
+      "question": "AM की तुलना में Frequency Modulation (FM) का एक प्रमुख लाभ क्या है, यद्यपि यह इस syllabus में विस्तार से शामिल नहीं है, केवल comparative अवधारणा के रूप में?",
+      "options": ["FM signal में amplitude बदलने के कारण होने वाला noise का प्रभाव तुलनात्मक रूप से कम होता है, क्योंकि information frequency-variation में encoded होती है", "FM को कोई bandwidth नहीं चाहिए", "FM हमेशा AM से कम दूरी तक transmit होती है", "FM में कोई carrier wave उपयोग नहीं होता"],
+      "correctIndex": 0,
+      "explanation": "FM में information carrier की frequency के परिवर्तन में encoded होती है, न कि amplitude में; क्योंकि अधिकांश noise amplitude को प्रभावित करता है (frequency को कम), FM receiver amplitude-आधारित noise को effectively ignore कर सकते हैं (limiter circuits द्वारा), इस कारण FM का noise-प्रतिरोध AM से बेहतर माना जाता है। विकल्प B, C और D सभी तथ्यात्मक रूप से असत्य कथन हैं जो FM की वास्तविक प्रकृति के विरुद्ध हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q23",
+      "question": "एक communication system के 'receiver' खंड का प्राथमिक कार्य क्या है?",
+      "options": ["केवल नया message उत्पन्न करना", "Transmitted तथा channel से प्राप्त signal से मूल information को पुनः प्राप्त (recover) करना, जिसमें demodulation शामिल है", "Signal को हमेशा एक जैसा बनाए रखना बिना किसी processing के", "केवल transmission power बढ़ाना"],
+      "correctIndex": 1,
+      "explanation": "Receiver का प्राथमिक कार्य channel से प्राप्त (और आमतौर पर attenuated तथा noise-युक्त) signal को process करके, demodulation के माध्यम से मूल message signal को पुनः प्राप्त करना है, और फिर उसे उपयुक्त output device (जैसे speaker) तक पहुँचाना है। नया message उत्पन्न करना (विकल्प A, गलत) transmitter/source का कार्य है। बिना processing के signal बनाए रखना (विकल्प C, गलत) receiver के वास्तविक कार्य के विरुद्ध है। Transmission power बढ़ाना (विकल्प D, गलत) transmitter-side का कार्य है, receiver का नहीं।"
+    },
+    {
+      "id": "phy_communication_systems_q24",
+      "question": "यदि एक satellite आधारित communication link में uplink तथा downlink दोनों अलग-अलग frequencies पर काम करते हैं, तो इसका मुख्य कारण क्या है?",
+      "options": ["ताकि transmitted और received signals परस्पर हस्तक्षेप (interference) न करें, विशेष रूप से जब transponder एक साथ receive तथा retransmit करता है", "क्योंकि satellite में केवल एक ही frequency उपयोग करने की तकनीकी सीमा है", "क्योंकि पृथ्वी और satellite के बीच कोई electromagnetic wave यात्रा नहीं कर सकती", "क्योंकि frequency का कोई महत्व नहीं होता संचार में"],
+      "correctIndex": 0,
+      "explanation": "Satellite transponder एक साथ ground station से signal receive करता है (uplink) और उसे amplify करके पृथ्वी पर वापस भेजता है (downlink); यदि दोनों link एक ही frequency पर होते तो शक्तिशाली transmitted signal कमज़ोर incoming signal में feedback/interference उत्पन्न कर देता, इसलिए अलग-अलग frequencies का उपयोग किया जाता है (frequency translation)। विकल्प B, C और D सभी तथ्यात्मक रूप से गलत कथन हैं।"
+    },
+    {
+      "id": "phy_communication_systems_q25",
+      "question": "निम्नलिखित में से कौन सा कथन 'transducer' के विषय में सही है?",
+      "options": ["Transducer केवल digital signals को analog में बदलता है", "Transducer एक ऊर्जा-रूप (जैसे यांत्रिक, ध्वनि, प्रकाश) को दूसरे ऊर्जा-रूप (सामान्यतः electrical signal) में परिवर्तित करने वाला उपकरण है", "Transducer केवल signal की frequency बढ़ाता है", "Transducer communication system में कोई भूमिका नहीं निभाता"],
+      "correctIndex": 1,
+      "explanation": "Transducer एक general शब्द है जो किसी एक प्रकार की ऊर्जा (जैसे ध्वनि-ऊर्जा माइक्रोफोन में, या प्रकाश-ऊर्जा photodiode में) को दूसरे रूप (सामान्यतः electrical signal) में बदलता है, ताकि उस information को electronically process/transmit किया जा सके; यह communication system के source-end (जैसे microphone) और receiver-end (जैसे speaker) दोनों पर उपयोग होता है। विकल्प A, C और D सभी transducer की सामान्य तथा व्यापक परिभाषा को गलत तरीके से सीमित/गलत बताते हैं।"
+    }
+  ]
+}

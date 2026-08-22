@@ -1,0 +1,183 @@
+{
+  "unit": "physics_u7",
+  "unitName": "Electric Circuit",
+  "topic": "rc_lr_circuits",
+  "topicName": "RC and LR Circuits",
+  "questions": [
+    {
+      "id": "phy_rc_lr_circuits_q1",
+      "question": "एक RC circuit में एक uncharged capacitor (C = 2 μF) को एक battery (EMF = 12 V) के साथ series में एक resistor (R = 5 kΩ) से जोड़ा जाता है। इस circuit का time constant क्या होगा?",
+      "options": ["10 ms", "6 ms", "2.4 ms", "24 ms"],
+      "correctIndex": 0,
+      "explanation": "RC circuit का time constant τ = RC होता है। τ = (5×10^3 Ω) × (2×10^-6 F) = 10×10^-3 s = 10 ms। इसलिए option A सही है। Option B और C गलत गुणन से आते हैं (जैसे R और C को गलत तरीके से divide करना), जबकि option D में factor of 10 की गलती है (dashक R को 5×10^4 मानकर)।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q2",
+      "question": "एक LR circuit में inductor (L = 4 H) को resistor (R = 2 Ω) के साथ series में जोड़ा गया है। इस circuit की time constant होगी:",
+      "options": ["4 s", "8 s", "2 s", "0.5 s"],
+      "correctIndex": 2,
+      "explanation": "LR circuit का time constant τ = L/R होता है। τ = 4 H / 2 Ω = 2 s। इसलिए option C सही है। Option A में L को ही समझ लिया गया, option B में L और R को गलती से multiply कर दिया गया, तथा option D में R/L (यानी उल्टा ratio) ले लिया गया।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q3",
+      "question": "RC circuit में capacitor के charging के दौरान, समय t पर charge q(t) का सही expression क्या है, यदि अंतिम charge q0 = CV है?",
+      "options": ["q(t) = q0 (1 - e^(-t/RC))", "q(t) = q0 e^(-t/RC)", "q(t) = q0 (1 + e^(-t/RC))", "q(t) = q0 t/RC"],
+      "correctIndex": 0,
+      "explanation": "Charging के दौरान capacitor पर charge exponentially बढ़ता है और steady-state में q0 तक पहुँचता है, इसलिए सही formula q(t) = q0(1 - e^(-t/RC)) है। Option B discharging equation है (charge exponentially घटता है), option C में charge q0 से अधिक हो जाएगा जो असंभव है, और option D एक linear approximation है जो केवल बहुत छोटे t के लिए valid है, general solution नहीं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q4",
+      "question": "एक capacitor को battery से disconnect करने के बाद एक resistor के माध्यम से discharge होने दिया जाता है। यदि initial charge q0 है और time constant τ = 4 s है, तो 8 seconds बाद बचा हुआ charge (q0 के सापेक्ष) लगभग कितना होगा?",
+      "options": ["37% of q0", "13.5% of q0", "50% of q0", "63% of q0"],
+      "correctIndex": 1,
+      "explanation": "Discharging equation q = q0 e^(-t/τ) है। यहाँ t/τ = 8/4 = 2, इसलिए q = q0 e^(-2) ≈ q0 × 0.135, यानी लगभग 13.5% of q0। Option A उस स्थिति का उत्तर है जब t = τ (एक time constant), option C आधा जीवन (half-life) जैसा गलत अनुमान है, और option D charge के growth के 63% (1 - e^-1) से confuse किया गया है, discharge में नहीं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q5",
+      "question": "LR circuit में current growth के दौरान, समय t पर current i(t) = i0(1 - e^(-t/τ)) है जहाँ i0 = E/R है। एक समय पर जब t = τ हो, current, i0 के कितने प्रतिशत तक पहुँच जाता है?",
+      "options": ["50%", "63.2%", "36.8%", "100%"],
+      "correctIndex": 1,
+      "explanation": "t = τ पर i = i0(1 - e^(-1)) = i0(1 - 0.368) = 0.632 i0, यानी 63.2%। यह standard result है कि एक time constant में growth curve अपने अंतिम मान का लगभग 63% तक पहुँचता है। Option A अनुमानित आधा मान है (गलत), option C decay curve का fraction है (1 - 0.632 का पूरक, current के decay में उपयोगी लेकिन यहाँ नहीं), और option D तभी होगा जब t अनंत हो।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q6",
+      "question": "एक RC circuit में R = 10 kΩ और C = 100 μF है। Capacitor को लगभग पूरी तरह charge होने में (99% तक) लगभग कितना समय लगेगा (5τ के नियम अनुसार)?",
+      "options": ["5 s", "0.5 s", "1 s", "50 s"],
+      "correctIndex": 0,
+      "explanation": "τ = RC = (10×10^3) × (100×10^-6) = 1 s। Practical rule अनुसार capacitor लगभग 5τ समय में 99% charge हो जाता है (e^-5 ≈ 0.0067)। इसलिए समय = 5 × 1 s = 5 s। Option B में τ की calculation में factor-of-10 की गलती है, option C केवल एक τ है (जो 63% charging देता है, 99% नहीं), और option D में R और C की units में गलती की गई है।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q7",
+      "question": "LR circuit में जब steady state आ जाता है, तो inductor के across voltage और current के संबंध में सही statement कौन सा है?",
+      "options": ["Inductor के across voltage शून्य हो जाता है और current अधिकतम स्थिर मान E/R पर पहुँच जाता है", "Inductor के across voltage E के बराबर रहता है और current शून्य होता है", "Current और voltage दोनों शून्य हो जाते हैं", "Current समय के साथ oscillate करता रहता है"],
+      "correctIndex": 0,
+      "explanation": "Steady state में di/dt = 0 हो जाता है, इसलिए inductor के across voltage (= L di/dt) शून्य हो जाता है और सम्पूर्ण EMF resistor पर drop होता है, जिससे current अपने अधिकतम स्थिर मान i0 = E/R तक पहुँच जाता है। Option B initial instant (t=0) की स्थिति है, option C DC circuit में कभी नहीं होता, और option D केवल LC circuit में होता है, LR circuit में नहीं (कोई oscillation नहीं होता क्योंकि R के कारण energy dissipate होती है)।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q8",
+      "question": "एक RC discharging circuit में, capacitor का voltage आधा (V0/2) होने में लगने वाला समय (half-life) किस expression से दिया जाता है?",
+      "options": ["t½ = RC ln2", "t½ = RC", "t½ = RC/ln2", "t½ = 2RC"],
+      "correctIndex": 0,
+      "explanation": "V = V0 e^(-t/RC), आधा होने पर V0/2 = V0 e^(-t/RC), इसलिए 1/2 = e^(-t/RC), दोनों तरफ ln लेने पर -ln2 = -t/RC, अतः t½ = RC ln2 (यह exponential decay के लिए standard half-life formula है, जैसे radioactive decay में)। Option B एक time constant है, जो half-life नहीं, option C में ln2 उल्टा divide किया गया है, तथा option D एक arbitrary गलत गुणा है।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q9",
+      "question": "किसी LR circuit को dimensional analysis से देखें तो L/R की units क्या होती हैं और वह किस quantity के बराबर होती हैं?",
+      "options": ["Second, यानी समय (time) के बराबर", "Ohm, यानी resistance के बराबर", "Henry, यानी inductance के बराबर", "Farad, यानी capacitance के बराबर"],
+      "correctIndex": 0,
+      "explanation": "Inductance L की unit Henry (V·s/A) है और resistance R की unit Ohm (V/A) है, तो L/R = (V·s/A)/(V/A) = second। यही कारण है कि L/R को time constant कहा जाता है और यह हमेशा समय की dimension में होता है। Options B, C, D सभी गलत dimensions दर्शाते हैं जो सीधे L और R की individual units से confuse होकर आते हैं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q10",
+      "question": "एक RC circuit में R = 2 MΩ और C = 5 μF है। यदि इस circuit को EMF = 10 V की battery से जोड़ा जाए, तो charging शुरू होने के तुरंत बाद (t=0+) initial current क्या होगा?",
+      "options": ["5 μA", "2 μA", "10 μA", "0 A"],
+      "correctIndex": 0,
+      "explanation": "t=0 पर capacitor uncharged होता है इसलिए उसके across कोई voltage drop नहीं होता, सम्पूर्ण EMF resistor पर drop होता है। i0 = E/R = 10 V / (2×10^6 Ω) = 5×10^-6 A = 5 μA। Option B और C में R की गलत value का उपयोग हुआ है, तथा option D discharging के अंतिम स्थिति (steady state, जब capacitor पूरी तरह charge हो जाता है) के लिए सही होता, charging की शुरुआत के लिए नहीं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q11",
+      "question": "एक LR circuit में battery हटाकर उसे केवल resistor के साथ short-circuit कर दिया जाए (current decay की स्थिति), तो current i(t) का सही expression कौन सा है, यदि प्रारंभिक current i0 है?",
+      "options": ["i(t) = i0 e^(-Rt/L)", "i(t) = i0 (1 - e^(-Rt/L))", "i(t) = i0 e^(Rt/L)", "i(t) = i0/2"],
+      "correctIndex": 0,
+      "explanation": "Battery हटाने पर inductor अपनी stored energy के कारण current बनाए रखने की कोशिश करता है, परंतु resistor के कारण यह exponentially decay करता है: i(t) = i0 e^(-t/τ) = i0 e^(-Rt/L)। Option B growth equation है (battery जुड़ा होने पर), option C में exponent का चिन्ह गलत है जिससे current समय के साथ अनंत हो जाएगा (असंभव), और option D एक arbitrary constant value है जो समय पर निर्भर ही नहीं करती।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q12",
+      "question": "किसी RC circuit में capacitor को charge करते समय ऊर्जा का हिसाब लगाएँ: battery द्वारा दी गई कुल ऊर्जा में से capacitor में संचित (stored) ऊर्जा का अंश कितना होता है?",
+      "options": ["50%, बाकी 50% resistor में ऊष्मा के रूप में नष्ट होती है", "100%, कोई ऊर्जा नष्ट नहीं होती", "0%, सारी ऊर्जा resistor में नष्ट होती है", "75%, बाकी 25% resistor में नष्ट होती है"],
+      "correctIndex": 0,
+      "explanation": "यह एक classic result है: battery द्वारा दी गई total energy = QV (जहाँ Q अंतिम charge है), जबकि capacitor में stored energy = (1/2)QV होती है। शेष (1/2)QV हमेशा resistor में heat के रूप में नष्ट होती है, चाहे R का मान कुछ भी हो। इसलिए ठीक 50% ऊर्जा capacitor में जाती है। Options B, C, D गलत अनुपात हैं जो इस independent-of-R result को गलत समझने से आते हैं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q13",
+      "question": "एक LR circuit में जब switch बंद किया जाता है (t=0), तो current तुरंत शून्य से शुरू होता है, जबकि RC circuit में capacitor uncharged हो तो voltage तुरंत शून्य से शुरू होता है। इस समानता का मूल कारण क्या है?",
+      "options": ["Inductor current में तुरंत परिवर्तन का विरोध करता है, जबकि capacitor voltage में तुरंत परिवर्तन का विरोध करता है", "दोनों ही तुरंत अपनी अंतिम अवस्था प्राप्त कर लेते हैं", "यह केवल एक coincidence है, कोई भौतिक कारण नहीं", "Inductor और capacitor दोनों resistance की तरह व्यवहार करते हैं"],
+      "correctIndex": 0,
+      "explanation": "Inductor में V = L(di/dt) होने के कारण current में sudden jump अनंत voltage की मांग करेगा, जो असंभव है, इसलिए current continuous रहता है (शुरुआत में वही मान रहता है जो पहले था, यहाँ शून्य)। इसी तरह capacitor में i = C(dV/dt) के कारण voltage में sudden jump अनंत current मांगेगा, इसलिए voltage continuous रहता है। यह एक गहरा भौतिक सिद्धांत है, coincidence नहीं (option C गलत), न ही ये तुरंत अंतिम अवस्था लेते हैं (option B गलत, वह तो बहुत समय बाद होता है), और न ही ये resistance जैसा व्यवहार करते हैं (option D गलत)।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q14",
+      "question": "एक capacitor C = 4 μF को R = 25 Ω के साथ series में जोड़कर 20 V की battery से charge किया जाता है। Steady state में capacitor पर संचित ऊर्जा कितनी होगी?",
+      "options": ["0.8 mJ", "1.6 mJ", "0.4 mJ", "8 mJ"],
+      "correctIndex": 0,
+      "explanation": "Steady state में capacitor पूरी तरह charge हो जाता है और उसके across voltage battery के EMF के बराबर हो जाता है (क्योंकि कोई current नहीं बहता, R में कोई drop नहीं)। ऊर्जा U = (1/2)CV² = (1/2)(4×10^-6)(20)² = (1/2)(4×10^-6)(400) = 800×10^-6 J = 0.8 mJ। Option B में factor 2 की गलती है, option C में V² को गलत calculate किया गया, और option D में units की गलती (μF को गलत power से multiply करना) है।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q15",
+      "question": "एक LR circuit में inductor L = 0.5 H में संचित magnetic energy की गणना करें जब उसमें i0 = 4 A की steady current बह रही हो।",
+      "options": ["4 J", "2 J", "8 J", "1 J"],
+      "correctIndex": 0,
+      "explanation": "Inductor में संचित ऊर्जा U = (1/2)Li² = (1/2)(0.5)(4)² = (1/2)(0.5)(16) = 4 J। Option B में factor 2 की गलती है, option C में (1/2) factor को भूल दिया गया, तथा option D में i² के स्थान पर i को ले लिया गया।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q16",
+      "question": "दो अलग RC circuits में समान R है, परंतु पहले में C1 = 2 μF और दूसरे में C2 = 8 μF है। किस circuit में capacitor जल्दी charge (कम समय में) होगा और क्यों?",
+      "options": ["पहला circuit (C1), क्योंकि उसका time constant τ1 = RC1 छोटा है", "दूसरा circuit (C2), क्योंकि उसकी capacitance ज़्यादा है इसलिए वह तेज़ी से चार्ज लेता है", "दोनों circuits में समान समय लगेगा क्योंकि R समान है", "यह निर्धारित करना संभव नहीं है"],
+      "correctIndex": 0,
+      "explanation": "Time constant τ = RC सीधे capacitance के अनुक्रमानुपाती है। समान R के लिए छोटा C, छोटा τ देगा, इसलिए charging प्रक्रिया तेज़ (कम समय में) पूरी होगी। यहाँ τ1 = R×2μF जो τ2 = R×8μF से चार गुना छोटा है। Option B एक common misconception है — अधिक capacitance वाला capacitor वास्तव में charge होने में अधिक समय लेता है क्योंकि उसे अधिक चार्ज इकट्ठा करना पड़ता है। Option C और D सीधे τ = RC के relation को नज़रअंदाज़ करते हैं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q17",
+      "question": "एक RC circuit को AC स्रोत के बजाय एक step DC voltage से चलाया जाता है और observe किया जाता है कि capacitor charge होने के बाद circuit में current शून्य हो जाता है। इसका भौतिक कारण क्या है?",
+      "options": ["Steady state में capacitor के across voltage battery के EMF के बराबर हो जाता है, जिससे net driving voltage शून्य हो जाता है", "Resistor की resistance समय के साथ अनंत हो जाती है", "Capacitor के plates टूट जाते हैं (short-circuit)", "Battery की EMF समय के साथ शून्य हो जाती है"],
+      "correctIndex": 0,
+      "explanation": "जैसे-जैसे capacitor charge होता है, उसका voltage बढ़ता है और E के बराबर होने पर KVL अनुसार net driving voltage (E - Vc) शून्य हो जाता है, इसलिए current भी शून्य हो जाता है (i = (E-Vc)/R)। Option B और D भौतिक रूप से गलत हैं (resistance और EMF स्थिर रहते हैं), और option C पूरी तरह गलत भौतिक धारणा है — capacitor के plates टूटते नहीं हैं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q18",
+      "question": "एक RC circuit में R = 1 kΩ, C = 1000 μF है। Discharging के दौरान current i(t) = i0 e^(-t/τ) के according t = 2τ पर current, प्रारंभिक current i0 का कितना प्रतिशत होगा (लगभग)?",
+      "options": ["13.5%", "36.8%", "50%", "86.5%"],
+      "correctIndex": 0,
+      "explanation": "t = 2τ पर i = i0 e^(-2) ≈ i0 × 0.135 = 13.5% of i0। यह e^(-2) ≈ 0.135 के standard value से आता है। Option B, e^(-1) ≈ 0.368 यानी t=τ पर मिलने वाला मान है, गलत समय-बिंदु के लिए। Option C एक अनुमानित गलत मान है, और option D, 1 - 0.135 = 0.865 है जो remaining fraction को उल्टा समझने से आता है।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q19",
+      "question": "Two identical inductors (each L) को एक resistor R के साथ series में जोड़कर एक LR circuit बनाया जाता है। संयुक्त (combined) time constant कितना होगा, यदि दोनों inductors series में हैं?",
+      "options": ["2L/R", "L/R", "L/2R", "4L/R"],
+      "correctIndex": 0,
+      "explanation": "Series में inductance जुड़ता है: L_total = L + L = 2L। इसलिए नया time constant τ = L_total/R = 2L/R। Option B मूल एक inductor वाला time constant है (गलत, क्योंकि यहाँ दो हैं), option C में inductance को गलती से आधा कर दिया गया, और option D में factor की गलत गणना है (शायद R को आधा मानकर)।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q20",
+      "question": "एक RC circuit में battery के साथ एक switch है जिसे t=0 पर बंद किया जाता है। यदि circuit में R = 100 Ω, C = 10 μF, तथा EMF = 5 V है, तो t = τ (एक time constant) पर capacitor का voltage लगभग कितना होगा?",
+      "options": ["3.16 V", "5 V", "1.84 V", "2.5 V"],
+      "correctIndex": 0,
+      "explanation": "Charging equation V(t) = V0(1 - e^(-t/τ)). t=τ पर V = V0(1 - e^-1) = 5(1 - 0.368) = 5 × 0.632 = 3.16 V। Option B अंतिम (steady state) voltage है, समय τ पर नहीं। Option C में (1-0.632)=0.368 का उपयोग हो गया जो actually residual fraction है ना कि charged fraction का, और option D एक arbitrary आधा मान है।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q21",
+      "question": "LR circuit में यदि प्रारंभिक current i0 है और switch खोलकर battery हटाई जाती है (केवल R-L loop बचता है), तो current आधा (i0/2) होने में लगने वाला समय (half-life) t½ किस formula से मिलेगा?",
+      "options": ["t½ = (L/R) ln2", "t½ = (R/L) ln2", "t½ = (L/R)/ln2", "t½ = L/R"],
+      "correctIndex": 0,
+      "explanation": "i = i0 e^(-t/τ), जहाँ τ = L/R। i0/2 = i0 e^(-t/τ) से 1/2 = e^(-t/τ), दोनों तरफ ln लेने पर t½ = τ ln2 = (L/R) ln2। यह exactly RC decay के half-life formula के समान logic है। Option B में τ के स्थान पर उल्टा R/L लिया गया, option C में ln2 उल्टा divide किया गया, और option D केवल एक time constant है, half-life नहीं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q22",
+      "question": "एक व्यावहारिक (practical) RC filter circuit में समय के साथ capacitor का voltage मापा गया और पाया गया कि t = 3τ पर voltage लगभग अंतिम मान का कितना प्रतिशत हो जाता है?",
+      "options": ["95%", "63%", "50%", "99.9%"],
+      "correctIndex": 0,
+      "explanation": "t=3τ पर fraction charged = 1 - e^(-3) = 1 - 0.0498 ≈ 0.95, यानी लगभग 95%। यह एक commonly used approximation है (\"three time constants ≈ 95% complete\")। Option B, t=τ पर मिलने वाला मान है, option C एक गलत अनुमान है, और option D, t=5τ (99.3%) के बहुत करीब है परंतु t=3τ के लिए नहीं।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q23",
+      "question": "किसी LR circuit को analyze करते समय, KVL (Kirchhoff's Voltage Law) apply करने पर मिलने वाला differential equation क्या है, यदि circuit में EMF E, resistance R और inductance L series में हो?",
+      "options": ["E = iR + L(di/dt)", "E = iR - L(di/dt)", "E = i²R + L(di/dt)", "E = iR + L(dq/dt)"],
+      "correctIndex": 0,
+      "explanation": "KVL से battery का EMF, resistor पर voltage drop (iR) और inductor पर back-EMF विरोधी drop (L di/dt) के योग के बराबर होता है: E = iR + L(di/dt)। यह standard first-order linear differential equation है जिसे हल करने पर growth/decay equations मिलते हैं। Option B में गलत sign है (भौतिक रूप से inductor drop को घटाना गलत है क्योंकि दोनों drops योग में होते हैं), option C में गलत power (i² power dissipation का सूत्र है, voltage drop नहीं), और option D में di/dt के स्थान पर dq/dt (जो गलत है क्योंकि current ही dq/dt है, di/dt अलग है)।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q24",
+      "question": "एक student का दावा है कि RC circuit में capacitor कभी भी 100% charge नहीं होता (mathematically), बल्कि केवल asymptotically अंतिम मान के करीब पहुँचता है। यह statement भौतिक रूप से सही है या गलत?",
+      "options": ["सही है — exponential function mathematically कभी शून्य (या अंतिम मान) तक नहीं पहुँचता, परंतु व्यावहारिक रूप से बहुत कम समय में लगभग बराबर हो जाता है", "गलत है — capacitor exactly 5τ समय में पूरी तरह charge हो जाता है", "गलत है — capacitor किसी निश्चित समय पर अचानक पूरी तरह charge हो जाता है", "सही है, परंतु यह केवल तब होता है जब R बहुत बड़ा हो"],
+      "correctIndex": 0,
+      "explanation": "Mathematically, e^(-t/τ) कभी exactly शून्य नहीं होता चाहे t कितना भी बड़ा हो, इसलिए capacitor कभी exactly 100% charge नहीं होता — यह mathematical asymptote की तरह behave करता है। परंतु practically 5τ के बाद (99.3%) इसे 'fully charged' मान लिया जाता है क्योंकि अंतर measurement की accuracy से भी कम हो जाता है। Option B और C गलत हैं क्योंकि वे एक निश्चित 'पूरी तरह charge' समय बिंदु का दावा करते हैं जो mathematically असंभव है, और option D एक अनावश्यक (irrelevant) condition जोड़ता है — यह result किसी भी R के लिए सत्य है।"
+    },
+    {
+      "id": "phy_rc_lr_circuits_q25",
+      "question": "एक RC oscilloscope-testing circuit में R = 50 kΩ है। यदि आवश्यक time constant τ = 0.25 s चाहिए, तो capacitance C का मान क्या होना चाहिए?",
+      "options": ["5 μF", "0.5 μF", "50 μF", "12.5 μF"],
+      "correctIndex": 0,
+      "explanation": "τ = RC से C = τ/R = 0.25/(50×10^3) = 5×10^-6 F = 5 μF। Option B में factor-of-10 की गलती है, option C में R को गलत जगह divide किया गया, और option D में τ और R को direct गुणा करने की गलती (τ × R के स्थान पर τ/R) हुई है।"
+    }
+  ]
+}

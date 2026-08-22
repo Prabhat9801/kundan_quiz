@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u1",
+  "unitName": "Mechanics",
+  "topic": "analytical_high_speed_mechanics",
+  "topicName": "Analytical Mechanics and Special Relativity",
+  "questions": [
+    {
+      "id": "phy_analytical_high_speed_mechanics_q1",
+      "question": "Generalised coordinates (q) किसी mechanical system का वर्णन करने के लिए क्यों उपयोग की जाती हैं?",
+      "options": [
+        "ये सदैव Cartesian coordinates के समान होती हैं",
+        "ये केवल circular motion के लिए उपयोगी हैं",
+        "ये केवल समय पर निर्भर करती हैं, position पर नहीं",
+        "ये किसी system की स्वतंत्रता की कोटियों (degrees of freedom) को स्वतंत्र रूप से दर्शाती हैं, चाहे constraints कैसी भी हों"
+      ],
+      "correctIndex": 3,
+      "explanation": "Generalised coordinates system की स्वतंत्र degrees of freedom को दर्शाती हैं और constraints (जैसे किसी छड़ की कठोरता) को स्वाभाविक रूप से शामिल कर लेती हैं, जिससे complex systems को सरल तरीके से describe किया जा सकता है। ये Cartesian coordinates के समान होना आवश्यक नहीं (जैसे angle θ, r आदि हो सकते हैं), और केवल circular motion तक सीमित नहीं हैं।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q2",
+      "question": "Generalised velocities को किस प्रकार परिभाषित किया जाता है?",
+      "options": [
+        "q̇ = d²q/dt², अर्थात् द्वितीय अवकलज",
+        "q̇ = ∫q dt",
+        "q̇ = q का parिमाण",
+        "q̇ = dq/dt, अर्थात् generalised coordinate का समय के सापेक्ष अवकलज (time derivative)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Generalised velocity q̇ = dq/dt होती है — यह generalised coordinate q के समय के सापेक्ष प्रथम अवकलज (first time derivative) के बराबर होती है, जैसे linear velocity dx/dt होती है। द्वितीय अवकलज (b) acceleration देगा, समाकलन (c) या केवल परिमाण (d) से velocity प्राप्त नहीं होती।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q3",
+      "question": "Hamilton's Principle के अनुसार, किसी conservative system की actual path वह होती है जिसके लिए action integral S = ∫L dt (t1 से t2 तक) का क्या गुण होता है?",
+      "options": [
+        "S अधिकतम (maximum) होता है",
+        "S न्यूनतम (minimum) होता है",
+        "S का variation (δS) शून्य होता है (stationary)",
+        "S सदैव शून्य होता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hamilton's Principle कहता है कि actual path के लिए action S = ∫L dt का variation δS = 0 होता है — अर्थात S की एक stationary value होती है (जो अक्सर minimum होती है परंतु सामान्यतः केवल stationary कहना अधिक सही है, maximum भी हो सकता है विशेष स्थितियों में)। यह किसी भी fixed value (a, b, d) के बजाय एक variational condition है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q4",
+      "question": "Lagrangian (L) को किस प्रकार परिभाषित किया जाता है?",
+      "options": [
+        "L = T + V (kinetic energy + potential energy)",
+        "L = T - V (kinetic energy - potential energy)",
+        "L = V - T",
+        "L = T × V"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lagrangian L = T - V, जहाँ T कुल kinetic energy तथा V कुल potential energy है। यह total mechanical energy E = T + V (विकल्प a) से भिन्न राशि है। Lagrangian का यह परिभाषा Euler-Lagrange equations निकालने के लिए मूलभूत है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q5",
+      "question": "Euler-Lagrange equation का सामान्य रूप क्या है?",
+      "options": [
+        "d/dt(∂L/∂q) - ∂L/∂q̇ = 0",
+        "∂L/∂q̇ + ∂L/∂q = 0",
+        "d²L/dt² = 0",
+        "d/dt(∂L/∂q̇) - ∂L/∂q = 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Euler-Lagrange equation: d/dt(∂L/∂q̇) - ∂L/∂q = 0, जो Hamilton's Principle (δS=0) से calculus of variations का प्रयोग करके प्राप्त होता है। यह प्रत्येक generalised coordinate q के लिए एक equation of motion देता है। (b) में पद उलट दिए गए हैं, (c) व (d) मूल समीकरण से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q6",
+      "question": "एक साधारण pendulum (simple pendulum, length l, mass m) के लिए generalised coordinate θ (कोण) चुनने पर, इसकी Lagrangian L = (1/2)ml²θ̇² - mgl(1-cosθ) होती है। Euler-Lagrange equation लागू करने पर प्राप्त equation of motion क्या होगी?",
+      "options": [
+        "θ̈ + (g/l)sinθ = 0",
+        "θ̈ - (g/l)sinθ = 0",
+        "θ̈ + (g/l)cosθ = 0",
+        "θ̈ = g/l"
+      ],
+      "correctIndex": 0,
+      "explanation": "∂L/∂θ̇ = ml²θ̇ ⇒ d/dt(ml²θ̇) = ml²θ̈. तथा ∂L/∂θ = -mgl sinθ. Euler-Lagrange: ml²θ̈ - (-mgl sinθ) = 0 ⇒ ml²θ̈ + mgl sinθ = 0 ⇒ θ̈ + (g/l)sinθ = 0। यह standard pendulum equation है, जो small angle पर SHM equation θ̈ + (g/l)θ = 0 में सरल हो जाती है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q7",
+      "question": "Generalised momentum (p) को Lagrangian के संदर्भ में किस प्रकार परिभाषित किया जाता है?",
+      "options": [
+        "p = ∂L/∂q",
+        "p = L/q̇",
+        "p = mq̇",
+        "p = ∂L/∂q̇"
+      ],
+      "correctIndex": 3,
+      "explanation": "Generalised (conjugate) momentum p = ∂L/∂q̇ के रूप में परिभाषित होता है। Cartesian coordinates में सरल particle के लिए यह mv के बराबर हो जाता है, परंतु सामान्य curvilinear coordinates में यह mq̇ (d) के बराबर होना आवश्यक नहीं। (a) में गलत चर के सापेक्ष अवकलज लिया गया है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q8",
+      "question": "Hamiltonian (H) को Lagrangian से किस प्रकार प्राप्त किया जाता है (Legendre transformation द्वारा)?",
+      "options": [
+        "H = Σ(p q̇) + L",
+        "H = Σ(p q̇) - L",
+        "H = L - T",
+        "H = T + V + L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hamiltonian H = Σ(p_i q̇_i) - L, जो Lagrangian का Legendre transformation है। conservative holonomic systems के लिए यह H = T + V (total energy) के बराबर हो जाता है। (a) में चिन्ह की गलती है, (c) व (d) असंगत व्यंजक हैं।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q9",
+      "question": "Hamilton's equations of motion का सही युग्म (pair) क्या है?",
+      "options": [
+        "q̇ = -∂H/∂p, ṡp = ∂H/∂q",
+        "q̇ = ∂H/∂q, ṡp = ∂H/∂p",
+        "q̇ = ∂H/∂p, ṡp = -∂H/∂q",
+        "q̇ = ∂H/∂p, ṡp = ∂H/∂q"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hamilton's canonical equations: q̇ = ∂H/∂p तथा ṗ = -∂H/∂q। ये दो first-order differential equations, Lagrangian formulation के single second-order Euler-Lagrange equation के समतुल्य हैं। सही चिन्ह विन्यास केवल विकल्प (a) में है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q10",
+      "question": "Lagrangian formulation, Newtonian mechanics की तुलना में किस प्रकार से लाभदायक है?",
+      "options": [
+        "यह केवल gravity से संबंधित समस्याओं में उपयोगी है",
+        "यह केवल एक-आयामी (1D) motion के लिए काम करता है",
+        "यह constraint forces को स्पष्ट रूप से जाने बिना ही complex systems को हल करने की सुविधा देता है",
+        "यह केवल quantum mechanics में उपयोगी है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lagrangian mechanics scalar quantities (kinetic व potential energy) का उपयोग करती है और constraint forces (जैसे किसी छड़ की tension) को स्पष्ट रूप से जाने बिना ही generalised coordinates के माध्यम से complex, constrained systems को हल करने की शक्तिशाली विधि देती है — यह 3D व multi-body systems में विशेष रूप से लाभदायक है, केवल gravity, 1D, या quantum mechanics तक सीमित नहीं।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q11",
+      "question": "Special Theory of Relativity का पहला postulate (Einstein का) क्या कहता है?",
+      "options": [
+        "प्रकाश की चाल सभी inertial frames में समान होती है",
+        "भौतिकी के नियम सभी inertial frames of reference में समान (same) रूप में लागू होते हैं",
+        "समय (time) सभी frames में समान होता है",
+        "द्रव्यमान (mass) सभी frames में समान होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "पहला postulate (Principle of Relativity) कहता है कि भौतिकी के सभी नियम सभी inertial frames of reference में समान रूप से valid होते हैं — कोई भी inertial frame विशेष (preferred) नहीं है। प्रकाश की चाल की constancy (a) दूसरा postulate है। समय (c) व mass (d) की invariance को यह theory नकारती है, यह इसका परिणाम नहीं।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q12",
+      "question": "Special Theory of Relativity का दूसरा postulate क्या स्थापित करता है?",
+      "options": [
+        "प्रकाश की चाल source की गति पर निर्भर करती है",
+        "प्रकाश हमेशा माध्यम (medium) में यात्रा करता है",
+        "प्रकाश की चाल केवल vacuum में अनंत होती है",
+        "निर्वात (vacuum) में प्रकाश की चाल (c) सभी inertial observers के लिए समान होती है, स्रोत या observer की गति से independent"
+      ],
+      "correctIndex": 3,
+      "explanation": "दूसरा postulate: vacuum में प्रकाश की चाल c सभी inertial observers के लिए एक समान (constant) होती है, चाहे प्रकाश स्रोत या observer किसी भी वेग से गति कर रहे हों। यह classical (Galilean) velocity addition के विपरीत है और Lorentz Transformations की नींव है। (b), (c), (d) इस postulate के विरुद्ध हैं।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q13",
+      "question": "Lorentz Transformation समीकरण x' = γ(x - vt) में γ (gamma factor) का सूत्र क्या है?",
+      "options": [
+        "γ = √(1 - v²/c²)",
+        "γ = 1 - v²/c²",
+        "γ = v/c",
+        "γ = 1/√(1 - v²/c²)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lorentz factor γ = 1/√(1 - v²/c²), जो v << c पर γ ≈ 1 (classical limit) तथा v → c पर γ → ∞ हो जाता है। यह Lorentz Transformations, time dilation, length contraction तथा mass variation सभी में केंद्रीय भूमिका निभाता है। (b) इसका व्युत्क्रम (reciprocal) है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q14",
+      "question": "Lorentz Transformation के अनुसार समय (time) का रूपांतरण समीकरण t' = γ(t - vx/c²) किस बात को दर्शाता है?",
+      "options": [
+        "समय सभी frames में absolute (निरपेक्ष) होता है",
+        "समय भी स्थान (space) के साथ मिलकर सापेक्ष (relative) होता है और observer की गति पर निर्भर करता है",
+        "समय केवल प्रकाश की गति पर निर्भर करता है",
+        "समय का rate सभी frames में समान रहता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorentz time transformation दिखाता है कि t' न केवल t पर बल्कि position x पर भी निर्भर करता है, अर्थात् relativity में स्थान व समय अलग-अलग absolute राशियाँ नहीं रहतीं, बल्कि सापेक्ष (relative to observer's frame) होती हैं — यह Newtonian absolute time (a, d) की धारणा को अस्वीकार करता है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q15",
+      "question": "v << c (यानी वेग प्रकाश की चाल से बहुत कम) होने पर Lorentz Transformation किस रूप में बदल जाता है?",
+      "options": [
+        "यह Lorentz Transformation ही बना रहता है, कोई परिवर्तन नहीं",
+        "यह undefined हो जाता है",
+        "यह केवल time transformation में बदलता है",
+        "Galilean Transformation में"
+      ],
+      "correctIndex": 3,
+      "explanation": "जब v << c, तो γ ≈ 1 तथा vx/c² पद नगण्य (negligible) हो जाता है, इस कारण Lorentz equations x' = x - vt तथा t' = t में सरल हो जाते हैं, जो classical Galilean Transformation है। यह दर्शाता है कि relativity, low velocity पर classical mechanics से मेल खाती है (correspondence principle)।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q16",
+      "question": "Relativistic mass variation के सूत्र m = m0/√(1 - v²/c²) में m0 क्या दर्शाता है?",
+      "options": [
+        "वस्तु का rest mass (v=0 पर द्रव्यमान)",
+        "वस्तु का वेग v पर द्रव्यमान",
+        "वस्तु का maximum संभव द्रव्यमान",
+        "प्रकाश का द्रव्यमान"
+      ],
+      "correctIndex": 0,
+      "explanation": "m0, rest mass (या proper mass) है — यह वह द्रव्यमान है जो किसी observer द्वारा मापा जाता है जब वस्तु उस observer के सापेक्ष स्थिर (v=0) हो। जैसे-जैसे वस्तु का वेग v बढ़ता है, observed mass m = m0/√(1-v²/c²) के अनुसार बढ़ता जाता है, तथा v → c पर m → ∞ हो जाता है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q17",
+      "question": "एक कण जिसका rest mass m0 = 1 kg है, वह v = 0.6c वेग से गति कर रहा है। उसका relativistic mass क्या होगा?",
+      "options": [
+        "0.8 kg",
+        "1 kg",
+        "1.25 kg",
+        "1.5 kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "m = m0/√(1-v²/c²) = 1/√(1-0.36) = 1/√0.64 = 1/0.8 = 1.25 kg। यहाँ v²/c² = (0.6c)²/c² = 0.36। (a) √0.64 का मान है, mass नहीं; (b) rest mass ही रह गया, कोई परिवर्तन नहीं दिखाया; (d) गलत गणना।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q18",
+      "question": "Mass-energy equivalence का प्रसिद्ध Einstein समीकरण क्या है?",
+      "options": [
+        "E = mc",
+        "E = mc²",
+        "E = m²c",
+        "E = mc³"
+      ],
+      "correctIndex": 1,
+      "explanation": "Einstein का mass-energy equivalence समीकरण E = mc² है, जो दर्शाता है कि द्रव्यमान (mass) तथा ऊर्जा (energy) एक-दूसरे में रूपांतरित हो सकते हैं और मूलतः समान भौतिक राशि की दो अभिव्यक्तियाँ हैं। यह nuclear reactions (fission/fusion) में ऊर्जा उत्पादन का आधार है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q19",
+      "question": "यदि 1 gram (0.001 kg) द्रव्यमान पूर्णतः ऊर्जा में परिवर्तित हो जाए, तो उत्पन्न ऊर्जा लगभग कितनी होगी? (c = 3×10⁸ m/s लें)",
+      "options": [
+        "9 × 10¹³ J",
+        "3 × 10⁸ J",
+        "9 × 10⁵ J",
+        "9 × 10¹⁶ J"
+      ],
+      "correctIndex": 0,
+      "explanation": "E = mc² = 0.001 × (3×10⁸)² = 0.001 × 9×10¹⁶ = 9×10¹³ J। यह एक विशाल ऊर्जा है, जो दिखाती है कि क्यों nuclear प्रतिक्रियाओं में थोड़ा सा mass defect भी विशाल ऊर्जा मुक्त करता है। (d) में 0.001 का गुणा नहीं किया गया है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q20",
+      "question": "Rest mass energy (E0) तथा total relativistic energy (E) के बीच संबंध E² = p²c² + m0²c⁴ में p क्या दर्शाता है?",
+      "options": [
+        "relativistic momentum",
+        "rest mass",
+        "प्रकाश की चाल",
+        "समय"
+      ],
+      "correctIndex": 0,
+      "explanation": "इस समीकरण में p, particle का relativistic momentum है। यह energy-momentum relation, special relativity में particle की total energy को उसके momentum तथा rest mass से जोड़ता है, तथा photon जैसे zero rest mass particle के लिए यह सरल होकर E = pc हो जाता है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q21",
+      "question": "Length contraction (Lorentz-FitzGerald contraction) के अनुसार, किसी गतिमान वस्तु की लंबाई (moving frame में मापी गई) उसकी rest length (proper length) L0 की तुलना में कैसी प्रतीत होती है?",
+      "options": [
+        "समान (unchanged)",
+        "बढ़ी हुई (increased)",
+        "घटी हुई (contracted), L = L0√(1-v²/c²)",
+        "अनंत (infinite)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Length contraction के अनुसार, गति की दिशा में मापी गई लंबाई L = L0√(1-v²/c²) होती है, जो proper length L0 से कम होती है (γ का व्युत्क्रम गुणांक)। यह प्रभाव केवल गति की दिशा में होता है, अन्य दिशाओं में लंबाई अप्रभावित रहती है। v << c पर L ≈ L0 (a के करीब), परंतु सामान्यतः यह घटती है, न कि बढ़ती (b) या अनंत होती (d)।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q22",
+      "question": "Time dilation के अनुसार, किसी गतिमान clock का समय अंतराल (moving frame में देखा गया) स्थिर observer द्वारा कैसे मापा जाता है?",
+      "options": [
+        "बढ़ा हुआ (dilated), Δt = Δt0/√(1-v²/c²)",
+        "घटा हुआ",
+        "अपरिवर्तित",
+        "शून्य"
+      ],
+      "correctIndex": 0,
+      "explanation": "Time dilation के अनुसार, गतिमान clock द्वारा मापा गया proper time interval Δt0, स्थिर (rest frame) observer को Δt = Δt0/√(1-v²/c²) (γΔt0) के रूप में बड़ा (dilated) प्रतीत होता है — अर्थात् गतिमान clock धीमी चलती हुई प्रतीत होती है, यही मूल कारण है कि यात्रा करने वाले twin की उम्र कम बढ़ती है (twin paradox)।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q23",
+      "question": "Simple harmonic oscillator (spring-mass system, mass m, spring constant k, displacement x) के लिए Lagrangian L क्या होगा?",
+      "options": [
+        "L = (1/2)mẋ² + (1/2)kx²",
+        "L = (1/2)mẋ² - (1/2)kx²",
+        "L = (1/2)kx² - (1/2)mẋ²",
+        "L = mẋ² - kx²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kinetic energy T = (1/2)mẋ², Potential energy V = (1/2)kx² (spring PE)। Lagrangian L = T - V = (1/2)mẋ² - (1/2)kx²। Euler-Lagrange equation लागू करने पर mẍ + kx = 0 प्राप्त होता है, जो standard SHM equation है, जो सूत्र की सत्यता सिद्ध करता है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q24",
+      "question": "यदि किसी Lagrangian L में कोई generalised coordinate q explicit रूप से उपस्थित नहीं है (यानी ∂L/∂q = 0), तो उस coordinate को क्या कहा जाता है, और इसका क्या परिणाम होता है?",
+      "options": [
+        "Cyclic (या ignorable) coordinate; इससे संगत generalised momentum p संरक्षित (constant) रहता है",
+        "Dependent coordinate; इससे कोई संरक्षण नियम नहीं मिलता",
+        "Redundant coordinate; इसे हटा दिया जाना चाहिए",
+        "Complex coordinate; यह केवल quantum systems में होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "यदि ∂L/∂q = 0 तो Euler-Lagrange equation से d/dt(∂L/∂q̇) = 0 ⇒ ∂L/∂q̇ = p = constant। ऐसे coordinate को cyclic (या ignorable) coordinate कहते हैं, और यह Lagrangian mechanics में conservation laws (जैसे angular momentum conservation, यदि L किसी angle θ पर निर्भर न हो) निकालने की एक शक्तिशाली विधि है।"
+    },
+    {
+      "id": "phy_analytical_high_speed_mechanics_q25",
+      "question": "Relativistic velocity addition के अनुसार, यदि frame S' में किसी वस्तु का वेग u' है तथा S' frame स्वयं S के सापेक्ष v वेग से गति कर रहा है, तो S frame में वस्तु का वेग u किस सूत्र से मिलता है?",
+      "options": [
+        "u = u' + v",
+        "u = (u' + v)/(1 + u'v/c²)",
+        "u = (u' - v)/(1 - u'v/c²)",
+        "u = u'v/c²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Relativistic velocity addition formula: u = (u' + v)/(1 + u'v/c²), जो सुनिश्चित करता है कि यदि u' = c हो तो u भी c ही रहे (चाहे v का मान कुछ भी हो) — जो प्रकाश की चाल की constancy postulate के अनुरूप है। classical addition u = u' + v (a) केवल v<<c पर सन्निकटन (approximation) के रूप में सही है।"
+    }
+  ]
+}

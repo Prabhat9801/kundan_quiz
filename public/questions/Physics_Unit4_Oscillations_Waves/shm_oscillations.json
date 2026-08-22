@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u4",
+  "unitName": "Oscillations and Waves",
+  "topic": "shm_oscillations",
+  "topicName": "Periodic Motion and SHM",
+  "questions": [
+    {
+      "id": "phy_shm_oscillations_q1",
+      "question": "Ek particle SHM (simple harmonic motion) mein hai. Iski velocity kab maximum hoti hai?",
+      "options": [
+        "Extreme position par",
+        "Mean position par",
+        "Extreme aur mean ke beech mein",
+        "Velocity hamesha constant rehti hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "SHM mein displacement x = A sin(ωt), to velocity v = Aω cos(ωt) hoti hai. Mean position (x=0) par cos(ωt) = ±1 hota hai, isliye velocity maximum (v_max = Aω) hoti hai. Extreme position par x = ±A, jahan velocity zero hoti hai kyunki particle wapas turn karta hai. Option (a) galat hai kyunki extreme par velocity minimum (zero) hai. Option (c) galat hai kyunki maximum sirf mean position par hota hai, kisi beech ke point par nahi. Option (d) galat hai kyunki SHM mein velocity position ke saath continuously badalti hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q2",
+      "question": "Ek simple pendulum ki length 1 m hai aur g = 9.8 m/s² hai. Iska time period approximately kitna hoga?",
+      "options": [
+        "1 second",
+        "2 seconds",
+        "3.14 seconds",
+        "0.5 seconds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple pendulum ka time period T = 2π√(L/g). Values daalne par: T = 2π√(1/9.8) = 2π√(0.102) = 2π(0.319) = 2.005 seconds ≈ 2 seconds. Option (a) 1 second galat hai kyunki yeh formula ko half kar diya gaya hai. Option (c) 3.14 seconds galat hai kyunki yeh sirf π hai, 2π nahi liya gaya. Option (d) 0.5 seconds bahut chota hai aur formula se match nahi karta."
+    },
+    {
+      "id": "phy_shm_oscillations_q3",
+      "question": "SHM mein kisi particle ka total energy (kinetic + potential) kis par depend karta hai?",
+      "options": [
+        "Sirf displacement x par",
+        "Sirf time t par",
+        "Amplitude A aur angular frequency ω par, position se independent",
+        "Sirf velocity par"
+      ],
+      "correctIndex": 2,
+      "explanation": "SHM mein total energy E = (1/2)mω²A² hoti hai, jo har position par constant rehti hai (energy conservation ke karan) — sirf mass m, angular frequency ω aur amplitude A par depend karti hai, x ya t par nahi. Kinetic energy aur potential energy position ke saath badalti hain lekin unka sum hamesha constant rehta hai. Option (a) aur (b) galat hain kyunki total energy position ya time-dependent nahi hai, sirf KE/PE individually depend karte hain. Option (d) incomplete hai kyunki velocity bhi position-dependent hai, isliye sirf velocity par total energy define nahi hoti."
+    },
+    {
+      "id": "phy_shm_oscillations_q4",
+      "question": "Damped oscillation mein amplitude time ke saath kaise badalta hai?",
+      "options": [
+        "Linearly increase karta hai",
+        "Constant rehta hai",
+        "Exponentially decrease karta hai",
+        "Sinusoidally oscillate karta hai bina decrease hue"
+      ],
+      "correctIndex": 2,
+      "explanation": "Damped SHM mein resistive force (jaise friction ya air resistance) ke karan energy continuously loss hoti hai, jisse amplitude A(t) = A₀e^(-bt/2m) ke roop mein exponentially decrease karta hai, jahan b damping constant hai. Option (a) galat hai kyunki amplitude decrease hota hai, increase nahi. Option (b) undamped/simple SHM ke liye sahi hota, damped ke liye nahi. Option (d) galat hai kyunki oscillation ke saath-saath amplitude bhi decay karta hai, sirf oscillate nahi karta rehta."
+    },
+    {
+      "id": "phy_shm_oscillations_q5",
+      "question": "Resonance ki condition kab satisfy hoti hai?",
+      "options": [
+        "Jab driving force ki frequency system ki natural frequency se bahut kam ho",
+        "Jab driving force ki frequency system ki natural frequency ke barabar ho",
+        "Jab damping infinite ho",
+        "Jab amplitude zero ho jaye"
+      ],
+      "correctIndex": 1,
+      "explanation": "Resonance tab hota hai jab external periodic (driving) force ki frequency system ki natural (undamped) frequency ke barabar ho jaati hai — is condition mein energy transfer maximum hota hai aur amplitude bahut badh jaati hai (halki damping ke case mein sharp peak). Option (a) galat hai kyunki bahut kam frequency par sirf steady, low-amplitude response milta hai, resonance nahi. Option (c) galat hai kyunki infinite damping mein oscillation hi possible nahi hai. Option (d) galat hai kyunki resonance par amplitude maximum hoti hai, zero nahi."
+    },
+    {
+      "id": "phy_shm_oscillations_q6",
+      "question": "Ek spring-mass system mein mass m = 0.5 kg aur spring constant k = 200 N/m hai. Angular frequency ω kitni hogi?",
+      "options": [
+        "10 rad/s",
+        "20 rad/s",
+        "200 rad/s",
+        "0.5 rad/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spring-mass SHM system ke liye ω = √(k/m). Values daalne par: ω = √(200/0.5) = √400 = 20 rad/s. Option (a) 10 rad/s galat hai kyunki calculation mein error hai (shayad √200 le liya). Option (c) 200 rad/s galat hai kyunki square root nahi liya gaya. Option (d) 0.5 rad/s galat hai kyunki yeh sirf mass value hai, formula apply nahi hua."
+    },
+    {
+      "id": "phy_shm_oscillations_q7",
+      "question": "Forced oscillation mein steady-state amplitude kis factor par sabse zyada depend karti hai near resonance?",
+      "options": [
+        "Sirf driving force ki magnitude par",
+        "Damping coefficient par — kam damping se sharp aur high peak milta hai",
+        "Sirf mass par",
+        "Sirf spring constant par"
+      ],
+      "correctIndex": 1,
+      "explanation": "Resonance ke paas amplitude A(ω) = F₀/√[m²(ω₀²-ω²)² + b²ω²] hoti hai. Jab ω → ω₀ ho, denominator mein bω term dominant ho jaata hai — kam damping coefficient b hone par amplitude bahut sharp aur high peak deti hai, jyada damping hone par peak broad aur low ho jaata hai. Option (a) incomplete hai kyunki force magnitude sirf scale karta hai, peak ka sharpness damping decide karta hai. Options (c) aur (d) individually resonance ki sharpness decide nahi karte, sirf natural frequency ko affect karte hain."
+    },
+    {
+      "id": "phy_shm_oscillations_q8",
+      "question": "Ek particle SHM mein x = 5 sin(4t) cm equation follow karta hai (t seconds mein). Iska maximum acceleration kya hoga?",
+      "options": [
+        "20 cm/s²",
+        "80 cm/s²",
+        "5 cm/s²",
+        "4 cm/s²"
+      ],
+      "correctIndex": 1,
+      "explanation": "SHM mein acceleration a = -ω²x, aur maximum acceleration a_max = ω²A hota hai. Yahan A = 5 cm, ω = 4 rad/s. Toh a_max = (4)² × 5 = 16 × 5 = 80 cm/s². Option (a) 20 cm/s² galat hai kyunki yeh sirf ωA hai (velocity ka max), acceleration ka nahi. Option (c) 5 cm/s² sirf amplitude hai. Option (d) 4 cm/s² sirf angular frequency hai — square nahi kiya gaya."
+    },
+    {
+      "id": "phy_shm_oscillations_q9",
+      "question": "Critically damped oscillation ki main property kya hai?",
+      "options": [
+        "System infinite time tak oscillate karta hai",
+        "System sabse jaldi bina overshoot ke equilibrium par return karta hai",
+        "System kabhi equilibrium tak nahi pahunchta",
+        "Amplitude constant rehti hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Critical damping woh minimum damping value hai jispar system oscillate kiye bina sabse fast equilibrium position tak return karta hai, bina overshoot kiye. Yeh underdamped (jo oscillate karke settle hota hai) aur overdamped (jo slowly bina oscillate kiye settle hota hai) ke beech ki boundary condition hai. Option (a) underdamped case ke liye galat description hai jo damping bahut kam hone par bhi eventually settle ho jaata hai. Option (c) overdamped system ke liye bhi galat hai kyunki woh bhi eventually equilibrium tak pahunchta hai, bas slowly. Option (d) galat hai kyunki damping mein amplitude decay hoti hai, constant nahi rehti."
+    },
+    {
+      "id": "phy_shm_oscillations_q10",
+      "question": "Ek SHM particle ka displacement x = A cos(ωt + φ) hai. t=0 par particle mean position par hai aur positive direction mein move kar raha hai. Phase constant φ kya hoga?",
+      "options": [
+        "0",
+        "π/2",
+        "-π/2",
+        "π"
+      ],
+      "correctIndex": 2,
+      "explanation": "t=0 par x=0 chahiye: A cos(φ) = 0, isse φ = ±π/2 milta hai. Velocity v = -Aω sin(ωt+φ), t=0 par v positive chahiye: -Aω sin(φ) > 0, isliye sin(φ) < 0 hona chahiye, jo φ = -π/2 par satisfy hota hai (sin(-π/2) = -1). Option (a) φ=0 galat hai kyunki tab x(0) = A hota, mean position nahi. Option (b) φ=π/2 galat hai kyunki tab velocity negative aa jaati (particle negative direction mein jaata). Option (d) φ=π galat hai kyunki tab x(0) = -A hota, extreme position hoti."
+    },
+    {
+      "id": "phy_shm_oscillations_q11",
+      "question": "Two SHM waves ki amplitude same hai lekin ek ka time period doosre se double hai. Dono ki maximum velocity ka ratio kya hoga (T1:T2 = 1:2)?",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "4:1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maximum velocity v_max = Aω = A(2π/T). Same amplitude ke saath, v_max ∝ 1/T. Toh v_max1/v_max2 = T2/T1 = 2/1 = 2:1. Option (a) galat hai kyunki periods different hain, velocity same nahi ho sakti. Option (c) 1:2 galat hai kyunki ratio inverted hai. Option (d) 4:1 galat hai kyunki v_max, T ke square ke inverse proportional nahi hai, sirf T ke inverse proportional hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q12",
+      "question": "Kaun sa statement periodic motion ke baare mein sahi hai?",
+      "options": [
+        "Har periodic motion SHM hoti hai",
+        "SHM ek special case hai periodic motion ka jahan restoring force displacement ke directly proportional hota hai",
+        "Periodic motion mein energy conserve nahi hoti",
+        "Periodic motion ka time period har cycle mein badalta hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Periodic motion woh motion hai jo fixed time interval (time period) ke baad repeat hoti hai — iska ek special aur important case SHM hai, jahan restoring force F = -kx ke roop mein displacement ke directly proportional aur opposite direction mein hota hai. Option (a) galat hai kyunki circular motion ya bouncing ball jaisi periodic motions SHM nahi hoti kyunki unka restoring force linear nahi hota. Option (c) galat hai kyunki conservative periodic systems (bina damping) mein energy conserve hoti hai. Option (d) galat hai kyunki periodic motion ki definition hi yeh hai ki time period fixed aur repeating hota hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q13",
+      "question": "Ek damped oscillator mein damping force F = -bv hai (v velocity hai). Agar b ki value bahut zyada ho jaye (overdamping), toh system kaise behave karega?",
+      "options": [
+        "Fast oscillation karega",
+        "Bina oscillate kiye slowly equilibrium tak pahunchega",
+        "Amplitude infinite ho jayegi",
+        "Resonance dikhayega"
+      ],
+      "correctIndex": 1,
+      "explanation": "Overdamped system mein damping coefficient itna high hota hai ki system oscillate karne ki jagah exponentially decay karke slowly (critically damped se zyada time lekar) equilibrium position tak pahunchta hai, bina kisi oscillation ke. Option (a) galat hai kyunki high damping mein oscillation suppress ho jaata hai, fast nahi hota. Option (c) galat hai kyunki damping energy loss karta hai, jisse amplitude decrease hoti hai na ki infinite badhti hai. Option (d) galat hai kyunki resonance ek alag phenomenon hai jo forced oscillation mein driving frequency = natural frequency par hota hai, overdamping se uska seedha connection nahi hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q14",
+      "question": "Ek 2 kg ka block spring se attached hai aur 0.1 m amplitude ke saath SHM kar raha hai. Spring constant k = 50 N/m hai. Total mechanical energy kitni hogi?",
+      "options": [
+        "0.25 J",
+        "0.5 J",
+        "2.5 J",
+        "5 J"
+      ],
+      "correctIndex": 0,
+      "explanation": "SHM mein total energy E = (1/2)kA². Values daalne par: E = (1/2)(50)(0.1)² = (1/2)(50)(0.01) = 0.25 J. Option (b) 0.5 J galat hai kyunki isme factor of 2 ka error hai. Option (c) 2.5 J galat hai kyunki amplitude square nahi kiya gaya theek se (0.1 ko 1 samjha gaya). Option (d) 5 J bahut zyada hai, calculation mistake se aaya hoga."
+    },
+    {
+      "id": "phy_shm_oscillations_q15",
+      "question": "SHM mein potential energy aur kinetic energy ka behavior kya hota hai jab particle mean position se extreme position ki taraf jaata hai?",
+      "options": [
+        "PE aur KE dono increase hote hain",
+        "PE increase, KE decrease hoti hai",
+        "PE decrease, KE increase hoti hai",
+        "PE aur KE dono constant rehte hain"
+      ],
+      "correctIndex": 1,
+      "explanation": "SHM mein PE = (1/2)kx² hoti hai jo x badhne se (mean se extreme jaane par) increase hoti hai, aur KE = (1/2)mv² hoti hai jo velocity decrease hone se (extreme ke paas v→0) decrease hoti hai. Dono ka sum total energy constant rehta hai (energy conservation). Option (a) galat hai kyunki total energy constant hone ke karan dono simultaneously increase nahi ho sakte. Option (c) exactly opposite hai jo mean se extreme jaane ke case mein galat hai. Option (d) galat hai kyunki individually PE aur KE position ke saath badalte hain, sirf unka sum constant hota hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q16",
+      "question": "Ek seconds pendulum (jiska time period 2 seconds ho) ki length Earth par kitni approximately hogi (g = 9.8 m/s²)?",
+      "options": [
+        "0.25 m",
+        "0.99 m",
+        "2 m",
+        "4 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "T = 2π√(L/g) se, L = gT²/(4π²). Values daalne par: L = 9.8 × 4/(4 × 9.87) = 39.2/39.48 ≈ 0.993 m ≈ 1 m. Option (a) 0.25 m galat hai, yeh formula mein error se aaya. Option (c) 2 m galat hai kyunki yeh T ki value hi le li gayi, formula apply nahi hua. Option (d) 4 m galat hai kyunki T² ko directly L samjha gaya bina 4π² se divide kiye."
+    },
+    {
+      "id": "phy_shm_oscillations_q17",
+      "question": "Quality factor (Q-factor) kis oscillating system ke liye define kiya jaata hai aur high Q ka kya matlab hai?",
+      "options": [
+        "High Q ka matlab high damping hai",
+        "High Q ka matlab kam damping aur sharp resonance hai",
+        "Q-factor sirf undamped systems ke liye hota hai",
+        "Q-factor amplitude ke barabar hota hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quality factor Q oscillator mein stored energy aur energy loss per cycle ka ratio batata hai — Q jitna high hota hai, damping utni kam hoti hai aur resonance curve utni sharp/narrow hoti hai (jaise tuning fork ya quartz crystal mein). Option (a) exactly opposite hai — high damping se Q low hota hai. Option (c) galat hai kyunki Q-factor specifically damped/driven oscillators ke liye meaningful hai, jahan energy loss hota hai. Option (d) galat hai kyunki Q-factor ek dimensionless ratio hai jo energy loss rate se related hai, amplitude directly nahi hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q18",
+      "question": "Ek particle SHM mein hai jiska amplitude A hai. Iski velocity, displacement x par half amplitude (x = A/2) hone par kya hogi (v_max ke terms mein)?",
+      "options": [
+        "v_max",
+        "v_max/2",
+        "(√3/2) v_max",
+        "v_max/4"
+      ],
+      "correctIndex": 2,
+      "explanation": "SHM mein v = ω√(A²-x²). x = A/2 par: v = ω√(A² - A²/4) = ω√(3A²/4) = ωA(√3/2) = (√3/2)v_max kyunki v_max = ωA. Option (a) galat hai kyunki v_max sirf x=0 (mean position) par milta hai. Option (b) v_max/2 galat hai kyunki formula linear nahi hai, square root involve hota hai. Option (d) v_max/4 galat hai kyunki calculation mein square root step miss ho gaya."
+    },
+    {
+      "id": "phy_shm_oscillations_q19",
+      "question": "UGC-NET Physics level: Ek weakly damped harmonic oscillator ka damping constant b chota hai. Damped angular frequency ω' aur undamped natural frequency ω₀ ka relation kya hota hai?",
+      "options": [
+        "ω' = ω₀ hamesha",
+        "ω' > ω₀ hamesha",
+        "ω' = √(ω₀² - b²/4m²), jo ω₀ se thoda kam hoti hai",
+        "ω' independent hoti hai ω₀ se"
+      ],
+      "correctIndex": 2,
+      "explanation": "Damped harmonic oscillator ka equation m(d²x/dt²) + b(dx/dt) + kx = 0 solve karne par damped angular frequency ω' = √(ω₀² - b²/4m²) milti hai, jahan ω₀ = √(k/m) undamped natural frequency hai. Damping present hone ki wajah se ω' hamesha ω₀ se thoda kam hoti hai (b=0 par ω'=ω₀). Option (a) sirf undamped case (b=0) mein sahi hai, general damped case ke liye nahi. Option (b) galat hai kyunki damping frequency ko kam karta hai, badhata nahi. Option (d) galat hai kyunki formula clearly ω₀ par depend karta hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q20",
+      "question": "STET application: Ek school lab mein simple pendulum se g measure karne ka experiment karte waqt, agar length measurement mein 1% error ho aur time period measurement error negligible ho, toh calculated g mein approximate percentage error kitna hoga?",
+      "options": [
+        "0.5%",
+        "1%",
+        "2%",
+        "4%"
+      ],
+      "correctIndex": 1,
+      "explanation": "T = 2π√(L/g) se g = 4π²L/T². Yahan g directly L ke proportional hai (linear), aur T mein error negligible hai. Isliye g mein percentage error = L mein percentage error = 1%. Option (a) 0.5% galat hai kyunki g, L ke square root proportional nahi, directly proportional hai (power 1, na ki 1/2). Option (c) 2% galat hai kyunki yeh tab hota jab T mein error hota aur us error ko double kiya jaata (kyunki T² hai), lekin yahan T ka error negligible bataya gaya hai. Option (d) 4% ka koi physical basis nahi hai is scenario mein."
+    },
+    {
+      "id": "phy_shm_oscillations_q21",
+      "question": "Ek SHM oscillator ki restoring force F = -kx hoti hai. Agar spring constant k ko 4 times badha diya jaaye (mass same rakhte hue), toh time period T par kya effect hoga?",
+      "options": [
+        "T 4 times badh jayega",
+        "T 2 times badh jayega",
+        "T half ho jayega",
+        "T same rahega"
+      ],
+      "correctIndex": 2,
+      "explanation": "T = 2π√(m/k) hota hai, isliye T ∝ 1/√k. Agar k ko 4 times kiya jaaye, toh T naya = T_old/√4 = T_old/2, matlab time period half ho jayega. Option (a) aur (b) galat hain kyunki k badhne se T decrease hota hai, increase nahi hota (inverse relation hai). Option (d) galat hai kyunki k directly formula mein present hai, T change hoga."
+    },
+    {
+      "id": "phy_shm_oscillations_q22",
+      "question": "Forced oscillation mein transient aur steady-state response mein kya difference hota hai?",
+      "options": [
+        "Transient response permanent hoti hai, steady-state temporary hoti hai",
+        "Transient response initial samay mein hoti hai aur damp ho jaati hai, steady-state driving frequency par lambe samay tak continue hoti hai",
+        "Dono same hoti hain",
+        "Steady-state response hamesha zero amplitude ki hoti hai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forced oscillation shuru hone par system mein transient response hoti hai jo system ki natural frequency par oscillate karti hai aur damping ki wajah se time ke saath decay ho jaati hai. Iske baad steady-state response bachti hai jo driving force ki frequency par lambe time tak (jab tak force apply hoti hai) continue karti hai. Option (a) exactly opposite hai sahi definition ke. Option (c) galat hai kyunki dono ka behavior aur frequency alag hoti hai. Option (d) galat hai kyunki steady-state amplitude non-zero hoti hai, jo driving force aur damping par depend karti hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q23",
+      "question": "Ek particle SHM mein x(t) = 3 sin(2t) + 4 cos(2t) cm follow karta hai. Iski resultant amplitude kitni hogi?",
+      "options": [
+        "3 cm",
+        "4 cm",
+        "5 cm",
+        "7 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jab x = A sin(ωt) + B cos(ωt) ho, toh resultant amplitude R = √(A² + B²) hoti hai. Yahan A=3, B=4: R = √(9+16) = √25 = 5 cm. Option (a) aur (b) individually components hain, resultant nahi. Option (d) 7 cm galat hai kyunki yeh simple addition (3+4) hai jo tabhi sahi hota jab dono same phase mein hote, jo yahan case nahi hai kyunki sin aur cos mein 90° phase difference hai."
+    },
+    {
+      "id": "phy_shm_oscillations_q24",
+      "question": "Kis condition mein ek oscillating system 'overdamped' kehlaata hai (damping constant b, mass m, spring constant k ke terms mein)?",
+      "options": [
+        "b² < 4mk",
+        "b² = 4mk",
+        "b² > 4mk",
+        "b = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Damped oscillator equation ka characteristic solution damping coefficient par depend karta hai: b² < 4mk par underdamped (oscillatory decay), b² = 4mk par critically damped (fastest non-oscillatory return), aur b² > 4mk par overdamped (slow non-oscillatory return) hota hai. Option (a) underdamped case hai, overdamped nahi. Option (b) critically damped ki condition hai. Option (d) b=0 undamped (pure SHM) case hai, jahan koi damping hi nahi hoti."
+    },
+    {
+      "id": "phy_shm_oscillations_q25",
+      "question": "Ek bridge ka structural collapse tab ho sakta hai jab wind ki periodic force uske natural frequency ke close ho. Yeh kis physics concept ka real-life example hai?",
+      "options": [
+        "Damped oscillation",
+        "Interference",
+        "Resonance",
+        "Beats"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yeh resonance ka classic example hai — jab external periodic force (wind gusts) ki frequency structure ki natural frequency ke bahut close ho jaati hai, tab energy transfer maximum ho jaata hai aur amplitude bahut badh jaati hai, jisse structural damage ya collapse ho sakta hai (jaise Tacoma Narrows Bridge case). Option (a) damped oscillation opposite concept hai — usme amplitude decrease hoti hai, yahan badh rahi hai. Option (b) interference tab hota hai jab do ya zyada waves superpose hoti hain, yeh single structure ke oscillation ka case nahi hai. Option (d) beats do close frequencies ke sound waves ke superposition se hoti hain, structural resonance se unrelated hai."
+    }
+  ]
+}

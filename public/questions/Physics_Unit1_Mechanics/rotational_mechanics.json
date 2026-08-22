@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u1",
+  "unitName": "Mechanics",
+  "topic": "rotational_mechanics",
+  "topicName": "Rotational Mechanics",
+  "questions": [
+    {
+      "id": "phy_rotational_mechanics_q1",
+      "question": "किसी system of particles का centre of mass किस बिंदु को कहा जाता है?",
+      "options": [
+        "वह बिंदु जहाँ system का total mass केंद्रित माना जा सकता है",
+        "वह बिंदु जो सदैव geometrical centre के बराबर होता है",
+        "वह बिंदु जहाँ velocity शून्य होती है",
+        "वह बिंदु जो सदैव किसी ठोस पिंड के भीतर स्थित होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Centre of mass वह काल्पनिक बिंदु है जहाँ system का सम्पूर्ण mass केंद्रित मानकर external forces का प्रभाव अध्ययन किया जा सकता है। यह geometrical centre से भिन्न हो सकता है (b गलत), velocity शून्य होने की शर्त नहीं (c गलत), और यह ठोस पिंड के बाहर भी हो सकता है जैसे ring या horseshoe के मामले में (d गलत)।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q2",
+      "question": "दो कणों के द्रव्यमान m1 = 2 kg तथा m2 = 3 kg क्रमशः x = 0 तथा x = 5 m पर स्थित हैं। इनके centre of mass की स्थिति क्या होगी?",
+      "options": [
+        "x = 2 m",
+        "x = 2.5 m",
+        "x = 3 m",
+        "x = 3.5 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "x_cm = (m1x1 + m2x2)/(m1+m2) = (2×0 + 3×5)/(2+3) = 15/5 = 3 m। (b) साधारण औसत (average) है जो गलत तरीका है, (a) व (d) गलत भारांकन (weighting) से प्राप्त होते हैं।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q3",
+      "question": "किसी बल का moment (torque) किन दो राशियों पर निर्भर करता है?",
+      "options": [
+        "बल का परिमाण तथा उसका दिशा",
+        "केवल बल का परिमाण",
+        "केवल axis से distance",
+        "बल का परिमाण तथा axis से perpendicular distance"
+      ],
+      "correctIndex": 3,
+      "explanation": "Torque τ = F × r × sinθ, जो force के परिमाण तथा rotation axis से force की line of action की perpendicular distance (moment arm) पर निर्भर करता है। केवल force (c) या केवल distance (d) पर्याप्त नहीं है क्योंकि दोनों राशियों का combined प्रभाव torque उत्पन्न करता है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q4",
+      "question": "एक 20 N का बल किसी door के handle पर, hinge से 0.8 m की दूरी पर, door के तल के लंबवत (perpendicular) दिशा में लगाया जाता है। इससे उत्पन्न torque कितना होगा?",
+      "options": [
+        "8 N·m",
+        "25 N·m",
+        "160 N·m",
+        "16 N·m"
+      ],
+      "correctIndex": 3,
+      "explanation": "τ = F × r × sinθ, यहाँ θ = 90° अतः sinθ = 1। τ = 20 × 0.8 × 1 = 16 N·m। (a) में गलत गुणन, (c) में गलत भाग किया गया है, (d) में दशमलव की गलती है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q5",
+      "question": "Angular momentum (L) की परिभाषा किस प्रकार दी जाती है?",
+      "options": [
+        "L = r × p (position vector तथा linear momentum का cross product)",
+        "L = r . p (position vector तथा linear momentum का dot product)",
+        "L = m × v",
+        "L = I / ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "Angular momentum L = r × p, जहाँ r position vector तथा p linear momentum है — यह एक vector राशि है जो cross product से प्राप्त होती है। dot product (b) एक scalar देगा जो angular momentum नहीं हो सकता, (c) रैखिक momentum है, (d) का सही सूत्र L = Iω है भाग नहीं।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q6",
+      "question": "कोणीय संवेग संरक्षण (conservation of angular momentum) का नियम कब लागू होता है?",
+      "options": [
+        "जब system पर net external torque शून्य हो",
+        "जब system पर net external force शून्य हो",
+        "जब system की kinetic energy संरक्षित हो",
+        "सदैव, प्रत्येक स्थिति में"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब किसी system पर net external torque शून्य होता है, तब उसका total angular momentum संरक्षित रहता है (dL/dt = τ_ext = 0 ⇒ L = constant)। यह external force शून्य होने की शर्त (b) से भिन्न है — force शून्य torque को भी शून्य कर सकता है परन्तु आवश्यक शर्त torque है, न कि force सीधे।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q7",
+      "question": "एक बर्फ पर फिसलने वाला (ice) skater अपने हाथों को शरीर के पास लाकर घूमने की गति (spin rate) बढ़ा लेता है। यह किस सिद्धांत का उदाहरण है?",
+      "options": [
+        "ऊर्जा संरक्षण",
+        "रेखीय संवेग संरक्षण",
+        "कोणीय संवेग संरक्षण",
+        "torque संरक्षण"
+      ],
+      "correctIndex": 2,
+      "explanation": "हाथों को पास लाने से moment of inertia I घटता है; कोणीय संवेग L = Iω संरक्षित रहने के कारण ω (angular velocity) बढ़ जाती है। यह कोणीय संवेग संरक्षण का प्रत्यक्ष उदाहरण है, रेखीय संवेग या ऊर्जा संरक्षण का नहीं (torque तो कोई संरक्षित राशि ही नहीं है)।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q8",
+      "question": "Moment of inertia (I) किसी पिंड की किस गुण को दर्शाता है?",
+      "options": [
+        "पिंड का rotational motion में परिवर्तन के प्रति जड़त्व (inertia)",
+        "पिंड का linear motion में जड़त्व",
+        "पिंड की rotational kinetic energy",
+        "पिंड का द्रव्यमान"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moment of inertia rotational motion में वही भूमिका निभाता है जो mass, linear motion में निभाता है — यह rotational inertia है, जो किसी पिंड की rotation state में बदलाव के प्रतिरोध को मापता है। यह अकेले KE (c) या mass (d) नहीं है — बल्कि mass के distribution पर निर्भर करता है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q9",
+      "question": "किसी ठोस गोले (solid sphere, mass M, radius R) का उसके व्यास (diameter) के सापेक्ष moment of inertia क्या है?",
+      "options": [
+        "(2/5)MR²",
+        "(2/3)MR²",
+        "(1/2)MR²",
+        "MR²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Solid sphere का अपने diameter (जो एक axis of symmetry से गुजरने वाला axis है) के सापेक्ष moment of inertia I = (2/5)MR² होता है — यह एक standard सूत्र है। (b) hollow sphere के लिए है, (c) disc के लिए है, (d) ring/hoop के लिए है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q10",
+      "question": "किसी uniform rod (mass M, length L) का उसके एक सिरे से गुजरने वाले तथा rod के लंबवत axis के सापेक्ष moment of inertia क्या है?",
+      "options": [
+        "(1/12)ML²",
+        "(1/2)ML²",
+        "ML²",
+        "(1/3)ML²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rod के केंद्र से गुजरने वाले perpendicular axis के लिए I_centre = (1/12)ML² होता है (विकल्प a)। एक सिरे के लिए parallel axis theorem: I_end = I_centre + M(L/2)² = (1/12)ML² + (1/4)ML² = (1/3)ML²। इसलिए सही उत्तर (b) है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q11",
+      "question": "Parallel axis theorem के अनुसार, किसी axis (जो centre of mass से गुजरने वाले axis के समांतर हो और उससे d दूरी पर हो) के सापेक्ष moment of inertia I का सूत्र क्या है?",
+      "options": [
+        "I = I_cm + Md²",
+        "I = I_cm - Md²",
+        "I = I_cm × Md²",
+        "I = I_cm / Md²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parallel axis theorem: I = I_cm + Md², जहाँ I_cm centre of mass से गुजरने वाले parallel axis के सापेक्ष moment of inertia है और d दो axes के बीच की दूरी है। यह हमेशा जोड़ (addition) के रूप में होता है, घटाव या गुणन नहीं (b, c, d गलत)।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q12",
+      "question": "Perpendicular axis theorem किस प्रकार के पिंडों पर लागू होता है?",
+      "options": [
+        "केवल त्रि-आयामी (3D) ठोस पिंडों पर",
+        "केवल गोलाकार (spherical) पिंडों पर",
+        "सभी प्रकार के पिंडों पर बिना शर्त",
+        "केवल समतलीय (planar/lamina) पिंडों पर"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perpendicular axis theorem केवल plane lamina (समतलीय पिंड, जैसे disc या ring) पर लागू होता है: I_z = I_x + I_y जहाँ x, y plane में परस्पर लंबवत axes हैं तथा z उनके लंबवत plane से गुजरता है। यह 3D ठोस पिंडों (a) या केवल गोलाकार पिंडों (c) पर सामान्यतः लागू नहीं होता।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q13",
+      "question": "एक uniform disc (mass M, radius R) का उसके केंद्र से गुजरने वाले तथा disc के तल के लंबवत axis के सापेक्ष moment of inertia (1/2)MR² है। disc के तल में स्थित तथा केंद्र से गुजरने वाले किसी व्यास (diameter) के सापेक्ष moment of inertia क्या होगा?",
+      "options": [
+        "(1/2)MR²",
+        "(1/3)MR²",
+        "MR²",
+        "(1/4)MR²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perpendicular axis theorem से: I_z = I_x + I_y. Disc की symmetry के कारण I_x = I_y (दोनों diameters के सापेक्ष बराबर)। अतः (1/2)MR² = 2×I_diameter ⇒ I_diameter = (1/4)MR²। (a) z-axis का मान है, diameter का नहीं।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q14",
+      "question": "Rotational kinetic energy का सूत्र क्या है, जहाँ I moment of inertia तथा ω angular velocity है?",
+      "options": [
+        "KE = Iω",
+        "KE = (1/2)Iω",
+        "KE = (1/2)Iω²",
+        "KE = Iω²"
+      ],
+      "correctIndex": 2,
+      "explanation": "जिस प्रकार linear KE = (1/2)mv² होता है, उसी प्रकार rotational KE = (1/2)Iω², जहाँ I moment of inertia (mass के analogous) तथा ω angular velocity (v के analogous) है। (a) व (b) में ω² के स्थान पर ω लिया गया, (d) में ½ छोड़ दिया गया है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q15",
+      "question": "किसी rigid body के लिए Newton के दूसरे नियम का rotational analogue क्या है?",
+      "options": [
+        "τ = Iα (torque = moment of inertia × angular acceleration)",
+        "τ = Iω",
+        "F = Iα",
+        "τ = mα"
+      ],
+      "correctIndex": 0,
+      "explanation": "τ = Iα, यह F = ma का rotational analogue है, जहाँ torque τ, force F का, moment of inertia I, mass m का, और angular acceleration α, linear acceleration a का स्थान लेते हैं। (b) में ω angular velocity है, acceleration नहीं; (c) व (d) rotational quantities का सही उपयोग नहीं करते।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q16",
+      "question": "एक ring (mass M, radius R) तथा एक solid disc (mass M, radius R) एक ही झुके हुए तल (inclined plane) पर बिना फिसले (without slipping) लुढ़कते हुए नीचे उतरते हैं। कौन नीचे पहले पहुँचेगा?",
+      "options": [
+        "Ring पहले पहुँचेगा",
+        "Solid disc पहले पहुँचेगा",
+        "दोनों साथ पहुँचेंगे",
+        "यह केवल तल के angle पर निर्भर करता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rolling के लिए acceleration a = g sinθ/(1 + I/MR²)। Ring के लिए I/MR² = 1 जबकि disc के लिए I/MR² = 1/2, अतः disc की acceleration अधिक होगी और वह पहले पहुँचेगा। कम moment of inertia वाला पिंड कम ऊर्जा rotational motion में खर्च करता है, अधिक translational motion में।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q17",
+      "question": "पृथ्वी के अपनी axis पर घूर्णन (rotation) की कोणीय गति (angular velocity) में परिवर्तन का कारण यदि polar ice caps पिघल जाएँ और पानी equator की ओर फैल जाए, तो क्या होगा?",
+      "options": [
+        "Angular velocity बढ़ जाएगी",
+        "Angular velocity घट जाएगी",
+        "Angular velocity अपरिवर्तित रहेगी",
+        "पृथ्वी घूमना बंद कर देगी"
+      ],
+      "correctIndex": 1,
+      "explanation": "यदि mass equator की ओर फैलता है तो moment of inertia I बढ़ जाता है (mass distribution axis से दूर होने के कारण)। कोणीय संवेग L = Iω संरक्षित रहने पर (बाह्य torque के अभाव में), I बढ़ने से ω घटना आवश्यक है — अतः दिन की लंबाई थोड़ी बढ़ जाएगी।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q18",
+      "question": "एक हल्की छड़ (massless rod) के दोनों सिरों पर 1 kg तथा 3 kg के द्रव्यमान लगे हैं, जिनके बीच की दूरी 4 m है। इनके centre of mass की 1 kg वाले सिरे से दूरी क्या होगी?",
+      "options": [
+        "1 m",
+        "2 m",
+        "3 m",
+        "4 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "यदि 1 kg वाला सिरा x=0 पर तथा 3 kg वाला सिरा x=4 पर हो, तो x_cm = (1×0 + 3×4)/(1+3) = 12/4 = 3 m। centre of mass सदैव अधिक द्रव्यमान की ओर झुका रहता है, इस कारण उत्तर 3 m (1 kg से दूरी) सही है, न कि 1 m जो गलती से बीच का बिंदु मानने पर मिलता।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q19",
+      "question": "किसी isolated system (जिस पर कोई external force कार्य नहीं करता) के centre of mass की गति के विषय में क्या सत्य है?",
+      "options": [
+        "यह सदैव स्थिर (at rest) रहता है",
+        "यह त्वरित (accelerated) गति करता है",
+        "यह circular path में गति करता है",
+        "यह uniform velocity से गति करता रहता है या स्थिर रहता है"
+      ],
+      "correctIndex": 3,
+      "explanation": "यदि किसी system पर net external force शून्य है, तो centre of mass का त्वरण (acceleration) शून्य होगा — अर्थात यह या तो स्थिर रहेगा या uniform (constant) velocity से गति करता रहेगा (Newton का पहला नियम centre of mass पर लागू)। यह आवश्यक रूप से हमेशा स्थिर (a) नहीं रहता।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q20",
+      "question": "Radius of gyration (K) की परिभाषा किस समीकरण से दी जाती है?",
+      "options": [
+        "I = MK",
+        "I = MK³",
+        "I = M/K²",
+        "I = MK²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Radius of gyration K को I = MK² के रूप में परिभाषित किया जाता है, जहाँ K वह दूरी है जिस पर सम्पूर्ण mass M को केंद्रित मानने पर वास्तविक moment of inertia I प्राप्त होता है। अन्य समीकरण dimensional रूप से इस परिभाषा से मेल नहीं खाते।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q21",
+      "question": "एक flywheel जिस पर कोई external torque कार्य नहीं कर रहा, वह अचानक अपने axis पर विकृत (deform) होकर अपना moment of inertia आधा कर लेता है। इसकी नई angular velocity पुरानी की तुलना में क्या होगी?",
+      "options": [
+        "आधी (half)",
+        "समान (same)",
+        "दोगुनी (double)",
+        "चार गुनी (four times)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Angular momentum संरक्षण से L = Iω = constant। यदि I आधा हो जाए (I/2), तो ω को दोगुना होना चाहिए ताकि L संरक्षित रहे: I×ω = (I/2)×ω' ⇒ ω' = 2ω। यह ice skater वाले उदाहरण के समान सिद्धांत है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q22",
+      "question": "किसी couple (दो समान, समांतर, विपरीत दिशा में लगे बलों का युग्म) द्वारा उत्पन्न moment (torque) किस पर निर्भर करता है?",
+      "options": [
+        "केवल बल के परिमाण पर",
+        "बल के परिमाण तथा दोनों बलों के बीच की perpendicular distance पर",
+        "केवल दूरी पर",
+        "बलों के लगने के बिंदु के absolute position पर"
+      ],
+      "correctIndex": 1,
+      "explanation": "Couple का moment = बल × दोनों बलों की lines of action के बीच की perpendicular distance (moment arm)। यह इस बात से independent होता है कि couple को reference बिंदु के सापेक्ष कहाँ रखा गया है (d गलत), अतः केवल force का परिमाण (a) या केवल distance (c) पर्याप्त नहीं है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q23",
+      "question": "एक बंद (closed) rigid body system में, यदि external torque शून्य है परंतु internal forces कार्य कर रहे हैं (जैसे स्केटर के हाथ अंदर लाना), तो total angular momentum पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Angular momentum बदल जाता है",
+        "Angular momentum अपरिवर्तित (संरक्षित) रहता है",
+        "Angular momentum शून्य हो जाता है",
+        "यह अनिश्चित (indeterminate) रहता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Internal forces सदैव Newton के तीसरे नियम के अनुसार pairs में कार्य करते हैं और एक दूसरे के torque को cancel कर देते हैं, इस कारण वे net angular momentum को प्रभावित नहीं करते — केवल net external torque ही angular momentum बदल सकता है, जो यहाँ शून्य है, अतः L संरक्षित रहता है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q24",
+      "question": "एक hollow cylinder (mass M, radius R) की अपने अक्ष (axis) के सापेक्ष moment of inertia क्या है?",
+      "options": [
+        "(1/2)MR²",
+        "MR²",
+        "(2/5)MR²",
+        "(2/3)MR²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hollow cylinder (या thin-walled hollow cylinder) की अपनी symmetry axis के सापेक्ष moment of inertia I = MR² होती है, क्योंकि इसका सम्पूर्ण mass radius R पर ही केंद्रित माना जाता है। (a) solid cylinder/disc के लिए है, (c) solid sphere के लिए है, (d) hollow sphere के लिए है।"
+    },
+    {
+      "id": "phy_rotational_mechanics_q25",
+      "question": "किसी rigid body के rolling without slipping (बिना फिसले लुढ़कने) की स्थिति में contact point का instantaneous velocity क्या होता है?",
+      "options": [
+        "अधिकतम",
+        "शून्य",
+        "centre of mass की velocity के बराबर",
+        "centre of mass की velocity से दोगुना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rolling without slipping की परिभाषात्मक शर्त यह है कि जिस बिंदु पर पिंड सतह को स्पर्श करता है, उसकी instantaneous velocity शून्य होती है (v_cm = ωR की शर्त से यह प्राप्त होता है)। यह वह गुण है जो rolling को sliding से अलग करता है। बिंदु का शीर्ष (top point) की velocity अधिकतम (2v_cm) होती है, contact बिंदु की नहीं।"
+    }
+  ]
+}

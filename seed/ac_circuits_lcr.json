@@ -1,0 +1,183 @@
+{
+  "unit": "physics_u7",
+  "unitName": "Electric Circuit",
+  "topic": "ac_circuits_lcr",
+  "topicName": "AC Circuits and LCR Resonance",
+  "questions": [
+    {
+      "id": "phy_ac_circuits_lcr_q1",
+      "question": "एक AC circuit में एक pure inductor L जुड़ा है जिसकी angular frequency ω है। इस inductor की reactance X_L का सही expression क्या है?",
+      "options": ["X_L = ωL", "X_L = 1/(ωL)", "X_L = ωL²", "X_L = L/ω"],
+      "correctIndex": 0,
+      "explanation": "Inductive reactance X_L = ωL होती है, जो frequency बढ़ने पर बढ़ती है क्योंकि inductor high-frequency current में परिवर्तन का अधिक विरोध करता है। Option B capacitive reactance का formula है, option C में गलत power है, और option D में ω और L का उल्टा ratio लिया गया है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q2",
+      "question": "एक AC circuit में capacitor C की capacitive reactance X_C = 1/(ωC) होती है। यदि supply frequency f दुगुनी कर दी जाए (C स्थिर रहे), तो X_C पर क्या प्रभाव पड़ेगा?",
+      "options": ["X_C आधी हो जाएगी", "X_C दुगुनी हो जाएगी", "X_C अपरिवर्तित रहेगी", "X_C चार गुना हो जाएगी"],
+      "correctIndex": 0,
+      "explanation": "X_C = 1/(ωC) = 1/(2πfC), यानी X_C, f के व्युत्क्रमानुपाती (inversely proportional) है। f को दुगुना करने पर X_C आधी हो जाएगी। Option B में direct proportionality की गलत धारणा है (यह X_L के लिए सत्य है, X_C के लिए नहीं), option C गलत है क्योंकि frequency का प्रभाव पड़ता ही है, और option D में गलत power relation लिया गया है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q3",
+      "question": "एक series LCR circuit में resonance की स्थिति में impedance Z का मान क्या होता है?",
+      "options": ["Z = R (न्यूनतम मान, केवल resistance के बराबर)", "Z = 0", "Z अनंत हो जाता है", "Z = X_L + X_C"],
+      "correctIndex": 0,
+      "explanation": "Resonance पर X_L = X_C होता है, इसलिए Z = √(R² + (X_L - X_C)²) = √(R² + 0) = R। यह impedance का न्यूनतम मान है, जिससे current अधिकतम हो जाता है। Option B गलत है क्योंकि R शून्य नहीं होता (जब तक R=0 न हो), option C parallel LCR circuit (rejecter circuit) पर लागू होता है, series पर नहीं, और option D तभी सही होता जब X_L और X_C को गलती से जोड़ दिया जाए, जबकि actual में वे घटते हैं।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q4",
+      "question": "एक series LCR circuit में L = 0.4 H, C = 25 μF है। इस circuit की resonant angular frequency ω0 क्या होगी?",
+      "options": ["316.2 rad/s", "100 rad/s", "1000 rad/s", "10 rad/s"],
+      "correctIndex": 0,
+      "explanation": "Resonance पर ω0 = 1/√(LC) = 1/√(0.4 × 25×10^-6) = 1/√(10×10^-6) = 1/(3.162×10^-3) ≈ 316.2 rad/s। Option B, C, D में LC के गुणन या square root लेने में गणितीय गलतियाँ हैं (जैसे units की गलत handling)।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q5",
+      "question": "एक series LCR circuit में R = 10 Ω, L = 1 H, तथा resonant frequency f0 = 50 Hz है। इस circuit का Q-factor (quality factor) लगभग कितना है? (Q = ω0L/R)",
+      "options": ["31.4", "3.14", "314", "0.314"],
+      "correctIndex": 0,
+      "explanation": "ω0 = 2πf0 = 2π×50 = 314.16 rad/s। Q = ω0L/R = 314.16 × 1/10 = 31.4। Option B में factor-of-10 की गलती है, option C में factor-of-10 उल्टी तरफ है, और option D value को बहुत छोटा कर देता है, जो dimension check से भी गलत निकलता है (Q dimensionless तथा typically 1 से अधिक होता है ऐसे resonant circuits में)।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q6",
+      "question": "Q-factor और bandwidth (Δω) के बीच सही संबंध कौन सा है, जहाँ ω0 resonant angular frequency है?",
+      "options": ["Q = ω0/Δω", "Q = Δω/ω0", "Q = ω0 × Δω", "Q = 1/(ω0 Δω)"],
+      "correctIndex": 0,
+      "explanation": "Q-factor को resonant frequency और bandwidth के ratio के रूप में परिभाषित किया जाता है: Q = ω0/Δω, जहाँ Δω = ω2 - ω1 (half-power points के बीच का अंतर)। इससे स्पष्ट है कि उच्च Q वाले circuit में bandwidth कम (sharp resonance) होती है। Option B इस relation को उल्टा कर देता है, तथा options C और D गलत गणितीय रूप हैं जो dimension से भी मेल नहीं खाते (Q dimensionless होना चाहिए)।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q7",
+      "question": "एक series LCR circuit के लिए bandwidth (Δω) का सही expression क्या है, जहाँ R resistance और L inductance है?",
+      "options": ["Δω = R/L", "Δω = L/R", "Δω = R×L", "Δω = 1/(RL)"],
+      "correctIndex": 0,
+      "explanation": "Series resonant circuit के लिए bandwidth Δω = R/L होती है (half-power points ω1, ω2 के बीच का अंतर)। इससे स्पष्ट है कि अधिक resistance वाले circuit की bandwidth चौड़ी (broad resonance) होती है, कम-sharp। Option B, time constant जैसा दिखता है परंतु bandwidth नहीं है, तथा options C और D गलत dimensional forms हैं।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q8",
+      "question": "किसी series AC circuit में voltage और current के बीच phase angle φ का tan φ = (X_L - X_C)/R होता है। यदि X_L > X_C हो, तो circuit कैसा व्यवहार करेगा?",
+      "options": ["Inductive व्यवहार करेगा — voltage, current से आगे (लीड) रहेगा", "Capacitive व्यवहार करेगा — current, voltage से आगे रहेगा", "Purely resistive व्यवहार करेगा", "Circuit resonance की स्थिति में होगा"],
+      "correctIndex": 0,
+      "explanation": "जब X_L > X_C, tan φ धनात्मक होता है, जिसका अर्थ है voltage current से आगे (lead) रहता है — यह inductive circuit का characteristic है। Option B तब होता जब X_C > X_L (φ ऋणात्मक), option C तभी होता जब X_L = X_C = 0 (केवल R हो), और option D तब होता जब X_L = X_C बराबर हों, यहाँ नहीं क्योंकि X_L > X_C बताया गया है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q9",
+      "question": "एक pure capacitor को AC source से जोड़ा जाता है। Current और voltage के बीच phase difference कितनी होती है और कौन आगे रहता है?",
+      "options": ["90°, current voltage से आगे (लीड) रहता है", "90°, voltage current से आगे रहता है", "180°, current और voltage विपरीत दिशा में होते हैं", "0°, current और voltage एक ही phase में होते हैं"],
+      "correctIndex": 0,
+      "explanation": "Pure capacitive circuit में current, voltage से 90° आगे (लीड) रहता है, क्योंकि i = C(dV/dt), और cosine का derivative negative sine देता है जिससे 90° का phase shift आता है (current पहले peak पर पहुँचता है)। Option B pure inductor का characteristic है (voltage आगे रहता है), option C केवल pure resistor में AC नहीं दिखता, यह अवास्तविक स्थिति है, और option D pure resistive circuit के लिए सही है, capacitor के लिए नहीं।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q10",
+      "question": "एक series LCR circuit में R = 3 Ω, X_L = 8 Ω, X_C = 4 Ω है। इस circuit की कुल impedance Z कितनी होगी?",
+      "options": ["5 Ω", "7 Ω", "15 Ω", "3 Ω"],
+      "correctIndex": 0,
+      "explanation": "Z = √(R² + (X_L - X_C)²) = √(3² + (8-4)²) = √(9+16) = √25 = 5 Ω। Option B में (X_L - X_C) को गलती से जोड़ दिया गया (X_L + X_C - R जैसा कुछ), option C में सभी values को सीधे जोड़ दिया गया (R + X_L + X_C), और option D केवल R है, reactance को नज़रअंदाज़ करते हुए, जो resonance की गलत धारणा से आता है (यहाँ resonance नहीं है क्योंकि X_L ≠ X_C)।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q11",
+      "question": "पिछले प्रश्न वाले circuit (R=3Ω, X_L=8Ω, X_C=4Ω, Z=5Ω) में यदि applied voltage V = 100 V (rms) है, तो circuit में बहने वाला rms current कितना होगा?",
+      "options": ["20 A", "33.3 A", "100 A", "12.5 A"],
+      "correctIndex": 0,
+      "explanation": "Ohm's law for AC circuits: I = V/Z = 100/5 = 20 A। Option B में Z के स्थान पर R का उपयोग किया गया (100/3), option C में Z को 1 मान लिया गया, और option D में Z को गलती से 8 (केवल X_L) मान लिया गया।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q12",
+      "question": "Kirchhoff's Voltage Law को AC circuit में apply करते समय, phasor (vector) addition की आवश्यकता क्यों होती है, साधारण algebraic addition के बजाय?",
+      "options": ["क्योंकि R, L, C में voltage drops के बीच phase difference होता है, जिन्हें सीधे जोड़ा नहीं जा सकता", "क्योंकि AC voltage हमेशा negative होता है", "क्योंकि KVL केवल DC circuits में लागू होता है", "क्योंकि phasor addition से गणना आसान हो जाती है, कोई भौतिक कारण नहीं है"],
+      "correctIndex": 0,
+      "explanation": "AC circuit में resistor पर voltage current के साथ in-phase होता है, जबकि inductor पर voltage 90° आगे और capacitor पर voltage 90° पीछे होता है। इन अलग-अलग phase वाले quantities को सीधे जोड़ना गलत परिणाम देगा, इसलिए phasor (vector) addition आवश्यक है ताकि magnitude और phase दोनों सही से जोड़े जा सकें। Option B भौतिक रूप से गलत है (AC voltage sinusoidally बदलता है, हमेशा negative नहीं), option C गलत है क्योंकि KVL AC में भी (instantaneous रूप में) लागू होता है, और option D गलत है क्योंकि यह पूरी तरह भौतिक आवश्यकता है, केवल सुविधा नहीं।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q13",
+      "question": "एक parallel LCR circuit (rejecter circuit) resonance पर कैसा व्यवहार करता है, series LCR circuit की तुलना में?",
+      "options": ["Parallel LCR circuit resonance पर अधिकतम impedance (न्यूनतम current) देता है, जबकि series circuit न्यूनतम impedance (अधिकतम current) देता है", "दोनों circuits resonance पर समान व्यवहार करते हैं", "Parallel circuit resonance पर short-circuit जैसा व्यवहार करता है", "Parallel circuit में resonance संभव ही नहीं है"],
+      "correctIndex": 0,
+      "explanation": "Series LCR circuit resonance पर acceptor circuit की तरह कार्य करता है (न्यूनतम impedance, अधिकतम current, resonant frequency को 'accept' करता है)। इसके विपरीत, parallel LCR circuit resonance पर rejecter circuit की तरह कार्य करता है — इसकी impedance अधिकतम हो जाती है और line current न्यूनतम हो जाता है, जिससे यह resonant frequency को 'reject' कर देता है (यद्यपि तत्व शाखाओं में बड़ा circulating current होता है)। Option B गलत है, वे विपरीत व्यवहार दिखाते हैं, option C ठीक उल्टा है (यह series circuit का characteristic है), और option D गलत है क्योंकि parallel LCR में resonance एक well-defined तथा उपयोगी phenomenon है (जैसे tuning circuits में)।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q14",
+      "question": "एक AC circuit में power factor cos φ का महत्व क्या है, और pure resistive circuit में इसका मान क्या होता है?",
+      "options": ["Power factor यह बताता है कि कितना power actually consume होता है; pure resistive circuit में cos φ = 1", "Power factor हमेशा शून्य होता है", "Pure resistive circuit में cos φ = 0", "Power factor केवल DC circuits में परिभाषित होता है"],
+      "correctIndex": 0,
+      "explanation": "Average power P = VI cos φ होती है, जहाँ cos φ power factor है। Pure resistive circuit में voltage और current same phase में होते हैं (φ=0), इसलिए cos φ = cos(0°) = 1, यानी सम्पूर्ण apparent power actual power में convert होती है। Option B गलत है (यह φ पर निर्भर करता है, हमेशा शून्य नहीं), option C ठीक उल्टा है pure inductive/capacitive circuit के लिए सही होता (जहाँ φ=90°, cos φ=0), और option D गलत है क्योंकि power factor विशेष रूप से AC circuits के लिए परिभाषित concept है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q15",
+      "question": "एक pure inductive या pure capacitive circuit में average power dissipation कितना होता है, और इसे क्या कहा जाता है?",
+      "options": ["शून्य होता है, इसे wattless current कहा जाता है", "अधिकतम होता है", "resistor के बराबर होता है", "यह current की frequency पर निर्भर करता है, सामान्यतः शून्य नहीं होता"],
+      "correctIndex": 0,
+      "explanation": "Pure L या pure C circuit में φ = 90° होता है, इसलिए cos φ = 0 और average power P = VI cos φ = 0। ऊर्जा inductor/capacitor में store होती है और वापस source को लौटा दी जाती है, कोई net dissipation नहीं होता — इसे wattless current भी कहा जाता है। Option B, C, D भौतिक रूप से गलत हैं; particularly option D गलत है क्योंकि frequency बदलने पर भी φ 90° ही रहता है (pure L या C में), इसलिए power हमेशा शून्य रहता है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q16",
+      "question": "किसी series LCR circuit में resonant frequency f0 = 500 Hz है और bandwidth Δf = 25 Hz है। इस circuit का Q-factor क्या होगा?",
+      "options": ["20", "12500", "0.05", "500"],
+      "correctIndex": 0,
+      "explanation": "Q = f0/Δf = 500/25 = 20। यह resonance की sharpness दर्शाता है — Q जितना अधिक, resonance उतनी ही sharp (चुनी हुई frequency के प्रति उतनी ही selective)। Option B में f0 और Δf को गलती से गुणा कर दिया गया, option C में ratio उल्टा (Δf/f0) ले लिया गया, और option D केवल f0 है, bandwidth को नज़रअंदाज़ करते हुए।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q17",
+      "question": "UGC-NET स्तर का प्रश्न: एक series LCR circuit के लिए half-power frequencies ω1 और ω2 (ω2 > ω1) की गणना करते समय, resonant frequency ω0 इन दोनों से किस संबंध में होती है?",
+      "options": ["ω0 = √(ω1 ω2) (geometric mean)", "ω0 = (ω1 + ω2)/2 (arithmetic mean)", "ω0 = ω2 - ω1", "ω0 सदैव ω1 के बराबर होती है"],
+      "correctIndex": 0,
+      "explanation": "Series resonant circuit में resonant frequency ω1 और ω2 (half-power points) का geometric mean होती है: ω0 = √(ω1ω2), जो impedance की frequency-dependence की symmetric-in-log-scale प्रकृति से निकलता है, हालांकि practically जब Q बहुत बड़ा हो तो arithmetic mean भी लगभग बराबर परिणाम देता है। Option B एक सामान्य approximation है जो केवल उच्च Q की स्थिति में लगभग सही होती है, यह exact relation नहीं है, तथा options C और D भौतिक रूप से गलत हैं।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q18",
+      "question": "एक series LCR circuit में R बढ़ाने पर (L, C स्थिर रहते हुए) Q-factor और resonance curve की sharpness पर क्या प्रभाव पड़ेगा?",
+      "options": ["Q-factor घटेगा और resonance curve चौड़ी (कम sharp) हो जाएगी", "Q-factor बढ़ेगा और resonance curve अधिक sharp हो जाएगी", "Q-factor और resonance curve पर कोई प्रभाव नहीं पड़ेगा", "Resonant frequency ω0 बदल जाएगी"],
+      "correctIndex": 0,
+      "explanation": "Q = ω0L/R के अनुसार R बढ़ाने पर Q घटता है (व्युत्क्रमानुपाती संबंध), और bandwidth Δω = R/L बढ़ जाती है, जिससे resonance curve चौड़ी (broad, कम selective) हो जाती है। Option B ठीक उल्टा है, option C गलत है क्योंकि R का प्रत्यक्ष प्रभाव पड़ता है, और option D गलत है क्योंकि ω0 = 1/√(LC) केवल L और C पर निर्भर करता है, R पर नहीं (R केवल sharpness/Q को प्रभावित करता है, resonant frequency की location को नहीं)।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q19",
+      "question": "एक series LCR circuit में R = 5 Ω, L = 2 H, C = 50 μF है। इस circuit का Q-factor क्या होगा? (सूत्र: Q = (1/R)√(L/C))",
+      "options": ["40", "4", "400", "0.4"],
+      "correctIndex": 0,
+      "explanation": "Q = (1/R)√(L/C) = (1/5)√(2/(50×10^-6)) = (1/5)√(40000) = (1/5)(200) = 40। Option B में factor-of-10 की गलती है, option C में एक extra factor-of-10 आ गया, और option D value को बहुत छोटा (गलत decimal placement) कर देता है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q20",
+      "question": "किसी घर के AC मुख्य supply पर एक चलता हुआ उपकरण घर के अंदर के तार में X_L = 6 Ω का inductive reactance तथा R = 8 Ω का resistance रखता है (कोई capacitance नहीं)। ऐसे circuit के लिए power factor cos φ क्या होगा?",
+      "options": ["0.8", "0.6", "1", "0.75"],
+      "correctIndex": 0,
+      "explanation": "यह एक series RL circuit है (कोई C नहीं): Z = √(R² + X_L²) = √(64+36) = √100 = 10 Ω। cos φ = R/Z = 8/10 = 0.8। Option B, sin φ = X_L/Z = 6/10 = 0.6 है, जो गलती से power factor मान लिया गया, option C तभी सत्य होता जब X_L = 0, और option D एक arbitrary गलत मान है जो सही अनुपात नहीं दर्शाता।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q21",
+      "question": "STET-स्तर application-based प्रश्न: एक radio receiver की tuning circuit में एक parallel LCR (rejecter) circuit का उपयोग होता है। यह किसी विशेष station की frequency को कैसे select करता है?",
+      "options": ["Resonant frequency पर parallel LCR circuit की impedance अधिकतम हो जाती है, जिससे undesired frequencies पर current अधिक बहता है और वे attenuate हो जाती हैं, जबकि desired resonant frequency select हो जाती है", "Resonant frequency पर parallel LCR circuit की impedance न्यूनतम होती है, जिससे केवल वही frequency गुजरने दी जाती है", "Circuit सभी frequencies को समान रूप से पास करता है, tuning का कोई प्रभाव नहीं होता", "Capacitor केवल high frequencies को block करता है, बाकी सब स्वतः select हो जाती हैं"],
+      "correctIndex": 0,
+      "explanation": "Practical tuning circuits में parallel LCR (rejecter) circuit को इस प्रकार जोड़ा जाता है कि resonant frequency पर उसकी उच्च impedance के कारण वह frequency मुख्य signal path में अधिक voltage drop उत्पन्न करती है (यानी select होती है) जबकि off-resonant undesired frequencies कम impedance पथ से 'reject' होकर bypass हो जाती हैं (network की exact wiring के आधार पर)। मूल भौतिक सिद्धांत यही है कि resonance पर impedance अधिकतम (rejecter behavior) होती है, जो option A में सही ढंग से दर्शाया गया है। Option B ठीक उल्टा (गलत) है, option C गलत है क्योंकि tuning का उद्देश्य ही selective होना है, और option D एक अधूरा (oversimplified) तथा गलत विवरण है जो केवल capacitor के व्यवहार पर केंद्रित है, पूरे LCR resonance को नज़रअंदाज़ करता है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q22",
+      "question": "एक series LCR circuit में applied voltage V = V0 sin(ωt) है और यह resonance पर है। Current i(t) का सही expression क्या होगा (i0 = V0/R के साथ)?",
+      "options": ["i(t) = i0 sin(ωt), current और voltage same phase में", "i(t) = i0 sin(ωt + π/2), current voltage से आगे", "i(t) = i0 sin(ωt - π/2), current voltage से पीछे", "i(t) = i0 cos(ωt), 90° का constant phase shift"],
+      "correctIndex": 0,
+      "explanation": "Resonance पर X_L = X_C होने के कारण उनके reactive प्रभाव एक-दूसरे को cancel कर देते हैं, और circuit purely resistive की तरह व्यवहार करता है (φ=0)। अतः current, voltage के साथ exactly same phase में रहता है: i(t) = i0 sin(ωt)। Options B, C, D सभी एक non-zero phase difference मानते हैं, जो resonance की परिभाषा (X_L=X_C, अतः tan φ=0) के सीधे विरुद्ध है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q23",
+      "question": "यदि किसी series LCR circuit में L का मान चार गुना कर दिया जाए (C, R स्थिर रहें), तो नई resonant frequency (ω0') पुरानी (ω0) से किस संबंध में होगी?",
+      "options": ["ω0' = ω0/2", "ω0' = 2ω0", "ω0' = 4ω0", "ω0' = ω0/4"],
+      "correctIndex": 0,
+      "explanation": "ω0 = 1/√(LC), इसलिए ω0, √L के व्युत्क्रमानुपाती है। L को 4 गुना करने पर √L, 2 गुना हो जाता है, अतः ω0 आधा हो जाता है: ω0' = ω0/2। Option B और C दोनों में गलत दिशा (direct proportionality) मानी गई है, और option D में गलत power (L के स्थान पर L² जैसा प्रभाव) मानी गई है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q24",
+      "question": "AC circuit में rms (root mean square) value का उपयोग क्यों किया जाता है, peak value के स्थान पर, विशेषकर power calculations में?",
+      "options": ["rms value वह equivalent DC value है जो समान average power dissipation देती है, इससे AC और DC power calculations में सीधे तुलना संभव होती है", "rms value हमेशा peak value से अधिक होती है, इसलिए यह अधिक सटीक होती है", "Peak value का उपयोग करना गणितीय रूप से गलत है", "rms value केवल capacitive circuits में उपयोगी होती है"],
+      "correctIndex": 0,
+      "explanation": "किसी sinusoidal AC quantity के लिए rms value इस प्रकार परिभाषित होती है कि वह उस DC value के बराबर हो जो resistor में समान average power dissipation उत्पन्न करे (P_avg = I_rms² R)। इसीलिए विद्युत उपकरणों की rating (जैसे 220V AC) rms में दी जाती है, ताकि वह DC rating के समान अर्थ रखे। Option B गलत है — वास्तव में rms value, peak value से कम होती है (sinusoidal के लिए Vrms = V0/√2 ≈ 0.707 V0), option C गलत है (peak value भी valid quantity है, बस power calculation के लिए सुविधाजनक नहीं), और option D गलत है क्योंकि rms का उपयोग सभी प्रकार के AC circuits (R, L, C सभी) में equally होता है।"
+    },
+    {
+      "id": "phy_ac_circuits_lcr_q25",
+      "question": "एक series LCR circuit में एक student गलती से मानता है कि resonance पर capacitor और inductor के across voltage शून्य हो जाते हैं (क्योंकि net reactive voltage शून्य होता है)। यह धारणा सही है या गलत?",
+      "options": ["गलत है — व्यक्तिगत रूप से V_L और V_C का मान बहुत बड़ा (यहाँ तक कि applied voltage से भी अधिक) हो सकता है, केवल उनका अंतर (net reactive drop) शून्य होता है क्योंकि वे विपरीत phase में होते हैं", "सही है — resonance पर V_L और V_C दोनों वास्तव में शून्य हो जाते हैं", "सही है, परंतु केवल तब जब R बहुत छोटा हो", "गलत है, परंतु इसका कारण यह है कि V_L और V_C कभी बराबर नहीं होते"],
+      "correctIndex": 0,
+      "explanation": "Resonance पर |X_L| = |X_C| होता है, इसलिए individual voltage magnitudes V_L = iX_L और V_C = iX_C बराबर होते हैं, परंतु ये एक-दूसरे से 180° out of phase होते हैं (क्योंकि inductor में current से 90° आगे और capacitor में current से 90° पीछे)। इसलिए उनका phasor sum (net effect) शून्य होता है, भले ही individual magnitude बहुत बड़ी हो (विशेषकर उच्च Q circuits में यह applied voltage से कई गुना अधिक हो सकती है — इसे 'voltage magnification' कहा जाता है)। Option B गलत है क्योंकि यह individual voltage को शून्य मानता है, जो resonance की भौतिक वास्तविकता के विरुद्ध है, option C अनावश्यक (irrelevant) शर्त जोड़ता है, और option D गलत तर्क देता है क्योंकि V_L और V_C वास्तव में magnitude में बराबर ही होते हैं resonance पर, केवल फेज़ में विपरीत होते हैं।"
+    }
+  ]
+}

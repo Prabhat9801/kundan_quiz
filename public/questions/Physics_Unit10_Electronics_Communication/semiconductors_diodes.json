@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u10",
+  "unitName": "Electronics and Communication",
+  "topic": "semiconductors_diodes",
+  "topicName": "Semiconductors and Diodes",
+  "questions": [
+    {
+      "id": "phy_semiconductors_diodes_q1",
+      "question": "N-type semiconductor बनाने के लिए pure silicon (या germanium) में किस प्रकार की impurity मिलाई जाती है?",
+      "options": [
+        "Pentavalent (पंचसंयोजी) impurity, जैसे Phosphorus, Arsenic (donor impurity)",
+        "Trivalent (त्रिसंयोजी) impurity, जैसे Boron, Indium",
+        "केवल tetravalent impurity",
+        "कोई impurity नहीं मिलाई जाती"
+      ],
+      "correctIndex": 0,
+      "explanation": "N-type semiconductor बनाने के लिए pentavalent (5 valence electrons वाली) impurity, जैसे Phosphorus (P), Arsenic (As), मिलाई जाती है। ये impurity परमाणु silicon के crystal lattice में एक अतिरिक्त free electron प्रदान करते हैं (donor impurity), जिससे majority charge carriers electrons बन जाते हैं। Trivalent impurity (Boron, Indium) P-type बनाती है (acceptor impurity, hole उत्पन्न करती है) — यह इसके विपरीत है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q2",
+      "question": "P-type semiconductor में majority और minority charge carriers क्रमशः क्या होते हैं?",
+      "options": [
+        "Majority: electrons, Minority: holes",
+        "Majority: holes, Minority: electrons",
+        "दोनों समान संख्या में होते हैं सदैव",
+        "P-type में केवल electrons होते हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "P-type semiconductor में trivalent impurity (जैसे Boron) मिलाने से holes (धनात्मक आवेश वाहक) की संख्या बहुत अधिक हो जाती है (majority carriers), जबकि thermally generated electrons बहुत कम मात्रा में होते हैं (minority carriers)। यह N-type के विपरीत स्थिति है, जहाँ electrons majority और holes minority होते हैं।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q3",
+      "question": "Energy band gap (Eg) के आधार पर, conductor, semiconductor और insulator में मुख्य अंतर क्या है?",
+      "options": [
+        "Conductor: Eg बहुत बड़ा (>3 eV); Semiconductor: Eg मध्यम (~1 eV); Insulator: Eg=0",
+        "Conductor: Eg=0 या overlapping bands; Semiconductor: Eg छोटा (~1 eV, जैसे Si ≈1.1 eV); Insulator: Eg बहुत बड़ा (>3 eV)",
+        "तीनों में Eg समान होता है",
+        "यह वर्गीकरण Eg पर निर्भर नहीं करता"
+      ],
+      "correctIndex": 1,
+      "explanation": "Conductor में conduction band और valence band overlap करते हैं या Eg≈0 (electrons स्वतंत्र रूप से प्रवाहित होते हैं)। Semiconductor में एक छोटा energy gap होता है (Si के लिए ≈1.1 eV, Ge के लिए ≈0.7 eV), जिससे सामान्य तापमान पर कुछ electrons thermally excite होकर conduction band में जा सकते हैं। Insulator में Eg बहुत बड़ा होता है (>3 eV, जैसे हीरा ≈5.5 eV), जिससे सामान्य परिस्थितियों में conduction नहीं हो पाता।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q4",
+      "question": "Semiconductor की conductivity (σ) का सूत्र किस प्रकार लिखा जाता है (charge carriers के संदर्भ में)?",
+      "options": [
+        "σ = e(neμe + nhμh) (जहाँ ne, nh electron व hole की सांद्रता, μe, μh mobility हैं)",
+        "σ = e(ne - nh)",
+        "σ = μe × μh केवल",
+        "σ, mobility पर निर्भर नहीं करता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Semiconductor की conductivity σ = e(neμe + nhμh) होती है, जहाँ ne व nh क्रमशः electron व hole की सांद्रता हैं, μe व μh उनकी mobility (गतिशीलता) हैं, और e इलेक्ट्रॉन का आवेश है। दोनों प्रकार के आवेश वाहक (electrons और holes) conduction में योगदान करते हैं, इसलिए दोनों पदों का योग लिया जाता है, अंतर नहीं (जैसा विकल्प b में गलत दिखाया गया)।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q5",
+      "question": "तापमान बढ़ाने पर एक pure (intrinsic) semiconductor की conductivity पर क्या प्रभाव पड़ता है, और यह धातुओं (metals) से किस प्रकार भिन्न है?",
+      "options": [
+        "Semiconductor की conductivity बढ़ती है (अधिक electron-hole pairs बनते हैं); metals की conductivity घटती है (increased lattice vibration से resistance बढ़ती है)",
+        "दोनों की conductivity तापमान बढ़ने पर घटती है",
+        "दोनों की conductivity तापमान बढ़ने पर बढ़ती है",
+        "तापमान का दोनों पर कोई प्रभाव नहीं पड़ता"
+      ],
+      "correctIndex": 0,
+      "explanation": "Semiconductor में तापमान बढ़ने से अधिक electron-hole pairs thermally generate होते हैं (exponential वृद्धि, Eg/kT के अनुसार), जिससे conductivity बढ़ती है (negative temperature coefficient of resistance)। इसके विपरीत, धातुओं (metals) में तापमान बढ़ने से lattice vibrations बढ़ती हैं, जो electrons के प्रवाह में अधिक बाधा (scattering) डालती हैं, जिससे resistance बढ़ता है और conductivity घटती है (positive temperature coefficient)। यह मौलिक अंतर semiconductor devices के तापमान-संवेदी (temperature-sensitive) व्यवहार का कारण है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q6",
+      "question": "PN junction diode बनाने के लिए P-type और N-type semiconductor जोड़ने पर junction के निकट क्या बनता है?",
+      "options": [
+        "एक 'depletion region' (कमी क्षेत्र), जहाँ मुक्त आवेश वाहक (charge carriers) की कमी होती है क्योंकि electrons और holes पुनर्संयोजित (recombine) हो जाते हैं",
+        "junction पर कोई परिवर्तन नहीं होता",
+        "केवल electrons ही junction को पार करते हैं, कभी वापस नहीं",
+        "junction के निकट charge carriers की संख्या दोगुनी हो जाती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब P-type और N-type semiconductor जोड़े जाते हैं, तो प्रारंभिक diffusion के कारण N-region के कुछ electrons P-region में और P-region के कुछ holes N-region में प्रवाहित होते हैं, जहाँ वे recombine हो जाते हैं। इससे junction के निकट एक 'depletion region' (मुक्त आवेश वाहकों से रहित क्षेत्र) बनता है, जिसमें एक अंतर्निहित (built-in) potential barrier (contact potential) उत्पन्न होता है जो आगे diffusion को रोकता है — यह diode के कार्य सिद्धांत का आधार है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q7",
+      "question": "Forward biased PN junction diode में बाह्य बैटरी (external battery) किस प्रकार जोड़ी जाती है?",
+      "options": [
+        "P-region को negative terminal से, N-region को positive terminal से जोड़ना",
+        "P-region को positive terminal से, N-region को negative terminal से जोड़ना, जिससे depletion region की चौड़ाई घटती है और current प्रवाहित हो सकता है",
+        "दोनों regions को समान terminal से जोड़ना",
+        "किसी भी terminal से जोड़ना, कोई अंतर नहीं पड़ता"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forward bias में बाह्य बैटरी का positive terminal P-region से और negative terminal N-region से जोड़ा जाता है। यह बाह्य विद्युत क्षेत्र, junction के अंतर्निहित (built-in) क्षेत्र के विपरीत दिशा में कार्य करता है, जिससे depletion region की चौड़ाई घट जाती है और potential barrier कम हो जाता है, जिससे majority carriers junction को पार कर सकते हैं और महत्वपूर्ण (significant) current प्रवाहित होता है — यह diode की 'ON' अवस्था है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q8",
+      "question": "Reverse biased PN junction diode में केवल बहुत छोटा 'leakage current' (या reverse saturation current, I0) क्यों प्रवाहित होता है?",
+      "options": [
+        "Majority carriers के प्रवाह के कारण",
+        "Minority carriers (P-region में thermally generated electrons, N-region में holes) के प्रवाह के कारण, जो reverse bias की दिशा में सहायक होते हैं",
+        "यह पूर्णतः एक रुकावट (0 current) होती है",
+        "reverse bias में current, forward bias से अधिक होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse bias में depletion region की चौड़ाई बढ़ जाती है और potential barrier बढ़ जाता है, जिससे majority carriers का प्रवाह लगभग रुक जाता है। परन्तु thermal generation से उत्पन्न minority carriers (P-region में electrons, N-region में holes) की गति की दिशा वास्तव में reverse bias के अनुकूल होती है, जिससे एक बहुत छोटा 'reverse saturation current' (I0, आमतौर पर µA या nA स्तर पर) प्रवाहित होता है, जो तापमान पर निर्भर करता है परन्तु applied voltage पर (एक सीमा तक) निर्भर नहीं करता (saturation)।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q9",
+      "question": "Ideal diode equation I = I0(e^(V/VT) - 1) में VT (thermal voltage) का सामान्य तापमान (300K) पर लगभग मान क्या है?",
+      "options": [
+        "लगभग 0.026 V (26 mV)",
+        "लगभग 0.26 V",
+        "लगभग 2.6 V",
+        "लगभग 26 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "VT = kT/e, जहाँ k Boltzmann constant (1.38×10⁻²³ J/K), T तापमान (kelvin में), e इलेक्ट्रॉन का आवेश है। कक्ष तापमान (T≈300K) पर VT = (1.38×10⁻²³×300)/(1.6×10⁻¹⁹) ≈ 0.02588 V ≈ 26 mV। यह diode equation में एक मानक व महत्वपूर्ण संख्या है, जो diode के I-V characteristic curve की तीव्रता (steepness) निर्धारित करती है। शेष विकल्प दशमलव स्थान की त्रुटियाँ दर्शाते हैं (10, 100, या 1000 गुना गलत)।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q10",
+      "question": "Zener diode का विशेष उपयोग किस प्रकार का circuit बनाने में होता है?",
+      "options": [
+        "केवल signal amplification के लिए",
+        "Voltage regulator circuit के रूप में — reverse breakdown region में एक स्थिर (constant) voltage बनाए रखने के लिए",
+        "केवल AC to DC conversion (rectification) के लिए",
+        "केवल oscillator circuit के लिए"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zener diode को विशेष रूप से इस तरह design किया जाता है कि वह reverse bias में एक निश्चित 'breakdown voltage' (Zener voltage, VZ) पर तीव्र breakdown (avalanche या Zener breakdown mechanism) दिखाए, और उसके बाद voltage लगभग स्थिर (constant) बना रहता है भले ही current में बड़ा परिवर्तन हो। यह गुण इसे voltage regulator circuits में उपयोगी बनाता है, जहाँ यह load या input voltage में उतार-चढ़ाव के बावजूद output voltage को स्थिर रखता है — यह amplification, rectification, या oscillation के लिए प्राथमिक रूप से उपयोग नहीं होता।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q11",
+      "question": "Zener breakdown और Avalanche breakdown में मुख्य अंतर क्या है?",
+      "options": [
+        "Zener breakdown अधिक doping (thin depletion region) पर होता है — तीव्र electric field सीधे covalent bonds तोड़ता है; Avalanche breakdown कम doping (wide depletion region) पर होता है — minority carriers की collision से chain multiplication होती है",
+        "दोनों एक ही physical mechanism हैं, केवल नाम भिन्न है",
+        "Zener breakdown केवल forward bias में होता है",
+        "Avalanche breakdown केवल बहुत कम voltage पर होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zener breakdown अधिक heavily doped junctions (thin depletion region) में होता है, जहाँ अत्यंत तीव्र electric field (~10⁷ V/m) सीधे covalent bonds को तोड़कर बड़ी संख्या में electron-hole pairs उत्पन्न करता है (quantum mechanical tunneling प्रभाव भी शामिल)। Avalanche breakdown कम heavily doped (wide depletion region) junctions में होता है, जहाँ minority carriers त्वरित होकर अन्य bound electrons से टकराकर chain-reaction (multiplication) द्वारा नए carrier pairs उत्पन्न करते हैं। दोनों ही reverse bias में होते हैं (forward bias में नहीं), और mechanism में भिन्न हैं, नाम मात्र में नहीं।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q12",
+      "question": "एक साधारण Zener voltage regulator circuit में Zener diode को load के साथ किस प्रकार जोड़ा जाता है?",
+      "options": [
+        "Series (श्रेणीक्रम) में load के साथ",
+        "Parallel (समांतर) में load के साथ, और series resistor R के साथ input source से जोड़ा जाता है",
+        "किसी भी क्रम में, कोई विशेष व्यवस्था आवश्यक नहीं",
+        "Zener diode और load को कभी एक साथ नहीं जोड़ा जाता"
+      ],
+      "correctIndex": 1,
+      "explanation": "मानक Zener voltage regulator circuit में एक series resistor R input voltage source से जोड़ा जाता है, और Zener diode को load के parallel (समांतर) में जोड़ा जाता है (reverse bias में)। जब तक Zener diode breakdown region में कार्य करता है, वह अपने सिरों पर एक स्थिर voltage VZ बनाए रखता है, जो सीधे load को भी मिलता है (क्योंकि वे parallel हैं), इस प्रकार load voltage को input variation या load current variation के बावजूद स्थिर रखा जाता है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q13",
+      "question": "किसी PN junction diode का 'knee voltage' (या cut-in voltage) क्या दर्शाता है?",
+      "options": [
+        "वह voltage जिस पर diode टूट (break) जाता है सदैव",
+        "वह अनुमानित forward voltage जिसके बाद diode का current तीव्रता से बढ़ना शुरू करता है (Si के लिए ≈0.7V, Ge के लिए ≈0.3V)",
+        "reverse bias में breakdown voltage",
+        "diode की कुल resistance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Knee voltage (या cut-in/threshold voltage) वह अनुमानित forward voltage है जिसके नीचे diode से नगण्य current प्रवाहित होता है, परन्तु जिसके पार होने पर current तीव्र गति (exponentially) से बढ़ना शुरू करता है। Silicon diode के लिए यह लगभग 0.7V और Germanium diode के लिए लगभग 0.3V होता है — यह diode के practical circuit analysis (जैसे simplified diode model) में एक महत्वपूर्ण संदर्भ बिंदु है। यह diode के टूटने (breakdown) या reverse voltage से भिन्न अवधारणा है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q14",
+      "question": "UGC-NET स्तर: Fermi level की अवधारणा intrinsic semiconductor में किस स्थिति में होती है?",
+      "options": [
+        "Fermi level valence band के बहुत निकट होता है",
+        "Fermi level लगभग forbidden energy gap के मध्य में होता है (intrinsic semiconductor के लिए)",
+        "Fermi level conduction band के बहुत ऊपर होता है",
+        "Fermi level हमेशा 0 eV पर होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Intrinsic (pure) semiconductor में, electron और hole की सांद्रता बराबर (ne=nh=ni) होती है, और सांख्यिकीय गणना (Fermi-Dirac statistics) से पता चलता है कि Fermi level (EF) लगभग forbidden energy gap के मध्य बिंदु के निकट स्थित होता है (यह प्रभावी द्रव्यमानों की समानता की स्थिति में ठीक मध्य होता है)। यह भौतिक अर्थ रखता है: Fermi level वह ऊर्जा स्तर है जिसके भरे होने की probability ठीक 1/2 होती है। N-type में Fermi level conduction band की ओर खिसकता है, P-type में valence band की ओर — ये doping से संबंधित हैं।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q15",
+      "question": "यदि एक silicon diode के across 0.5V forward voltage लगाया जाए (cut-in voltage 0.7V से कम), तो व्यावहारिक रूप से क्या होगा?",
+      "options": [
+        "diode पूर्ण रूप से conduct करेगा, अधिक current प्रवाहित होगा",
+        "diode लगभग नगण्य current प्रवाहित करेगा (अभी 'ON' अवस्था में पूर्ण रूप से नहीं पहुँचा)",
+        "diode टूट (break) जाएगा",
+        "diode reverse bias की तरह कार्य करेगा"
+      ],
+      "correctIndex": 1,
+      "explanation": "Silicon diode का knee/cut-in voltage लगभग 0.7V होता है। 0.5V (जो 0.7V से कम है) पर diode अभी अपनी पूर्ण 'ON' अवस्था में नहीं पहुँचा है — exponential I-V curve के अनुसार इस voltage पर बहुत कम current प्रवाहित होगा (नगण्य, परन्तु शून्य नहीं, क्योंकि exponential function कभी ठीक शून्य नहीं होता)। यह practical circuit analysis में diode को एक approximate 'switch' मानने के मॉडल का आधार है, जो 0.7V के नीचे लगभग OFF और उसके ऊपर लगभग ON माना जाता है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q16",
+      "question": "Hall effect का उपयोग semiconductor में किस भौतिक राशि को निर्धारित करने के लिए किया जाता है?",
+      "options": [
+        "केवल तापमान मापने के लिए",
+        "majority charge carrier का प्रकार (electron या hole) और carrier concentration निर्धारित करने के लिए",
+        "केवल resistance मापने के लिए",
+        "केवल band gap मापने के लिए"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hall effect में, किसी current-carrying semiconductor sample पर लंबवत चुंबकीय क्षेत्र लगाने से एक transverse (Hall) voltage उत्पन्न होता है, जिसकी polarity majority charge carrier के प्रकार (electron या hole) पर निर्भर करती है — इससे N-type या P-type होने की पुष्टि की जा सकती है। साथ ही, Hall voltage के परिमाण से carrier concentration (n या p) की गणना भी की जा सकती है (Hall coefficient RH = 1/ne)। यह तापमान, resistance, या band gap मापने की प्राथमिक विधि नहीं है, यद्यपि परोक्ष रूप से संबंधित हो सकती है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q17",
+      "question": "एक PN junction diode के I-V characteristic curve में forward bias और reverse bias की तुलना में सही कथन है:",
+      "options": [
+        "forward bias में current, voltage के साथ रेखीय (linear) रूप से बढ़ता है",
+        "forward bias में current knee voltage के बाद घातांकीय (exponential) रूप से तेज़ी से बढ़ता है; reverse bias में एक बहुत छोटा, लगभग स्थिर saturation current प्रवाहित होता है जब तक breakdown न हो",
+        "दोनों दिशाओं में current समान परिमाण का होता है",
+        "reverse bias में current, forward bias से अधिक होता है सामान्यतः"
+      ],
+      "correctIndex": 1,
+      "explanation": "PN diode का I-V characteristic curve अत्यंत असममित (non-linear, asymmetric) होता है: forward bias में knee voltage के पार current exponential rate से बढ़ता है (diode equation के अनुसार), जबकि reverse bias में एक बहुत छोटा, लगभग स्थिर 'reverse saturation current' (I0) प्रवाहित होता है, जो breakdown voltage तक पहुँचने तक स्थिर रहता है — इसके बाद तीव्र breakdown होता है। यह असममित (rectifying) व्यवहार ही diode की rectification क्षमता का आधार है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q18",
+      "question": "किसी semiconductor के 'mobility' (μ) की परिभाषा क्या है?",
+      "options": [
+        "μ = वेग / विद्युत क्षेत्र (drift velocity per unit electric field)",
+        "μ = आवेश / द्रव्यमान",
+        "μ = केवल तापमान का फलन, विद्युत क्षेत्र से स्वतंत्र",
+        "μ हमेशा शून्य होता है semiconductor में"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mobility μ = vd/E (जहाँ vd drift velocity और E applied electric field है), यानी यह प्रति यूनिट विद्युत क्षेत्र पर आवेश वाहक की average drift velocity दर्शाता है। इसकी इकाई m²/(V·s) होती है। यह conductivity के सूत्र (σ = neμ) में महत्वपूर्ण भूमिका निभाता है और अलग-अलग सामग्रियों (जैसे Si vs Ge) में अलग होती है, जो उनकी electrical properties निर्धारित करने में सहायक होती है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q19",
+      "question": "एक PN junction diode के full-wave rectifier circuit में, यदि input AC आवृत्ति 50 Hz है, तो output ripple (pulsating DC) की मूल आवृत्ति क्या होगी?",
+      "options": [
+        "25 Hz",
+        "50 Hz",
+        "100 Hz",
+        "200 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Full-wave rectifier में दोनों half-cycles (positive व negative) का उपयोग होकर output pulses बनते हैं, जिससे प्रति input cycle दो output pulses बनते हैं — इसलिए output ripple आवृत्ति input आवृत्ति की दोगुनी होती है: 2×50 = 100 Hz। Half-wave rectifier में यह input आवृत्ति के समान (50 Hz) होती। 'बढ़ने की जगह घटने' (25 Hz) वाला विकल्प और '200 Hz' गलत गुणांक दर्शाते हैं।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q20",
+      "question": "P-type semiconductor में trivalent impurity (जैसे Boron) मिलाने से बनने वाला 'hole' किस भौतिक अवधारणा को दर्शाता है?",
+      "options": [
+        "एक स्वतंत्र धनात्मक आवेशित मूल कण (fundamental particle)",
+        "crystal lattice में एक इलेक्ट्रॉन की अनुपस्थिति (vacancy), जो प्रभावी रूप से एक धनात्मक आवेश वाहक की तरह व्यवहार करती है (क्योंकि पड़ोसी electrons उसमें आकर 'hole' को आगे बढ़ा देते हैं)",
+        "एक न्यूट्रॉन",
+        "एक negative आवेशित कण"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hole कोई मूल भौतिक कण (fundamental particle, जैसे इलेक्ट्रॉन या प्रोटॉन) नहीं है, बल्कि यह covalent bond में इलेक्ट्रॉन की अनुपस्थिति (vacancy) को दर्शाने वाली एक अवधारणा (quasi-particle) है। जब एक पड़ोसी covalent bond से इलेक्ट्रॉन इस vacancy में आ जाता है, तो 'hole' प्रभावी रूप से आगे बढ़ जाता है — यह गति समग्र रूप से एक धनात्मक आवेश की गति के समान दिखाई देती है। यही कारण है कि semiconductor physics में hole को एक प्रभावी धनात्मक आवेश वाहक माना जाता है, यद्यपि यह कोई स्वतंत्र मूल कण नहीं है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q21",
+      "question": "Photodiode किस सिद्धांत पर कार्य करता है?",
+      "options": [
+        "केवल forward bias में उच्च current उत्पन्न करना",
+        "reverse biased PN junction पर प्रकाश आपतित होने से electron-hole pairs उत्पन्न होते हैं, जिससे photocurrent बढ़ता है (प्रकाश की तीव्रता के समानुपाती)",
+        "केवल तापमान परिवर्तन से current उत्पन्न करना",
+        "photodiode का प्रकाश से कोई संबंध नहीं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Photodiode को सामान्यतः reverse bias में संचालित किया जाता है। जब प्रकाश (photon energy > band gap) depletion region पर आपतित होता है, तो अतिरिक्त electron-hole pairs उत्पन्न होते हैं, जो reverse saturation current को प्रकाश की तीव्रता के अनुपात में बढ़ा देते हैं — इस बढ़े हुए current को मापकर प्रकाश की तीव्रता का पता लगाया जाता है। यह light-sensing applications (जैसे optical communication, light meters) में उपयोग होता है, और यह प्रकाश-निर्भर (light-dependent) device है, तापमान-निर्भर सेंसर नहीं।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q22",
+      "question": "किसी silicon PN junction diode में यदि doping concentration बढ़ाई जाए, तो depletion region की चौड़ाई पर क्या प्रभाव पड़ेगा?",
+      "options": [
+        "depletion region की चौड़ाई बढ़ेगी",
+        "depletion region की चौड़ाई घटेगी (अधिक doping से समान charge balance के लिए कम चौड़ाई पर्याप्त होती है)",
+        "depletion region पर कोई प्रभाव नहीं पड़ेगा",
+        "depletion region पूर्णतः समाप्त हो जाएगी"
+      ],
+      "correctIndex": 1,
+      "explanation": "Depletion region की चौड़ाई doping concentration पर निर्भर करती है। अधिक heavily doped semiconductor में, प्रति यूनिट लंबाई अधिक आवेश वाहक (charge carriers) उपलब्ध होते हैं, इसलिए charge neutrality/balance (जो depletion region के दोनों ओर बराबर आवेश की आवश्यकता रखती है) प्राप्त करने के लिए एक छोटी (narrower) चौड़ाई पर्याप्त हो जाती है। यही कारण है कि Zener diode (heavily doped) में depletion region पतला होता है, जो कम reverse voltage पर ही तीव्र electric field (Zener breakdown) उत्पन्न करने में सहायक है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q23",
+      "question": "STET application स्तर: एक विद्यार्थी पूछता है कि 'क्यों pure silicon (intrinsic semiconductor) कमरे के तापमान पर एक अच्छा conductor नहीं है, जबकि इसमें electrons उपस्थित हैं?' सबसे उपयुक्त उत्तर क्या होगा?",
+      "options": [
+        "Silicon में कोई electron नहीं होता",
+        "कमरे के तापमान पर बहुत कम electrons को थर्मल ऊर्जा (kT) energy gap (≈1.1 eV) को पार करने के लिए पर्याप्त मिलती है, इसलिए conduction band में मुक्त electrons की सांद्रता बहुत कम रहती है (धातुओं की तुलना में)",
+        "Silicon में सभी electrons स्थिर (immobile) होते हैं सदैव",
+        "तापमान का silicon की conductivity से कोई संबंध नहीं"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pure (intrinsic) silicon में सभी valence electrons covalent bonds में बंधे होते हैं (valence band पूर्ण रूप से भरा है)। conduction के लिए electrons को energy gap Eg≈1.1 eV पार करके conduction band में जाना आवश्यक है। कमरे के तापमान (kT≈0.026 eV) पर यह ऊर्जा Eg की तुलना में बहुत छोटी है, इसलिए Boltzmann distribution के अनुसार बहुत कम अंश (exponentially छोटा, ∝e^(-Eg/2kT)) electrons ही यह ऊर्जा प्राप्त कर पाते हैं और conduction band में पहुँच पाते हैं — इसलिए मुक्त charge carriers की सांद्रता धातुओं (जहाँ conduction electrons प्रचुर मात्रा में मुक्त हैं) की तुलना में बहुत कम रहती है, और conductivity कम होती है। यही कारण है कि doping (impurity मिलाना) आवश्यक होता है practical devices के लिए।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q24",
+      "question": "किसी diode को voltage regulator के रूप में उपयोग करते समय, load current में परिवर्तन होने पर Zener diode किस प्रकार स्थिरता बनाए रखता है?",
+      "options": [
+        "Zener diode स्वयं अपनी current को समायोजित (adjust) करता है ताकि series resistor से होकर बहने वाली कुल current लगभग स्थिर रहे और output voltage constant बना रहे",
+        "Zener diode load current में परिवर्तन को नज़रअंदाज़ करता है",
+        "Zener diode स्वयं टूट जाता है हर बार",
+        "Zener diode और load current का कोई संबंध नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब load current बढ़ता है, Zener diode की current (IZ) घट जाती है (क्योंकि total current, series resistor से निर्धारित लगभग स्थिर रहती है: Itotal = IZ + IL), और जब load current घटता है, IZ बढ़ जाती है। यह स्व-समायोजन (self-adjustment) इस तरह होता है कि Zener diode के सिरों पर voltage (जो breakdown region में लगभग constant, VZ के निकट रहता है) स्थिर बना रहे, भले ही IL में उतार-चढ़ाव हो — यही regulation का मूल सिद्धांत है, जो Zener diode की flat I-V curve (breakdown region में) की विशेषता पर आधारित है।"
+    },
+    {
+      "id": "phy_semiconductors_diodes_q25",
+      "question": "यदि एक forward-biased Si diode में I0 = 1×10⁻¹² A है और applied voltage V = 0.6V है, तो diode current (I) का approximate मान क्या होगा (VT ≈ 0.026V का उपयोग करते हुए, -1 पद को नज़रअंदाज़ करते हुए क्योंकि e^(V/VT) >> 1)?",
+      "options": [
+        "लगभग 1.1 × 10⁻² A",
+        "लगभग 1.1 × 10⁻⁴ A",
+        "लगभग 1.1 × 10⁻¹⁰ A",
+        "लगभग 1.1 × 10⁻¹⁵ A"
+      ],
+      "correctIndex": 0,
+      "explanation": "I ≈ I0 × e^(V/VT) = 10⁻¹² × e^(0.6/0.026) = 10⁻¹² × e^(23.08)। e^23.08 ≈ 1.07×10¹⁰। अतः I ≈ 10⁻¹² × 1.07×10¹⁰ ≈ 1.07×10⁻² A ≈ 1.1×10⁻² A (यानी लगभग 11 mA, एक व्यावहारिक diode current के लिए उचित मान)। यह दर्शाता है कि diode current, forward voltage के साथ अत्यंत तीव्र (exponential) rate से बढ़ता है — छोटे voltage परिवर्तन से भी current में कई गुना अंतर आ जाता है। शेष विकल्प घातांक (exponent) की गणना में दशमलव स्थान की त्रुटियाँ दर्शाते हैं।"
+    }
+  ]
+}

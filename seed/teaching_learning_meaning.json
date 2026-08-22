@@ -1,0 +1,248 @@
+{
+  "unit": "teaching_u1",
+  "unitName": "Art of Teaching",
+  "topic": "teaching_learning_meaning",
+  "topicName": "Teaching and Learning: Meaning, Process and Characteristics",
+  "questions": [
+    {
+      "id": "teach_teaching_learning_meaning_q1",
+      "question": "Teaching को सबसे उपयुक्त रूप से किस प्रकार परिभाषित किया जा सकता है?",
+      "options": [
+        "केवल सूचना (information) को student तक transfer करना",
+        "एक tripolar process जिसमें teacher, learner और content के बीच अंतःक्रिया होती है",
+        "कक्षा में केवल अनुशासन बनाए रखना",
+        "केवल textbook को पढ़ाना और notes लिखवाना"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teaching एक tripolar process है जिसमें teacher, learner और content/curriculum तीनों के बीच अंतःक्रिया (interaction) होती है, ताकि सीखना संभव हो सके। विकल्प 1 गलत है क्योंकि केवल सूचना transfer करना teaching नहीं, बल्कि instruction का सीमित रूप है। विकल्प 3 गलत है क्योंकि अनुशासन teaching का एक साधन हो सकता है, उद्देश्य नहीं। विकल्प 4 गलत है क्योंकि यह teaching को केवल textbook-केंद्रित बना देता है, जबकि teaching बहुआयामी होती है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q2",
+      "question": "Learning की सबसे सटीक परिभाषा क्या है?",
+      "options": [
+        "अनुभव के परिणामस्वरूप व्यवहार में अपेक्षाकृत स्थायी परिवर्तन (relatively permanent change in behaviour as a result of experience)",
+        "केवल परीक्षा में अच्छे अंक प्राप्त करना",
+        "बिना अभ्यास के अचानक कोई skill प्राप्त करना",
+        "केवल कक्षा में शिक्षक द्वारा दी गई सूचना को याद रखना"
+      ],
+      "correctIndex": 0,
+      "explanation": "Learning को अनुभव या अभ्यास के फलस्वरूप व्यवहार में अपेक्षाकृत स्थायी परिवर्तन के रूप में परिभाषित किया जाता है। विकल्प 2 गलत है क्योंकि अंक learning का केवल एक सीमित संकेतक हैं, परिभाषा नहीं। विकल्प 3 गलत है क्योंकि थकान, परिपक्वता (maturation) या अस्थायी परिवर्तन को learning नहीं माना जाता। विकल्प 4 गलत है क्योंकि यह learning को केवल rote memorization तक सीमित कर देता है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q3",
+      "question": "Teaching-learning process की एक महत्वपूर्ण विशेषता (characteristic) क्या है?",
+      "options": [
+        "यह एक one-way प्रक्रिया है जिसमें केवल teacher बोलता है",
+        "यह हमेशा formal कक्षा में ही होती है",
+        "यह एक interactive एवं continuous process है जो learner की आवश्यकताओं के अनुसार बदलती है",
+        "इसमें feedback की कोई आवश्यकता नहीं होती"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teaching-learning process interactive, dynamic और continuous होती है तथा learner की आवश्यकताओं व गति के अनुसार समायोजित होती है। विकल्प 1 गलत है क्योंकि प्रभावी teaching two-way communication पर आधारित होती है। विकल्प 2 गलत है क्योंकि learning informal परिस्थितियों (घर, समाज) में भी होती है। विकल्प 4 गलत है क्योंकि feedback teaching-learning process का अनिवार्य अंग है, जिससे सुधार संभव होता है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q4",
+      "question": "एक teacher कक्षा में नया concept पढ़ाने से पहले छात्रों के पूर्व ज्ञान (prior knowledge) की जाँच करती है। यह teaching की किस विशेषता को दर्शाता है?",
+      "options": [
+        "Teaching केवल rote memorization पर आधारित है",
+        "Teaching एक diagnostic एवं remedial process भी है",
+        "Teaching का उद्देश्य केवल परीक्षा पास कराना है",
+        "Teaching में पूर्व ज्ञान का कोई महत्व नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teaching केवल content transmission नहीं है बल्कि diagnostic (छात्र की कमियों को पहचानना) और remedial (उन्हें दूर करना) कार्य भी करती है; पूर्व ज्ञान की जाँच इसी का उदाहरण है। विकल्प 1 और 4 गलत हैं क्योंकि पूर्व ज्ञान learning के लिए आधार का काम करता है, इसे नजरअंदाज नहीं किया जा सकता। विकल्प 3 teaching के उद्देश्य को अनुचित रूप से सीमित करता है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q5",
+      "question": "'Learning is a process, not a product' कथन का सबसे सही अर्थ क्या है?",
+      "options": [
+        "Learning केवल अंतिम परीक्षा परिणाम से मापी जाती है",
+        "Learning निरंतर चलने वाली गतिविधि है, जो अनुभवों के माध्यम से क्रमशः विकसित होती है",
+        "Learning एक बार में पूर्ण हो जाती है",
+        "Learning का कोई मूल्यांकन संभव नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह कथन बताता है कि learning एक निरंतर, क्रमिक process है जो जीवनभर चलती रहती है, न कि एक स्थिर अंतिम उत्पाद। विकल्प 1 गलत है क्योंकि यह learning को केवल परिणाम तक सीमित कर देता है। विकल्प 3 गलत है क्योंकि learning कभी 'पूर्ण' नहीं होती, यह चलती रहती है। विकल्प 4 गलत है क्योंकि learning का मूल्यांकन (assessment) संभव और आवश्यक है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q6",
+      "question": "निम्नलिखित में से कौन सा teaching का उद्देश्य (aim) नहीं है?",
+      "options": [
+        "छात्रों में critical thinking विकसित करना",
+        "छात्रों को केवल परीक्षा के लिए उत्तर याद कराना",
+        "छात्रों के सामाजिक एवं नैतिक विकास में सहायता करना",
+        "छात्रों में समस्या-समाधान (problem-solving) क्षमता विकसित करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "केवल परीक्षा के लिए उत्तर याद कराना rote learning को बढ़ावा देता है और वास्तविक समझ (understanding) विकसित नहीं करता, इसलिए यह teaching का उचित उद्देश्य नहीं है। विकल्प 1, 3 और 4 सभी teaching के वास्तविक और मान्य उद्देश्य हैं जो समग्र विकास (holistic development) पर केंद्रित हैं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q7",
+      "question": "Teaching और Training में मुख्य अंतर क्या है?",
+      "options": [
+        "Teaching और Training पूर्णतः समान हैं",
+        "Training में केवल theory पढ़ाई जाती है जबकि Teaching में केवल practical",
+        "Teaching व्यापक (comprehensive) होती है जिसमें समझ व तर्क शामिल है, जबकि Training विशिष्ट skill के अभ्यास पर केंद्रित होती है",
+        "Training केवल वयस्कों के लिए होती है और Teaching केवल बच्चों के लिए"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teaching व्यापक होती है और समझ, तर्क, विश्लेषण (analysis) को शामिल करती है, जबकि Training विशिष्ट कौशल (specific skill) के दोहराव व अभ्यास पर केंद्रित होती है (जैसे driving training)। विकल्प 1 गलत है क्योंकि दोनों में स्पष्ट अंतर है। विकल्प 2 और 4 भ्रामक सामान्यीकरण हैं जो वास्तविक अंतर को नहीं दर्शाते।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q8",
+      "question": "एक teacher यह मानती है कि प्रत्येक छात्र भिन्न गति और शैली में सीखता है। यह किस learning principle पर आधारित है?",
+      "options": [
+        "Law of Effect",
+        "Individual Differences का सिद्धांत",
+        "Law of Disuse",
+        "Trial and Error का सिद्धांत"
+      ],
+      "correctIndex": 1,
+      "explanation": "Individual Differences का सिद्धांत बताता है कि प्रत्येक छात्र की बुद्धि, गति, रुचि और सीखने की शैली भिन्न होती है, इसलिए teaching को इसके अनुरूप ढालना चाहिए। Law of Effect (विकल्प 1) संतोषजनक परिणाम से सीखने की मजबूती से संबंधित है। Law of Disuse (विकल्प 3) अभ्यास न करने पर सीखी बात भूलने से संबंधित है। Trial and Error (विकल्प 4) Thorndike का सीखने का एक तरीका है, व्यक्तिगत भिन्नता का सिद्धांत नहीं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q9",
+      "question": "Teaching-learning process में 'feedback' की भूमिका क्या है?\n\n",
+      "options": [
+        "यह केवल छात्रों को दंडित करने के लिए उपयोग होता है",
+        "यह teacher और learner दोनों को सुधार हेतु दिशा प्रदान करता है",
+        "इसकी teaching में कोई आवश्यकता नहीं है",
+        "यह केवल वार्षिक परीक्षा के बाद दिया जाता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Feedback learner को उसकी गलतियों और सुधार की दिशा बताता है, और teacher को अपनी teaching strategy समायोजित करने में सहायता करता है — यह teaching-learning process को प्रभावी बनाता है। विकल्प 1 गलत है क्योंकि feedback का उद्देश्य दंड नहीं, सुधार है। विकल्प 3 गलत है क्योंकि feedback अनिवार्य तत्व है। विकल्प 4 गलत है क्योंकि प्रभावी feedback निरंतर (continuous) और तुरंत (immediate) दिया जाना चाहिए, केवल वार्षिक परीक्षा के बाद नहीं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q10",
+      "question": "निम्नलिखित में से कौन सा teaching का 'formal' प्रकार का उदाहरण है?\n\n",
+      "options": [
+        "बच्चा घर पर माता-पिता से बात करके भाषा सीखता है",
+        "छात्र सड़क पर यातायात नियम देखकर सीखता है",
+        "एक शिक्षक निर्धारित पाठ्यक्रम के अनुसार कक्षा में योजनाबद्ध रूप से पढ़ाता है",
+        "बच्चा दोस्तों के साथ खेलते हुए सामाजिक व्यवहार सीखता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Formal teaching योजनाबद्ध (planned), निर्धारित curriculum एवं संस्थागत ढांचे (institutional setting) के अंतर्गत होती है, जैसा विकल्प 3 में है। विकल्प 1, 2 और 4 सभी informal learning के उदाहरण हैं जो बिना योजना के प्राकृतिक परिस्थितियों में होते हैं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q11",
+      "question": "Teaching को 'triadic process' (त्रिकोणीय प्रक्रिया) कहा जाता है क्योंकि इसमें कौन-कौन से तीन घटक शामिल हैं?\n\n",
+      "options": [
+        "Teacher, Principal और Parent",
+        "Teacher, Learner और Content/Environment",
+        "Textbook, Blackboard और Chalk",
+        "Syllabus, Timetable और Examination"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teaching की triadic प्रक्रिया में Teacher (शिक्षक), Learner (सीखने वाला) और Content/Environment (विषयवस्तु व परिस्थिति) तीनों के बीच अंतःक्रिया शामिल होती है, जो सीखने को संभव बनाती है। अन्य विकल्प administrative या भौतिक तत्वों (physical elements) से संबंधित हैं, वे teaching के मूल तीन घटक नहीं हैं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q12",
+      "question": "'Learning by doing' सिद्धांत किससे सबसे अधिक संबंधित है?\n\n",
+      "options": [
+        "John Dewey के pragmatism दृष्टिकोण से",
+        "केवल rote memorization से",
+        "केवल lecture method से",
+        "केवल परीक्षा तैयारी से"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Learning by doing' John Dewey के pragmatic दृष्टिकोण से जुड़ा है, जिसमें बच्चा सक्रिय क्रिया (activity) व अनुभव के माध्यम से सीखता है। विकल्प 2, 3 और 4 इस सिद्धांत के विपरीत हैं क्योंकि वे निष्क्रिय (passive) या केवल स्मरण-आधारित सीखने पर बल देते हैं, जबकि 'learning by doing' सक्रिय participation पर केंद्रित है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q13",
+      "question": "एक कक्षा में शिक्षक ने पढ़ाने के बाद पाया कि अधिकांश छात्र concept नहीं समझ पाए। एक प्रभावी शिक्षक को अगला कदम क्या उठाना चाहिए?\n\n",
+      "options": [
+        "छात्रों को दोष देकर आगे बढ़ जाना",
+        "अपनी teaching method का पुनर्मूल्यांकन (re-evaluate) करना और अलग approach अपनाना",
+        "उसी method से दोबारा तेज़ गति से पढ़ाना",
+        "topic को छोड़ देना और अगला topic शुरू करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रभावी teaching-learning process में शिक्षक को अपने तरीकों का पुनर्मूल्यांकन कर learner की आवश्यकता अनुसार नई strategy अपनानी चाहिए — यह teaching की reflective प्रकृति दर्शाता है। विकल्प 1, 3 और 4 सभी अनुत्तरदायी दृष्टिकोण हैं जो वास्तविक समस्या का समाधान नहीं करते।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q14",
+      "question": "Teaching की 'learner-centred' अवधारणा का सबसे सही अर्थ क्या है?\n\n",
+      "options": [
+        "शिक्षक कक्षा में कुछ भी नहीं करता",
+        "पाठ्यक्रम और शिक्षण विधियाँ छात्र की आवश्यकताओं, रुचियों व गति के अनुसार निर्धारित होती हैं",
+        "केवल छात्र स्वयं पढ़ाई करते हैं, शिक्षक की कोई भूमिका नहीं होती",
+        "यह केवल प्राथमिक कक्षाओं के लिए उपयुक्त है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Learner-centred teaching में पाठ्यक्रम, गतिविधियाँ और मूल्यांकन छात्र की आवश्यकताओं, रुचियों और सीखने की गति को केंद्र में रखकर designed किए जाते हैं, जबकि शिक्षक facilitator की भूमिका निभाता है। विकल्प 1 और 3 गलत हैं क्योंकि शिक्षक की भूमिका facilitator के रूप में बनी रहती है, समाप्त नहीं होती। विकल्प 4 गलत है क्योंकि यह दृष्टिकोण सभी स्तरों पर लागू होता है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q15",
+      "question": "Transfer of Learning (सीखे हुए का स्थानांतरण) से क्या तात्पर्य है?\n\n",
+      "options": [
+        "एक विषय में सीखी गई बात का दूसरी परिस्थिति या विषय में प्रभाव पड़ना",
+        "छात्र का एक स्कूल से दूसरे स्कूल में स्थानांतरण",
+        "शिक्षक का एक कक्षा से दूसरी कक्षा में स्थानांतरण",
+        "परीक्षा के अंकों का एक विषय से दूसरे विषय में स्थानांतरण"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transfer of Learning का अर्थ है कि एक परिस्थिति/विषय में प्राप्त ज्ञान, कौशल या दृष्टिकोण दूसरी नई परिस्थिति में सहायक होता है (जैसे गणित में सीखा तर्क विज्ञान में उपयोगी होना)। विकल्प 2, 3 और 4 प्रशासनिक (administrative) अर्थों से संबंधित हैं, learning के मनोवैज्ञानिक सिद्धांत से नहीं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q16",
+      "question": "निम्नलिखित में से कौन सा कथन 'readiness' (तैयारी) के सिद्धांत को सही ढंग से दर्शाता है?\n\n",
+      "options": [
+        "बच्चे को किसी भी उम्र में कोई भी concept सिखाया जा सकता है",
+        "सीखना अधिक प्रभावी होता है जब learner मानसिक व शारीरिक रूप से उसके लिए तैयार हो",
+        "Readiness का learning से कोई संबंध नहीं है",
+        "Readiness केवल शारीरिक विकास से संबंधित है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Readiness का सिद्धांत बताता है कि जब learner मानसिक, शारीरिक व भावनात्मक रूप से तैयार होता है, तभी सीखना सर्वाधिक प्रभावी होता है (जैसे पढ़ने के लिए एक निश्चित परिपक्वता आवश्यक है)। विकल्प 1 और 3 इस सिद्धांत के सीधे विरुद्ध हैं। विकल्प 4 अपूर्ण है क्योंकि readiness में मानसिक व भावनात्मक पक्ष भी शामिल हैं, केवल शारीरिक नहीं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q17",
+      "question": "Teaching-learning process में 'motivation' का क्या महत्व है?\n\n",
+      "options": [
+        "यह केवल पुरस्कार (reward) देने तक सीमित है",
+        "यह छात्र को सीखने की दिशा में सक्रिय (activate) व निर्देशित (direct) करता है",
+        "इसका learning outcomes पर कोई प्रभाव नहीं पड़ता",
+        "यह केवल परीक्षा के डर से उत्पन्न होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Motivation छात्र के भीतर सीखने की इच्छा जगाता है और उसके प्रयासों को एक लक्ष्य की ओर निर्देशित करता है, जिससे learning outcomes में सुधार होता है। विकल्प 1 गलत है क्योंकि motivation intrinsic (आंतरिक, जैसे जिज्ञासा) भी हो सकता है, केवल extrinsic reward नहीं। विकल्प 3 गलत है क्योंकि motivation learning outcomes को सीधे प्रभावित करता है। विकल्प 4 गलत है क्योंकि भय-आधारित motivation अल्पकालिक व अप्रभावी माना जाता है।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q18",
+      "question": "एक teacher समूह चर्चा (group discussion) के माध्यम से पढ़ाती है। यह किस teaching-learning सिद्धांत को दर्शाता है?\n\n",
+      "options": [
+        "Passive Learning",
+        "Social Constructivism – सामाजिक अंतःक्रिया से ज्ञान का निर्माण",
+        "Rote Memorization",
+        "केवल Lecture-based Teaching"
+      ],
+      "correctIndex": 1,
+      "explanation": "Social Constructivism (Vygotsky) के अनुसार ज्ञान का निर्माण सामाजिक अंतःक्रिया व सहयोगात्मक (collaborative) गतिविधियों जैसे group discussion से होता है। विकल्प 1, 3 और 4 निष्क्रिय (passive) या एकतरफा तरीकों से संबंधित हैं जो सक्रिय सामाजिक अंतःक्रिया पर आधारित नहीं हैं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q19",
+      "question": "'Teaching is an art as well as a science' कथन का क्या अर्थ है?\n\n",
+      "options": [
+        "Teaching में केवल रचनात्मकता (creativity) होती है, कोई systematic principle नहीं",
+        "Teaching में वैज्ञानिक सिद्धांतों (जैसे learning theories) का व्यवस्थित उपयोग होता है, साथ ही शिक्षक की व्यक्तिगत कुशलता व रचनात्मकता (art) भी महत्वपूर्ण होती है",
+        "Teaching पूरी तरह से predictable एवं मशीनी प्रक्रिया है",
+        "Teaching का विज्ञान से कोई संबंध नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teaching 'science' है क्योंकि यह सुव्यवस्थित सिद्धांतों (learning theories, methods) पर आधारित है, और 'art' है क्योंकि इसे प्रभावी ढंग से लागू करने हेतु शिक्षक की व्यक्तिगत कुशलता, संवेदनशीलता व रचनात्मकता आवश्यक है। विकल्प 1, 3 और 4 इस संतुलित दृष्टिकोण को नज़रअंदाज़ करते हैं और केवल एक पक्ष पर बल देते हैं।"
+    },
+    {
+      "id": "teach_teaching_learning_meaning_q20",
+      "question": "निम्नलिखित में से किसे 'incidental learning' (आकस्मिक सीखना) का सबसे उपयुक्त उदाहरण माना जाएगा?\n\n",
+      "options": [
+        "छात्र परीक्षा की तैयारी के लिए योजनाबद्ध ढंग से पढ़ता है",
+        "शिक्षक कक्षा में निर्धारित पाठ्यक्रम पढ़ाता है",
+        "बच्चा टीवी विज्ञापन देखते-देखते बिना किसी उद्देश्य के कोई नई जानकारी सीख लेता है",
+        "छात्र coaching institute में विशेष रूप से किसी topic को सीखने जाता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Incidental learning वह सीखना है जो बिना किसी पूर्व-निर्धारित उद्देश्य या योजना के, सामान्य गतिविधियों के दौरान अनायास हो जाता है — जैसे विज्ञापन देखते हुए जानकारी मिल जाना। विकल्प 1, 2 और 4 सभी योजनाबद्ध (intentional/planned) learning के उदाहरण हैं, जो incidental learning से भिन्न है।"
+    }
+  ]
+}

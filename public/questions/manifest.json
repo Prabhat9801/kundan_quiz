@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "title": "Bihar STET 2023 Paper II (Uchcha Madhyamik) - Physics - Quiz Question Bank",
+    "schemaVersion": 1,
+    "questionSchema": {
+      "id": "string (unique)",
+      "question": "string",
+      "options": [
+        "string",
+        "string",
+        "string",
+        "string"
+      ],
+      "correctIndex": "number (0-3)",
+      "explanation": "string (why correct option is right AND why others are wrong; step-by-step for numericals)"
+    },
+    "NOTE": "This manifest reflects only the topic files that existed in seed/ at scaffold time. The full syllabus (docs/syllabus.txt) has more topics across physics_u1..physics_u10, teaching_u1, and skills_u1 than are listed here. As more seed files land, add their unit/topic entries here (and place the file under public/questions/<folder>/) - see public/questions/NOTE.md."
+  },
+  "units": [
+    {
+      "id": "physics_u1",
+      "subject": "Physics",
+      "name": "Mechanics",
+      "folder": "Physics_Unit1_Mechanics",
+      "topics": [
+        {
+          "id": "analytical_high_speed_mechanics",
+          "name": "Analytical Mechanics and Special Relativity",
+          "file": "analytical_high_speed_mechanics.json"
+        },
+        {
+          "id": "error_theory_units_dimensions",
+          "name": "Error Theory, Units and Dimensions",
+          "file": "error_theory_units_dimensions.json"
+        },
+        {
+          "id": "kinematics_dynamics",
+          "name": "Kinematics and Dynamics of Particles",
+          "file": "kinematics_dynamics.json"
+        },
+        {
+          "id": "rotational_mechanics",
+          "name": "Rotational Mechanics",
+          "file": "rotational_mechanics.json"
+        },
+        {
+          "id": "work_energy_momentum_gravitation",
+          "name": "Work, Energy, Momentum and Gravitation",
+          "file": "work_energy_momentum_gravitation.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u2",
+      "subject": "Physics",
+      "name": "General Properties of Bulk Matter",
+      "folder": "Physics_Unit2_Bulk_Matter",
+      "topics": [
+        {
+          "id": "elasticity",
+          "name": "Elasticity",
+          "file": "elasticity.json"
+        },
+        {
+          "id": "viscosity_surface_tension",
+          "name": "Viscosity and Surface Tension",
+          "file": "viscosity_surface_tension.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u3",
+      "subject": "Physics",
+      "name": "Heat and Thermodynamics",
+      "folder": "Physics_Unit3_Heat_Thermodynamics",
+      "topics": [
+        {
+          "id": "entropy",
+          "name": "Entropy",
+          "file": "entropy.json"
+        },
+        {
+          "id": "kinetic_theory_gases",
+          "name": "Kinetic Theory of Gases",
+          "file": "kinetic_theory_gases.json"
+        },
+        {
+          "id": "laws_of_thermodynamics",
+          "name": "Zeroth, First and Second Laws of Thermodynamics",
+          "file": "laws_of_thermodynamics.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u4",
+      "subject": "Physics",
+      "name": "Oscillations and Waves",
+      "folder": "Physics_Unit4_Oscillations_Waves",
+      "topics": [
+        {
+          "id": "shm_oscillations",
+          "name": "Periodic Motion and SHM",
+          "file": "shm_oscillations.json"
+        },
+        {
+          "id": "sound_waves_acoustics",
+          "name": "Sound Waves and Acoustics",
+          "file": "sound_waves_acoustics.json"
+        },
+        {
+          "id": "wave_motion",
+          "name": "Wave Motion",
+          "file": "wave_motion.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u5",
+      "subject": "Physics",
+      "name": "Electrostatics and Magnetostatics",
+      "folder": "Physics_Unit5_Electrostatics_Magnetostatics",
+      "topics": [
+        {
+          "id": "dielectrics",
+          "name": "Dielectric Properties of Matter",
+          "file": "dielectrics.json"
+        },
+        {
+          "id": "electric_field_potential",
+          "name": "Electric Field and Potential",
+          "file": "electric_field_potential.json"
+        },
+        {
+          "id": "magnetic_field_biot_savart",
+          "name": "Magnetic Field and Biot-Savart Law",
+          "file": "magnetic_field_biot_savart.json"
+        },
+        {
+          "id": "magnetic_properties_matter",
+          "name": "Magnetic Properties of Matter",
+          "file": "magnetic_properties_matter.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u6",
+      "subject": "Physics",
+      "name": "Electromagnetic Theory",
+      "folder": "Physics_Unit6_Electromagnetic_Theory",
+      "topics": [
+        {
+          "id": "em_induction_maxwell",
+          "name": "Electromagnetic Induction and Maxwell's Equations",
+          "file": "em_induction_maxwell.json"
+        },
+        {
+          "id": "em_waves_optical_fibres",
+          "name": "EM Waves in Bounded Media and Optical Fibres",
+          "file": "em_waves_optical_fibres.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u7",
+      "subject": "Physics",
+      "name": "Electric Circuit",
+      "folder": "Physics_Unit7_Electric_Circuit",
+      "topics": [
+        {
+          "id": "ac_circuits_lcr",
+          "name": "AC Circuits and LCR Resonance",
+          "file": "ac_circuits_lcr.json"
+        },
+        {
+          "id": "rc_lr_circuits",
+          "name": "RC and LR Circuits",
+          "file": "rc_lr_circuits.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u8",
+      "subject": "Physics",
+      "name": "Optics",
+      "folder": "Physics_Unit8_Optics",
+      "topics": [
+        {
+          "id": "diffraction_polarization",
+          "name": "Diffraction and Polarization",
+          "file": "diffraction_polarization.json"
+        },
+        {
+          "id": "interference",
+          "name": "Interference of Light",
+          "file": "interference.json"
+        },
+        {
+          "id": "reflection_refraction_lenses",
+          "name": "Reflection, Refraction and Lenses",
+          "file": "reflection_refraction_lenses.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u9",
+      "subject": "Physics",
+      "name": "Modern Physics",
+      "folder": "Physics_Unit9_Modern_Physics",
+      "topics": [
+        {
+          "id": "atomic_models",
+          "name": "Atomic Models and Structure",
+          "file": "atomic_models.json"
+        },
+        {
+          "id": "nuclear_physics_radioactivity",
+          "name": "Nuclear Physics and Radioactivity",
+          "file": "nuclear_physics_radioactivity.json"
+        },
+        {
+          "id": "quantum_hypothesis_photoelectric",
+          "name": "Quantum Hypothesis and Photoelectric Effect",
+          "file": "quantum_hypothesis_photoelectric.json"
+        },
+        {
+          "id": "quantum_mechanics_basics",
+          "name": "Basic Quantum Mechanics",
+          "file": "quantum_mechanics_basics.json"
+        }
+      ]
+    },
+    {
+      "id": "physics_u10",
+      "subject": "Physics",
+      "name": "Electronics and Communication",
+      "folder": "Physics_Unit10_Electronics_Communication",
+      "topics": [
+        {
+          "id": "semiconductors_diodes",
+          "name": "Semiconductors and Diodes",
+          "file": "semiconductors_diodes.json"
+        },
+        {
+          "id": "transistors_digital_circuits",
+          "name": "Transistors and Digital Circuits",
+          "file": "transistors_digital_circuits.json"
+        },
+        {
+          "id": "communication_systems",
+          "name": "Communication Systems",
+          "file": "communication_systems.json"
+        }
+      ]
+    },
+    {
+      "id": "teaching_u1",
+      "subject": "Art of Teaching and Other Skills",
+      "name": "Art of Teaching",
+      "folder": "ArtTeaching_Unit1_Art_of_Teaching",
+      "topics": [
+        {
+          "id": "classroom_ecosystem",
+          "name": "Effective Ecosystem of Classroom",
+          "file": "classroom_ecosystem.json"
+        },
+        {
+          "id": "curriculum",
+          "name": "Curriculum",
+          "file": "curriculum.json"
+        },
+        {
+          "id": "evaluation_assessment",
+          "name": "Evaluation and Assessment for Learning",
+          "file": "evaluation_assessment.json"
+        },
+        {
+          "id": "factors_affecting_teaching",
+          "name": "Factors Affecting Teaching and Learning",
+          "file": "factors_affecting_teaching.json"
+        },
+        {
+          "id": "lesson_plan",
+          "name": "Lesson Plan: Types, Format and Models",
+          "file": "lesson_plan.json"
+        },
+        {
+          "id": "microteaching_instructional_analysis",
+          "name": "Microteaching and Instructional Analysis",
+          "file": "microteaching_instructional_analysis.json"
+        },
+        {
+          "id": "qualities_of_teacher",
+          "name": "Qualities of Teacher",
+          "file": "qualities_of_teacher.json"
+        },
+        {
+          "id": "teaching_aids",
+          "name": "Teaching Aids and Hands-on Learning",
+          "file": "teaching_aids.json"
+        },
+        {
+          "id": "teaching_learning_meaning",
+          "name": "Teaching and Learning: Meaning, Process and Characteristics",
+          "file": "teaching_learning_meaning.json"
+        },
+        {
+          "id": "teaching_methods",
+          "name": "Teaching Methods: Types, Characteristics, Merits and Demerits",
+          "file": "teaching_methods.json"
+        },
+        {
+          "id": "teaching_objectives_blooms",
+          "name": "Teaching Objectives, Instructional Objectives and Bloom's Taxonomy",
+          "file": "teaching_objectives_blooms.json"
+        },
+        {
+          "id": "textbook_library",
+          "name": "Textbook and Library",
+          "file": "textbook_library.json"
+        }
+      ]
+    },
+    {
+      "id": "skills_u1",
+      "subject": "Art of Teaching and Other Skills",
+      "name": "Other Skills",
+      "folder": "ArtTeaching_Unit2_Other_Skills",
+      "topics": [
+        {
+          "id": "environmental_science",
+          "name": "Environmental Science",
+          "file": "environmental_science.json"
+        },
+        {
+          "id": "general_knowledge",
+          "name": "General Knowledge",
+          "file": "general_knowledge.json"
+        },
+        {
+          "id": "mathematical_aptitude",
+          "name": "Mathematical Aptitude",
+          "file": "mathematical_aptitude.json"
+        },
+        {
+          "id": "logical_reasoning",
+          "name": "Logical Reasoning",
+          "file": "logical_reasoning.json"
+        }
+      ]
+    }
+  ]
+}

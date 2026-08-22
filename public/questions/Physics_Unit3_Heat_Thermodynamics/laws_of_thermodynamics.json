@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u3",
+  "unitName": "Heat and Thermodynamics",
+  "topic": "laws_of_thermodynamics",
+  "topicName": "Zeroth, First and Second Laws of Thermodynamics",
+  "questions": [
+    {
+      "id": "phy_laws_of_thermodynamics_q1",
+      "question": "Zeroth law of thermodynamics किस भौतिक राशि की परिभाषा और मापन को संभव बनाता है?",
+      "options": [
+        "आंतरिक ऊर्जा (internal energy)",
+        "एन्ट्रॉपी (entropy)",
+        "तापमान (temperature)",
+        "एन्थैल्पी (enthalpy)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zeroth law कहता है कि यदि निकाय A, निकाय C के साथ thermal equilibrium में है और निकाय B भी C के साथ thermal equilibrium में है, तो A और B भी आपस में thermal equilibrium में होंगे। यह नियम तापमान की एक concrete concept के रूप में परिभाषा और थर्मामीटर से मापन को वैज्ञानिक आधार देता है — entropy, internal energy, enthalpy को नहीं।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q2",
+      "question": "First law of thermodynamics का गणितीय रूप क्या है (ΔQ = ऊष्मा, ΔU = आंतरिक ऊर्जा परिवर्तन, ΔW = किया गया कार्य)?",
+      "options": [
+        "ΔQ = ΔU − ΔW",
+        "ΔQ = ΔU + ΔW",
+        "ΔU = ΔQ × ΔW",
+        "ΔW = ΔQ + ΔU"
+      ],
+      "correctIndex": 1,
+      "explanation": "First law of thermodynamics ऊर्जा संरक्षण के सिद्धांत का अनुप्रयोग है: निकाय को दी गई ऊष्मा (ΔQ), आंतरिक ऊर्जा में परिवर्तन (ΔU) तथा निकाय द्वारा किए गए बाह्य कार्य (ΔW) के योग के बराबर होती है, अर्थात ΔQ = ΔU + ΔW। यह ऊष्मागतिकी में ऊर्जा संरक्षण की पुष्टि करता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q3",
+      "question": "First law of thermodynamics का अवकल (differential) रूप क्या है?",
+      "options": [
+        "dQ = dU − PdV",
+        "dQ = PdV − dU",
+        "dQ = dU / PdV",
+        "dQ = dU + PdV"
+      ],
+      "correctIndex": 3,
+      "explanation": "यदि गैस के आयतन में सूक्ष्म परिवर्तन dV हो और दाब P स्थिर हो, तो किया गया सूक्ष्म कार्य dW = PdV होता है। इसलिए first law का अवकल रूप dQ = dU + PdV होता है, जो ऊष्मा, आंतरिक ऊर्जा तथा कार्य के बीच सूक्ष्म स्तर पर संबंध दर्शाता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q4",
+      "question": "आंतरिक ऊर्जा (internal energy) किसका फलन (function) होती है?",
+      "options": [
+        "केवल पथ (path) पर निर्भर करती है, अवस्था (state) पर नहीं",
+        "केवल बाह्य कार्य पर निर्भर करती है",
+        "केवल निकाय की अवस्था (state) पर निर्भर करती है, पथ पर नहीं",
+        "केवल दी गई ऊष्मा की मात्रा पर निर्भर करती है"
+      ],
+      "correctIndex": 2,
+      "explanation": "आंतरिक ऊर्जा (U) एक state function है — इसका मान निकाय की वर्तमान अवस्था (तापमान, दाब, आयतन) पर निर्भर करता है, न कि उस पथ पर जिससे वह अवस्था प्राप्त हुई। इसके विपरीत, ऊष्मा (Q) और कार्य (W) path functions हैं, जिनका मान पथ पर निर्भर करता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q5",
+      "question": "एक आदर्श गैस (ideal gas) के लिए Cp और Cv के बीच Mayer's relation क्या है (R = सार्वत्रिक गैस स्थिरांक)?",
+      "options": [
+        "Cp − Cv = R",
+        "Cp + Cv = R",
+        "Cp × Cv = R",
+        "Cp / Cv = R"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mayer's relation: Cp − Cv = R। इसका भौतिक कारण यह है कि स्थिर दाब पर ऊष्मा देने से गैस का प्रसार होता है और अतिरिक्त कार्य (PdV) करना पड़ता है, जबकि स्थिर आयतन पर ऐसा कार्य नहीं होता — यह अतिरिक्त ऊष्मा ही R के बराबर अंतर पैदा करती है। इसीलिए हमेशा Cp > Cv होता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q6",
+      "question": "एक मोल एकपरमाण्विक (monoatomic) आदर्श गैस के लिए Cv का मान क्या होता है (R = गैस स्थिरांक)?",
+      "options": [
+        "Cv = R",
+        "Cv = (5/2)R",
+        "Cv = 3R",
+        "Cv = (3/2)R"
+      ],
+      "correctIndex": 3,
+      "explanation": "एकपरमाण्विक गैस (जैसे He, Ar) में केवल translational degrees of freedom (3) होते हैं, इसलिए प्रति मोल आंतरिक ऊर्जा U = (3/2)RT होती है, अतः Cv = dU/dT = (3/2)R। द्विपरमाण्विक गैस के लिए Cv = (5/2)R होता है (विकल्प b), जो एकपरमाण्विक गैस पर लागू नहीं।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q7",
+      "question": "एक आदर्श गैस के isothermal process (स्थिर तापमान) में किया गया कार्य W का सूत्र क्या है (n = मोल संख्या, R = गैस स्थिरांक, T = तापमान, V₁, V₂ = आरंभिक व अंतिम आयतन)?",
+      "options": [
+        "W = nRT loge(V₂/V₁)",
+        "W = nCvΔT",
+        "W = nR(T₂ − T₁)",
+        "W = PΔV केवल"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isothermal process में तापमान स्थिर रहता है (ΔT = 0), इसलिए ΔU = 0 और first law से Q = W। इस प्रक्रिया में किया गया कार्य W = nRT loge(V₂/V₁) होता है, जो PV = nRT तथा ∫PdV के समाकलन से प्राप्त होता है। विकल्प (b) व (c) adiabatic/general processes के लिए हैं जिनमें ΔT ≠ 0 होता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q8",
+      "question": "Adiabatic process (रूद्धोष्म प्रक्रिया) में कौन-सी राशि निकाय और परिवेश के बीच स्थानांतरित नहीं होती?",
+      "options": [
+        "कार्य (work)",
+        "आंतरिक ऊर्जा (internal energy)",
+        "ऊष्मा (heat), अर्थात Q = 0",
+        "दाब (pressure)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adiabatic process की परिभाषा यही है कि निकाय और परिवेश के बीच कोई ऊष्मा स्थानांतरण नहीं होता (Q = 0), जो प्रायः निकाय को thermally insulated रखने या प्रक्रिया को अत्यंत तेज़ी से कराने पर प्राप्त होता है। First law से इस स्थिति में ΔU = −W, अर्थात कार्य आंतरिक ऊर्जा में परिवर्तन से होता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q9",
+      "question": "Adiabatic process के लिए आदर्श गैस का सूत्र PVᵞ = constant होता है, जहाँ γ = Cp/Cv है। एक गैस का γ = 1.4 (द्विपरमाण्विक) है और आरंभिक अवस्था में P₁ = 1×10⁵ Pa, V₁ = 2×10⁻³ m³ है। यदि गैस को संपीड़ित करके V₂ = 1×10⁻³ m³ किया जाए, तो नया दाब P₂ लगभग कितना होगा? (2^1.4 ≈ 2.639)",
+      "options": [
+        "1.32 × 10⁵ Pa",
+        "2.639 × 10⁵ Pa",
+        "0.5 × 10⁵ Pa",
+        "4 × 10⁵ Pa"
+      ],
+      "correctIndex": 1,
+      "explanation": "P₁V₁ᵞ = P₂V₂ᵞ से P₂ = P₁(V₁/V₂)ᵞ = 1×10⁵ × (2×10⁻³/1×10⁻³)^1.4 = 1×10⁵ × (2)^1.4 = 1×10⁵ × 2.639 ≈ 2.639×10⁵ Pa। विकल्प (a) γ को गलती से भूलकर सीधे अनुपात (V₁/V₂)¹ लगाने की त्रुटि है, (c) व्युत्क्रम अनुपात लेने की गलती है, (d) γ को 2 मान लेने की गलती है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q10",
+      "question": "Reversible process (उत्क्रमणीय प्रक्रिया) की मुख्य विशेषता क्या है?",
+      "options": [
+        "यह अत्यंत तेज़ गति से होती है",
+        "इसमें सदैव ऊष्मा का उत्पादन (dissipation) होता है",
+        "यह केवल आदर्श गैस के लिए ही संभव है",
+        "यह अत्यंत धीमी गति (quasi-static) से होती है जिससे निकाय हर क्षण equilibrium में रहता है और बिना ऊर्जा हानि के दोनों दिशाओं में चलाई जा सकती है"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reversible process में परिवर्तन इतनी धीमी गति (quasi-static) से होता है कि निकाय प्रत्येक क्षण thermodynamic equilibrium के निकट रहता है, तथा प्रक्रिया को अत्यंत छोटे परिवर्तन से विपरीत दिशा में चलाया जा सकता है, बिना किसी ऊर्जा हानि (dissipative loss जैसे घर्षण) के। व्यवहार में सभी वास्तविक प्रक्रियाएँ कुछ मात्रा में irreversible होती हैं।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q11",
+      "question": "Carnot cycle में कुल कितने चरण (processes) होते हैं और वे किस प्रकार के हैं?",
+      "options": [
+        "दो चरण — दोनों adiabatic",
+        "तीन चरण — एक isothermal, एक adiabatic, एक isobaric",
+        "चार चरण — दो isothermal तथा दो adiabatic (एकांतर क्रम में)",
+        "चार चरण — सभी isobaric"
+      ],
+      "correctIndex": 2,
+      "explanation": "Carnot cycle में चार उत्क्रमणीय चरण होते हैं: (1) उच्च तापमान T₁ पर isothermal प्रसार, (2) adiabatic प्रसार (तापमान T₁ से T₂), (3) निम्न तापमान T₂ पर isothermal संकुचन, (4) adiabatic संकुचन (तापमान T₂ से पुनः T₁)। यह एकांतर क्रम (alternating sequence) ही Carnot engine की आदर्श दक्षता सुनिश्चित करता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q12",
+      "question": "Carnot engine की दक्षता (efficiency) η का सूत्र क्या है (T₁ = source तापमान, T₂ = sink तापमान, दोनों Kelvin में)?",
+      "options": [
+        "η = T₂/T₁",
+        "η = 1 + T₂/T₁",
+        "η = T₁/T₂",
+        "η = 1 − T₂/T₁"
+      ],
+      "correctIndex": 3,
+      "explanation": "Carnot engine की अधिकतम दक्षता η = 1 − (T₂/T₁) होती है, जहाँ T₁ स्रोत (source/hot reservoir) का तापमान तथा T₂ सिंक (sink/cold reservoir) का तापमान है (दोनों absolute/Kelvin scale में)। यह दक्षता 100% तभी होगी जब T₂ = 0 K हो, जो व्यवहार में असंभव है (third law के अनुसार)।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q13",
+      "question": "एक Carnot engine source तापमान T₁ = 600 K तथा sink तापमान T₂ = 300 K के बीच कार्य करता है। इसकी दक्षता कितनी होगी?",
+      "options": [
+        "25%",
+        "75%",
+        "100%",
+        "50%"
+      ],
+      "correctIndex": 3,
+      "explanation": "η = 1 − T₂/T₁ = 1 − 300/600 = 1 − 0.5 = 0.5 = 50%। विकल्प (a) गलत भिन्न (300/1200 जैसी गलत गणना) से आ सकता है, (b) व्युत्क्रम गणना (T₂/T₁ की जगह 1 − T₁/T₂ जैसी त्रुटि की उलझन) से, (c) असंभव आदर्श स्थिति है जो केवल T₂ = 0K पर होती।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q14",
+      "question": "उपरोक्त प्रश्न (Q13) के Carnot engine में यदि source से 1000 J ऊष्मा ली जाए, तो कितना कार्य (W) प्राप्त होगा (η = 50%)?",
+      "options": [
+        "1000 J",
+        "500 J",
+        "250 J",
+        "2000 J"
+      ],
+      "correctIndex": 1,
+      "explanation": "दक्षता η = W/Q₁, इसलिए W = η × Q₁ = 0.5 × 1000 = 500 J। शेष 500 J ऊष्मा sink को दी जाती है (Q₂ = Q₁ − W = 500 J)। विकल्प (a) पूरी ऊष्मा को कार्य में बदलने की असंभव धारणा है (100% दक्षता, जो Carnot theorem के विरुद्ध है), (c), (d) गलत गुणन/भाग की त्रुटियाँ हैं।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q15",
+      "question": "Refrigerator (प्रशीतक) की coefficient of performance (COP) का सूत्र क्या है (Q₂ = cold reservoir से ली गई ऊष्मा, W = किया गया कार्य)?",
+      "options": [
+        "COP = Q₂/W",
+        "COP = W/Q₂",
+        "COP = Q₂ × W",
+        "COP = 1 − Q₂/W"
+      ],
+      "correctIndex": 0,
+      "explanation": "Refrigerator में उद्देश्य ठंडे स्थान (cold reservoir) से अधिकतम ऊष्मा Q₂ बाहर निकालना होता है, न्यूनतम कार्य W खर्च करके। इसलिए COP = Q₂/W के रूप में परिभाषित होता है। यह heat engine की दक्षता (η = W/Q₁) से विपरीत परिभाषा है, इसलिए भ्रम से विकल्प (b) चुना जा सकता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q16",
+      "question": "एक refrigerator, source तापमान T₁ = 300 K तथा sink (cold chamber) तापमान T₂ = 250 K के बीच कार्य करता है (Carnot refrigerator मानें)। इसका COP कितना होगा? (सूत्र: COP = T₂/(T₁ − T₂))",
+      "options": [
+        "1",
+        "5",
+        "0.2",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "COP = T₂/(T₁ − T₂) = 250/(300 − 250) = 250/50 = 5। यह दर्शाता है कि प्रत्येक 1 J कार्य खर्च करने पर 5 J ऊष्मा cold chamber से बाहर निकाली जा सकती है। विकल्प (c) व्युत्क्रम (50/250) लेने की त्रुटि है, (d) गलत जोड़/घटाव त्रुटि है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q17",
+      "question": "Second law of thermodynamics का Kelvin-Planck statement किस बात को असंभव बताता है?",
+      "options": [
+        "एक ऐसा चक्रीय engine बनाना असंभव है जो केवल एक ही ऊष्मा भंडार (single reservoir) से ऊष्मा लेकर उसे पूर्णतः कार्य में बदल दे, बिना किसी अन्य प्रभाव के",
+        "किसी भी engine का चलना असंभव है",
+        "ऊष्मा का गर्म से ठंडे पिंड की ओर प्रवाहित होना असंभव है",
+        "किसी refrigerator का चलना असंभव है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kelvin-Planck statement: 'ऐसा कोई चक्रीय प्रक्रिया (cyclic process) संभव नहीं है जिसका एकमात्र परिणाम किसी एक ऊष्मा भंडार से ऊष्मा लेना और उसे पूर्णतः यांत्रिक कार्य में परिवर्तित करना हो।' अर्थात 100% दक्षता वाला heat engine असंभव है — हमेशा कुछ ऊष्मा sink को देनी पड़ती है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q18",
+      "question": "Second law of thermodynamics का Clausius statement किस बात को असंभव बताता है?",
+      "options": [
+        "ऊष्मा का स्वतः (spontaneously), बिना बाह्य कार्य के, ठंडे पिंड से गर्म पिंड की ओर प्रवाहित होना",
+        "ऊष्मा का गर्म से ठंडे पिंड की ओर प्रवाहित होना",
+        "किसी भी प्रकार की ऊष्मा इंजन का अस्तित्व",
+        "ऊष्मा और कार्य के बीच किसी भी रूपांतरण को"
+      ],
+      "correctIndex": 0,
+      "explanation": "Clausius statement: 'ऐसा कोई चक्रीय प्रक्रिया संभव नहीं है जिसका एकमात्र परिणाम ऊष्मा का स्वतः रूप से किसी ठंडे पिंड से किसी गर्म पिंड की ओर प्रवाहित होना हो, बिना किसी बाह्य कारक (जैसे refrigerator में किए गए कार्य) के।' यह refrigerator/heat pump के सिद्धांत को स्पष्ट करता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q19",
+      "question": "Kelvin-Planck statement और Clausius statement के बारे में कौन-सा कथन सत्य है?",
+      "options": [
+        "दोनों statements पूर्णतः असंबंधित हैं",
+        "दोनों statements तार्किक रूप से समतुल्य (equivalent) हैं — एक का उल्लंघन दूसरे के उल्लंघन को जन्म देता है",
+        "Kelvin-Planck statement, Clausius statement से अधिक सामान्य है और इससे स्वतंत्र रूप से सिद्ध किया जा सकता है",
+        "केवल Clausius statement प्रयोगों द्वारा सिद्ध है"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सिद्ध किया जा सकता है कि Kelvin-Planck statement और Clausius statement तार्किक रूप से equivalent (समतुल्य) हैं — यदि कोई एक statement गलत मान लिया जाए (उल्लंघन संभव हो), तो दूसरे statement का भी उल्लंघन सिद्ध किया जा सकता है (proof by contradiction का उपयोग करके, दोनों को एक साथ जोड़कर एक combined device बनाकर)।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q20",
+      "question": "Carnot's theorem क्या प्रतिपादित करता है?",
+      "options": [
+        "दो दिए गए तापमानों के बीच कार्य करने वाले सभी reversible engines की दक्षता समान होती है, और कोई भी irreversible engine इससे अधिक दक्षता प्राप्त नहीं कर सकता",
+        "सभी engines की दक्षता तापमान से स्वतंत्र होती है",
+        "Irreversible engine, reversible engine से अधिक दक्ष होता है",
+        "केवल एक ही प्रकार का Carnot engine संभव है, चाहे working substance कोई भी हो"
+      ],
+      "correctIndex": 0,
+      "explanation": "Carnot's theorem कहता है: दो निश्चित तापमानों (source T₁ व sink T₂) के बीच कार्य करने वाले सभी reversible engines की दक्षता समान (केवल तापमानों पर निर्भर, working substance पर नहीं) होती है, और कोई भी irreversible engine इन्हीं दो तापमानों के बीच कार्य करते हुए इस अधिकतम (reversible) दक्षता से अधिक दक्षता प्राप्त नहीं कर सकता।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q21",
+      "question": "Isobaric process (स्थिर दाब प्रक्रिया) में किया गया कार्य W का सूत्र क्या है (P = स्थिर दाब, V₁, V₂ = आरंभिक व अंतिम आयतन)?",
+      "options": [
+        "W = P(V₂ − V₁)",
+        "W = V(P₂ − P₁)",
+        "W = PV loge(V₂/V₁)",
+        "W = 0 (क्योंकि दाब स्थिर है)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isobaric process में दाब P स्थिर रहता है, इसलिए किया गया कार्य W = ∫PdV = P(V₂ − V₁) होता है, जो एक सरल गुणनफल है (क्योंकि P constant है, वह समाकलन के बाहर आ जाता है)। विकल्प (d) की गलत धारणा है कि दाब स्थिर होने पर कार्य शून्य होगा — वास्तव में आयतन में परिवर्तन के कारण कार्य होता है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q22",
+      "question": "Isochoric (या isovolumic) process में आयतन स्थिर रहता है (ΔV = 0)। इस स्थिति में first law of thermodynamics के अनुसार क्या सत्य होगा?",
+      "options": [
+        "ΔQ = 0",
+        "ΔU = 0",
+        "किया गया कार्य W = 0, इसलिए ΔQ = ΔU",
+        "ΔQ = −ΔU सदैव"
+      ],
+      "correctIndex": 2,
+      "explanation": "Isochoric process में आयतन स्थिर रहता है (dV = 0), इसलिए किया गया कार्य W = ∫PdV = 0 होता है। First law ΔQ = ΔU + W से, W = 0 होने पर ΔQ = ΔU प्राप्त होता है — अर्थात दी गई सारी ऊष्मा पूर्णतः आंतरिक ऊर्जा में परिवर्तित हो जाती है, न कि कार्य में।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q23",
+      "question": "किसी cyclic process (चक्रीय प्रक्रिया) में, जिसमें निकाय अपनी आरंभिक अवस्था में वापस लौट आता है, आंतरिक ऊर्जा में कुल परिवर्तन ΔU कितना होता है?",
+      "options": [
+        "ΔU = ΔQ के बराबर, कभी शून्य नहीं",
+        "ΔU = 0, क्योंकि आंतरिक ऊर्जा एक state function है और अंतिम-आरंभिक अवस्था समान है",
+        "ΔU हमेशा धनात्मक होता है",
+        "ΔU अनिश्चित (indeterminate) होता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "चूँकि आंतरिक ऊर्जा (U) एक state function है, cyclic process में जब निकाय पुनः अपनी आरंभिक अवस्था में लौटता है तो ΔU = 0 होता है (क्योंकि आरंभिक और अंतिम अवस्था एक समान हैं)। First law से तब ΔQ = ΔW, अर्थात cyclic process में दी गई कुल ऊष्मा पूर्णतः निकाय द्वारा किए गए कुल कार्य के बराबर होती है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q24",
+      "question": "एक heat engine प्रति चक्र (per cycle) source से Q₁ = 800 J ऊष्मा लेता है तथा sink को Q₂ = 500 J ऊष्मा देता है। इस engine की दक्षता η कितनी होगी?",
+      "options": [
+        "37.5%",
+        "62.5%",
+        "160%",
+        "50%"
+      ],
+      "correctIndex": 0,
+      "explanation": "कार्य W = Q₁ − Q₂ = 800 − 500 = 300 J। दक्षता η = W/Q₁ = 300/800 = 0.375 = 37.5%। विकल्प (b) की गणना Q₂/Q₁ (गलत सूत्र) से आती है, (c) असंभव है क्योंकि दक्षता 100% से अधिक नहीं हो सकती (यह second law का उल्लंघन होगा), (d) मध्यमान का अनुमान मात्र है।"
+    },
+    {
+      "id": "phy_laws_of_thermodynamics_q25",
+      "question": "Thermodynamics में 'perpetual motion machine of the second kind' (द्वितीय प्रकार की सतत गति मशीन) का क्या अर्थ है, और यह किस नियम का उल्लंघन करती है?",
+      "options": [
+        "एक ऐसी मशीन जो बिना किसी ऊर्जा स्रोत के अनंत काल तक चलती रहे — यह first law का उल्लंघन करती है",
+        "एक ऐसी काल्पनिक मशीन जो single reservoir से ली गई ऊष्मा को 100% कार्य में बदल दे बिना किसी sink को ऊष्मा दिए — यह second law (Kelvin-Planck statement) का उल्लंघन करती है",
+        "एक ऐसी मशीन जो ऊर्जा उत्पन्न करती है, यह mass-energy conservation का उल्लंघन करती है",
+        "एक ऐसी मशीन जो केवल refrigerator के रूप में कार्य करती है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perpetual motion machine of the second kind एक ऐसी काल्पनिक मशीन है जो किसी एक ऊष्मा भंडार से ऊष्मा लेकर उसे पूर्णतः (100% दक्षता से) यांत्रिक कार्य में बदल देती है, बिना किसी ऊष्मा को ठंडे भंडार (sink) को दिए। यह प्रत्यक्ष रूप से Kelvin-Planck statement (second law) का उल्लंघन है, इसलिए ऐसी मशीन असंभव है। (a) first kind की मशीन का वर्णन है, जो first law का उल्लंघन करती है।"
+    }
+  ]
+}

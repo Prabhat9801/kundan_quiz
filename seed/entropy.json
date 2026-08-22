@@ -1,0 +1,308 @@
+{
+  "unit": "physics_u3",
+  "unitName": "Heat and Thermodynamics",
+  "topic": "entropy",
+  "topicName": "Entropy",
+  "questions": [
+    {
+      "id": "phy_entropy_q1",
+      "question": "Entropy (एन्ट्रॉपी) किसे मापने वाली भौतिक राशि है?",
+      "options": [
+        "किसी निकाय की व्यवस्था (order) की मात्रा",
+        "किसी निकाय के तापमान की दर",
+        "किसी निकाय के दाब की दर",
+        "किसी निकाय की अव्यवस्था (disorder) या अणुओं की यादृच्छिकता (randomness) की मात्रा"
+      ],
+      "correctIndex": 3,
+      "explanation": "Entropy (S) एक thermodynamic state function है जो किसी निकाय में अणुओं की अव्यवस्था (disorder) या यादृच्छिकता (randomness) की मात्रा को दर्शाती है। जितनी अधिक अव्यवस्था, entropy उतनी ही अधिक होती है — जैसे गैस अवस्था में ठोस से अधिक entropy होती है।"
+    },
+    {
+      "id": "phy_entropy_q2",
+      "question": "Entropy परिवर्तन (dS) की परिभाषा किसी reversible process के लिए क्या है (dQ_rev = उत्क्रमणीय रूप से दी गई ऊष्मा, T = absolute तापमान)?",
+      "options": [
+        "dS = dQ_rev × T",
+        "dS = T / dQ_rev",
+        "dS = dQ_rev + T",
+        "dS = dQ_rev / T"
+      ],
+      "correctIndex": 3,
+      "explanation": "Clausius ने entropy परिवर्तन को dS = dQ_rev/T के रूप में परिभाषित किया, जहाँ dQ_rev किसी reversible process में absolute तापमान T पर स्थानांतरित सूक्ष्म ऊष्मा है। यह परिभाषा केवल reversible process के लिए प्रत्यक्ष रूप से लागू होती है।"
+    },
+    {
+      "id": "phy_entropy_q3",
+      "question": "Entropy का SI मात्रक क्या है?",
+      "options": [
+        "J/K",
+        "J/kg",
+        "J·K",
+        "J/s"
+      ],
+      "correctIndex": 0,
+      "explanation": "dS = dQ/T से entropy का मात्रक = ऊष्मा का मात्रक (Joule) / तापमान का मात्रक (Kelvin) = J/K होता है। यह ऊष्मा धारिता (heat capacity) के मात्रक के समान है, जो entropy और heat capacity के बीच घनिष्ठ संबंध को भी दर्शाता है।"
+    },
+    {
+      "id": "phy_entropy_q4",
+      "question": "Clausius theorem (या Clausius inequality) किसी cyclic process के लिए क्या कहता है (∮ = चक्रीय समाकलन)?",
+      "options": [
+        "∮ dQ/T > 0 सदैव",
+        "∮ dQ/T = T हमेशा",
+        "∮ dQ/T ≤ 0, जिसमें reversible cycle के लिए बराबर चिन्ह (=0) तथा irreversible cycle के लिए < 0 लागू होता है",
+        "∮ dQ/T किसी भी संख्या के बराबर हो सकता है, कोई सीमा नहीं"
+      ],
+      "correctIndex": 2,
+      "explanation": "Clausius theorem (inequality): किसी भी चक्रीय प्रक्रिया के लिए ∮(dQ/T) ≤ 0 होता है। Reversible cycle के लिए यह बराबर शून्य (∮dQ/T = 0) होता है, जबकि किसी भी irreversible cycle के लिए यह ऋणात्मक (∮dQ/T < 0) होता है। यह असमानता ही entropy की अवधारणा और second law के गणितीय रूप की आधारशिला है।"
+    },
+    {
+      "id": "phy_entropy_q5",
+      "question": "Clausius theorem से यह क्यों सिद्ध होता है कि entropy एक state function (अवस्था फलन) है?",
+      "options": [
+        "क्योंकि किसी भी reversible cyclic process के लिए ∮dQ_rev/T = 0 होता है, अर्थात dQ_rev/T का समाकलन पथ-स्वतंत्र (path-independent) होता है और इसलिए इसे किसी state function के अवकल (dS) के रूप में परिभाषित किया जा सकता है",
+        "क्योंकि ऊष्मा (Q) स्वयं एक state function है",
+        "क्योंकि entropy का मान सदैव धनात्मक होता है",
+        "क्योंकि entropy तापमान के व्युत्क्रमानुपाती होती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "किसी reversible cycle में ∮dQ_rev/T = 0 होने का अर्थ है कि दो अवस्थाओं के बीच dQ_rev/T का समाकलन पथ पर निर्भर नहीं करता (path-independent) — यह गणितीय रूप से यह सिद्ध करता है कि dQ_rev/T किसी state function के पूर्ण अवकलज (exact differential, dS) के बराबर है, जबकि Q स्वयं state function नहीं है (यह path function है)।"
+    },
+    {
+      "id": "phy_entropy_q6",
+      "question": "एक isolated system (विलगित निकाय, जिसमें कोई ऊष्मा या द्रव्यमान बाहर से अंदर या अंदर से बाहर नहीं जा सकता) में होने वाली किसी स्वतःस्फूर्त (spontaneous) प्रक्रिया के दौरान निकाय की entropy का क्या होता है?",
+      "options": [
+        "यह घटती है",
+        "यह स्थिर रहती है",
+        "यह बढ़ती है (या अधिकतम, reversible limit में स्थिर रहती है), कभी घटती नहीं",
+        "यह शून्य हो जाती है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Second law of thermodynamics को entropy के रूप में इस प्रकार व्यक्त किया जाता है: किसी isolated system की entropy किसी भी स्वतःस्फूर्त (irreversible) प्रक्रिया में हमेशा बढ़ती है (ΔS > 0), और केवल एक आदर्श reversible process में यह स्थिर रह सकती है (ΔS = 0)। यह कभी स्वतः घट नहीं सकती — इसे 'entropy का सिद्धांत' (principle of increase of entropy) कहा जाता है।"
+    },
+    {
+      "id": "phy_entropy_q7",
+      "question": "Second law of thermodynamics को entropy की भाषा में किस प्रकार व्यक्त किया जाता है?",
+      "options": [
+        "ब्रह्मांड (universe) की कुल entropy किसी भी प्रक्रिया में स्थिर रहती है",
+        "ब्रह्मांड की कुल entropy निरंतर घटती जाती है",
+        "ब्रह्मांड की कुल entropy किसी भी वास्तविक (natural) प्रक्रिया में बढ़ती रहती है या अधिकतम बनी रहती है, कभी घटती नहीं",
+        "entropy का ब्रह्मांड की कुल ऊर्जा से कोई संबंध नहीं है"
+      ],
+      "correctIndex": 2,
+      "explanation": "Entropy के रूप में second law: 'ब्रह्मांड (निकाय + परिवेश) की कुल entropy किसी भी वास्तविक (irreversible) प्रक्रिया में सदैव बढ़ती है; केवल आदर्श reversible प्रक्रिया में यह स्थिर रहती है।' यह ऊर्जा के क्षय की दिशा (arrow of time) को भी निर्धारित करता है, जिससे समझ आता है कि प्रकृति में प्रक्रियाएँ एक निश्चित दिशा में ही स्वतः होती हैं।"
+    },
+    {
+      "id": "phy_entropy_q8",
+      "question": "किसी ठोस (solid), द्रव (liquid) और गैस (gas) अवस्था की entropy की तुलना करने पर सामान्यतः क्या क्रम पाया जाता है?",
+      "options": [
+        "S(गैस) > S(द्रव) > S(ठोस)",
+        "S(ठोस) > S(द्रव) > S(गैस)",
+        "S(ठोस) = S(द्रव) = S(गैस)",
+        "S(द्रव) > S(गैस) > S(ठोस)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ठोस अवस्था में अणु एक व्यवस्थित (ordered) संरचना में बंधे रहते हैं, इसलिए entropy न्यूनतम होती है। द्रव अवस्था में अणुओं की गति अधिक स्वतंत्र (कम व्यवस्थित) होती है। गैस अवस्था में अणु पूर्णतः यादृच्छिक (random) गति करते हैं, इसलिए entropy अधिकतम होती है। इस प्रकार S(गैस) > S(द्रव) > S(ठोस) होता है।"
+    },
+    {
+      "id": "phy_entropy_q9",
+      "question": "बर्फ (ice) के पिघलने (melting) की प्रक्रिया में उसकी entropy पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "Entropy घटती है, क्योंकि ऊष्मा अवशोषित होती है",
+        "Entropy बढ़ती है, क्योंकि ठोस (ordered) से द्रव (less ordered) में परिवर्तन के साथ अणुओं की अव्यवस्था बढ़ती है और latent heat अवशोषित होती है (ΔS = ΔQ/T)",
+        "Entropy में कोई परिवर्तन नहीं होता, क्योंकि तापमान स्थिर रहता है",
+        "Entropy का मान शून्य हो जाता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "बर्फ के पिघलने में, यद्यपि तापमान स्थिर (273 K पर) रहता है, फिर भी latent heat of fusion (L) अवशोषित होती है, जिससे ΔS = ΔQ/T = mL/T > 0 (धनात्मक) होता है। भौतिक रूप से भी, ठोस (क्रिस्टलीय, ordered) से द्रव (कम व्यवस्थित) में बदलने पर अव्यवस्था बढ़ती है, अतः entropy बढ़ती है — विकल्प (c) की यह गलत धारणा है कि स्थिर तापमान का अर्थ है 'कोई entropy परिवर्तन नहीं'।"
+    },
+    {
+      "id": "phy_entropy_q10",
+      "question": "1 kg बर्फ को 0°C (273 K) पर पिघलाने के लिए यदि latent heat of fusion L = 336000 J/kg दी गई हो, तो इस प्रक्रिया में entropy परिवर्तन ΔS कितना होगा?",
+      "options": [
+        "336000 J/K",
+        "273 J/K",
+        "0.813 J/K",
+        "1230.8 J/K"
+      ],
+      "correctIndex": 3,
+      "explanation": "ΔS = Q/T = mL/T = (1 × 336000)/273 ≈ 1230.8 J/K। विकल्प (a) T से भाग करना भूलने की त्रुटि है, (b) L को भूलकर सीधे T लिख देने की त्रुटि है, (c) व्युत्क्रम (T/Q की गणना) की त्रुटि है।"
+    },
+    {
+      "id": "phy_entropy_q11",
+      "question": "एक Carnot cycle (पूर्णतः reversible cycle) में एक पूर्ण चक्र के बाद निकाय (working substance) की कुल entropy में क्या परिवर्तन होता है?",
+      "options": [
+        "ΔS > 0",
+        "ΔS < 0",
+        "ΔS = 0, क्योंकि यह एक reversible cyclic process है और entropy एक state function है",
+        "ΔS अनिश्चित होता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "चूँकि Carnot cycle पूर्णतः reversible होता है और निकाय अपनी आरंभिक अवस्था में वापस लौट आता है (state function होने के कारण), पूरे चक्र में निकाय की कुल entropy परिवर्तन ΔS = 0 होता है (हालांकि दो isothermal चरणों में अलग-अलग entropy परिवर्तन गैर-शून्य हो सकते हैं, वे परस्पर रद्द हो जाते हैं)।"
+    },
+    {
+      "id": "phy_entropy_q12",
+      "question": "एक irreversible process (जैसे दो भिन्न तापमान वाले पिंडों के बीच सीधा ऊष्मा प्रवाह) में निकाय + परिवेश (यानी 'universe') की कुल entropy पर क्या प्रभाव पड़ता है?",
+      "options": [
+        "कुल entropy घटती है",
+        "कुल entropy बढ़ती है (ΔS_universe > 0)",
+        "कुल entropy स्थिर रहती है, जैसा reversible process में होता है",
+        "कुल entropy का मान ऋणात्मक अनंत हो जाता है"
+      ],
+      "correctIndex": 1,
+      "explanation": "जब ऊष्मा किसी गर्म पिंड से सीधे किसी ठंडे पिंड में (बिना किसी engine के माध्यम से) प्रवाहित होती है, तो यह एक irreversible process है। इस प्रक्रिया में गर्म पिंड की entropy घटती है (ऊष्मा त्याग) परंतु ठंडे पिंड की entropy इससे अधिक बढ़ती है (क्योंकि निम्न तापमान पर समान ऊष्मा से अधिक ΔS = Q/T प्राप्त होता है), जिसके परिणामस्वरूप कुल (universe की) entropy में शुद्ध वृद्धि होती है।"
+    },
+    {
+      "id": "phy_entropy_q13",
+      "question": "दो पिंड, एक गर्म (temperature T₁ = 400 K) और एक ठंडा (temperature T₂ = 200 K), के बीच Q = 800 J ऊष्मा सीधे (irreversibly) प्रवाहित होती है (मानें दोनों पिंडों का तापमान इस स्थानांतरण के दौरान लगभग स्थिर रहता है)। कुल entropy परिवर्तन ΔS_total कितना होगा?",
+      "options": [
+        "0 J/K",
+        "−2 J/K",
+        "2 J/K",
+        "4 J/K"
+      ],
+      "correctIndex": 2,
+      "explanation": "गर्म पिंड की entropy परिवर्तन ΔS₁ = −Q/T₁ = −800/400 = −2 J/K (ऊष्मा त्यागने से)। ठंडे पिंड की entropy परिवर्तन ΔS₂ = +Q/T₂ = +800/200 = +4 J/K (ऊष्मा प्राप्त करने से)। कुल ΔS_total = ΔS₁ + ΔS₂ = −2 + 4 = +2 J/K। यह धनात्मक मान second law के अनुरूप है (irreversible process में entropy बढ़ती है)। विकल्प (a) reversible मान लेने की त्रुटि है, (b) केवल गर्म पिंड का मान है (ठंडे पिंड का प्रभाव भूल जाने से)।"
+    },
+    {
+      "id": "phy_entropy_q14",
+      "question": "यदि किसी प्रक्रिया में परिकलित कुल entropy परिवर्तन ΔS_universe ऋणात्मक (negative) आता है, तो इसका क्या अर्थ है?",
+      "options": [
+        "यह एक पूर्णतः वास्तविक तथा संभव प्रक्रिया है",
+        "यह प्रक्रिया second law of thermodynamics का उल्लंघन करती है और वास्तव में घटित नहीं हो सकती, जैसा दी गई दिशा में है (विपरीत दिशा में संभव हो सकती है)",
+        "इसका अर्थ है कि निकाय ने ऊष्मा अवशोषित की है",
+        "इसका कोई भौतिक महत्व नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Second law के अनुसार किसी भी वास्तविक (spontaneous) प्रक्रिया में isolated system/universe की कुल entropy कभी घट नहीं सकती (ΔS_universe ≥ 0)। यदि गणना में ΔS_universe < 0 प्राप्त हो, तो इसका अर्थ है कि यह प्रक्रिया, जिस दिशा में मानी गई है, second law का उल्लंघन करती है और स्वतः घटित नहीं हो सकती — जैसे ठंडे पिंड से गर्म पिंड की ओर स्वतः ऊष्मा प्रवाह (Clausius statement के विरुद्ध)।"
+    },
+    {
+      "id": "phy_entropy_q15",
+      "question": "Entropy और disorder (अव्यवस्था) के बीच संबंध के आलोक में, बर्फ के जल वाष्प (steam) में परिवर्तित होने पर entropy परिवर्तन ΔS किस चिन्ह का होगा (मानें दबाव व तापमान अनुकूल हैं जिससे यह परिवर्तन हो सके)?",
+      "options": [
+        "ΔS ऋणात्मक होगा",
+        "ΔS शून्य होगा",
+        "इसे बिना अतिरिक्त जानकारी के निर्धारित नहीं किया जा सकता",
+        "ΔS धनात्मक होगा, क्योंकि द्रव से गैस में परिवर्तन के साथ अव्यवस्था बहुत अधिक बढ़ती है"
+      ],
+      "correctIndex": 3,
+      "explanation": "जल (द्रव) से वाष्प (गैस) में परिवर्तन के दौरान अणुओं की गति अत्यंत यादृच्छिक व स्वतंत्र हो जाती है (आयतन में भी बड़ी वृद्धि होती है), जिससे अव्यवस्था और entropy दोनों में उल्लेखनीय वृद्धि होती है (ΔS > 0), साथ ही latent heat of vaporization अवशोषित होने से भी ΔS = Q/T धनात्मक आता है।"
+    },
+    {
+      "id": "phy_entropy_q16",
+      "question": "किसी गैस के free expansion (मुक्त प्रसार, जैसे Joule का प्रयोग, जिसमें गैस बिना बाह्य कार्य किए तथा बिना ऊष्मा विनिमय के निर्वात में फैलती है) में entropy परिवर्तन ΔS के बारे में क्या सत्य है, जबकि Q = 0 तथा W = 0 है?",
+      "options": [
+        "ΔS = 0, क्योंकि Q = 0",
+        "ΔS > 0, क्योंकि यह एक irreversible process है — भले ही Q = 0 हो, entropy फिर भी बढ़ती है (dS = dQ_rev/T का उपयोग, actual Q का नहीं)",
+        "ΔS < 0",
+        "ΔS को परिभाषित नहीं किया जा सकता"
+      ],
+      "correctIndex": 1,
+      "explanation": "Free expansion में वास्तविक ऊष्मा विनिमय Q = 0 होता है, परंतु यह एक irreversible process है। Entropy परिवर्तन की गणना के लिए वास्तविक (actual) Q का नहीं बल्कि किसी काल्पनिक reversible पथ पर dQ_rev/T का समाकलन उपयोग करना होता है (क्योंकि entropy state function है, वही प्रारंभिक-अंतिम अवस्थाओं के बीच किसी भी reversible पथ से गणना दी जा सकती है)। इस स्थिति में गैस का आयतन बढ़ता है, जिससे ΔS > 0 प्राप्त होता है — यह इस बात का प्रमाण है कि irreversible process में entropy बढ़ती है भले ही Q = 0 हो।"
+    },
+    {
+      "id": "phy_entropy_q17",
+      "question": "Entropy को सांख्यिकीय यांत्रिकी (statistical mechanics) में Boltzmann के सूत्र द्वारा किस प्रकार व्यक्त किया जाता है (k = Boltzmann स्थिरांक, W = सूक्ष्म अवस्थाओं (microstates) की संख्या)?",
+      "options": [
+        "S = kW",
+        "S = k/W",
+        "S = W/k",
+        "S = k loge(W)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Boltzmann's entropy formula: S = k loge(W), जहाँ k Boltzmann स्थिरांक है तथा W किसी दी गई macrostate के संगत संभावित microstates (सूक्ष्म अवस्थाओं) की संख्या है। यह सूत्र entropy को सांख्यिकीय दृष्टिकोण से जोड़ता है — अधिक W (अधिक संभावित व्यवस्थाएँ) का अर्थ है अधिक अव्यवस्था और अधिक entropy।"
+    },
+    {
+      "id": "phy_entropy_q18",
+      "question": "Third law of thermodynamics (जो entropy से संबंधित है) क्या प्रतिपादित करता है?",
+      "options": [
+        "किसी भी पदार्थ की entropy तापमान से स्वतंत्र होती है",
+        "absolute zero (0 K) तापमान पर एक पूर्ण क्रिस्टलीय (perfect crystalline) ठोस पदार्थ की entropy शून्य होती है",
+        "absolute zero पर entropy अनंत हो जाती है",
+        "Third law, first law के बराबर ही है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Third law of thermodynamics (Nernst-Planck statement के अनुसार): absolute zero (0 Kelvin) तापमान पर, एक पूर्ण क्रिस्टलीय (perfectly ordered) ठोस पदार्थ की entropy शून्य होती है (S = 0), क्योंकि वहाँ केवल एक ही संभावित microstate (W = 1) होती है, जिससे Boltzmann सूत्र S = k loge(1) = 0 प्राप्त होता है। यह नियम यह भी बताता है कि absolute zero तापमान व्यवहार में कभी प्राप्त नहीं किया जा सकता।"
+    },
+    {
+      "id": "phy_entropy_q19",
+      "question": "किसी isothermal reversible process में, जिसमें एक निकाय तापमान T पर ऊष्मा भंडार से Q ऊष्मा अवशोषित करता है, निकाय की entropy में परिवर्तन ΔS_system तथा भंडार (reservoir) की entropy में परिवर्तन ΔS_reservoir के बारे में क्या सत्य है?",
+      "options": [
+        "ΔS_system = +Q/T तथा ΔS_reservoir = −Q/T, जिससे कुल ΔS_universe = 0",
+        "ΔS_system = −Q/T तथा ΔS_reservoir = +Q/T",
+        "दोनों ΔS_system तथा ΔS_reservoir धनात्मक होते हैं",
+        "दोनों ΔS_system तथा ΔS_reservoir शून्य होते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब निकाय भंडार से Q ऊष्मा reversibly अवशोषित करता है, तो निकाय की entropy बढ़ती है (ΔS_system = +Q/T) तथा भंडार की entropy उतनी ही घटती है (ΔS_reservoir = −Q/T), क्योंकि भंडार ने ऊष्मा त्यागी है। यह reversible process होने के कारण दोनों का योग शून्य होता है (ΔS_universe = 0), जो reversible प्रक्रिया की पहचान है।"
+    },
+    {
+      "id": "phy_entropy_q20",
+      "question": "'Heat death of the universe' (ब्रह्मांड की ऊष्मीय मृत्यु) की परिकल्पना, entropy के किस सिद्धांत पर आधारित है?",
+      "options": [
+        "इस विचार पर कि ब्रह्मांड की entropy अंततः घटकर शून्य हो जाएगी",
+        "इस विचार पर कि ब्रह्मांड की ऊर्जा समाप्त हो जाएगी (energy destruction)",
+        "इस विचार पर कि यदि ब्रह्मांड की कुल entropy निरंतर बढ़ती रहे, तो अंततः यह अधिकतम मान (maximum entropy) प्राप्त कर लेगी, जिसके बाद कोई उपयोगी कार्य संभव नहीं रहेगा (पूर्ण thermal equilibrium की अवस्था)",
+        "इस पर कि गुरुत्वाकर्षण बल शून्य हो जाएगा"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह परिकल्पना second law of thermodynamics के इस विस्तार पर आधारित है कि यदि ब्रह्मांड की कुल entropy अनवरत रूप से बढ़ती रहे (जैसा कि second law सुझाता है), तो अंततः ब्रह्मांड अधिकतम entropy (maximum disorder) की एक अवस्था में पहुँच जाएगा, जिसमें सभी स्थान समान तापमान पर thermal equilibrium में होंगे और कोई उपयोगी ऊष्मीय कार्य संभव नहीं रह जाएगा — ऊर्जा 'नष्ट' नहीं होती (energy स्वयं संरक्षित रहती है, first law के अनुसार), बल्कि वह उपयोग के अयोग्य (unavailable for work) हो जाती है।"
+    },
+    {
+      "id": "phy_entropy_q21",
+      "question": "एक आदर्श गैस के isothermal reversible expansion में, जिसमें गैस का आयतन V₁ से V₂ (V₂ > V₁) तक बढ़ता है, गैस की entropy में परिवर्तन ΔS का सूत्र क्या है (n = मोल संख्या, R = गैस स्थिरांक)?",
+      "options": [
+        "ΔS = nR loge(V₂/V₁), जो धनात्मक होगा क्योंकि V₂ > V₁",
+        "ΔS = nR loge(V₁/V₂), जो धनात्मक होगा",
+        "ΔS = 0, क्योंकि प्रक्रिया isothermal है",
+        "ΔS = −nR loge(V₂/V₁)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isothermal reversible process में ΔU = 0, इसलिए Q = W = nRT loge(V₂/V₁)। entropy परिवर्तन ΔS = Q_rev/T = nR loge(V₂/V₁)। चूँकि V₂ > V₁ (प्रसार हो रहा है), इसलिए loge(V₂/V₁) > 0, अतः ΔS धनात्मक होगा — यह भौतिक रूप से भी सही है क्योंकि आयतन बढ़ने से गैस के अणुओं के लिए अधिक स्थान (अधिक अव्यवस्था की संभावना) उपलब्ध हो जाता है। विकल्प (c) की गलत धारणा है कि isothermal होने का अर्थ 'कोई entropy परिवर्तन नहीं' है — वह केवल ΔU = 0 के लिए सत्य है, ΔS के लिए नहीं।"
+    },
+    {
+      "id": "phy_entropy_q22",
+      "question": "यदि किसी निकाय में कोई प्रक्रिया इस प्रकार हो कि निकाय की entropy घटे, तो द्वितीय नियम (second law) के अनुरूप बने रहने के लिए क्या आवश्यक है?",
+      "options": [
+        "ऐसी कोई प्रक्रिया कभी नहीं हो सकती, चाहे परिवेश कुछ भी हो",
+        "परिवेश (surroundings) की entropy में उतनी ही या उससे अधिक वृद्धि होनी चाहिए, जिससे निकाय + परिवेश (universe) की कुल entropy न घटे",
+        "इसके लिए तापमान का शून्य होना आवश्यक है",
+        "इसके लिए निकाय को isolated होना आवश्यक है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Second law केवल isolated system (या निकाय + परिवेश मिलाकर 'universe') की कुल entropy पर प्रतिबंध लगाता है, अकेले किसी उप-निकाय (subsystem) पर नहीं। इसलिए किसी निकाय की entropy घट सकती है (जैसे refrigerator में, या जीवित प्राणियों में जटिल संरचना बनने में), बशर्ते परिवेश की entropy में उतनी ही या अधिक वृद्धि हो, जिससे कुल (universe की) entropy का योग कभी न घटे — यही कारण है कि refrigerator को कार्य करने के लिए बाह्य ऊर्जा (कार्य) की आवश्यकता होती है।"
+    },
+    {
+      "id": "phy_entropy_q23",
+      "question": "Entropy को कभी-कभी 'time's arrow' (समय की दिशा-सूचक) क्यों कहा जाता है?",
+      "options": [
+        "क्योंकि entropy समय के साथ घटती रहती है, जिससे समय की दिशा का पता चलता है",
+        "क्योंकि किसी isolated system में entropy की स्वाभाविक वृद्धि की दिशा ही भूतकाल से भविष्य की ओर समय के प्रवाह की एक भौतिक दिशा प्रदान करती है — भौतिकी के अधिकांश नियम समय-उत्क्रमणीय (time-reversible) हैं, परंतु entropy वृद्धि नहीं",
+        "क्योंकि entropy समय मापने की एक इकाई है",
+        "इस कथन का entropy से कोई वास्तविक भौतिक संबंध नहीं है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newton के गति के नियम या Maxwell के विद्युतचुंबकीय समीकरण समय के परिवर्तन की दिशा (आगे या पीछे) के प्रति सममित (symmetric) हैं, इसलिए वे स्वयं यह नहीं बता सकते कि समय आगे की ओर ही क्यों बढ़ता है। परंतु second law of thermodynamics के अनुसार isolated system की entropy केवल एक ही दिशा में बढ़ती है (कभी घटती नहीं), और यही असममितता (asymmetry) भौतिक जगत में समय की दिशा ('अतीत से भविष्य की ओर') को परिभाषित करने वाला एक स्पष्ट भौतिक संकेत देती है।"
+    },
+    {
+      "id": "phy_entropy_q24",
+      "question": "500 K तापमान पर स्थित किसी ऊष्मा भंडार से एक निकाय को Q = 1000 J ऊष्मा reversibly स्थानांतरित होती है। यदि भंडार की entropy में परिवर्तन ΔS_reservoir ज्ञात करना हो, तो इसका मान क्या होगा?",
+      "options": [
+        "+2 J/K",
+        "−2 J/K",
+        "+500 J/K",
+        "−0.5 J/K"
+      ],
+      "correctIndex": 1,
+      "explanation": "भंडार ऊष्मा त्याग रहा है (निकाय को दे रहा है), इसलिए भंडार के लिए Q ऋणात्मक माना जाता है: ΔS_reservoir = −Q/T = −1000/500 = −2 J/K। यह भंडार की entropy में कमी दर्शाता है (धनात्मक चिन्ह प्राप्ति को, ऋणात्मक चिन्ह त्याग को दर्शाता है)। विकल्प (a) चिन्ह की त्रुटि है, (c),(d) गलत भाग/गुणन की त्रुटियाँ हैं।"
+    },
+    {
+      "id": "phy_entropy_q25",
+      "question": "निम्नलिखित में से कौन-सा कथन entropy के संदर्भ में असत्य (false) है?",
+      "options": [
+        "Entropy एक extensive property (व्यापक गुण) है, अर्थात यह निकाय के द्रव्यमान/मात्रा पर निर्भर करती है",
+        "किसी reversible adiabatic process (जिसमें dQ = 0) में entropy स्थिर रहती है (isentropic process)",
+        "किसी irreversible process में entropy की गणना केवल वास्तविक (actual) ऊष्मा विनिमय Q का उपयोग करके, dQ_actual/T से सीधे की जा सकती है",
+        "Entropy एक state function है, path function नहीं"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह कथन असत्य है: किसी irreversible process में entropy परिवर्तन की गणना सीधे actual dQ/T से नहीं की जा सकती (क्योंकि Clausius की परिभाषा dS = dQ_rev/T केवल reversible पथ के लिए मान्य है)। irreversible process के लिए ΔS ज्ञात करने हेतु आरंभिक व अंतिम अवस्थाओं के बीच किसी काल्पनिक reversible पथ की कल्पना करनी होती है (क्योंकि S एक state function है, इसलिए किसी भी पथ से प्राप्त मान वही रहेगा)। बाकी तीन कथन (a, b, d) entropy के सही गुण हैं।"
+    }
+  ]
+}
