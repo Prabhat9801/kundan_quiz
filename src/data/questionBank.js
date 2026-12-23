@@ -1,5 +1,7 @@
-// Every topic file has exactly 80 questions (by construction of the question bank).
-export const QUESTIONS_PER_TOPIC = 80
+/** Number of questions in a topic, read from manifest.json (kept current by scripts/merge-questions.mjs). */
+export function topicQuestionCount(topic) {
+  return topic?.count ?? 0
+}
 
 let manifestPromise = null
 let allQuestionsPromise = null

@@ -52,7 +52,7 @@ export default function Home() {
         Lab Assistant (Science) — Quiz System
       </h1>
       <p className="text-sm sm:text-base text-slate-600 mb-5 sm:mb-6">
-        100 topics, 8,000 questions (Chemistry 60%, Physics 20%, Maths 20%) — 11th/12th board to GATE exam level — Hindi me, technical terms English me.
+        101 topics, 11,597 questions (Chemistry 60%, Physics 20%, Maths 20%) — 11th/12th board to GATE exam level — Hindi me, technical terms English me.
       </p>
 
       <div className="grid gap-3 sm:gap-4 grid-cols-1 sm:grid-cols-2">

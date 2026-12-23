@@ -5,7 +5,12 @@
     "questionSchema": {
       "id": "string (unique, e.g. chem_hybridization_geometry_q1)",
       "question": "string",
-      "options": ["string", "string", "string", "string"],
+      "options": [
+        "string",
+        "string",
+        "string",
+        "string"
+      ],
       "correctIndex": "number (0-3)",
       "explanation": "string (why correct option is right AND why others are wrong; step-by-step for numericals)"
     }
@@ -17,14 +22,54 @@
       "name": "Atomic Structure and Chemical Bonding",
       "folder": "Chemistry_Unit1_Atomic_Structure_Bonding",
       "topics": [
-        { "id": "atomic_structure_models", "name": "Atomic Structure & Rutherford/Bohr Models", "file": "atomic_structure_models.json" },
-        { "id": "wave_mechanical_model", "name": "Wave Mechanical Model, de Broglie & Heisenberg", "file": "wave_mechanical_model.json" },
-        { "id": "quantum_numbers_orbitals", "name": "Quantum Numbers & Shapes of Atomic Orbitals", "file": "quantum_numbers_orbitals.json" },
-        { "id": "electronic_configuration", "name": "Electronic Configuration (Pauli, Hund, Aufbau)", "file": "electronic_configuration.json" },
-        { "id": "ionic_bonding", "name": "Ionic Bonding (NaCl, CaCl2, MgO)", "file": "ionic_bonding.json" },
-        { "id": "covalent_coordinate_bonding", "name": "Covalent (Polar/Nonpolar) & Coordinate Bonding", "file": "covalent_coordinate_bonding.json" },
-        { "id": "dipole_hydrogen_bonding", "name": "Dipole Moment & Hydrogen Bonding", "file": "dipole_hydrogen_bonding.json" },
-        { "id": "hybridization_geometry", "name": "Hybridization & Molecular Geometry", "file": "hybridization_geometry.json" }
+        {
+          "id": "atomic_structure_models",
+          "name": "Atomic Structure & Rutherford/Bohr Models",
+          "file": "atomic_structure_models.json",
+          "count": 123
+        },
+        {
+          "id": "wave_mechanical_model",
+          "name": "Wave Mechanical Model, de Broglie & Heisenberg",
+          "file": "wave_mechanical_model.json",
+          "count": 100
+        },
+        {
+          "id": "quantum_numbers_orbitals",
+          "name": "Quantum Numbers & Shapes of Atomic Orbitals",
+          "file": "quantum_numbers_orbitals.json",
+          "count": 103
+        },
+        {
+          "id": "electronic_configuration",
+          "name": "Electronic Configuration (Pauli, Hund, Aufbau)",
+          "file": "electronic_configuration.json",
+          "count": 100
+        },
+        {
+          "id": "ionic_bonding",
+          "name": "Ionic Bonding (NaCl, CaCl2, MgO)",
+          "file": "ionic_bonding.json",
+          "count": 87
+        },
+        {
+          "id": "covalent_coordinate_bonding",
+          "name": "Covalent (Polar/Nonpolar) & Coordinate Bonding",
+          "file": "covalent_coordinate_bonding.json",
+          "count": 97
+        },
+        {
+          "id": "dipole_hydrogen_bonding",
+          "name": "Dipole Moment & Hydrogen Bonding",
+          "file": "dipole_hydrogen_bonding.json",
+          "count": 94
+        },
+        {
+          "id": "hybridization_geometry",
+          "name": "Hybridization & Molecular Geometry",
+          "file": "hybridization_geometry.json",
+          "count": 101
+        }
       ]
     },
     {
@@ -33,10 +78,30 @@
       "name": "Solutions",
       "folder": "Chemistry_Unit2_Solutions",
       "topics": [
-        { "id": "solutions_concentration", "name": "Types of Solutions & Concentration Expression", "file": "solutions_concentration.json" },
-        { "id": "vapour_pressure_raoults_law", "name": "Relative Lowering of Vapour Pressure & Raoult's Law", "file": "vapour_pressure_raoults_law.json" },
-        { "id": "boiling_freezing_osmotic_pressure", "name": "Elevation of B.P., Depression of F.P. & Osmotic Pressure", "file": "boiling_freezing_osmotic_pressure.json" },
-        { "id": "molecular_mass_vant_hoff", "name": "Molecular Mass Determination & Van't Hoff Factor", "file": "molecular_mass_vant_hoff.json" }
+        {
+          "id": "solutions_concentration",
+          "name": "Types of Solutions & Concentration Expression",
+          "file": "solutions_concentration.json",
+          "count": 135
+        },
+        {
+          "id": "vapour_pressure_raoults_law",
+          "name": "Relative Lowering of Vapour Pressure & Raoult's Law",
+          "file": "vapour_pressure_raoults_law.json",
+          "count": 80
+        },
+        {
+          "id": "boiling_freezing_osmotic_pressure",
+          "name": "Elevation of B.P., Depression of F.P. & Osmotic Pressure",
+          "file": "boiling_freezing_osmotic_pressure.json",
+          "count": 80
+        },
+        {
+          "id": "molecular_mass_vant_hoff",
+          "name": "Molecular Mass Determination & Van't Hoff Factor",
+          "file": "molecular_mass_vant_hoff.json",
+          "count": 80
+        }
       ]
     },
     {
@@ -45,10 +110,30 @@
       "name": "Water",
       "folder": "Chemistry_Unit3_Water",
       "topics": [
-        { "id": "water_hardness", "name": "Hardness of Water (Temporary & Permanent)", "file": "water_hardness.json" },
-        { "id": "edta_hardness_method", "name": "Degree of Hardness & EDTA Method", "file": "edta_hardness_method.json" },
-        { "id": "water_treatment_softening", "name": "Municipal Water Treatment & Softening Techniques", "file": "water_treatment_softening.json" },
-        { "id": "water_quality_index", "name": "Water Quality Index (BOD, COD, DO) & IS Standards", "file": "water_quality_index.json" }
+        {
+          "id": "water_hardness",
+          "name": "Hardness of Water (Temporary & Permanent)",
+          "file": "water_hardness.json",
+          "count": 112
+        },
+        {
+          "id": "edta_hardness_method",
+          "name": "Degree of Hardness & EDTA Method",
+          "file": "edta_hardness_method.json",
+          "count": 162
+        },
+        {
+          "id": "water_treatment_softening",
+          "name": "Municipal Water Treatment & Softening Techniques",
+          "file": "water_treatment_softening.json",
+          "count": 176
+        },
+        {
+          "id": "water_quality_index",
+          "name": "Water Quality Index (BOD, COD, DO) & IS Standards",
+          "file": "water_quality_index.json",
+          "count": 176
+        }
       ]
     },
     {
@@ -57,12 +142,42 @@
       "name": "Engineering Materials",
       "folder": "Chemistry_Unit4_Engineering_Materials",
       "topics": [
-        { "id": "metals_ores_occurrence", "name": "Natural Occurrence of Metals, Minerals & Ores", "file": "metals_ores_occurrence.json" },
-        { "id": "metallurgy_principles_extraction", "name": "Metallurgy Principles - Gangue, Flux & Slag", "file": "metallurgy_principles_extraction.json" },
-        { "id": "extraction_al_fe_cu", "name": "Extraction of Aluminium, Iron & Copper", "file": "extraction_al_fe_cu.json" },
-        { "id": "polymers_basics", "name": "Polymers - Homo/Co-polymers, Addition/Condensation", "file": "polymers_basics.json" },
-        { "id": "polymer_synthesis_examples", "name": "Polymer Synthesis (Polythene, PVC, Nylon, Bakelite)", "file": "polymer_synthesis_examples.json" },
-        { "id": "rubber_vulcanization", "name": "Natural Rubber & Vulcanization", "file": "rubber_vulcanization.json" }
+        {
+          "id": "metals_ores_occurrence",
+          "name": "Natural Occurrence of Metals, Minerals & Ores",
+          "file": "metals_ores_occurrence.json",
+          "count": 152
+        },
+        {
+          "id": "metallurgy_principles_extraction",
+          "name": "Metallurgy Principles - Gangue, Flux & Slag",
+          "file": "metallurgy_principles_extraction.json",
+          "count": 167
+        },
+        {
+          "id": "extraction_al_fe_cu",
+          "name": "Extraction of Aluminium, Iron & Copper",
+          "file": "extraction_al_fe_cu.json",
+          "count": 203
+        },
+        {
+          "id": "polymers_basics",
+          "name": "Polymers - Homo/Co-polymers, Addition/Condensation",
+          "file": "polymers_basics.json",
+          "count": 119
+        },
+        {
+          "id": "polymer_synthesis_examples",
+          "name": "Polymer Synthesis (Polythene, PVC, Nylon, Bakelite)",
+          "file": "polymer_synthesis_examples.json",
+          "count": 191
+        },
+        {
+          "id": "rubber_vulcanization",
+          "name": "Natural Rubber & Vulcanization",
+          "file": "rubber_vulcanization.json",
+          "count": 138
+        }
       ]
     },
     {
@@ -71,10 +186,30 @@
       "name": "Chemistry of Fuel and Lubricants",
       "folder": "Chemistry_Unit5_Fuel_Lubricants",
       "topics": [
-        { "id": "fuel_classification_calorific", "name": "Fuel Classification & Calorific Values (HCV/LCV)", "file": "fuel_classification_calorific.json" },
-        { "id": "petroleum_cracking_rating", "name": "Petroleum Distillation, Cracking, Knocking & Fuel Rating", "file": "petroleum_cracking_rating.json" },
-        { "id": "lpg_cng_biogas", "name": "LPG, CNG & Biogas", "file": "lpg_cng_biogas.json" },
-        { "id": "lubricants_properties", "name": "Lubricants - Classification, Viscosity Index, Flash/Fire Point", "file": "lubricants_properties.json" }
+        {
+          "id": "fuel_classification_calorific",
+          "name": "Fuel Classification & Calorific Values (HCV/LCV)",
+          "file": "fuel_classification_calorific.json",
+          "count": 179
+        },
+        {
+          "id": "petroleum_cracking_rating",
+          "name": "Petroleum Distillation, Cracking, Knocking & Fuel Rating",
+          "file": "petroleum_cracking_rating.json",
+          "count": 152
+        },
+        {
+          "id": "lpg_cng_biogas",
+          "name": "LPG, CNG & Biogas",
+          "file": "lpg_cng_biogas.json",
+          "count": 160
+        },
+        {
+          "id": "lubricants_properties",
+          "name": "Lubricants - Classification, Viscosity Index, Flash/Fire Point",
+          "file": "lubricants_properties.json",
+          "count": 171
+        }
       ]
     },
     {
@@ -83,11 +218,36 @@
       "name": "Electrochemistry",
       "folder": "Chemistry_Unit6_Electrochemistry",
       "topics": [
-        { "id": "electrolytic_conduction", "name": "Electrolytic Conduction & Molar Conductivity", "file": "electrolytic_conduction.json" },
-        { "id": "faradays_laws_electrolysis", "name": "Faraday's Laws of Electrolysis", "file": "faradays_laws_electrolysis.json" },
-        { "id": "electrode_potential_emf", "name": "Galvanic Cell, Electrode Potential & EMF", "file": "electrode_potential_emf.json" },
-        { "id": "nernst_equation_electrochemical_series", "name": "Nernst Equation & Electrochemical Series", "file": "nernst_equation_electrochemical_series.json" },
-        { "id": "batteries_cells", "name": "Batteries - Primary, Secondary Cells & Fuel Cells", "file": "batteries_cells.json" }
+        {
+          "id": "electrolytic_conduction",
+          "name": "Electrolytic Conduction & Molar Conductivity",
+          "file": "electrolytic_conduction.json",
+          "count": 103
+        },
+        {
+          "id": "faradays_laws_electrolysis",
+          "name": "Faraday's Laws of Electrolysis",
+          "file": "faradays_laws_electrolysis.json",
+          "count": 100
+        },
+        {
+          "id": "electrode_potential_emf",
+          "name": "Galvanic Cell, Electrode Potential & EMF",
+          "file": "electrode_potential_emf.json",
+          "count": 91
+        },
+        {
+          "id": "nernst_equation_electrochemical_series",
+          "name": "Nernst Equation & Electrochemical Series",
+          "file": "nernst_equation_electrochemical_series.json",
+          "count": 88
+        },
+        {
+          "id": "batteries_cells",
+          "name": "Batteries - Primary, Secondary Cells & Fuel Cells",
+          "file": "batteries_cells.json",
+          "count": 92
+        }
       ]
     },
     {
@@ -96,10 +256,30 @@
       "name": "Solid State",
       "folder": "Chemistry_Unit7_Solid_State",
       "topics": [
-        { "id": "crystalline_amorphous_classification", "name": "Crystalline & Amorphous Solids Classification", "file": "crystalline_amorphous_classification.json" },
-        { "id": "crystal_lattice_unit_cells", "name": "Crystal Lattice & Unit Cells (Primitive, BCC, FCC)", "file": "crystal_lattice_unit_cells.json" },
-        { "id": "imperfections_defects", "name": "Imperfections in Solids", "file": "imperfections_defects.json" },
-        { "id": "magnetic_properties_solids", "name": "Magnetic Properties (Ferro, Para, Dia, Antiferromagnetism)", "file": "magnetic_properties_solids.json" }
+        {
+          "id": "crystalline_amorphous_classification",
+          "name": "Crystalline & Amorphous Solids Classification",
+          "file": "crystalline_amorphous_classification.json",
+          "count": 116
+        },
+        {
+          "id": "crystal_lattice_unit_cells",
+          "name": "Crystal Lattice & Unit Cells (Primitive, BCC, FCC)",
+          "file": "crystal_lattice_unit_cells.json",
+          "count": 97
+        },
+        {
+          "id": "imperfections_defects",
+          "name": "Imperfections in Solids",
+          "file": "imperfections_defects.json",
+          "count": 80
+        },
+        {
+          "id": "magnetic_properties_solids",
+          "name": "Magnetic Properties (Ferro, Para, Dia, Antiferromagnetism)",
+          "file": "magnetic_properties_solids.json",
+          "count": 80
+        }
       ]
     },
     {
@@ -108,10 +288,30 @@
       "name": "States of Matter",
       "folder": "Chemistry_Unit8_States_of_Matter",
       "topics": [
-        { "id": "gas_laws", "name": "Gas Laws (Boyle's, Charles', Avogadro's Law)", "file": "gas_laws.json" },
-        { "id": "ideal_gas_equation_numericals", "name": "Ideal Gas Equation & Universal Gas Constant Numericals", "file": "ideal_gas_equation_numericals.json" },
-        { "id": "kinetic_theory_gases", "name": "Kinetic Theory of Gases (Ideal & Real Gas)", "file": "kinetic_theory_gases.json" },
-        { "id": "surface_tension_viscosity", "name": "Surface Tension & Viscosity Determination", "file": "surface_tension_viscosity.json" }
+        {
+          "id": "gas_laws",
+          "name": "Gas Laws (Boyle's, Charles', Avogadro's Law)",
+          "file": "gas_laws.json",
+          "count": 89
+        },
+        {
+          "id": "ideal_gas_equation_numericals",
+          "name": "Ideal Gas Equation & Universal Gas Constant Numericals",
+          "file": "ideal_gas_equation_numericals.json",
+          "count": 86
+        },
+        {
+          "id": "kinetic_theory_gases",
+          "name": "Kinetic Theory of Gases (Ideal & Real Gas)",
+          "file": "kinetic_theory_gases.json",
+          "count": 84
+        },
+        {
+          "id": "surface_tension_viscosity",
+          "name": "Surface Tension & Viscosity Determination",
+          "file": "surface_tension_viscosity.json",
+          "count": 85
+        }
       ]
     },
     {
@@ -120,10 +320,30 @@
       "name": "Chemical Equilibrium",
       "folder": "Chemistry_Unit9_Chemical_Equilibrium",
       "topics": [
-        { "id": "equilibrium_law_mass_action", "name": "Chemical Equilibrium & Law of Mass Action (Kp, Kc)", "file": "equilibrium_law_mass_action.json" },
-        { "id": "le_chateliers_principle", "name": "Le-Chatelier's Principle", "file": "le_chateliers_principle.json" },
-        { "id": "acids_bases_concepts", "name": "Acids & Bases (Bronsted-Lowry, Lewis Concept)", "file": "acids_bases_concepts.json" },
-        { "id": "ph_poh_numericals", "name": "pH, pOH & Ionic Product of Water Numericals", "file": "ph_poh_numericals.json" }
+        {
+          "id": "equilibrium_law_mass_action",
+          "name": "Chemical Equilibrium & Law of Mass Action (Kp, Kc)",
+          "file": "equilibrium_law_mass_action.json",
+          "count": 105
+        },
+        {
+          "id": "le_chateliers_principle",
+          "name": "Le-Chatelier's Principle",
+          "file": "le_chateliers_principle.json",
+          "count": 95
+        },
+        {
+          "id": "acids_bases_concepts",
+          "name": "Acids & Bases (Bronsted-Lowry, Lewis Concept)",
+          "file": "acids_bases_concepts.json",
+          "count": 90
+        },
+        {
+          "id": "ph_poh_numericals",
+          "name": "pH, pOH & Ionic Product of Water Numericals",
+          "file": "ph_poh_numericals.json",
+          "count": 87
+        }
       ]
     },
     {
@@ -132,10 +352,30 @@
       "name": "Chemical Kinetics",
       "folder": "Chemistry_Unit10_Chemical_Kinetics",
       "topics": [
-        { "id": "rate_of_reaction_order", "name": "Rate of Reaction, Order & Molecularity", "file": "rate_of_reaction_order.json" },
-        { "id": "rate_constant_derivations", "name": "Rate Constant Derivations (Zero, First, Second Order)", "file": "rate_constant_derivations.json" },
-        { "id": "half_life_period", "name": "Half-Life Period & Units of Rate Constant", "file": "half_life_period.json" },
-        { "id": "arrhenius_equation", "name": "Effect of Temperature - Arrhenius Equation", "file": "arrhenius_equation.json" }
+        {
+          "id": "rate_of_reaction_order",
+          "name": "Rate of Reaction, Order & Molecularity",
+          "file": "rate_of_reaction_order.json",
+          "count": 116
+        },
+        {
+          "id": "rate_constant_derivations",
+          "name": "Rate Constant Derivations (Zero, First, Second Order)",
+          "file": "rate_constant_derivations.json",
+          "count": 100
+        },
+        {
+          "id": "half_life_period",
+          "name": "Half-Life Period & Units of Rate Constant",
+          "file": "half_life_period.json",
+          "count": 88
+        },
+        {
+          "id": "arrhenius_equation",
+          "name": "Effect of Temperature - Arrhenius Equation",
+          "file": "arrhenius_equation.json",
+          "count": 88
+        }
       ]
     },
     {
@@ -144,14 +384,54 @@
       "name": "Aliphatic Hydrocarbons",
       "folder": "Chemistry_Unit11_Aliphatic_Hydrocarbons",
       "topics": [
-        { "id": "nomenclature_isomerism", "name": "Nomenclature & Structural Isomerism", "file": "nomenclature_isomerism.json" },
-        { "id": "alkane_synthesis", "name": "Synthesis of Alkanes", "file": "alkane_synthesis.json" },
-        { "id": "alkene_synthesis", "name": "Synthesis of Alkenes", "file": "alkene_synthesis.json" },
-        { "id": "alkyne_synthesis", "name": "Synthesis of Alkynes", "file": "alkyne_synthesis.json" },
-        { "id": "halogenation_reactions", "name": "Halogenation of Alkanes, Alkenes & Alkynes", "file": "halogenation_reactions.json" },
-        { "id": "aldehydes_ketones_synthesis", "name": "Synthesis of Aldehydes & Ketones", "file": "aldehydes_ketones_synthesis.json" },
-        { "id": "nucleophilic_addition_reactions", "name": "Nucleophilic Addition Reactions of Aldehydes & Ketones", "file": "nucleophilic_addition_reactions.json" },
-        { "id": "oxidation_haloform_reaction", "name": "Oxidation (Tollens', Fehling's) & Haloform Reaction", "file": "oxidation_haloform_reaction.json" }
+        {
+          "id": "nomenclature_isomerism",
+          "name": "Nomenclature & Structural Isomerism",
+          "file": "nomenclature_isomerism.json",
+          "count": 141
+        },
+        {
+          "id": "alkane_synthesis",
+          "name": "Synthesis of Alkanes",
+          "file": "alkane_synthesis.json",
+          "count": 123
+        },
+        {
+          "id": "alkene_synthesis",
+          "name": "Synthesis of Alkenes",
+          "file": "alkene_synthesis.json",
+          "count": 60
+        },
+        {
+          "id": "alkyne_synthesis",
+          "name": "Synthesis of Alkynes",
+          "file": "alkyne_synthesis.json",
+          "count": 102
+        },
+        {
+          "id": "halogenation_reactions",
+          "name": "Halogenation of Alkanes, Alkenes & Alkynes",
+          "file": "halogenation_reactions.json",
+          "count": 103
+        },
+        {
+          "id": "aldehydes_ketones_synthesis",
+          "name": "Synthesis of Aldehydes & Ketones",
+          "file": "aldehydes_ketones_synthesis.json",
+          "count": 122
+        },
+        {
+          "id": "nucleophilic_addition_reactions",
+          "name": "Nucleophilic Addition Reactions of Aldehydes & Ketones",
+          "file": "nucleophilic_addition_reactions.json",
+          "count": 142
+        },
+        {
+          "id": "oxidation_haloform_reaction",
+          "name": "Oxidation (Tollens', Fehling's) & Haloform Reaction",
+          "file": "oxidation_haloform_reaction.json",
+          "count": 115
+        }
       ]
     },
     {
@@ -160,12 +440,42 @@
       "name": "Aromatic Compounds",
       "folder": "Chemistry_Unit12_Aromatic_Compounds",
       "topics": [
-        { "id": "benzene_nomenclature_aromaticity", "name": "Nomenclature of Substituted Benzene & Aromaticity", "file": "benzene_nomenclature_aromaticity.json" },
-        { "id": "benzene_synthesis", "name": "Synthesis of Benzene", "file": "benzene_synthesis.json" },
-        { "id": "electrophilic_substitution", "name": "Electrophilic Substitution (Nitration, Halogenation)", "file": "electrophilic_substitution.json" },
-        { "id": "friedel_crafts_alkylation", "name": "Friedel-Crafts Alkylation", "file": "friedel_crafts_alkylation.json" },
-        { "id": "aromatic_amines_synthesis", "name": "Synthesis of Aromatic Amines (Nitro Benzene, Hoffmann)", "file": "aromatic_amines_synthesis.json" },
-        { "id": "carbylamine_sulphonyl_reactions", "name": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction", "file": "carbylamine_sulphonyl_reactions.json" }
+        {
+          "id": "benzene_nomenclature_aromaticity",
+          "name": "Nomenclature of Substituted Benzene & Aromaticity",
+          "file": "benzene_nomenclature_aromaticity.json",
+          "count": 115
+        },
+        {
+          "id": "benzene_synthesis",
+          "name": "Synthesis of Benzene",
+          "file": "benzene_synthesis.json",
+          "count": 104
+        },
+        {
+          "id": "electrophilic_substitution",
+          "name": "Electrophilic Substitution (Nitration, Halogenation)",
+          "file": "electrophilic_substitution.json",
+          "count": 111
+        },
+        {
+          "id": "friedel_crafts_alkylation",
+          "name": "Friedel-Crafts Alkylation",
+          "file": "friedel_crafts_alkylation.json",
+          "count": 106
+        },
+        {
+          "id": "aromatic_amines_synthesis",
+          "name": "Synthesis of Aromatic Amines (Nitro Benzene, Hoffmann)",
+          "file": "aromatic_amines_synthesis.json",
+          "count": 115
+        },
+        {
+          "id": "carbylamine_sulphonyl_reactions",
+          "name": "Reaction with Benzene Sulphonyl Chloride & Carbylamine Reaction",
+          "file": "carbylamine_sulphonyl_reactions.json",
+          "count": 114
+        }
       ]
     },
     {
@@ -174,8 +484,18 @@
       "name": "Measurement in Engineering and Science",
       "folder": "Physics_Unit1_Measurement",
       "topics": [
-        { "id": "units_measurement_errors", "name": "SI Units, Accuracy, Precision & Errors in Measurement", "file": "units_measurement_errors.json" },
-        { "id": "measuring_instruments", "name": "Measuring Instruments (Vernier, Screw Gauge, Bridges)", "file": "measuring_instruments.json" }
+        {
+          "id": "units_measurement_errors",
+          "name": "SI Units, Accuracy, Precision & Errors in Measurement",
+          "file": "units_measurement_errors.json",
+          "count": 162
+        },
+        {
+          "id": "measuring_instruments",
+          "name": "Measuring Instruments (Vernier, Screw Gauge, Bridges)",
+          "file": "measuring_instruments.json",
+          "count": 132
+        }
       ]
     },
     {
@@ -184,10 +504,30 @@
       "name": "Mechanics - Laws of Motion",
       "folder": "Physics_Unit2_Mechanics",
       "topics": [
-        { "id": "newtons_laws_momentum", "name": "Newton's Laws of Motion, Momentum & Impulse", "file": "newtons_laws_momentum.json" },
-        { "id": "forces_friction", "name": "Force, Friction, Weight, Tension & Normal Reaction", "file": "forces_friction.json" },
-        { "id": "work_energy_power", "name": "Work, Energy & Power - Conservation Principles", "file": "work_energy_power.json" },
-        { "id": "circular_rotational_motion", "name": "Circular & Rotational Motion, Torque, Angular Momentum", "file": "circular_rotational_motion.json" }
+        {
+          "id": "newtons_laws_momentum",
+          "name": "Newton's Laws of Motion, Momentum & Impulse",
+          "file": "newtons_laws_momentum.json",
+          "count": 180
+        },
+        {
+          "id": "forces_friction",
+          "name": "Force, Friction, Weight, Tension & Normal Reaction",
+          "file": "forces_friction.json",
+          "count": 130
+        },
+        {
+          "id": "work_energy_power",
+          "name": "Work, Energy & Power - Conservation Principles",
+          "file": "work_energy_power.json",
+          "count": 108
+        },
+        {
+          "id": "circular_rotational_motion",
+          "name": "Circular & Rotational Motion, Torque, Angular Momentum",
+          "file": "circular_rotational_motion.json",
+          "count": 103
+        }
       ]
     },
     {
@@ -196,9 +536,24 @@
       "name": "Elasticity, SHM and Fluid Mechanics",
       "folder": "Physics_Unit3_Elasticity_Fluids",
       "topics": [
-        { "id": "elasticity_shm", "name": "Elasticity, Stress-Strain & Simple Harmonic Motion", "file": "elasticity_shm.json" },
-        { "id": "surface_tension_capillarity", "name": "Surface Tension & Capillarity", "file": "surface_tension_capillarity.json" },
-        { "id": "viscosity_fluid_flow", "name": "Viscosity, Fluid Flow & Stokes' Law", "file": "viscosity_fluid_flow.json" }
+        {
+          "id": "elasticity_shm",
+          "name": "Elasticity, Stress-Strain & Simple Harmonic Motion",
+          "file": "elasticity_shm.json",
+          "count": 146
+        },
+        {
+          "id": "surface_tension_capillarity",
+          "name": "Surface Tension & Capillarity",
+          "file": "surface_tension_capillarity.json",
+          "count": 100
+        },
+        {
+          "id": "viscosity_fluid_flow",
+          "name": "Viscosity, Fluid Flow & Stokes' Law",
+          "file": "viscosity_fluid_flow.json",
+          "count": 95
+        }
       ]
     },
     {
@@ -207,8 +562,18 @@
       "name": "Heat and Thermal Expansion",
       "folder": "Physics_Unit4_Heat",
       "topics": [
-        { "id": "heat_temperature_scales", "name": "Heat, Temperature Scales & Modes of Heat Transfer", "file": "heat_temperature_scales.json" },
-        { "id": "thermal_expansion_specific_heat", "name": "Thermal Expansion & Specific Heat (Cp, Cv)", "file": "thermal_expansion_specific_heat.json" }
+        {
+          "id": "heat_temperature_scales",
+          "name": "Heat, Temperature Scales & Modes of Heat Transfer",
+          "file": "heat_temperature_scales.json",
+          "count": 111
+        },
+        {
+          "id": "thermal_expansion_specific_heat",
+          "name": "Thermal Expansion & Specific Heat (Cp, Cv)",
+          "file": "thermal_expansion_specific_heat.json",
+          "count": 96
+        }
       ]
     },
     {
@@ -217,8 +582,18 @@
       "name": "Optics",
       "folder": "Physics_Unit5_Optics",
       "topics": [
-        { "id": "reflection_refraction", "name": "Reflection, Refraction & Snell's Law", "file": "reflection_refraction.json" },
-        { "id": "mirror_lens_formula", "name": "Mirror Formula & Lens Formula", "file": "mirror_lens_formula.json" }
+        {
+          "id": "reflection_refraction",
+          "name": "Reflection, Refraction & Snell's Law",
+          "file": "reflection_refraction.json",
+          "count": 148
+        },
+        {
+          "id": "mirror_lens_formula",
+          "name": "Mirror Formula & Lens Formula",
+          "file": "mirror_lens_formula.json",
+          "count": 108
+        }
       ]
     },
     {
@@ -227,8 +602,18 @@
       "name": "Electricity and Electromagnetic Induction",
       "folder": "Physics_Unit6_Electricity_EMI",
       "topics": [
-        { "id": "capacitors_ohms_law", "name": "Capacitors, Ohm's Law & Kirchhoff's Law", "file": "capacitors_ohms_law.json" },
-        { "id": "heating_effect_emi", "name": "Heating Effect of Current & Electromagnetic Induction", "file": "heating_effect_emi.json" }
+        {
+          "id": "capacitors_ohms_law",
+          "name": "Capacitors, Ohm's Law & Kirchhoff's Law",
+          "file": "capacitors_ohms_law.json",
+          "count": 118
+        },
+        {
+          "id": "heating_effect_emi",
+          "name": "Heating Effect of Current & Electromagnetic Induction",
+          "file": "heating_effect_emi.json",
+          "count": 117
+        }
       ]
     },
     {
@@ -237,11 +622,36 @@
       "name": "Modern Physics",
       "folder": "Physics_Unit7_Modern_Physics",
       "topics": [
-        { "id": "photoelectric_effect", "name": "Photoelectric Effect & Einstein's Equation", "file": "photoelectric_effect.json" },
-        { "id": "semiconductors_pn_junction", "name": "Semiconductors & PN Junction Diode", "file": "semiconductors_pn_junction.json" },
-        { "id": "transistors_pnp_npn", "name": "Transistors - PNP & NPN", "file": "transistors_pnp_npn.json" },
-        { "id": "laser_properties_applications", "name": "LASER - Properties & Applications", "file": "laser_properties_applications.json" },
-        { "id": "optical_fiber", "name": "Optical Fiber - Construction & Applications", "file": "optical_fiber.json" }
+        {
+          "id": "photoelectric_effect",
+          "name": "Photoelectric Effect & Einstein's Equation",
+          "file": "photoelectric_effect.json",
+          "count": 97
+        },
+        {
+          "id": "semiconductors_pn_junction",
+          "name": "Semiconductors & PN Junction Diode",
+          "file": "semiconductors_pn_junction.json",
+          "count": 96
+        },
+        {
+          "id": "transistors_pnp_npn",
+          "name": "Transistors - PNP & NPN",
+          "file": "transistors_pnp_npn.json",
+          "count": 93
+        },
+        {
+          "id": "laser_properties_applications",
+          "name": "LASER - Properties & Applications",
+          "file": "laser_properties_applications.json",
+          "count": 91
+        },
+        {
+          "id": "optical_fiber",
+          "name": "Optical Fiber - Construction & Applications",
+          "file": "optical_fiber.json",
+          "count": 89
+        }
       ]
     },
     {
@@ -250,10 +660,30 @@
       "name": "Algebra",
       "folder": "Maths_Unit1_Algebra",
       "topics": [
-        { "id": "linear_equations_inequalities", "name": "Basic Operations, Linear Equations & Inequalities", "file": "linear_equations_inequalities.json" },
-        { "id": "functions_and_graphs", "name": "Functions and Graphs", "file": "functions_and_graphs.json" },
-        { "id": "polynomial_rational_functions", "name": "Polynomial and Rational Functions", "file": "polynomial_rational_functions.json" },
-        { "id": "exponential_log_systems", "name": "Exponential, Logarithmic Functions & Systems of Equations", "file": "exponential_log_systems.json" }
+        {
+          "id": "linear_equations_inequalities",
+          "name": "Basic Operations, Linear Equations & Inequalities",
+          "file": "linear_equations_inequalities.json",
+          "count": 116
+        },
+        {
+          "id": "functions_and_graphs",
+          "name": "Functions and Graphs",
+          "file": "functions_and_graphs.json",
+          "count": 124
+        },
+        {
+          "id": "polynomial_rational_functions",
+          "name": "Polynomial and Rational Functions",
+          "file": "polynomial_rational_functions.json",
+          "count": 112
+        },
+        {
+          "id": "exponential_log_systems",
+          "name": "Exponential, Logarithmic Functions & Systems of Equations",
+          "file": "exponential_log_systems.json",
+          "count": 114
+        }
       ]
     },
     {
@@ -262,8 +692,18 @@
       "name": "Trigonometry",
       "folder": "Maths_Unit2_Trigonometry",
       "topics": [
-        { "id": "trig_ratios_identities", "name": "Trigonometric Ratios, Unit Circle & Identities", "file": "trig_ratios_identities.json" },
-        { "id": "trig_graphs_applications", "name": "Trigonometric Graphs & Applications (Wave Motion)", "file": "trig_graphs_applications.json" }
+        {
+          "id": "trig_ratios_identities",
+          "name": "Trigonometric Ratios, Unit Circle & Identities",
+          "file": "trig_ratios_identities.json",
+          "count": 122
+        },
+        {
+          "id": "trig_graphs_applications",
+          "name": "Trigonometric Graphs & Applications (Wave Motion)",
+          "file": "trig_graphs_applications.json",
+          "count": 120
+        }
       ]
     },
     {
@@ -272,10 +712,30 @@
       "name": "Calculus",
       "folder": "Maths_Unit3_Calculus",
       "topics": [
-        { "id": "limits_continuity", "name": "Limits and Continuity", "file": "limits_continuity.json" },
-        { "id": "derivatives_applications", "name": "Derivatives - Rules, Applications & Interpretation", "file": "derivatives_applications.json" },
-        { "id": "integrals_ftc", "name": "Integrals & Fundamental Theorem of Calculus", "file": "integrals_ftc.json" },
-        { "id": "multivariable_calculus", "name": "Multivariable Calculus Basics", "file": "multivariable_calculus.json" }
+        {
+          "id": "limits_continuity",
+          "name": "Limits and Continuity",
+          "file": "limits_continuity.json",
+          "count": 122
+        },
+        {
+          "id": "derivatives_applications",
+          "name": "Derivatives - Rules, Applications & Interpretation",
+          "file": "derivatives_applications.json",
+          "count": 118
+        },
+        {
+          "id": "integrals_ftc",
+          "name": "Integrals & Fundamental Theorem of Calculus",
+          "file": "integrals_ftc.json",
+          "count": 113
+        },
+        {
+          "id": "multivariable_calculus",
+          "name": "Multivariable Calculus Basics",
+          "file": "multivariable_calculus.json",
+          "count": 120
+        }
       ]
     },
     {
@@ -284,8 +744,18 @@
       "name": "Linear Algebra",
       "folder": "Maths_Unit4_Linear_Algebra",
       "topics": [
-        { "id": "vectors_matrices_determinants", "name": "Vectors, Matrices & Determinants", "file": "vectors_matrices_determinants.json" },
-        { "id": "eigenvalues_systems_applications", "name": "Gauss Elimination, Eigenvalues & Eigenvectors", "file": "eigenvalues_systems_applications.json" }
+        {
+          "id": "vectors_matrices_determinants",
+          "name": "Vectors, Matrices & Determinants",
+          "file": "vectors_matrices_determinants.json",
+          "count": 115
+        },
+        {
+          "id": "eigenvalues_systems_applications",
+          "name": "Gauss Elimination, Eigenvalues & Eigenvectors",
+          "file": "eigenvalues_systems_applications.json",
+          "count": 113
+        }
       ]
     },
     {
@@ -294,8 +764,18 @@
       "name": "Differential Equations",
       "folder": "Maths_Unit5_Differential_Equations",
       "topics": [
-        { "id": "first_order_de", "name": "First-Order Differential Equations & Applications", "file": "first_order_de.json" },
-        { "id": "second_order_de", "name": "Second-Order Differential Equations & Solutions", "file": "second_order_de.json" }
+        {
+          "id": "first_order_de",
+          "name": "First-Order Differential Equations & Applications",
+          "file": "first_order_de.json",
+          "count": 106
+        },
+        {
+          "id": "second_order_de",
+          "name": "Second-Order Differential Equations & Solutions",
+          "file": "second_order_de.json",
+          "count": 110
+        }
       ]
     },
     {
@@ -304,9 +784,24 @@
       "name": "Statistics and Probability",
       "folder": "Maths_Unit6_Statistics_Probability",
       "topics": [
-        { "id": "descriptive_statistics", "name": "Descriptive Statistics (Mean, Median, Mode, SD)", "file": "descriptive_statistics.json" },
-        { "id": "probability_random_variables", "name": "Probability Theory & Random Variables", "file": "probability_random_variables.json" },
-        { "id": "regression_correlation", "name": "Regression & Correlation", "file": "regression_correlation.json" }
+        {
+          "id": "descriptive_statistics",
+          "name": "Descriptive Statistics (Mean, Median, Mode, SD)",
+          "file": "descriptive_statistics.json",
+          "count": 115
+        },
+        {
+          "id": "probability_random_variables",
+          "name": "Probability Theory & Random Variables",
+          "file": "probability_random_variables.json",
+          "count": 112
+        },
+        {
+          "id": "regression_correlation",
+          "name": "Regression & Correlation",
+          "file": "regression_correlation.json",
+          "count": 111
+        }
       ]
     },
     {
@@ -315,7 +810,12 @@
       "name": "Complex Numbers",
       "folder": "Maths_Unit7_Complex_Numbers",
       "topics": [
-        { "id": "complex_numbers_polar_de_moivre", "name": "Complex Numbers, Polar Form & De Moivre's Theorem", "file": "complex_numbers_polar_de_moivre.json" }
+        {
+          "id": "complex_numbers_polar_de_moivre",
+          "name": "Complex Numbers, Polar Form & De Moivre's Theorem",
+          "file": "complex_numbers_polar_de_moivre.json",
+          "count": 125
+        }
       ]
     },
     {
@@ -324,8 +824,18 @@
       "name": "Coordinate Geometry",
       "folder": "Maths_Unit8_Coordinate_Geometry",
       "topics": [
-        { "id": "distance_midpoint_slope_lines", "name": "Distance, Midpoint, Slope & Equations of Lines", "file": "distance_midpoint_slope_lines.json" },
-        { "id": "polar_coordinates", "name": "Polar Coordinates", "file": "polar_coordinates.json" }
+        {
+          "id": "distance_midpoint_slope_lines",
+          "name": "Distance, Midpoint, Slope & Equations of Lines",
+          "file": "distance_midpoint_slope_lines.json",
+          "count": 108
+        },
+        {
+          "id": "polar_coordinates",
+          "name": "Polar Coordinates",
+          "file": "polar_coordinates.json",
+          "count": 110
+        }
       ]
     }
   ]

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { getUnits, QUESTIONS_PER_TOPIC } from '../data/questionBank'
+import { getUnits, topicQuestionCount } from '../data/questionBank'
 import BackButton from '../components/BackButton.jsx'
 
 const MODE_TITLES = {
@@ -37,19 +37,26 @@ export default function Setup() {
   const topicsOfSelectedUnit = units.find((u) => u.id === topicUnitId)?.topics ?? []
 
   const maxAvailable = useMemo(() => {
-    if (mode === 'topic') return topicId ? QUESTIONS_PER_TOPIC : 0
+    if (mode === 'topic') {
+      const t = topicsOfSelectedUnit.find((x) => x.id === topicId)
+      return topicQuestionCount(t)
+    }
     if (mode === 'unit') {
       const u = units.find((x) => x.id === unitId)
-      return (u?.topics.length ?? 0) * QUESTIONS_PER_TOPIC
+      return (u?.topics ?? []).reduce((sum, t) => sum + topicQuestionCount(t), 0)
     }
     if (mode === 'multiunit') {
       let count = 0
-      for (const u of units) if (selectedUnitIds.has(u.id)) count += u.topics.length
-      return count * QUESTIONS_PER_TOPIC
+      for (const u of units) if (selectedUnitIds.has(u.id)) for (const t of u.topics) count += topicQuestionCount(t)
+      return count
     }
-    if (mode === 'custom') return selectedTopicKeys.size * QUESTIONS_PER_TOPIC
+    if (mode === 'custom') {
+      let count = 0
+      for (const u of units) for (const t of u.topics) if (selectedTopicKeys.has(`${u.id}::${t.id}`)) count += topicQuestionCount(t)
+      return count
+    }
     return 0
-  }, [mode, topicId, unitId, units, selectedUnitIds, selectedTopicKeys])
+  }, [mode, topicId, topicsOfSelectedUnit, unitId, units, selectedUnitIds, selectedTopicKeys])
 
   // Only clamp DOWN when the max shrinks below what's currently typed - never fight the user mid-typing.
   useEffect(() => {

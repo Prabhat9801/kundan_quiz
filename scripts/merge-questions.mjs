@@ -13,6 +13,7 @@ async function main() {
 
   const allQuestions = []
   let topicCount = 0
+  let changedManifest = false
 
   for (const unit of manifest.units) {
     for (const topic of unit.topics) {
@@ -20,6 +21,10 @@ async function main() {
       const raw = await readFile(filePath, 'utf-8')
       const data = JSON.parse(raw)
       topicCount++
+      if (topic.count !== data.questions.length) {
+        topic.count = data.questions.length
+        changedManifest = true
+      }
       for (const q of data.questions) {
         allQuestions.push({
           ...q,
@@ -31,6 +36,10 @@ async function main() {
         })
       }
     }
+  }
+
+  if (changedManifest) {
+    await writeFile(path.join(questionsDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf-8')
   }
 
   const outPath = path.join(questionsDir, 'all-questions.json')
