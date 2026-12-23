@@ -267,3 +267,32 @@ Noting for future sessions: there is a **second, separate local checkout** of a 
 
 Verified: `npm run build` succeeds (bundle size grew — jsPDF pulls in `html2canvas`/`purify` as sub-dependencies — flagged as a pre-existing size-warning, not a functional issue), font copies correctly into `dist/fonts/`.
 - Test in browser (though code is correct, want to confirm no missed imports / type errors).
+
+## 2026-12-23 — Syllabus-coverage quality pass (branch feature/syllabus-coverage-quality)
+
+**Scope (verified against manifest and topic files):** 27 units (Chemistry chem_u1–u12, Physics phy_u1–u7, Mathematics math_u1–u8), **101 topics**, **11,579 questions**: Chemistry 6,972 (61 topics), Physics 2,301 (20), Mathematics 2,306 (20). 8,029 are original `_qN` questions and 3,550 are new `_nN` questions.
+
+**Why:** the earlier bank had answer-position skew, correct options that were giveaways by being the longest, explanations that referred to option letters, and some wrong answer keys. Coverage was also thin for many syllabus topics. This pass added questions and fixed quality issues together.
+
+**Quality rules adopted (apply to new and fixed questions):**
+- Exactly 4 options per question.
+- The correct option must not be the strictly longest option. Target ≤25% of a topic's questions, most topics ≤10%. Fix by lengthening distractors or shortening the correct option.
+- Correct-answer position spread of 22–28% per index. This cannot hold for small topic counts, so it is aimed at the whole bank.
+- No option letters or ordinals (A/B/C/D, "पहला विकल्प") in explanations.
+- Devanagari Hindi with English technical terms for new questions. Technical terms are not translated.
+- Numericals recomputed, with step-by-step solutions in explanations.
+- Factual errors in existing questions fixed by patch.
+
+**Merge method:** new questions use `_nN` ids. Re-merging replaces existing `_nN` questions and keeps `_qN` questions. Patches are applied to `_qN` ids by id. `public/questions/all-questions.json` is regenerated with `node scripts/merge-questions.mjs` after any topic change. The staging and merge script is kept in the scratch directory, not in the repo.
+
+**Maths:** 20 topics received new questions (26–45 each). The distinct-angle limit was reached for these topics, so they fall short of the 80–140 target. Accepted for now; more angles would need a new source.
+
+**Measured result (not yet at target):** the correct option is strictly longest in 35.3% of all questions (target ≤25%). Answer positions are 24–27% per index overall. One question (`electrolytic_conduction`, `chem_electrolytic_conduction_q53`) has 2 options and still needs fixing.
+
+**Status at time of writing:**
+- Fix pass applied to all topics with staged output, except `laser_properties_applications` and `optical_fiber`. Both are pending: their fixed output is staged but not merged.
+- Physics and Chemistry: most topics have the fix pass applied.
+- Known open items: `nucleophilic_addition_reactions` is NOT merged (new stems duplicate existing `_q81`–`_q142`; the file still holds 62 `_n` questions from an earlier merge; decision pending). Chemistry Unit 1 mixes Devanagari and Latin Hinglish (style decision pending). Some replaced questions have tags that no longer match content (rename pending). Some existing `_q` questions still have wrong answer keys and garbled text. Physics and Maths topics are below count targets.
+- Unit Practice Sets: added on this branch (being ported in the same session). `public/questions/unit-practice-sets/index.json` and `scripts/generate-unit-practice-sets.mjs` exist at time of writing. Per-unit completeness not re-verified in this docs pass. The directory was not present at an earlier check in the same session.
+
+**Git:** work is on `feature/syllabus-coverage-quality` (HEAD before this docs update: `712ee88`). This entry's doc edits are uncommitted; the coordinator commits them. Nothing has been merged to `main`.

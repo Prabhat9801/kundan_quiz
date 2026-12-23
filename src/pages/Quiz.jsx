@@ -1,6 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import { loadQuestionsForTopics, shuffleQuestionOptions, reshufflePracticeSetQuestionsForRetry } from '../data/questionBank'
+import {
+  loadQuestionsForTopics,
+  shuffleQuestionOptions,
+  reshufflePracticeSetQuestionsForRetry,
+  loadUnitPracticeSet,
+  prepareFixedQuizQuestions,
+} from '../data/questionBank'
 import { buildPracticeSetQuestions } from '../data/practiceSets'
 import { sampleSeenAware, markSeen } from '../db/seenTracker'
 import { saveAttempt, getAttemptById } from '../db/historyService'
@@ -36,6 +42,11 @@ export default function Quiz() {
         // Fixed practice set: same 100 questions every time this set number is opened.
         prepared = await buildPracticeSetQuestions(state.setNumber)
         if (cancelled) return
+      } else if (state.mode === 'unitpracticeset') {
+        // Fixed unit practice set: same questions every time this unit's set is opened.
+        const setData = await loadUnitPracticeSet(state.unitId, state.unitSetNumber)
+        if (cancelled) return
+        prepared = prepareFixedQuizQuestions(setData.questions)
       } else {
         // For new quizzes: load pool, avoid repeating already-seen questions for this exact scope
         const pool = await loadQuestionsForTopics(state.topicRefs)
@@ -154,6 +165,8 @@ export default function Quiz() {
       scopeLabel: state.scopeLabel,
       isExam: state.isExam,
       setNumber: state.setNumber,
+      unitId: state.unitId,
+      unitSetNumber: state.unitSetNumber,
     }
 
     const id = await saveAttempt({

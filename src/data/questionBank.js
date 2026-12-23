@@ -121,3 +121,33 @@ export function reshufflePracticeSetQuestionsForRetry(savedQuestions) {
   // Then re-shuffle each question's options
   return reshuffledOrder.map(shuffleQuestionOptions)
 }
+
+/** Shuffles a fixed set's question order and each question's options (for a quiz run). */
+export function prepareFixedQuizQuestions(questions) {
+  return shuffle(questions).map(shuffleQuestionOptions)
+}
+
+let unitPracticeSetsIndexPromise = null
+const unitPracticeSetCache = new Map()
+
+/**
+ * Loads the Unit Practice Sets index — for every unit in the manifest (all subjects), the list of
+ * its FIXED sets (see scripts/generate-unit-practice-sets.mjs), each labelled with its topics.
+ */
+export function loadUnitPracticeSetsIndex() {
+  if (!unitPracticeSetsIndexPromise) {
+    unitPracticeSetsIndexPromise = fetch('/questions/unit-practice-sets/index.json').then((r) => r.json())
+  }
+  return unitPracticeSetsIndexPromise
+}
+
+/** Loads one FIXED Unit Practice Set by unit id + set number. Cached per set. */
+export async function loadUnitPracticeSet(unitId, setNumber) {
+  const fileName = `set-${String(setNumber).padStart(2, '0')}.json`
+  const cacheKey = `${unitId}/${fileName}`
+  if (unitPracticeSetCache.has(cacheKey)) return unitPracticeSetCache.get(cacheKey)
+
+  const data = await fetch(`/questions/unit-practice-sets/${unitId}/${fileName}`).then((r) => r.json())
+  unitPracticeSetCache.set(cacheKey, data)
+  return data
+}
