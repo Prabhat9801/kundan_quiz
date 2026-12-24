@@ -310,3 +310,15 @@ Verified: `npm run build` succeeds (bundle size grew — jsPDF pulls in `html2ca
 **Known items to spot-check (answers or numbers were changed in the rewrite):** lpg_cng_biogas, ionic_bonding, covalent_coordinate_bonding, water_treatment_softening, edta_hardness_method, electrolytic_conduction, Chemistry Unit2 molecular mass / vant Hoff, and Physics units_measurement_errors q64 (0.55 g, 2 m, 0.011 kJ; the percentage error looks inconsistent and still needs a check).
 
 **Merge method:** patches were applied by id; the merge script is kept in the scratchpad (not in the repo). `node scripts/merge-questions.mjs` and `node scripts/generate-unit-practice-sets.mjs` were re-run after the change.
+
+## 2026-12-24 (later) — Reduce English; actual Hindi with only technical terms in English
+
+**Request:** the bank was still too English-heavy. Sentences, options and explanations should be actual Hindi (Devanagari); only technical terms (and formulas, units, acronyms) stay in English.
+
+**Measured (heuristic: share of plain 3+ letter Latin words per question, all-caps acronyms excluded; technical terms are counted, so the number is an upper bound):**
+- Before: 1,960 questions at 40%+ English words; 7,167 at 25%+.
+- After the pass: 221 questions at 40%+; 5,805 in the 25–40% band; 1,348 below 10%; 4,210 in 10–25%.
+
+**What was done:** the 1,960 most English-heavy questions were rewritten (question, options, explanation) by parallel subagents; patches were validated by the same script as before (ids, correctIndex, 4 unique options, no Roman Hindi, no option references, correct option not strictly the longest) and applied by id. A fix for the Chemistry CNG question (`chem_lpg_cng_biogas_q2`) was applied by swapping options 0 and 1 (the old key pointed at "Compressed Nitrogen Gas").
+
+**Known problems to audit (pre-existing, not caused by this pass):** some questions have garbled or factually wrong options (example: strong electrolyte molar conductivity trend). Some rewritten sentences may have small Hindi gender or case slips. Physics `newtons_laws_momentum` q38, q56, q63, q66, q71 had numbers changed so the keyed option is correct. The remaining 221 high-English questions are mostly formula or chemical-name options.
