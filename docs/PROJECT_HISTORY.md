@@ -326,3 +326,7 @@ Verified: `npm run build` succeeds (bundle size grew — jsPDF pulls in `html2ca
 ## 2026-12-24 — Accuracy audit pass
 
 32 agents reviewed all 11,584 questions (per topic) for factual errors, wrong keys, garbled stems/options, option-letter references in explanations. 1,349 fixes proposed, 1,342 applied (96 re-keys, where the keyed answer was wrong). 7 rejected by validator (key changed without REKEY marker: alkane_synthesis q61, covalent_coordinate_bonding q70, le_chateliers_principle q60, circular_rotational_motion q68, work_energy_power q37; option refs: vectors_matrices_determinants q66, q69) and left unchanged. 89 questions were flagged "unsure" by agents and left as is. Post-audit: 0 dup ids, answer shares 25.2/25.1/24.9/24.8%, correct-is-longest 413, build OK. Numbers rewritten by agents (e.g. Physics newtons_laws, viscosity) merit human spot-check.
+
+## 2026-12-24 — Longest-correct-option bias removed
+
+413 questions where the correct option was strictly the longest were rewritten (distractors made more detailed, a few correct options trimmed; correctIndex unchanged). Result: correct-is-longest = 0, answer shares 25.2/25.1/24.9/24.8%, 0 dup ids. Some numeric answers now have mixed number formats among options; spot-check welcome.
