@@ -296,3 +296,17 @@ Verified: `npm run build` succeeds (bundle size grew — jsPDF pulls in `html2ca
 - Unit Practice Sets: added on this branch (being ported in the same session). `public/questions/unit-practice-sets/index.json` and `scripts/generate-unit-practice-sets.mjs` exist at time of writing. Per-unit completeness not re-verified in this docs pass. The directory was not present at an earlier check in the same session.
 
 **Git:** work is on `feature/syllabus-coverage-quality` (HEAD before this docs update: `712ee88`). This entry's doc edits are uncommitted; the coordinator commits them. Nothing has been merged to `main`.
+
+## 2026-12-24 — Devanagari Hindi language pass (Kundan bhaiya's request)
+
+**Requirement (relayed from Kundan bhaiya):** question, options and explanation should be Devanagari Hindi. Technical terms (transistor, forward bias, pH, Nernst equation, H2SO4, mA) stay in English inside the Hindi sentence and are not translated. Some plain English words are acceptable; full 100% Hindi is not required. Roman-script Hinglish ("mein", "hai", "hota", "kya", "aur", "ke", "ka") is not acceptable.
+
+**Measured before the pass:** about 2,730 questions across 75 topics had Roman-script Hinglish or English in the stem, options or explanation. Note: an earlier count of 7,105 was run against the wrong repo (quiz-ITI) and must be ignored.
+
+**What was done:** the flagged questions were rewritten topic by topic (subagents wrote patch files; a validator then applied them). Each patch keeps the question id and correctIndex. Explanations no longer refer to options by letter or position. Where an original keyed answer or number was wrong, the stem or option text was changed so the keyed option is correct (the correctIndex was not changed). A second round fixed the remaining Roman Hindi words.
+
+**Result:** 11,584 questions (unchanged count). 0 duplicate ids, 0 option sets with duplicates, 0 stems without Devanagari, answer-index shares 24.7–25.2%. The correct option is strictly the longest in 527 questions (about 4.5%). 3 math explanations still have a formula token `ye^(...)` that the Hinglish check flags; this is a math notation, not Hinglish. Counts updated: Chemistry 6,968, Physics 2,319, Maths 2,297.
+
+**Known items to spot-check (answers or numbers were changed in the rewrite):** lpg_cng_biogas, ionic_bonding, covalent_coordinate_bonding, water_treatment_softening, edta_hardness_method, electrolytic_conduction, Chemistry Unit2 molecular mass / vant Hoff, and Physics units_measurement_errors q64 (0.55 g, 2 m, 0.011 kJ; the percentage error looks inconsistent and still needs a check).
+
+**Merge method:** patches were applied by id; the merge script is kept in the scratchpad (not in the repo). `node scripts/merge-questions.mjs` and `node scripts/generate-unit-practice-sets.mjs` were re-run after the change.

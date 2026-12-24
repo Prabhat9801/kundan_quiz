@@ -31,7 +31,7 @@ node scripts/merge-questions.mjs   # rebuild public/questions/all-questions.json
   - `..._nN` — new questions added in the syllabus-coverage pass.
 - `public/questions/all-questions.json` — generated flat merge; never edit by hand.
 - `public/questions/practice-sets.json` + `scripts/generate-practice-sets.mjs` — fixed Practice Sets (1–50, 100 ids each). Built against the earlier 8,000-question pool and not regenerated in the current pass.
-- Current totals (verified 2026-12-24 against manifest and topic files): **101 topics, 11,597 questions** (Chemistry 6,971 across 61 topics; Physics 2,320 across 20; Mathematics 2,306 across 20). Of these, 7,988 are `_q` and 3,570 are `_n`. Topic counts vary; many are below target (see Status).
+- Current totals (verified 2026-12-24 against manifest and topic files): **101 topics, 11,584 questions** (Chemistry 6,968 across 61 topics; Physics 2,319 across 20; Mathematics 2,297 across 20). Of these, 7,979 are `_q` and 3,566 are `_n`. Topic counts vary; many are below target (see Status).
 
 ## Generation and merge workflow
 
