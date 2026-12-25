@@ -1,3 +1,4 @@
+import { qurl } from './qurl'
 import { loadAllQuestions, shuffle, shuffleQuestionOptions } from './questionBank'
 
 let manifestPromise = null
@@ -5,7 +6,7 @@ let manifestPromise = null
 /** The 50 fixed practice sets (each 100 question IDs), generated once by scripts/generate-practice-sets.mjs. */
 function loadPracticeSetsManifest() {
   if (!manifestPromise) {
-    manifestPromise = fetch('/questions/practice-sets.json').then((r) => r.json())
+    manifestPromise = fetch(qurl('/questions/practice-sets.json')).then((r) => r.json())
   }
   return manifestPromise
 }

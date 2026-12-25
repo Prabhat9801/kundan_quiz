@@ -1,3 +1,4 @@
+import { qurl } from './qurl'
 /** Number of questions in a topic, read from manifest.json (kept current by scripts/merge-questions.mjs). */
 export function topicQuestionCount(topic) {
   return topic?.count ?? 0
@@ -9,7 +10,7 @@ const topicFileCache = new Map()
 
 export function loadManifest() {
   if (!manifestPromise) {
-    manifestPromise = fetch('/questions/manifest.json').then((r) => r.json())
+    manifestPromise = fetch(qurl('/questions/manifest.json')).then((r) => r.json())
   }
   return manifestPromise
 }
@@ -27,7 +28,7 @@ export async function getUnitById(unitId) {
 /** Full pool of all 8,000 questions, each tagged with unitId/unitName/topicId/topicName/subject. Cached after first fetch. */
 export function loadAllQuestions() {
   if (!allQuestionsPromise) {
-    allQuestionsPromise = fetch('/questions/all-questions.json').then((r) => r.json())
+    allQuestionsPromise = fetch(qurl('/questions/all-questions.json')).then((r) => r.json())
   }
   return allQuestionsPromise
 }
@@ -55,7 +56,7 @@ export async function loadTopicQuestions(unit, topic) {
   const cacheKey = `${unit.folder}/${topic.file}`
   if (topicFileCache.has(cacheKey)) return topicFileCache.get(cacheKey)
 
-  const data = await fetch(`/questions/${unit.folder}/${topic.file}`).then((r) => r.json())
+  const data = await fetch(qurl(`/questions/${unit.folder}/${topic.file}`)).then((r) => r.json())
   const tagged = data.questions.map((q) => ({
     ...q,
     unitId: unit.id,
@@ -138,7 +139,7 @@ const unitPracticeSetCache = new Map()
  */
 export function loadUnitPracticeSetsIndex() {
   if (!unitPracticeSetsIndexPromise) {
-    unitPracticeSetsIndexPromise = fetch('/questions/unit-practice-sets/index.json').then((r) => r.json())
+    unitPracticeSetsIndexPromise = fetch(qurl('/questions/unit-practice-sets/index.json')).then((r) => r.json())
   }
   return unitPracticeSetsIndexPromise
 }
@@ -149,7 +150,7 @@ export async function loadUnitPracticeSet(unitId, setNumber) {
   const cacheKey = `${unitId}/${fileName}`
   if (unitPracticeSetCache.has(cacheKey)) return unitPracticeSetCache.get(cacheKey)
 
-  const data = await fetch(`/questions/unit-practice-sets/${unitId}/${fileName}`).then((r) => r.json())
+  const data = await fetch(qurl(`/questions/unit-practice-sets/${unitId}/${fileName}`)).then((r) => r.json())
   unitPracticeSetCache.set(cacheKey, data)
   return data
 }
